@@ -822,42 +822,6 @@ a.guide-daytrip {
 	line-height: 1.35;
 }
 
-.guide-about {
-	margin: 0.45rem 0 0;
-}
-
-.guide-about summary {
-	cursor: pointer;
-	color: var(--accent, #303F9F);
-	font-size: 0.82rem;
-	font-weight: 700;
-	line-height: 1.35;
-	list-style: none;
-}
-
-.guide-about summary::-webkit-details-marker {
-	display: none;
-}
-
-.guide-about summary::before {
-	content: "▸ ";
-}
-
-.guide-about[open] summary::before {
-	content: "▾ ";
-}
-
-.guide-about-body p {
-	margin: 0.45rem 0 0;
-	color: #333;
-	font-size: 0.9rem;
-	line-height: 1.55;
-}
-
-.guide-about-body p:first-child {
-	margin-top: 0.35rem;
-}
-
 .guide-backup + .guide-backup {
 	margin-top: 0.4rem;
 	padding-top: 0.35rem;

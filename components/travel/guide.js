@@ -865,7 +865,7 @@
 		var label = stop.about === 'stop'
 			? (state.lang === 'zh' ? '关于这一站' : 'About this stop')
 			: (state.lang === 'zh' ? '关于这棵树' : 'About this tree');
-		return '<details class="guide-about" data-fold="stop-' + index + '-about"><summary>' + esc(label) + '</summary><div class="guide-about-body">' + paras + '</div></details>';
+		return '<details class="guide-around" data-fold="stop-' + index + '-about"><summary aria-expanded="false">' + esc(label) + '</summary>' + paras + '</details>';
 	}
 
 	function stopHtml(stop, index) {
@@ -1238,6 +1238,14 @@
 	function bind() {
 		if (bound) return;
 		bound = true;
+		document.addEventListener('toggle', function (e) {
+			var el = e.target;
+			if (!el || el.nodeType !== 1) return;
+			var fold = el.getAttribute('data-fold') || '';
+			if (!/-about$/.test(fold)) return;
+			var summary = el.querySelector('summary');
+			if (summary) summary.setAttribute('aria-expanded', el.open ? 'true' : 'false');
+		}, true);
 		$(document).on('click', '.guide-lang-btn', function (e) {
 			e.preventDefault();
 			setLang($(this).data('lang'));
