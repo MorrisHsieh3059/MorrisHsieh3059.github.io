@@ -286,6 +286,7 @@
 	}
 
 	function directionsHref(item, allowName) {
+		if (item && item.googleMaps) return item.googleMaps;
 		if (item && typeof item.lat === 'number' && typeof item.lng === 'number') {
 			return 'https://www.google.com/maps/dir/?api=1&destination=' + item.lat + ',' + item.lng;
 		}
@@ -851,6 +852,22 @@
 		}).join('');
 	}
 
+	function aboutHtml(stop, index) {
+		if (!stop || stop.intro == null || stop.intro === '') return '';
+		var raw = typeof stop.intro === 'string'
+			? stop.intro
+			: (stop.intro[state.lang] || stop.intro.en || '');
+		var text = String(raw || '').trim();
+		if (!text) return '';
+		var paras = text.split(/\n{2,}/).map(function (para) {
+			return '<p>' + esc(para).replace(/\n/g, '<br>') + '</p>';
+		}).join('');
+		var label = stop.about === 'stop'
+			? (state.lang === 'zh' ? '关于这一站' : 'About this stop')
+			: (state.lang === 'zh' ? '关于这棵树' : 'About this tree');
+		return '<details class="guide-around" data-fold="stop-' + index + '-about"><summary aria-expanded="false">' + esc(label) + '</summary>' + paras + '</details>';
+	}
+
 	function stopHtml(stop, index) {
 		var active = state.active === index ? ' is-active' : '';
 		var native = stop.nativeName && stop.nativeName !== placeName(stop)
@@ -884,6 +901,7 @@
 						'<p class="guide-chips">' + chips + '</p></div>' +
 					'<div class="guide-stop-actions">' + iconButtons(stop, true) + '</div>' +
 				'</div>' +
+				aboutHtml(stop, index) +
 				notes + hours +
 				mealMeta(stop) +
 				mustBlock('mustSee', stop.mustSee) +
@@ -1220,6 +1238,14 @@
 	function bind() {
 		if (bound) return;
 		bound = true;
+		document.addEventListener('toggle', function (e) {
+			var el = e.target;
+			if (!el || el.nodeType !== 1) return;
+			var fold = el.getAttribute('data-fold') || '';
+			if (!/-about$/.test(fold)) return;
+			var summary = el.querySelector('summary');
+			if (summary) summary.setAttribute('aria-expanded', el.open ? 'true' : 'false');
+		}, true);
 		$(document).on('click', '.guide-lang-btn', function (e) {
 			e.preventDefault();
 			setLang($(this).data('lang'));
