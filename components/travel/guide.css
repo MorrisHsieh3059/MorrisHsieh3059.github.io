@@ -858,22 +858,6 @@ a.guide-daytrip {
 	margin-top: 0.35rem;
 }
 
-.guide-sources {
-	margin: 0.22rem 0 0;
-	font-size: 0.68rem;
-	line-height: 1.45;
-}
-
-.guide-sources a {
-	color: #6a769e;
-	word-break: break-word;
-}
-
-.guide-sources a + a::before {
-	content: " · ";
-	color: #b0b0b0;
-}
-
 .guide-backup + .guide-backup {
 	margin-top: 0.4rem;
 	padding-top: 0.35rem;
