@@ -661,7 +661,8 @@
 			'</div>';
 	}
 
-	function draftBadge() {
+	function draftBadge(show) {
+		if (show === false) return '';
 		return '<span class="guide-draft">' + esc(ui('draft')) + '</span>';
 	}
 
@@ -1022,7 +1023,7 @@
 			around = '<details class="guide-around" data-fold="around"><summary>' + esc(aroundLabel) + '</summary><p>' + esc(tx(city.gettingAround)) + '</p></details>';
 		}
 		var html = '<div class="guide-toolbar">' +
-				'<div class="guide-heading"><p class="guide-city-name">' + esc(tx(city.name)) + ' ' + draftBadge() + '</p>' +
+				'<div class="guide-heading"><p class="guide-city-name">' + esc(tx(city.name)) + ' ' + draftBadge(city.draft !== false) + '</p>' +
 					'<p class="guide-city-dates">' + esc(formatRange(city.dates.start, city.dates.end)) + '</p></div>' +
 				langSwitch() +
 			'</div>' +
