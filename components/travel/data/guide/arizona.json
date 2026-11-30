@@ -1,6 +1,6 @@
 {
   "id": "arizona",
-  "version": "v1.5",
+  "version": "v1.6",
   "draft": true,
   "country": {
     "en": "United States",
@@ -1309,8 +1309,8 @@
       "date": "2026-11-28",
       "weekday": "Sat",
       "title": {
-        "en": "Detour on AZ-179 and I-17 to Flagstaff, then the South Rim: Mather, Trail of Time, El Tovar, Desert View Watchtower, Lipan Point at sunset, dinner at Cameron, then Page",
-        "zh": "AZ-179 → I-17 绕行 → Flagstaff → 大峡谷南缘（Mather · Trail of Time · El Tovar · Desert View 塔楼 · Lipan Point 日落）→ Cameron 晚餐 → Page"
+        "en": "Detour on AZ-179 and I-17 to Flagstaff, then the South Rim: Mather, Trail of Time, El Tovar, Desert View Watchtower, Navajo Point at sunset, dinner at Cameron, then Page",
+        "zh": "AZ-179 → I-17 绕行 → Flagstaff → 大峡谷南缘（Mather · Trail of Time · El Tovar · Desert View 塔楼 · Navajo Point 日落）→ Cameron 晚餐 → Page"
       },
       "stops": [
         {
@@ -1849,14 +1849,14 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "13 min（基准 10 min，+25%）",
+                "duration": "7 min（基准 5 min，+40%）",
                 "from": "Desert View",
-                "to": "Lipan Point",
-                "durationZh": "13 分钟（基准 10 min，+25%）",
-                "distanceM": 4000,
+                "to": "Navajo Point",
+                "durationZh": "7 分钟（基准 5 min，+40%）",
+                "distanceM": 1500,
                 "note": {
                   "en": "",
-                  "zh": "Desert View Drive 往西 3 mi（往回开一小段）"
+                  "zh": "Desert View Drive（AZ-64）往西约 1 mi（回程往西一小段）→ 右侧 Navajo Point 停车场；路边观景停车场，免费"
                 }
               }
             ]
@@ -1866,36 +1866,40 @@
           "type": "sight",
           "status": "confirmed",
           "name": {
-            "en": "Lipan Point (sunset)",
-            "zh": "Lipan Point (sunset)"
+            "en": "Navajo Point (sunset)",
+            "zh": "Navajo Point (sunset)"
           },
-          "lat": 36.0330872,
-          "lng": -111.8530089,
-          "arrive": "4:43 PM",
-          "leave": "5:20 PM",
-          "website": null,
-          "placeId": "LIPAN",
+          "lat": 36.03857,
+          "lng": -111.83736,
+          "arrive": "4:37 PM",
+          "leave": "5:30 PM",
+          "website": "https://www.nps.gov/places/000/navajo-point.htm",
+          "placeId": "NAVAJO_POINT",
           "notes": {
-            "en": "Grand Canyon sunset. On 11/28 sunset is about 5:13 PM",
-            "zh": "大峡谷日落（11/28 日落约 5:13 PM）"
+            "en": "Grand Canyon sunset. On 11/28 the sun sets at 5:14 PM MST, checked on timeanddate.com. Arrive before 4:45. Lipan Point is closed today for NPS work from June 22 through December 23, 2026",
+            "zh": "大峡谷日落（11/28 日落 5:14 PM MST，timeanddate.com 核实；请 4:45 前到）。Lipan Point 本日关闭（NPS 整修 2026-6-22 至 12-23）"
+          },
+          "hours": {
+            "en": "The overlook is open all day. Sunset on 11/28 is 5:14 PM MST (timeanddate.com)",
+            "zh": "观景点全日开放；11/28 日落 5:14 PM MST（timeanddate.com）"
           },
           "mustSee": [
             {
               "text": {
-                "en": "The longest stretch of the Colorado visible from the South Rim, and Unkar Delta",
-                "zh": "南缘看河最长的一段 Colorado River 与 Unkar Delta"
+                "en": "The highest overlook on the South Rim, 7,461 ft / 2,275 m. Only the top floor of the Watchtower is slightly higher",
+                "zh": "南缘最高观景点（7,461 ft / 2,275 m；只有 Watchtower 顶层略高）"
               }
             },
             {
               "text": {
-                "en": "Grand Canyon Supergroup layers in color at sunset",
-                "zh": "日落时 Grand Canyon Supergroup 彩色岩层"
+                "en": "Look north to the Colorado River, with the Desert View Watchtower in silhouette",
+                "zh": "北望 Colorado River，并能看到 Desert View Watchtower 剪影"
               }
             },
             {
               "text": {
-                "en": "Leave 10 minutes after sunset. The night drive is 2 hours",
-                "zh": "日落后 10 分钟就走（夜路 2 小时）"
+                "en": "Leave about 10 minutes after sunset. The night drive continues to Cameron and Page",
+                "zh": "日落后约 10 分钟再走（夜路还要开去 Cameron / Page）"
               }
             }
           ],
@@ -1907,14 +1911,14 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "55 min（基准 46 min，+19%）",
-                "from": "Lipan Point",
+                "duration": "45 min（基准 40 min，+12%）",
+                "from": "Navajo Point",
                 "to": "Cameron Trading Post",
-                "durationZh": "55 分钟（基准 46 min，+19%）",
-                "distanceM": 56000,
+                "durationZh": "45 分钟（基准 40 min，+12%）",
+                "distanceM": 53600,
                 "note": {
                   "en": "",
-                  "zh": "Desert View Drive 往东 → AZ-64 E 出东口 → 到 US-89 路口的 Cameron（约 35 mi）。天黑后路上常有鹿/麋鹿，限速内开；贸易站前免费停车"
+                  "zh": "从 Navajo Point 折返往东，经过 Desert View（24h 油泵加满，若下午没加）→ AZ-64 E 出东口 → 到 US-89 路口的 Cameron（约 33 mi）。天黑后路上常有鹿/麋鹿，限速内开；贸易站前免费停车"
                 }
               }
             ]
@@ -2086,8 +2090,12 @@
           "zh": "7:15 出发：Macy's 8:25 → 南入口排队 25 分钟 → 10:50 到 Visitor Center；用年票走 Lane 1"
         },
         {
-          "en": "Grandview Point is dropped. Desert View and Lipan cover that east-rim view. Lunch is lengthened to 70 minutes",
-          "zh": "Grandview Point 删掉（Desert View / Lipan 同一段东缘视角）；午餐加长到 70 分钟"
+          "en": "Lipan Point is closed for NPS work from June 22 through December 23, 2026. Sunset moves to Navajo Point, about 1 mile west of Desert View, 4:37–5:30. Arrive before 4:45",
+          "zh": "Lipan Point 关闭（NPS 整修 2026-6-22 至 12-23）→ 日落改 Navajo Point（Desert View 往西约 1 mi；4:37–5:30，请 4:45 前到）"
+        },
+        {
+          "en": "Grandview Point is already dropped. Desert View and Navajo cover that east-rim view. Lunch stays at 70 minutes",
+          "zh": "Grandview Point 已删（与 Desert View / Navajo 同一段东缘视角）；午餐加长到 70 分钟"
         },
         {
           "en": "If you are not at Mather by 11:00, take the Blue bus to the Village and skip the Trail of Time. Skip Hopi and Lookout if you are behind",
@@ -2102,8 +2110,20 @@
           "zh": "El Tovar：11/20 后打电话确认午餐照常、菜单"
         },
         {
-          "en": "Night drive: fill up at the Desert View pumps, open 24 hours. After Cameron, it is 100 minutes to Page",
-          "zh": "夜路：Desert View 24h 油泵加满；Cameron 吃完再开 100 分钟到 Page"
+          "en": "No drones. NPS prohibits takeoff, landing, and flying inside Grand Canyon National Park, including Mather, the Watchtower, Navajo Point, and Desert View",
+          "zh": "无人机：NPS 禁止在大峡谷国家公园内起飞、降落或操作（含 Mather、Watchtower、Navajo Point、Desert View）"
+        },
+        {
+          "en": "Night drive: heading east from Navajo, fill up at the Desert View pumps, open 24 hours, if you did not fill up in the afternoon. After Cameron it is 100 minutes to Page. If Navajo parking is full, go back to Desert View Point beside the tower, open 24 hours",
+          "zh": "夜路：出 Navajo 往东经过 Desert View 时 24h 油泵加满（若下午没加）；Cameron 吃完再开 100 分钟到 Page；Navajo 车位满了 → 回 Desert View Point（塔楼旁，24h）"
+        },
+        {
+          "en": "Backup: if the lot is full or temporarily closed, return to Desert View Point beside the Watchtower, open 24 hours, for sunset",
+          "zh": "备选：车位满了或临时封闭 → 回 Desert View Point（Watchtower 旁，24h 开放）看日落"
+        },
+        {
+          "en": "On the way east past Desert View, fill up at the 24-hour pumps if you did not fill up at the tower in the afternoon",
+          "zh": "回程往东经过 Desert View 时，24h 自助油泵加满（若下午到塔楼时没加）"
         }
       ]
     },
