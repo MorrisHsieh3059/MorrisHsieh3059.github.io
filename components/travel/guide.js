@@ -874,7 +874,10 @@
 		var native = stop.nativeName && stop.nativeName !== placeName(stop)
 			? '<p class="guide-native">' + esc(stop.nativeName) + '</p>' : '';
 		var shown = displayStatus(stop);
-		var chips = '<span class="guide-status ' + statusClass(shown) + '">' + esc(ui(shown) || shown) + '</span>';
+		var chips = '';
+		if (!(state.city && state.city.statusBadges === false)) {
+			chips = '<span class="guide-status ' + statusClass(shown) + '">' + esc(ui(shown) || shown) + '</span>';
+		}
 		if (stop.booked) chips += '<span class="guide-status is-booked">' + esc(ui('booked')) + '</span>';
 		if (stop.optional) chips += '<span class="guide-status is-optional">' + esc(ui('optional')) + '</span>';
 		var notes = stop.notes && tx(stop.notes) ? '<p class="guide-notes">' + esc(tx(stop.notes)) + '</p>' : '';
@@ -899,7 +902,7 @@
 			'<div class="guide-tl-body">' +
 				'<div class="guide-tl-head">' +
 					'<div class="guide-stop-titles"><h3>' + esc(placeName(stop)) + '</h3>' + native +
-						'<p class="guide-chips">' + chips + '</p></div>' +
+						(chips ? '<p class="guide-chips">' + chips + '</p>' : '') + '</div>' +
 					'<div class="guide-stop-actions">' + iconButtons(stop, true) + '</div>' +
 				'</div>' +
 				aboutHtml(stop, index) +
