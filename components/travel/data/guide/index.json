@@ -22,7 +22,8 @@
         "zh": "北美"
       },
       "cities": [
-        "arizona"
+        "arizona",
+        "new-york-city"
       ]
     }
   ],
@@ -31,6 +32,7 @@
     "vienna",
     "bratislava",
     "brussels",
-    "arizona"
+    "arizona",
+    "new-york-city"
   ]
 }
