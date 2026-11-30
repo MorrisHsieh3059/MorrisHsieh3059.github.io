@@ -56,7 +56,27 @@
           "arrive": "12:06 PM",
           "leave": "12:14 PM",
           "website": null,
-          "placeId": "PHX"
+          "placeId": "PHX",
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "66 min（基准 59 min，+11%）",
+                "from": "Phoenix Sky Harbor International Airport and Rental Car Center",
+                "to": "Rock Springs Cafe",
+                "durationZh": "66 分钟（基准 59 min，+11%）",
+                "distanceM": 80000,
+                "note": {
+                  "en": "",
+                  "zh": "I-17 N 约 40 mi → Exit 242（Black Canyon City）→ 右转 Old Black Canyon Hwy 1 分钟"
+                }
+              }
+            ]
+          }
         },
         {
           "type": "restaurant",
@@ -72,8 +92,27 @@
           "website": "https://rockspringscafe.com/",
           "placeId": "ROCK_SPRINGS",
           "notes": {
-            "en": "A short stop, not a long lunch.",
-            "zh": "短暂停靠，不是长时间的午餐。"
+            "en": "A short stop.",
+            "zh": "短暂停靠。"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "25 min",
+                "durationZh": "25 分钟",
+                "from": "Rock Springs Cafe",
+                "to": "PJ Fresh Marketplace, Pilot Travel Center #1175, Cordes Junction",
+                "note": {
+                  "en": "I-17 north to Cordes Junction.",
+                  "zh": "I-17 北上到 Cordes Junction。"
+                }
+              }
+            ]
           }
         },
         {
@@ -89,9 +128,25 @@
           "leave": "2:31 PM",
           "website": null,
           "placeId": "PJ_FRESH",
-          "notes": {
-            "en": "Lunch, next to Subway in the travel center.",
-            "zh": "午餐，在旅行中心里，Subway 旁边。"
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "44 min",
+                "durationZh": "44 分钟",
+                "from": "PJ Fresh Marketplace, Pilot Travel Center #1175, Cordes Junction",
+                "to": "Bell Rock and Courthouse Butte",
+                "note": {
+                  "en": "I-17 north to Exit 298, then AZ-179 to Bell Rock.",
+                  "zh": "I-17 北上到 298 号出口，再走 AZ-179 到 Bell Rock。"
+                },
+                "distanceM": 70000
+              }
+            ]
           }
         },
         {
@@ -106,7 +161,27 @@
           "arrive": "3:15 PM",
           "leave": "4:36 PM",
           "website": null,
-          "placeId": "BELL_ROCK"
+          "placeId": "BELL_ROCK",
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "12 min（基准 8 min，+52%）",
+                "from": "Bell Rock and Courthouse Butte",
+                "to": "Airport Mesa Scenic Overlook",
+                "durationZh": "12 分钟（基准 8 min，+52%）",
+                "distanceM": 8000,
+                "note": {
+                  "en": "",
+                  "zh": "AZ-179 N → Y 形环岛左转 89A W → 左转 Airport Rd 上山 0.5 mi（感恩节下午 179 环岛常堵，预留 10 分钟）"
+                }
+              }
+            ]
+          }
         },
         {
           "type": "sight",
@@ -121,9 +196,25 @@
           "leave": "5:16 PM",
           "website": null,
           "placeId": "AIRPORT_MESA",
-          "notes": {
-            "en": "Sunset stop along the overlook trail.",
-            "zh": "在观景步道上看日落。"
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "8 min（基准 4 min，+100%）",
+                "from": "Airport Mesa Scenic Overlook",
+                "to": "Rascal at The Wilde Resort and Spa",
+                "durationZh": "8 分钟（基准 4 min，+100%）",
+                "distanceM": 2600,
+                "note": {
+                  "en": "",
+                  "zh": "Airport Rd 下山 → 89A W 1.5 mi → 右转进 The Wilde Resort"
+                }
+              }
+            ]
           }
         },
         {
@@ -138,7 +229,26 @@
           "arrive": "5:22 PM",
           "leave": "6:51 PM",
           "website": "https://rascalrestaurantsedona.com/",
-          "placeId": "RASCAL"
+          "placeId": "RASCAL",
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "19 min",
+                "durationZh": "19 分钟",
+                "from": "Rascal at The Wilde Resort and Spa",
+                "to": "Bell Rock Pathway",
+                "note": {
+                  "en": "Back toward the Village of Oak Creek and Bell Rock.",
+                  "zh": "开回 Village of Oak Creek 和 Bell Rock。"
+                }
+              }
+            ]
+          }
         },
         {
           "type": "sight",
@@ -153,9 +263,24 @@
           "leave": "8:15 PM",
           "website": null,
           "placeId": "BELL_ROCK_EVE",
-          "notes": {
-            "en": "An evening return to Bell Rock.",
-            "zh": "傍晚又回到 Bell Rock。"
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "12 min",
+                "durationZh": "12 分钟",
+                "from": "Bell Rock Pathway",
+                "to": "Dreamcatcher Inn of Sedona, 2986 W State Route 89A, Sedona, AZ 86336",
+                "note": {
+                  "en": "AZ-179 and 89A west to the inn.",
+                  "zh": "经 AZ-179 和 89A 往西回酒店。"
+                }
+              }
+            ]
           }
         },
         {
@@ -175,22 +300,27 @@
       ],
       "notes": [
         {
-          "en": "Landed at Phoenix Sky Harbor about 12:06 PM.",
-          "zh": "凤凰城天港机场大约下午 12:06 落地。"
-        },
-        {
-          "en": "Rock Springs Cafe was a short stop, 12:56–1:17 PM.",
-          "zh": "Rock Springs Cafe 只停了一会儿，12:56–1:17。"
-        },
-        {
-          "en": "Lunch was at PJ Fresh Marketplace in Pilot Travel Center #1175 at Cordes Junction, 1:42–2:31 PM.",
-          "zh": "午餐在 Cordes Junction 的 Pilot Travel Center #1175 里的 PJ Fresh Marketplace，1:42–2:31。"
-        },
-        {
-          "en": "After dinner, a second stop at Bell Rock, 7:10–8:15 PM. The turquoise McDonald's was Friday afternoon.",
-          "zh": "晚饭后又去了 Bell Rock，晚上 7:10–8:15。绿松石麦当劳是周五下午去的。"
+          "en": "Landed in Phoenix at 12:06 PM, stopped briefly at Rock Springs, and had lunch at PJ Fresh Marketplace in Cordes Junction. Then Bell Rock, sunset at Airport Mesa, dinner at Rascal, and Bell Rock once more.",
+          "zh": "下午 12:06 在凤凰城落地，在 Rock Springs 短停，午餐在 Cordes Junction 的 PJ Fresh Marketplace。然后是 Bell Rock、Airport Mesa 日落、Rascal 晚餐，再去了一次 Bell Rock。"
         }
-      ]
+      ],
+      "inbound": {
+        "segments": [
+          {
+            "mode": "flight",
+            "label": {
+              "en": "Flight",
+              "zh": "飞机"
+            },
+            "from": "Newark",
+            "to": "Phoenix Sky Harbor",
+            "note": {
+              "en": "Landed at 12:06 PM.",
+              "zh": "下午 12:06 落地。"
+            }
+          }
+        ]
+      }
     },
     {
       "date": "2026-11-27",
@@ -219,7 +349,26 @@
           "placeId": "SUBWAY_CAVE",
           "notes": {
             "en": "Self-drive. No shuttle.",
-            "zh": "自己开车，没有接驳车。"
+            "zh": "自驾，没有接驳车。"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "5 min",
+                "durationZh": "5 分钟",
+                "from": "Subway Cave (Boynton Canyon Trail)",
+                "to": "Devil's Bridge Trail, Dry Creek Vista",
+                "note": {
+                  "en": "Self-drive from Boynton Canyon to Dry Creek Vista. No shuttle.",
+                  "zh": "从 Boynton Canyon 自驾到 Dry Creek Vista，没有接驳车。"
+                }
+              }
+            ]
           }
         },
         {
@@ -236,8 +385,27 @@
           "website": null,
           "placeId": "DEVILS_BRIDGE",
           "notes": {
-            "en": "Self-drive from Dry Creek Vista. No shuttle.",
-            "zh": "从 Dry Creek Vista 自己开车前往，没有接驳车。"
+            "en": "Self-drive. No shuttle.",
+            "zh": "自驾，没有接驳车。"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "2 min",
+                "durationZh": "2 分钟",
+                "from": "Devil's Bridge Trail, Dry Creek Vista",
+                "to": "Coffee Pot Restaurant",
+                "note": {
+                  "en": "Self-drive from Dry Creek Vista to Coffee Pot. No shuttle.",
+                  "zh": "从 Dry Creek Vista 自驾到 Coffee Pot，没有接驳车。"
+                }
+              }
+            ]
           }
         },
         {
@@ -253,9 +421,24 @@
           "leave": "2:16 PM",
           "website": "https://coffeepotsedona.com/",
           "placeId": "COFFEE_POT",
-          "notes": {
-            "en": "Lunch.",
-            "zh": "午餐。"
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "1 min",
+                "durationZh": "1 分钟",
+                "from": "Coffee Pot Restaurant",
+                "to": "McDonald's (turquoise arches), 2380 W State Route 89A, Sedona",
+                "note": {
+                  "en": "West on 89A to the turquoise arches.",
+                  "zh": "沿 89A 往西到绿松石拱门。"
+                }
+              }
+            ]
           }
         },
         {
@@ -270,7 +453,26 @@
           "arrive": "2:17 PM",
           "leave": "2:32 PM",
           "website": null,
-          "placeId": "MCD_TURQ"
+          "placeId": "MCD_TURQ",
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "31 min",
+                "durationZh": "31 分钟",
+                "from": "McDonald's (turquoise arches), 2380 W State Route 89A, Sedona",
+                "to": "Chapel of the Holy Cross",
+                "note": {
+                  "en": "89A east, then AZ-179 south to the Chapel.",
+                  "zh": "89A 往东，再沿 AZ-179 往南到教堂。"
+                }
+              }
+            ]
+          }
         },
         {
           "type": "sight",
@@ -284,7 +486,26 @@
           "arrive": "3:03 PM",
           "leave": "4:01 PM",
           "website": "https://chapeloftheholycross.com/",
-          "placeId": "CHAPEL"
+          "placeId": "CHAPEL",
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "8 min",
+                "durationZh": "8 分钟",
+                "from": "Chapel of the Holy Cross",
+                "to": "Sedona Fire Station No. 6, 2675 State Route 179, Sedona",
+                "note": {
+                  "en": "Short drive from the Chapel to Fire Station No. 6.",
+                  "zh": "从教堂短程开车到 6 号消防站。"
+                }
+              }
+            ]
+          }
         },
         {
           "type": "other",
@@ -302,6 +523,25 @@
           "notes": {
             "en": "Restroom stop.",
             "zh": "停下来用洗手间。"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "6 min",
+                "durationZh": "6 分钟",
+                "from": "Sedona Fire Station No. 6, 2675 State Route 179, Sedona",
+                "to": "Cathedral Rock Trail",
+                "note": {
+                  "en": "Short drive to the Cathedral Rock parking at Bell Rock.",
+                  "zh": "短程开车到 Bell Rock 一带的 Cathedral Rock 停车场。"
+                }
+              }
+            ]
           }
         },
         {
@@ -318,8 +558,27 @@
           "website": null,
           "placeId": "CATHEDRAL",
           "notes": {
-            "en": "Self-drive. Parked at the Bell Rock lot. No shuttle.",
-            "zh": "自己开车，停在 Bell Rock 停车场，没有接驳车。"
+            "en": "Self-drive. No shuttle.",
+            "zh": "自驾，没有接驳车。"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "12 min",
+                "durationZh": "12 分钟",
+                "from": "Cathedral Rock Trail",
+                "to": "Cowboy Club Grille & Spirits, 241 N State Route 89A, Sedona",
+                "note": {
+                  "en": "North to Uptown Sedona. No return to the hotel first.",
+                  "zh": "往北到 Uptown Sedona，没有先回酒店。"
+                }
+              }
+            ]
           }
         },
         {
@@ -335,9 +594,25 @@
           "leave": "8:10 PM",
           "website": "https://cowboyclub.com/",
           "placeId": "COWBOY_CLUB",
-          "notes": {
-            "en": "Dinner.",
-            "zh": "晚餐。"
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "1 min",
+                "durationZh": "1 分钟",
+                "from": "Cowboy Club Grille & Spirits, 241 N State Route 89A, Sedona",
+                "to": "Black Cow Cafe, 229 N State Route 89A, Sedona",
+                "note": {
+                  "en": "Next door, inside Oak Creek Marketplace.",
+                  "zh": "隔壁，就在 Oak Creek Marketplace 里。"
+                },
+                "distanceM": 20
+              }
+            ]
           }
         },
         {
@@ -354,8 +629,28 @@
           "website": null,
           "placeId": "BLACK_COW",
           "notes": {
-            "en": "Prickly pear ice cream, next door to Cowboy Club.",
-            "zh": "仙人掌梨冰淇淋，在 Cowboy Club 隔壁。"
+            "en": "Prickly pear ice cream.",
+            "zh": "仙人掌梨冰淇淋。"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "1 min",
+                "durationZh": "1 分钟",
+                "from": "Black Cow Cafe, 229 N State Route 89A, Sedona",
+                "to": "Oak Creek Marketplace, Uptown Sedona",
+                "note": {
+                  "en": "Walk the marketplace block.",
+                  "zh": "在商场这一带走。"
+                },
+                "distanceM": 50
+              }
+            ]
           }
         },
         {
@@ -371,9 +666,24 @@
           "leave": "8:57 PM",
           "website": null,
           "placeId": "OAK_CREEK_MARKET",
-          "notes": {
-            "en": "A walk around the marketplace.",
-            "zh": "在商场一带散步。"
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "5 min",
+                "durationZh": "5 分钟",
+                "from": "Oak Creek Marketplace, Uptown Sedona",
+                "to": "Dreamcatcher Inn of Sedona, 2986 W State Route 89A, Sedona, AZ 86336",
+                "note": {
+                  "en": "89A west back to the inn.",
+                  "zh": "沿 89A 往西回酒店。"
+                }
+              }
+            ]
           }
         },
         {
@@ -393,26 +703,30 @@
       ],
       "notes": [
         {
-          "en": "Subway Cave and Devil's Bridge were self-driven, without the Sedona shuttle.",
-          "zh": "Subway Cave 和 Devil's Bridge 都是自己开车去的，没有坐 Sedona 接驳车。"
-        },
-        {
-          "en": "No return to the hotel before dinner.",
-          "zh": "晚饭前没有回酒店。"
-        },
-        {
-          "en": "Coffee Pot lunch was 1:29–2:16 PM, then the turquoise McDonald's on 89A around 2:17–2:32 PM.",
-          "zh": "Coffee Pot 午餐是 1:29–2:16，然后大约 2:17–2:32 到 89A 上的绿松石麦当劳。"
-        },
-        {
-          "en": "Sedona Fire Station No. 6, 2675 State Route 179, was a restroom stop from 4:09–4:26 PM, between the Chapel and Cathedral Rock.",
-          "zh": "塞多纳 6 号消防站（2675 State Route 179）是教堂和 Cathedral Rock 之间的洗手间停靠，4:09–4:26。"
-        },
-        {
-          "en": "Dinner at Cowboy Club 6:20–8:10 PM, prickly pear ice cream at Black Cow Cafe about 8:10–8:20 PM, then a walk through Oak Creek Marketplace until 8:57 PM.",
-          "zh": "Cowboy Club 晚餐 6:20–8:10，Black Cow Cafe 仙人掌梨冰淇淋大约 8:10–8:20，然后在 Oak Creek Marketplace 走到 8:57。"
+          "en": "Drove to Subway Cave and Devil's Bridge, then Coffee Pot, the turquoise McDonald's, the Chapel, and Fire Station No. 6 before Cathedral Rock. Dinner was at Cowboy Club, then ice cream at Black Cow Cafe and a walk around Oak Creek Marketplace.",
+          "zh": "自驾去了 Subway Cave 和 Devil's Bridge，然后是 Coffee Pot、绿松石麦当劳、教堂和 6 号消防站，再到 Cathedral Rock。晚餐在 Cowboy Club，接着在 Black Cow Cafe 吃冰淇淋，并在 Oak Creek Marketplace 散步。"
         }
-      ]
+      ],
+      "inbound": {
+        "segments": [
+          {
+            "mode": "drive",
+            "label": {
+              "en": "Drive",
+              "zh": "开车"
+            },
+            "duration": "15 min（基准 10 min，+43%）",
+            "from": "Dreamcatcher Inn of Sedona",
+            "to": "Subway Cave (Boynton Canyon Trail)",
+            "durationZh": "15 分钟（基准 10 min，+43%）",
+            "distanceM": 7900,
+            "note": {
+              "en": "",
+              "zh": "89A W 0.2 mi → 右转 Dry Creek Rd 2.0 mi → 靠左上 Boynton Pass Rd 0.9 mi → T 字路口左转（往 Enchantment）1.6 mi → 右转进 Forest Service 停车场（Enchantment Resort 大门前）；Forest Service 小停车场（约 25–36 位，Black Friday 7:00–7:30 就满）；年票有效"
+            }
+          }
+        ]
+      }
     },
     {
       "date": "2026-11-28",
@@ -438,7 +752,27 @@
           "arrive": "9:00 AM",
           "leave": "9:49 AM",
           "website": "https://macyscoffee.net/",
-          "placeId": "MACYS"
+          "placeId": "MACYS",
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "74 min",
+                "durationZh": "74 分钟",
+                "from": "Macy's European Coffeehouse & Bakery, Flagstaff",
+                "to": "Grand Canyon South Entrance",
+                "note": {
+                  "en": "US-180 north, then AZ-64 to the South Entrance.",
+                  "zh": "US-180 往北，再走 AZ-64 到南入口。"
+                },
+                "distanceM": 120000
+              }
+            ]
+          }
         },
         {
           "type": "sight",
@@ -452,7 +786,26 @@
           "arrive": "11:03 AM",
           "leave": "11:11 AM",
           "website": null,
-          "placeId": "GC_ENTRANCE"
+          "placeId": "GC_ENTRANCE",
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "10 min",
+                "durationZh": "10 分钟",
+                "from": "Grand Canyon South Entrance",
+                "to": "Grand Canyon Visitor Center and Mather Point",
+                "note": {
+                  "en": "From the South Entrance to the Visitor Center.",
+                  "zh": "从南入口到游客中心。"
+                }
+              }
+            ]
+          }
         },
         {
           "type": "sight",
@@ -466,7 +819,27 @@
           "arrive": "11:21 AM",
           "leave": "1:55 PM",
           "website": null,
-          "placeId": "MATHER"
+          "placeId": "MATHER",
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "15 min",
+                "durationZh": "15 分钟",
+                "from": "Grand Canyon Visitor Center and Mather Point",
+                "to": "El Tovar Dining Room",
+                "note": {
+                  "en": "Along the rim from the Visitor Center to El Tovar.",
+                  "zh": "沿崖边从游客中心走到 El Tovar。"
+                },
+                "distanceM": 2400
+              }
+            ]
+          }
         },
         {
           "type": "restaurant",
@@ -481,9 +854,25 @@
           "leave": "2:33 PM",
           "website": "https://www.grandcanyonlodges.com/dine/el-tovar-dining-room-and-lounge/",
           "placeId": "EL_TOVAR",
-          "notes": {
-            "en": "Lunch, later than the 12:45 seating.",
-            "zh": "午餐，比 12:45 的入座时间晚到。"
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "35 min（基准 32 min，+11%）",
+                "from": "El Tovar Dining Room",
+                "to": "Desert View Watchtower",
+                "durationZh": "35 分钟（基准 32 min，+11%）",
+                "distanceM": 36000,
+                "note": {
+                  "en": "",
+                  "zh": "Desert View Drive（AZ-64 E）25 mi 到 Desert View 停车场（Grandview、Moran 都不停；顺便加油：24h 自助油泵）；免费"
+                }
+              }
+            ]
           }
         },
         {
@@ -500,8 +889,28 @@
           "website": null,
           "placeId": "WATCHTOWER",
           "notes": {
-            "en": "Arrived after the last tower entry at 4:00, so a climb is not confirmed.",
-            "zh": "4:00 最后入塔之后才到，所以上塔没有确认。"
+            "en": "A tower climb is not confirmed.",
+            "zh": "上塔没有确认。"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "7 min（基准 5 min，+40%）",
+                "from": "Desert View Watchtower",
+                "to": "Navajo Point",
+                "durationZh": "7 分钟（基准 5 min，+40%）",
+                "distanceM": 1500,
+                "note": {
+                  "en": "",
+                  "zh": "Desert View Drive（AZ-64）往西约 1 mi（回程往西一小段）→ 右侧 Navajo Point 停车场；路边观景停车场，免费"
+                }
+              }
+            ]
           }
         },
         {
@@ -520,6 +929,26 @@
           "notes": {
             "en": "Sunset at 5:14 PM.",
             "zh": "日落是下午 5:14。"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "105 min",
+                "durationZh": "105 分钟",
+                "from": "Navajo Point",
+                "to": "Red Rock Motel and Dam Motel, 114 8th Ave, Page, AZ 86040",
+                "note": {
+                  "en": "AZ-64 east and US-89 north to Page. Cameron was not a stop.",
+                  "zh": "AZ-64 往东，再沿 US-89 往北到 Page。没有在 Cameron 停留。"
+                },
+                "distanceM": 170000
+              }
+            ]
           }
         },
         {
@@ -536,8 +965,27 @@
           "website": null,
           "placeId": "RED_ROCK_MOTEL",
           "notes": {
-            "en": "A brief drop-by before dinner.",
-            "zh": "晚饭前先短暂停一下。"
+            "en": "Brief stop before dinner.",
+            "zh": "晚饭前短暂停一下。"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "6 min",
+                "durationZh": "6 分钟",
+                "from": "Red Rock Motel and Dam Motel, 114 8th Ave, Page, AZ 86040",
+                "to": "Big John's Texas BBQ, 153 S Lake Powell Blvd, Page",
+                "note": {
+                  "en": "Across Page to Big John's.",
+                  "zh": "穿过 Page 到 Big John's。"
+                }
+              }
+            ]
           }
         },
         {
@@ -553,9 +1001,25 @@
           "leave": "8:20 PM",
           "website": "https://bigjohnstexasbbq.com/",
           "placeId": "BIG_JOHNS",
-          "notes": {
-            "en": "Dinner.",
-            "zh": "晚餐。"
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "6 min",
+                "durationZh": "6 分钟",
+                "from": "Big John's Texas BBQ, 153 S Lake Powell Blvd, Page",
+                "to": "Walmart Supercenter, 1017 Haul Rd, Page",
+                "note": {
+                  "en": "Short drive to Walmart.",
+                  "zh": "短程开车到 Walmart。"
+                },
+                "distanceM": 3000
+              }
+            ]
           }
         },
         {
@@ -571,9 +1035,24 @@
           "leave": "8:29 PM",
           "website": null,
           "placeId": "WALMART_PAGE",
-          "notes": {
-            "en": "A brief stop.",
-            "zh": "短暂停留。"
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "3 min",
+                "durationZh": "3 分钟",
+                "from": "Walmart Supercenter, 1017 Haul Rd, Page",
+                "to": "Jack in the Box, 931 US-89, Page",
+                "note": {
+                  "en": "On to Jack in the Box.",
+                  "zh": "接着到 Jack in the Box。"
+                }
+              }
+            ]
           }
         },
         {
@@ -590,8 +1069,27 @@
           "website": null,
           "placeId": "JACK_PAGE",
           "notes": {
-            "en": "A late snack after Walmart.",
-            "zh": "Walmart 之后的宵夜。"
+            "en": "Late snack.",
+            "zh": "宵夜。"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "10 min",
+                "durationZh": "10 分钟",
+                "from": "Jack in the Box, 931 US-89, Page",
+                "to": "Red Rock Motel and Dam Motel, 114 8th Ave, Page, AZ 86040",
+                "note": {
+                  "en": "Back to the motel later in the evening.",
+                  "zh": "晚上回到汽车旅馆。"
+                }
+              }
+            ]
           }
         },
         {
@@ -606,31 +1104,35 @@
           "arrive": "11:41 PM",
           "leave": "7:43 AM",
           "website": null,
-          "placeId": "RED_ROCK_MOTEL",
-          "notes": {
-            "en": "Overnight.",
-            "zh": "过夜。"
-          }
+          "placeId": "RED_ROCK_MOTEL"
         }
       ],
       "notes": [
         {
-          "en": "Sunset was at Navajo Point, 4:32–5:16 PM. Lipan Point was not visited.",
-          "zh": "日落在 Navajo Point，4:32–5:16。没有去 Lipan Point。"
-        },
-        {
-          "en": "Cameron Trading Post was skipped. The drive continued to Page.",
-          "zh": "没有去 Cameron Trading Post，直接开去 Page。"
-        },
-        {
-          "en": "Yavapai, Hopi House, and Lookout Studio were not separate stops.",
-          "zh": "Yavapai、Hopi House 和 Lookout Studio 没有单独停留。"
-        },
-        {
-          "en": "Dinner was at Big John's Texas BBQ. Walmart was a brief stop, then Jack in the Box from 8:29–9:01 PM as a late snack.",
-          "zh": "晚餐在 Big John's Texas BBQ。Walmart 只停了一下，然后 8:29–9:01 在 Jack in the Box 吃宵夜。"
+          "en": "Drove from Flagstaff to the South Rim for lunch at El Tovar and sunset at Navajo Point. In Page, dinner was at Big John's Texas BBQ, then a short Walmart stop and a late snack at Jack in the Box.",
+          "zh": "从 Flagstaff 开到大峡谷南缘，在 El Tovar 吃午饭，在 Navajo Point 看日落。到 Page 后在 Big John's Texas BBQ 吃晚饭，接着短暂去了 Walmart，并在 Jack in the Box 吃了宵夜。"
         }
-      ]
+      ],
+      "inbound": {
+        "segments": [
+          {
+            "mode": "drive",
+            "label": {
+              "en": "Drive",
+              "zh": "开车"
+            },
+            "duration": "70 min（基准 63 min，+11%）",
+            "from": "Dreamcatcher Inn of Sedona",
+            "to": "Macy's European Coffeehouse & Bakery, Flagstaff",
+            "durationZh": "70 分钟（基准 63 min，+11%）",
+            "distanceM": 98000,
+            "note": {
+              "en": "",
+              "zh": "89A E → Y 环岛右转 AZ-179 S 15 mi → I-17 N（Exit 298）43 mi → Milton Rd → 市中心 Beaver St。 SR 89A Oak Creek Canyon MP 387–390 无限期封闭（ADOT），不能走 89A；市中心路边计时/免费小停车场"
+            }
+          }
+        ]
+      }
     },
     {
       "date": "2026-11-29",
@@ -656,7 +1158,26 @@
           "arrive": "7:50 AM",
           "leave": "9:00 AM",
           "website": null,
-          "placeId": "HORSESHOE"
+          "placeId": "HORSESHOE",
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "12 min",
+                "durationZh": "12 分钟",
+                "from": "Horseshoe Bend Overlook",
+                "to": "McDonald's, Page",
+                "note": {
+                  "en": "US-89 back into Page.",
+                  "zh": "沿 US-89 回 Page。"
+                }
+              }
+            ]
+          }
         },
         {
           "type": "restaurant",
@@ -671,9 +1192,24 @@
           "leave": "9:36 AM",
           "website": null,
           "placeId": "MCD_PAGE",
-          "notes": {
-            "en": "Breakfast.",
-            "zh": "早餐。"
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "4 min",
+                "durationZh": "4 分钟",
+                "from": "McDonald's, Page",
+                "to": "Lake Powell Church of the Nazarene",
+                "note": {
+                  "en": "Across Page to the church.",
+                  "zh": "穿过 Page 到教堂。"
+                }
+              }
+            ]
           }
         },
         {
@@ -689,9 +1225,25 @@
           "leave": "11:20 AM",
           "website": null,
           "placeId": "NAZARENE",
-          "notes": {
-            "en": "Sunday service.",
-            "zh": "主日崇拜。"
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "15 min（基准 12 min，+23%）",
+                "from": "Lake Powell Church of the Nazarene",
+                "to": "Lower Antelope Canyon (Dixie's)",
+                "durationZh": "15 分钟（基准 12 min，+23%）",
+                "distanceM": 8000,
+                "note": {
+                  "en": "",
+                  "zh": "Lake Powell Blvd → AZ-98 E 2.5 mi → 左转 Indian Route 222 到 Dixie's（Lower Antelope 停车场）；免费"
+                }
+              }
+            ]
           }
         },
         {
@@ -706,7 +1258,27 @@
           "arrive": "11:28 AM",
           "leave": "1:32 PM",
           "website": null,
-          "placeId": "DIXIES"
+          "placeId": "DIXIES",
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "15 min（基准 13 min，+17%）",
+                "from": "Lower Antelope Canyon (Dixie's)",
+                "to": "BirdHouse, Page",
+                "durationZh": "15 分钟（基准 13 min，+17%）",
+                "distanceM": 9000,
+                "note": {
+                  "en": "",
+                  "zh": "AZ-98 W → Navajo Dr"
+                }
+              }
+            ]
+          }
         },
         {
           "type": "restaurant",
@@ -721,9 +1293,24 @@
           "leave": "2:42 PM",
           "website": "https://www.birdhouseaz.com/",
           "placeId": "BIRDHOUSE",
-          "notes": {
-            "en": "Lunch.",
-            "zh": "午餐。"
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "7 min",
+                "durationZh": "7 分钟",
+                "from": "BirdHouse, Page",
+                "to": "Walmart Supercenter, 1017 Haul Rd, Page",
+                "note": {
+                  "en": "Across Page to Walmart.",
+                  "zh": "穿过 Page 到 Walmart。"
+                }
+              }
+            ]
           }
         },
         {
@@ -738,7 +1325,26 @@
           "arrive": "2:49 PM",
           "leave": "3:13 PM",
           "website": null,
-          "placeId": "WALMART_PAGE"
+          "placeId": "WALMART_PAGE",
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "3 min",
+                "durationZh": "3 分钟",
+                "from": "Walmart Supercenter, 1017 Haul Rd, Page",
+                "to": "Glen Canyon Dam Overlook",
+                "note": {
+                  "en": "US-89 to the dam overlook.",
+                  "zh": "沿 US-89 到大坝观景台。"
+                }
+              }
+            ]
+          }
         },
         {
           "type": "sight",
@@ -752,7 +1358,27 @@
           "arrive": "3:16 PM",
           "leave": "3:36 PM",
           "website": null,
-          "placeId": "GC_DAM"
+          "placeId": "GC_DAM",
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "160 min（基准 143 min，+12%）",
+                "from": "Glen Canyon Dam Overlook",
+                "to": "Downtown Flagstaff, Beaver Street, Leroux, and Old Town Shops",
+                "durationZh": "160 分钟（基准 143 min，+12%）",
+                "distanceM": 216000,
+                "note": {
+                  "en": "",
+                  "zh": "US-89 S 130 mi 直达 Flagstaff（Echo Cliffs 红崖；不再停 Cameron）→ Route 66 → Beaver St；市中心路边/停车场"
+                }
+              }
+            ]
+          }
         },
         {
           "type": "sight",
@@ -768,8 +1394,28 @@
           "website": null,
           "placeId": "FLAG_WALK",
           "notes": {
-            "en": "A walk downtown, not dinner.",
-            "zh": "市中心散步，不是晚餐。"
+            "en": "A walk, not dinner.",
+            "zh": "散步，不是晚餐。"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "12 min（基准 7 min，+71%）",
+                "from": "Downtown Flagstaff, Beaver Street, Leroux, and Old Town Shops",
+                "to": "Lowell Observatory",
+                "durationZh": "12 分钟（基准 7 min，+71%）",
+                "distanceM": 2900,
+                "note": {
+                  "en": "",
+                  "zh": "Route 66 W → Mars Hill Rd 上山；免费"
+                }
+              }
+            ]
           }
         },
         {
@@ -784,7 +1430,26 @@
           "arrive": "7:11 PM",
           "leave": "7:46 PM",
           "website": "https://lowell.edu/visit/",
-          "placeId": "LOWELL"
+          "placeId": "LOWELL",
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "28 min",
+                "durationZh": "28 分钟",
+                "from": "Lowell Observatory",
+                "to": "Texas Roadhouse, 2201 E Route 66, Flagstaff",
+                "note": {
+                  "en": "Down Mars Hill to Route 66, then east.",
+                  "zh": "从 Mars Hill 下山到 Route 66，再往东。"
+                }
+              }
+            ]
+          }
         },
         {
           "type": "restaurant",
@@ -799,9 +1464,24 @@
           "leave": "9:27 PM",
           "website": null,
           "placeId": "TEXAS_ROADHOUSE",
-          "notes": {
-            "en": "Dinner.",
-            "zh": "晚餐。"
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "4 min",
+                "durationZh": "4 分钟",
+                "from": "Texas Roadhouse, 2201 E Route 66, Flagstaff",
+                "to": "Ramada by Wyndham Flagstaff East, 2350 E Lucky Ln, Flagstaff, AZ 86004",
+                "note": {
+                  "en": "On to the Ramada.",
+                  "zh": "接着到 Ramada。"
+                }
+              }
+            ]
           }
         },
         {
@@ -821,18 +1501,30 @@
       ],
       "notes": [
         {
-          "en": "Ranch House was skipped. Breakfast was at McDonald's in Page.",
-          "zh": "没有去 Ranch House。早餐在 Page 的麦当劳。"
-        },
-        {
-          "en": "5:47–6:59 PM was a downtown Flagstaff walk, not dinner.",
-          "zh": "下午 5:47–6:59 是在 Flagstaff 市中心散步，不是晚餐。"
-        },
-        {
-          "en": "Dinner was at Texas Roadhouse on Route 66, 8:14–9:27 PM, after Lowell.",
-          "zh": "Lowell 之后，晚餐在 Route 66 上的 Texas Roadhouse，晚上 8:14–9:27。"
+          "en": "Horseshoe Bend in the morning, then McDonald's, church, Lower Antelope Canyon, BirdHouse, and the dam before the drive to Flagstaff. A downtown walk, Lowell, and dinner at Texas Roadhouse.",
+          "zh": "早上去了 Horseshoe Bend，然后是麦当劳、主日崇拜、下羚羊谷、BirdHouse 和大坝，再开去 Flagstaff。市中心散步、Lowell，晚餐在 Texas Roadhouse。"
         }
-      ]
+      ],
+      "inbound": {
+        "segments": [
+          {
+            "mode": "drive",
+            "label": {
+              "en": "Drive",
+              "zh": "开车"
+            },
+            "duration": "12 min（基准 10 min，+24%）",
+            "from": "Red Rock Motel and Dam Motel",
+            "to": "Horseshoe Bend Overlook",
+            "durationZh": "12 分钟（基准 10 min，+24%）",
+            "distanceM": 8000,
+            "note": {
+              "en": "",
+              "zh": "US-89 S 2 mi → 右转 Horseshoe Bend 停车场（日出才开门，11/29 日出约 7:13）"
+            }
+          }
+        ]
+      }
     },
     {
       "date": "2026-11-30",
@@ -858,7 +1550,26 @@
           "arrive": "9:57 AM",
           "leave": "10:35 AM",
           "website": "https://www.nps.gov/moca/",
-          "placeId": "MONTEZUMA"
+          "placeId": "MONTEZUMA",
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "47 min",
+                "durationZh": "47 分钟",
+                "from": "Montezuma Castle National Monument",
+                "to": "Cactus view point, 3906 W New River Rd, New River, AZ 85087",
+                "note": {
+                  "en": "I-17 south toward New River. Rock Springs was not a stop.",
+                  "zh": "沿 I-17 往南到 New River。没有在 Rock Springs 停留。"
+                }
+              }
+            ]
+          }
         },
         {
           "type": "sight",
@@ -872,7 +1583,26 @@
           "arrive": "11:22 AM",
           "leave": "11:52 AM",
           "website": null,
-          "placeId": "CACTUS_VIEW"
+          "placeId": "CACTUS_VIEW",
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "41 min",
+                "durationZh": "41 分钟",
+                "from": "Cactus view point, 3906 W New River Rd, New River, AZ 85087",
+                "to": "Phoenix Sky Harbor International Airport",
+                "note": {
+                  "en": "I-17 south to Sky Harbor.",
+                  "zh": "沿 I-17 往南到天港机场。"
+                }
+              }
+            ]
+          }
         },
         {
           "type": "airport",
@@ -887,22 +1617,52 @@
           "leave": "3:30 PM",
           "website": null,
           "placeId": "PHX",
-          "notes": {
-            "en": "Car return and departure.",
-            "zh": "还车并离开。"
+          "transit": {
+            "segments": [
+              {
+                "mode": "flight",
+                "label": {
+                  "en": "Flight",
+                  "zh": "飞机"
+                },
+                "from": "Phoenix Sky Harbor",
+                "to": "New York",
+                "note": {
+                  "en": "Departure.",
+                  "zh": "起飞离开。"
+                }
+              }
+            ]
           }
         }
       ],
       "notes": [
         {
-          "en": "Rock Springs Cafe was not a stop on the way back.",
-          "zh": "回程没有在 Rock Springs Cafe 停留。"
-        },
-        {
-          "en": "After Montezuma Castle, a stop at Cactus view point in New River.",
-          "zh": "Montezuma Castle 之后，在 New River 的 Cactus 观景点停了一下。"
+          "en": "Montezuma Castle in the morning, then Cactus view point in New River, and on to Phoenix Sky Harbor.",
+          "zh": "上午去了 Montezuma Castle，然后在 New River 的 Cactus 观景点停留，再到凤凰城天港机场。"
         }
-      ]
+      ],
+      "inbound": {
+        "segments": [
+          {
+            "mode": "drive",
+            "label": {
+              "en": "Drive",
+              "zh": "开车"
+            },
+            "duration": "62 min（基准 56 min，+10%）",
+            "from": "Ramada by Wyndham Flagstaff East",
+            "to": "Montezuma Castle National Monument",
+            "durationZh": "62 分钟（基准 56 min，+10%）",
+            "distanceM": 89000,
+            "note": {
+              "en": "",
+              "zh": "I-40 W → I-17 S 50 mi → Exit 289 → Montezuma Castle Rd；免费"
+            }
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "statusBadges": false
 }
