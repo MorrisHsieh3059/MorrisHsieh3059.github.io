@@ -6,8 +6,8 @@
     "en": "United States",
     "zh": "美国"
   },
-  "flag": "img/travel/flags/us.svg",
-  "cover": "img/travel/flags/us.svg",
+  "flag": "img/travel/flags/nyc.svg",
+  "cover": "img/travel/flags/nyc.svg",
   "coverFit": "contain",
   "name": {
     "en": "New York City",
@@ -63,14 +63,9 @@
             }
           ],
           "intro": {
-            "en": "The Plaza has stood at Fifth Avenue and Central Park South since 1907, and its holiday lobby is one of the city's best-known hotel displays. For 2026 the hotel has partnered with Repetto, the French ballet-shoe maker founded in 1947, on a Nutcracker theme that went up on November 11. Designer Marc Eliot and his team at Fleurish dressed more than three dozen trees with about 10,000 ornaments and roughly 3,000 pairs of pointe shoes. Gifts in the display are topped with ballet slippers instead of bows, and the theme carries into the Eloise corridor. On select dates, dancers in Repetto costumes perform short ballet moments in the lobby, the Palm Court and the Champagne Bar.\n\nThis season may be the last of its kind for a while. Trade press reported that the hotel plans to close in January for a renovation of at least four years, and Eliot has said the pointe shoes will be donated once the display comes down. Note that the lobby is open only to hotel guests and people with a dining reservation. Next door, Bergdorf Goodman's Fifth Avenue windows are free to see from the sidewalk."
+            "en": "The Plaza has stood at Fifth Avenue and Central Park South since 1907, and its holiday lobby is one of the city's best-known hotel displays. For 2026 the hotel has partnered with Repetto, the French ballet-shoe maker founded in 1947, on a Nutcracker theme that went up on November 11. Designer Marc Eliot and his team at Fleurish dressed more than three dozen trees with about 10,000 ornaments and roughly 3,000 pairs of pointe shoes. Gifts in the display are topped with ballet slippers instead of bows, and the theme carries into the Eloise corridor. On select dates, dancers in Repetto costumes perform short ballet moments in the lobby, the Palm Court and the Champagne Bar.\n\nThis season may be the last of its kind for a while. Trade press reported that the hotel plans to close in January for a renovation of at least four years, and Eliot has said the pointe shoes will be donated once the display comes down. Note that the lobby is open only to hotel guests and people with a dining reservation. Next door, Bergdorf Goodman's Fifth Avenue windows are free to see from the sidewalk.",
+            "zh": "广场饭店从 1907 年起就立在第五大道与中央公园南，节日大堂是这座城市最出名的酒店布置之一。2026 年，酒店与 1947 年创立的法国芭蕾舞鞋品牌 Repetto 合作，11 月 11 日换上胡桃夹子主题。设计师 Marc Eliot 带着 Fleurish 的团队，布置了三十多棵树，用了大约 1 万件装饰和约 3,000 双足尖鞋。布置里的礼物顶上是芭蕾舞鞋，不是蝴蝶结，主题一直延伸到 Eloise 走廊。选定的日子里，穿着 Repetto 服装的舞者会在大堂、棕榈厅和香槟酒吧做几段短短的芭蕾。\n\n这样的节日布置，之后可能会有好一阵子看不到。行业媒体报道，酒店计划 1 月起关门装修，至少四年；Eliot 说，布置撤下之后，这些足尖鞋会捐出去。请注意，大堂只对住客和已经订了餐的人开放。隔壁伯道夫·古德曼沿第五大道的橱窗，站在人行道上就能免费看。"
           },
-          "sources": [
-            "https://www.theplazany.com/holidays-at-the-plaza/",
-            "https://hoodline.com/2026/11/plaza-hotel-s-ballet-themed-holiday-display-uses-3-000-pairs-of-pointe-shoes/",
-            "https://abc7ny.com/story/nycs-plaza-hotel-unveils-ballet-themed-holiday-display/20070992/",
-            "https://www.theplazany.com/holiday-frequently-asked-questions/"
-          ],
           "transit": {
             "segments": [
               {
@@ -115,13 +110,9 @@
             }
           ],
           "intro": {
-            "en": "The Peninsula sits in one of Fifth Avenue's oldest skyscraper hotels. Built between 1902 and 1905 as the Gotham Hotel and designed by Hiss & Weekes, it became a New York City landmark in 1989. Hongkong and Shanghai Hotels bought it in the late 1980s and renamed it The Peninsula New York.\n\nFor 2026 the hotel calls its holiday program \"The Home of Christmas.\" Its own announcement describes a tree-lighting ceremony and an opulently decorated lobby, with festive afternoon tea served in the Gotham Lounge just off the lobby. Holiday music plays in the lobby every Friday from 4 to 6 PM, November 20 through December 25. Victorian carolers and Santa come on Christmas Day. For every festive afternoon tea booked, the hotel gives $10 to the New York Center for Children, which supports child victims of abuse and their families.\n\nThe lobby is open to visitors, so you can see the tree without a reservation. The hotel's 2026 materials don't say who designed this year's lobby tree."
+            "en": "The Peninsula sits in one of Fifth Avenue's oldest skyscraper hotels. Built between 1902 and 1905 as the Gotham Hotel and designed by Hiss & Weekes, it became a New York City landmark in 1989. Hongkong and Shanghai Hotels bought it in the late 1980s and renamed it The Peninsula New York.\n\nFor 2026 the hotel calls its holiday program \"The Home of Christmas.\" Its own announcement describes a tree-lighting ceremony and an opulently decorated lobby, with festive afternoon tea served in the Gotham Lounge just off the lobby. Holiday music plays in the lobby every Friday from 4 to 6 PM, November 20 through December 25. Victorian carolers and Santa come on Christmas Day. For every festive afternoon tea booked, the hotel gives $10 to the New York Center for Children, which supports child victims of abuse and their families.\n\nThe lobby is open to visitors, so you can see the tree without a reservation. The hotel's 2026 materials don't say who designed this year's lobby tree.",
+            "zh": "半岛酒店所在的楼，是第五大道最早一批摩天楼酒店之一。楼在 1902 年到 1905 年间建成，当时叫 Gotham Hotel，设计者是 Hiss & Weekes，1989 年成为纽约市地标。香港上海大酒店在 1980 年代末买下它，改名为纽约半岛酒店。\n\n2026 年的节日项目，酒店称为 “The Home of Christmas”。酒店自己的公告写的是一场点灯仪式，以及布置得很华丽的大堂；大堂边上的 Gotham Lounge 供应节日下午茶。11 月 20 日到 12 月 25 日，每个周五下午 4 点到 6 点，大堂播放节日音乐。圣诞节当天有维多利亚式的颂歌队和圣诞老人。每订一份节日下午茶，酒店就向 New York Center for Children 捐 10 美元。这家机构帮助受虐待的儿童和他们的家人。\n\n大堂对访客开放，不订位也能看树。酒店 2026 年的材料没有写今年这棵大堂树是谁设计的。"
           },
-          "sources": [
-            "https://www.peninsula.com/en/newsroom/new-york/news/home-of-christmas",
-            "https://s-media.nyc.gov/agencies/lpc/lp/1697.pdf",
-            "https://www.nytimes.com/1988/08/26/business/company-news-hotel-maxim-s.html"
-          ],
           "transit": {
             "segments": [
               {
@@ -166,14 +157,9 @@
             }
           ],
           "intro": {
-            "en": "Swarovski, the Austrian crystal house, also makes the star on top of the Rockefeller Center tree. It opened its largest flagship to date, \"Swarovski on Fifth\" at 680 Fifth Avenue, in December 2023. Creative director Giovanna Engelbert designed the candy-colored store. Its first holiday season included a large Christmas tree done in an ombré pattern, with baubles and jewel-shaped gift boxes in the store's own colors, so a tree here is a recent tradition.\n\nFor 2026, a press release from the art-book maker TWAS says its $24,000 crystal-covered edition of 'Twas the Night Before Christmas will be shown \"alongside the stunning Christmas tree display\" at the flagship. Swarovski hasn't published its own details about this year's tree: there is no lighting date, size or designer. That's why this stop is marked lower confidence. Look in from the sidewalk or step inside during store hours."
+            "en": "Swarovski, the Austrian crystal house, also makes the star on top of the Rockefeller Center tree. It opened its largest flagship to date, \"Swarovski on Fifth\" at 680 Fifth Avenue, in December 2023. Creative director Giovanna Engelbert designed the candy-colored store. Its first holiday season included a large Christmas tree done in an ombré pattern, with baubles and jewel-shaped gift boxes in the store's own colors, so a tree here is a recent tradition.\n\nFor 2026, a press release from the art-book maker TWAS says its $24,000 crystal-covered edition of 'Twas the Night Before Christmas will be shown \"alongside the stunning Christmas tree display\" at the flagship. Swarovski hasn't published its own details about this year's tree: there is no lighting date, size or designer. That's why this stop is marked lower confidence. Look in from the sidewalk or step inside during store hours.",
+            "zh": "施华洛世奇是奥地利的水晶品牌，洛克菲勒中心树顶的那颗星也是它做的。2023 年 12 月，它在第五大道 680 号开了至今最大的旗舰店 “Swarovski on Fifth”。创意总监 Giovanna Engelbert 设计了这间糖果色的店。第一个节日季就有一棵大圣诞树，颜色渐变，球饰和宝石形状的礼盒用的是品牌自己的颜色，所以在这里放树，还是近几年才有的事。\n\n2026 年，艺术书出版社 TWAS 的新闻稿说，它那本售价 2.4 万美元、通体镶着水晶的《'Twas the Night Before Christmas》，会在旗舰店里 “和精彩的圣诞树布置一起” 展出。施华洛世奇自己没有公布今年这棵树的细节：没有点灯日期，没有尺寸，也没有设计师。所以这一站标成把握较低。商店营业的时候，可以从人行道往里看，也可以走进去。"
           },
-          "sources": [
-            "https://www.prnewswire.com/news-releases/swarovski-unveils-its-dazzling-new-flagship-store-on-fifth-avenue-302010357.html",
-            "https://www.cnn.com/style/swarovski-new-york-flagship",
-            "https://www.prnewswire.com/news-releases/a-24-000-christmas-spectacle-is-waiting-on-fifth-avenue-302924954.html",
-            "https://www.swarovski.com/en-US/s-swarovski-on-fifth"
-          ],
           "transit": {
             "segments": [
               {
@@ -218,16 +204,9 @@
             }
           ],
           "intro": {
-            "en": "The evergreens running up the middle of Park Avenue are a memorial, not a store display. In 1945, Susan Vanderpoel Hun Clark (Mrs. Stephen C. Clark) and other Park Avenue families, some of whom had lost children in the war, put lighted trees on the avenue's center malls to honor those killed in World War II. They were first lit on December 17, 1945. Clark paid for the first year herself. The trees have since been dedicated to everyone who has died in the nation's wars.\n\nThe lighting begins each year with a ceremony on the steps of the Brick Presbyterian Church at Park Avenue and 91st Street, with carols and a bugler playing taps before the lights come on. The 2026 ceremony was on Sunday, December 6. The Fund for Park Avenue has run the program since 1981, and today the trees from 54th to 97th Street are paid for by donations to the Fund. You are standing at the southern end of a line of lights that stretches more than 40 blocks north."
+            "en": "The evergreens running up the middle of Park Avenue are a memorial, not a store display. In 1945, Susan Vanderpoel Hun Clark (Mrs. Stephen C. Clark) and other Park Avenue families, some of whom had lost children in the war, put lighted trees on the avenue's center malls to honor those killed in World War II. They were first lit on December 17, 1945. Clark paid for the first year herself. The trees have since been dedicated to everyone who has died in the nation's wars.\n\nThe lighting begins each year with a ceremony on the steps of the Brick Presbyterian Church at Park Avenue and 91st Street, with carols and a bugler playing taps before the lights come on. The 2026 ceremony was on Sunday, December 6. The Fund for Park Avenue has run the program since 1981, and today the trees from 54th to 97th Street are paid for by donations to the Fund. You are standing at the southern end of a line of lights that stretches more than 40 blocks north.",
+            "zh": "公园大道正中这一列常青树是纪念，不是商店布置。1945 年，Susan Vanderpoel Hun Clark（Stephen C. Clark 夫人）和其他公园大道上的家庭——其中有人在战争里失去了孩子——在大道中央的绿地上放上点了灯的树，纪念第二次世界大战中死去的人。第一次点灯是 1945 年 12 月 17 日。第一年的费用是 Clark 自己出的。后来，这些树纪念的是所有在这个国家的战争中死去的人。\n\n每年点灯，都从公园大道与 91 街的 Brick Presbyterian Church 门前台阶开始：先唱颂歌，号手吹熄灯号，然后灯才亮。2026 年的仪式在 12 月 6 日，星期日。Fund for Park Avenue 从 1981 年起主办这件事。如今从 54 街到 97 街的树，靠的是捐给这个基金的钱。你站在这一列灯的南端，灯往北延伸四十多个街区。"
           },
-          "sources": [
-            "https://fundforparkavenue.org/pages/park-avenue-tree-lighting",
-            "https://fundforparkavenue.org/pages/about-us",
-            "https://www.nytimes.com/2005/12/03/nyregion/a-treelighting-tinged-with-sadder-ceremony.html",
-            "https://www.nytimes.com/2010/12/05/nyregion/05open.html",
-            "https://www.gcamerica.org/medalists/susan-clark",
-            "https://www.brickchurch.org/events-1/park-avenue-tree-lighting-4"
-          ],
           "transit": {
             "segments": [
               {
@@ -272,13 +251,9 @@
             }
           ],
           "intro": {
-            "en": "The courtyard tree at Lotte New York Palace stands inside the Villard Houses, a group of 1880s brownstone mansions designed by McKim, Mead & White for the railroad financier Henry Villard. The houses wrap around a U-shaped courtyard on Madison Avenue, across from the back of St. Patrick's Cathedral. Each December that courtyard frames one of Midtown's calmer tree views: a tree of about 35 feet with garlands across the gates and the hotel tower behind.\n\nThe hotel calls its holiday décor \"a New York holiday tradition\"; for 2026 it returned on November 23, and the courtyard tree lighting was reported for December 1. The lighting itself has usually been invitation-only, but you can see the tree free from the Madison Avenue gates. The seasonal Winter Bar in the courtyard serves hot chocolate (Saturday 12–7 PM), and inside there's a Gingerbread Mansion. The hotel owns and produces the display. It doesn't say who designs the courtyard tree or when the tradition began, so we leave those out."
+            "en": "The courtyard tree at Lotte New York Palace stands inside the Villard Houses, a group of 1880s brownstone mansions designed by McKim, Mead & White for the railroad financier Henry Villard. The houses wrap around a U-shaped courtyard on Madison Avenue, across from the back of St. Patrick's Cathedral. Each December that courtyard frames one of Midtown's calmer tree views: a tree of about 35 feet with garlands across the gates and the hotel tower behind.\n\nThe hotel calls its holiday décor \"a New York holiday tradition\"; for 2026 it returned on November 23, and the courtyard tree lighting was reported for December 1. The lighting itself has usually been invitation-only, but you can see the tree free from the Madison Avenue gates. The seasonal Winter Bar in the courtyard serves hot chocolate (Saturday 12–7 PM), and inside there's a Gingerbread Mansion. The hotel owns and produces the display. It doesn't say who designs the courtyard tree or when the tradition began, so we leave those out.",
+            "zh": "乐天纽约皇宫的庭院树在维拉德府邸里面。这组 1880 年代的褐石宅邸，是麦金、米德与怀特为铁路金融家亨利·维拉德设计的。房子围出麦迪逊大道上一个 U 形庭院，对面是圣帕特里克大教堂的背面。每年 12 月，这个庭院是中城比较安静的看树处之一：树大约 35 英尺，大门上挂着花彩，后面是酒店的塔楼。\n\n酒店把节日布置称为 “一项纽约的节日传统”。2026 年 11 月 23 日重新布置，庭院树的点灯据报道在 12 月 1 日。点灯本身通常只请受邀的人，但从麦迪逊大道的大门可以免费看到树。庭院里应季的 Winter Bar 卖热巧克力（周六中午 12 点到下午 7 点），里面还有一座 Gingerbread Mansion。布置是酒店自己的，也由酒店自己制作。酒店没有说庭院树是谁设计的，也没有说这个传统从哪一年开始，所以这两点这里不写。"
           },
-          "sources": [
-            "https://www.lottenypalace.com/holidays-at-the-palace",
-            "https://newyork.christmas/lotte-new-york-palace-christmas-tree/",
-            "https://theexploreist.com/usa/beautiful-christmas-trees-in-nyc-to-see-this-holiday-season"
-          ],
           "transit": {
             "segments": [
               {
@@ -327,13 +302,9 @@
             }
           ],
           "intro": {
-            "en": "This is the one tree on the route you can walk through. It stands in the sunken plaza in front of 1221 Avenue of the Americas, a 1970s office tower that is a flagship of the Rockefeller Group's portfolio. The 36-foot tree has a tunnel cut through its base and is lit with about 49,000 LEDs, with a canopy of more than 600 large globe bulbs overhead. American Christmas, a holiday décor company based in Mount Vernon, New York, builds it each year, and installation takes more than 500 working hours.\n\nThe tree belongs to a stretch of Sixth Avenue between 47th and 53rd Streets where office plazas compete with oversized holiday displays. The giant red ornaments, the candy canes and the Fox News tree are all within a block or two. The building and its builder don't publish when the tunnel tree first appeared or who sponsors it beyond the building owner, so we don't give a start year. At dusk, look two blocks north for the Radio City facade tree; you'll stop there properly after dinner."
+            "en": "This is the one tree on the route you can walk through. It stands in the sunken plaza in front of 1221 Avenue of the Americas, a 1970s office tower that is a flagship of the Rockefeller Group's portfolio. The 36-foot tree has a tunnel cut through its base and is lit with about 49,000 LEDs, with a canopy of more than 600 large globe bulbs overhead. American Christmas, a holiday décor company based in Mount Vernon, New York, builds it each year, and installation takes more than 500 working hours.\n\nThe tree belongs to a stretch of Sixth Avenue between 47th and 53rd Streets where office plazas compete with oversized holiday displays. The giant red ornaments, the candy canes and the Fox News tree are all within a block or two. The building and its builder don't publish when the tunnel tree first appeared or who sponsors it beyond the building owner, so we don't give a start year. At dusk, look two blocks north for the Radio City facade tree; you'll stop there properly after dinner.",
+            "zh": "这条路线上，只有这棵树可以穿过去。它立在美洲大道 1221 号门前的下沉广场。这栋 1970 年代的办公楼，是洛克菲勒集团资产里的一栋旗舰楼。树高 36 英尺，底部开出一条隧道，大约 4.9 万颗 LED，头顶还有六百多只大圆灯泡组成的华盖。每年由纽约州芒特弗农的节日布置公司 American Christmas 搭建，安装要五百多个工时。\n\n第六大道从 47 街到 53 街这一段，办公楼广场都在比谁的节日布置更大，这棵树是其中之一。巨型红色饰物、拐杖糖，还有福克斯新闻的树，都在一两个街区之内。大楼和搭建的公司没有公布隧道树第一次出现是哪一年，也没有公布除了楼的业主之外还有谁赞助，所以这里不写起始年份。黄昏的时候往北看两个街区，就是无线电城外墙上的那棵树；晚饭之后再正式停那一站。"
           },
-          "sources": [
-            "https://www.americanchristmas.com/portfolio/1221-avenue-of-the-americas/",
-            "https://newyorkcitychristmas.com/tunnel-christmas-tree-2026/",
-            "https://mychristmasinnewyork.com/6th-avenue-christmas-decorations-nyc/"
-          ],
           "transit": {
             "segments": [
               {
@@ -378,13 +349,9 @@
             }
           ],
           "intro": {
-            "en": "The All-American Christmas Tree stands on FOX Square, the plaza outside Fox News headquarters at 1211 Avenue of the Americas. Fox News Media lit it on November 20, 2026, on a special edition of \"The Five\", and called it the network's seventh annual tree lighting. Ace Hardware sponsored this year's lighting. The 50-foot tree carries about 18,000 ornaments and 340,000 warm-white, white and red lights, topped with a six-foot dove holding 4,800 lights. It was made by American Christmas of Mount Vernon, New York, the same company behind several other Sixth Avenue displays. Giant nutcrackers stand guard at the base. This season the network is supporting the Armed Services YMCA.\n\nThe tree has a dramatic recent history. On December 8, 2021, a man climbed it and set it on fire, causing heavy damage. Fox rebuilt the tree and relit it the next evening. The giant red ornaments in the fountain across Sixth Avenue, another holiday fixture, are also on this block."
+            "en": "The All-American Christmas Tree stands on FOX Square, the plaza outside Fox News headquarters at 1211 Avenue of the Americas. Fox News Media lit it on November 20, 2026, on a special edition of \"The Five\", and called it the network's seventh annual tree lighting. Ace Hardware sponsored this year's lighting. The 50-foot tree carries about 18,000 ornaments and 340,000 warm-white, white and red lights, topped with a six-foot dove holding 4,800 lights. It was made by American Christmas of Mount Vernon, New York, the same company behind several other Sixth Avenue displays. Giant nutcrackers stand guard at the base. This season the network is supporting the Armed Services YMCA.\n\nThe tree has a dramatic recent history. On December 8, 2021, a man climbed it and set it on fire, causing heavy damage. Fox rebuilt the tree and relit it the next evening. The giant red ornaments in the fountain across Sixth Avenue, another holiday fixture, are also on this block.",
+            "zh": "全美圣诞树立在 FOX Square，也就是福克斯新闻总部外面的广场，美洲大道 1211 号。Fox News Media 于 2026 年 11 月 20 日点灯，当天是节目《The Five》的特别版，电视台称之为第七届年度点灯。今年的点灯由 Ace Hardware 赞助。树高 50 英尺，大约 1.8 万件装饰，34 万盏暖白、白色和红色的灯，顶上是一只 6 英尺的鸽子，鸽子身上有 4,800 盏灯。树由纽约州芒特弗农的 American Christmas 制作，第六大道上另外几处布置也出自这家公司。树下立着巨型胡桃夹子。这个节日季，电视台在支持 Armed Services YMCA。\n\n这棵树近几年有过一次很大的意外。2021 年 12 月 8 日，一名男子爬上树放火，损坏很重。福克斯把树重新做好，第二天晚上再次点灯。第六大道对面喷泉里那些巨型红色饰物，也是这一带的节日装置，就在同一个街区。"
           },
-          "sources": [
-            "https://www.foxnews.com/press/2026/11/fox-news-media-to-present-seventh-annual-all-american-christmas-tree-lighting-on-friday-november-20",
-            "https://www.foxnews.com/media/fox-news-media-all-american-christmas-tree-returns",
-            "https://www.cbsnews.com/newyork/news/fox-news-building-christmas-tree-replaced-fire/"
-          ],
           "transit": {
             "segments": [
               {
@@ -429,13 +396,9 @@
             }
           ],
           "intro": {
-            "en": "Dinner is at Tsurutontan Midtown, an udon house at 64 W 48th Street, a block from Rockefeller Plaza. Happy hour runs daily from 4 to 6 PM, so a 5:00 seating gets a full hour of lower prices. The menu marks the Tsurutontan Deluxe udon as its signature (tempura, beef, chicken, wakame and egg in dashi) and the US Wagyu Beef Truffle udon as its best seller. One bowl each is a full meal."
+            "en": "Dinner is at Tsurutontan Midtown, an udon house at 64 W 48th Street, a block from Rockefeller Plaza. Happy hour runs daily from 4 to 6 PM, so a 5:00 seating gets a full hour of lower prices. The menu marks the Tsurutontan Deluxe udon as its signature (tempura, beef, chicken, wakame and egg in dashi) and the US Wagyu Beef Truffle udon as its best seller. One bowl each is a full meal.",
+            "zh": "晚饭在 Tsurutontan Midtown。这是一家乌冬店，在西 48 街 64 号，离洛克菲勒广场一个街区。欢乐时光每天 4 点到 6 点，5 点入座可以赶上整整一小时的较低价格。菜单把 Tsurutontan Deluxe 乌冬标为招牌（天妇罗、牛肉、鸡肉、裙带菜和蛋，用高汤煮），把 US Wagyu Beef Truffle 乌冬标为最畅销。每人一碗就是一整餐。"
           },
-          "sources": [
-            "https://www.tsurutontan.com/midtown-reservation",
-            "https://www.tsurutontan.com/files/menu-grand-mt2606-web-pdf.pdf",
-            "https://resy.com/cities/new-york-ny/venues/tsurutontan-midtown"
-          ],
           "about": "stop",
           "mustOrder": [
             {
@@ -505,17 +468,9 @@
             }
           ],
           "intro": {
-            "en": "Radio City's tree isn't a real tree. It's a giant panel of lights mounted on the building's front above the famous neon marquee at Sixth Avenue and 50th Street. Radio City opened in 1932, and its Christmas Spectacular began the following year, in 1933. Today the show and the hall are run by MSG Entertainment. The 2026 Christmas Spectacular Starring the Radio City Rockettes runs November 4 through January 4, with 230 performances, the most ever. The facade tree goes up to announce it, and it is one of the first big trees lit in Midtown each season. In 2026 it was already glowing by November 10.\n\nThe tree is about 64 to 65 feet tall with a six-foot star. It is stored off-site in panels and hoisted onto the facade by crane, an overnight job that has meant rerouting traffic on Sixth Avenue. American Christmas, now part of MK Illumination, converted it from incandescent bulbs to LEDs with programmed effects. The display uses tens of thousands of red and warm-white LEDs that ripple and fade. We couldn't find a reliable record of the first year a tree went on the facade, so we don't give one. The best photo is from across Sixth Avenue, with the red ornaments in the foreground."
+            "en": "Radio City's tree isn't a real tree. It's a giant panel of lights mounted on the building's front above the famous neon marquee at Sixth Avenue and 50th Street. Radio City opened in 1932, and its Christmas Spectacular began the following year, in 1933. Today the show and the hall are run by MSG Entertainment. The 2026 Christmas Spectacular Starring the Radio City Rockettes runs November 4 through January 4, with 230 performances, the most ever. The facade tree goes up to announce it, and it is one of the first big trees lit in Midtown each season. In 2026 it was already glowing by November 10.\n\nThe tree is about 64 to 65 feet tall with a six-foot star. It is stored off-site in panels and hoisted onto the facade by crane, an overnight job that has meant rerouting traffic on Sixth Avenue. American Christmas, now part of MK Illumination, converted it from incandescent bulbs to LEDs with programmed effects. The display uses tens of thousands of red and warm-white LEDs that ripple and fade. We couldn't find a reliable record of the first year a tree went on the facade, so we don't give one. The best photo is from across Sixth Avenue, with the red ornaments in the foreground.",
+            "zh": "无线电城的树不是真树。它是一大面灯，装在楼的正面，就在第六大道与 50 街那个著名霓虹天幕的上方。无线电城 1932 年开业，圣诞演出从下一年、也就是 1933 年开始。现在演出和剧场都由 MSG Entertainment 运营。2026 年的 Christmas Spectacular Starring the Radio City Rockettes 从 11 月 4 日演到 1 月 4 日，一共 230 场，是历来最多的一次。外墙这棵树是为了预告这场演出，也是每个节日季里中城最早亮起来的大树之一。2026 年，到 11 月 10 日它已经在亮了。\n\n树大约 64 到 65 英尺高，星星高 6 英尺。它分成一块块存放在别处，夜里用起重机吊上外墙，第六大道的交通也因此改道。American Christmas 现在属于 MK Illumination，把灯从白炽灯泡换成可以编程效果的 LED。画面用的是数以万计的红色和暖白色 LED，会起伏，也会慢慢暗下去。外墙第一次装上树是哪一年，没有找到可靠的记载，所以这里不写。照片最好站在第六大道对面拍，前景是那些红色饰物。"
           },
-          "sources": [
-            "https://investor.msgentertainment.com/news/news-details/2026/More-Rockettes-Scenes-More-Perspectives-More-Shows--Even-More-Spectacular/default.aspx",
-            "https://www.goupstate.com/story/news/1991/11/29/christmas-opens-at-radio-city-music-hall/29540990007/",
-            "https://animatedlighting.com/showcase/case-studies/radio-city-music-hall.php",
-            "https://www.mk-illumination.com/en/best-practice/corporate-business/radio-city-music-hall",
-            "https://www.amaelectricsigns.com/portfolio/template-hyjre-6nb2j",
-            "https://www.fox5atlanta.com/video/fmc-kz4rqdod9cdrdvc8",
-            "https://www.goairlinkshuttle.com/nyc-getting-dressed-up-for-the-holidays/"
-          ],
           "transit": {
             "segments": [
               {
@@ -560,16 +515,9 @@
             }
           ],
           "intro": {
-            "en": "The best-known tree in the city began as a workers' gesture. In December 1931, construction crews building Rockefeller Center during the Depression pooled their money for a 20-foot balsam fir and decorated it with garlands their families made. The first official lighting came in 1933, with a 50-foot tree and 700 lights in front of the new RCA Building. In 1942 the center put up three trees, one each in red, white and blue, to support the troops. During the war years the trees were not lit. The lighting first went out on national television in 1951, and the tree switched to energy-saving LEDs in 2007.\n\nThe 2026 tree is a 76-foot Norway spruce, about 75 years old, from West Edmeston, New York. It arrived November 7 and was lit on December 2 with more than 50,000 multicolored LEDs on about five miles of wire. A Swarovski star has crowned it since 2004. The current version, designed by architect Daniel Libeskind in 2018, weighs about 900 pounds and carries three million crystals. The trees are donated, and the center's owner, Tishman Speyer, covers the cost of moving them. Across Fifth Avenue, Saks runs its own facade light show, which returned for 2026 on November 23."
+            "en": "The best-known tree in the city began as a workers' gesture. In December 1931, construction crews building Rockefeller Center during the Depression pooled their money for a 20-foot balsam fir and decorated it with garlands their families made. The first official lighting came in 1933, with a 50-foot tree and 700 lights in front of the new RCA Building. In 1942 the center put up three trees, one each in red, white and blue, to support the troops. During the war years the trees were not lit. The lighting first went out on national television in 1951, and the tree switched to energy-saving LEDs in 2007.\n\nThe 2026 tree is a 76-foot Norway spruce, about 75 years old, from West Edmeston, New York. It arrived November 7 and was lit on December 2 with more than 50,000 multicolored LEDs on about five miles of wire. A Swarovski star has crowned it since 2004. The current version, designed by architect Daniel Libeskind in 2018, weighs about 900 pounds and carries three million crystals. The trees are donated, and the center's owner, Tishman Speyer, covers the cost of moving them. Across Fifth Avenue, Saks runs its own facade light show, which returned for 2026 on November 23.",
+            "zh": "城里最有名的这棵树，一开始是工人的一点心意。1931 年 12 月，大萧条期间修建洛克菲勒中心的工人凑钱，买了一棵 20 英尺的香脂冷杉，用家里人做的花彩装饰。第一次正式点灯在 1933 年：新的 RCA 大楼前，一棵 50 英尺的树，700 盏灯。1942 年，中心立了三棵树，红、白、蓝各一棵，表示支持参战的军人。战争年代这些树不点灯。点灯第一次出现在全国电视上是 1951 年，2007 年改用节能 LED。\n\n2026 年的树是一棵 76 英尺的挪威云杉，树龄大约 75 年，来自纽约州的 West Edmeston。11 月 7 日运到，12 月 2 日点灯，五万多颗彩色 LED，电线大约 5 英里。从 2004 年起，树顶是施华洛世奇的星。现在这一版由建筑师丹尼尔·里伯斯金在 2018 年设计，重约 900 磅，上面有三百万颗水晶。树是别人捐赠的，运树的费用由中心的业主铁狮门承担。第五大道对面，萨克斯有自己的外墙灯光秀，2026 年 11 月 23 日再次开始。"
           },
-          "sources": [
-            "https://www.rockefellercenter.com/christmas-tree/",
-            "https://www.rockefellercenter.com/magazine/arts-culture/rockefeller-center-christmas-tree/",
-            "https://www.nbcnewyork.com/new-york-city/watch-live-rockefeller-center-christmas-tree-2026-cut-down/6568050/",
-            "https://www.nyctourism.com/articles/mind-blowing-facts-about-the-rockefeller-center-christmas-tree/",
-            "https://www.fastcompany.com/90981915/rockefeller-center-christmas-tree-by-the-numbers",
-            "https://www.amny.com/lifestyle/holidays/saks-fifth-avenue-light-up-holiday-season/"
-          ],
           "transit": {
             "segments": [
               {
@@ -614,15 +562,9 @@
             }
           ],
           "intro": {
-            "en": "Bryant Park's tree stands over the rink at Bank of America Winter Village, behind the New York Public Library. Bryant Park Corporation, the nonprofit that manages the park, puts it up and lights it as the centerpiece of the season, and Bank of America is the village's title sponsor. The 2026 tree is 45 feet tall and weighs more than 8,000 pounds. It carries more than 12,000 lights and 1,200 oversized ornaments, including giant pine cones and holiday bells. It was lit on December 1 at a free show with Olympic and national-champion skaters on the ice. Bank of America also paid for the livestream.\n\nThe tree is a younger tradition than the downtown ones. The park first brought in holiday shops in 2002, modeled on a German Christkindlmarkt, with about 80 vendors. The free-admission rink, then called the Pond, followed in 2005, and the tree over the ice became the village's signature. Skating is still free if you bring your own skates.\n\nThis is the one market on the route. Holiday Shops by Urbanspace fills Bryant Park with more than 180 glass-kiosk vendors selling crafts, gifts and food, open daily through January 3. On Saturday the shops close at 8 PM, so the route gets you here with about an hour to browse. The Lodge beside the rink serves food and drinks."
+            "en": "Bryant Park's tree stands over the rink at Bank of America Winter Village, behind the New York Public Library. Bryant Park Corporation, the nonprofit that manages the park, puts it up and lights it as the centerpiece of the season, and Bank of America is the village's title sponsor. The 2026 tree is 45 feet tall and weighs more than 8,000 pounds. It carries more than 12,000 lights and 1,200 oversized ornaments, including giant pine cones and holiday bells. It was lit on December 1 at a free show with Olympic and national-champion skaters on the ice. Bank of America also paid for the livestream.\n\nThe tree is a younger tradition than the downtown ones. The park first brought in holiday shops in 2002, modeled on a German Christkindlmarkt, with about 80 vendors. The free-admission rink, then called the Pond, followed in 2005, and the tree over the ice became the village's signature. Skating is still free if you bring your own skates.\n\nThis is the one market on the route. Holiday Shops by Urbanspace fills Bryant Park with more than 180 glass-kiosk vendors selling crafts, gifts and food, open daily through January 3. On Saturday the shops close at 8 PM, so the route gets you here with about an hour to browse. The Lodge beside the rink serves food and drinks.",
+            "zh": "布莱恩特公园的树立在美国银行冬日村的冰场上方，纽约公共图书馆后面。管理这座公园的非营利组织 Bryant Park Corporation 负责立树和点灯，树是这个节日季的中心；美国银行是冬日村的冠名赞助商。2026 年的树高 45 英尺，重八千多磅。灯有一万两千多盏，超大装饰 1,200 件，其中包括巨型松果和节日铃铛。12 月 1 日点灯，是一场免费演出，冰上有奥运会选手和全国冠军。直播的费用也是美国银行出的。\n\n这棵树的传统比下城那几棵年轻。公园在 2002 年第一次引进节日商店，仿的是德国的 Christkindlmarkt，大约 80 个摊。免费入场的冰场在 2005 年接着出现，当时叫 the Pond，冰面上的树后来成了冬日村的标志。自己带冰鞋的话，溜冰到现在仍然免费。\n\n这条路线上只有这一处市集。Urbanspace 的 Holiday Shops 在布莱恩特公园摆了一百八十多家玻璃亭摊位，卖手工艺品、礼物和食物，每天开放，直到 1 月 3 日。周六商店晚上 8 点关门，按这条路线走到这里，大约还有一个小时可以逛。冰场旁边的 The Lodge 供应食物和饮料。"
           },
-          "sources": [
-            "https://bryantpark.org/calendar/event/tree-lighting",
-            "https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park",
-            "https://bryantpark.org/activities/holiday-shops",
-            "https://www.veranda.com/travel/a69081274/bryant-park-winter-village-christmas-market-nyc-guide-explained/",
-            "https://en.wikipedia.org/wiki/Bryant_Park"
-          ],
           "transit": {
             "segments": [
               {
@@ -667,12 +609,9 @@
             }
           ],
           "intro": {
-            "en": "The Empire State Building's Fifth Avenue lobby is one of the city's great Art Deco interiors, and it is the lobby that appears in the movie \"Elf.\" In recent seasons the building has decorated it with hanging lights, wreaths and an oversized Christmas tree. Its Fifth Avenue windows have shown holiday scenes, and on weekdays in December professional pianists play holiday music there. The building is owned by Empire State Realty Trust, which produces the décor.\n\nFor 2026 the building announced \"festive décor\" throughout the Observation Deck Experience. The program includes Santa visits on select dates from December 4 to 20 (on Saturday, December 12, from noon to 3 PM), screenings of \"Home Alone 2\" on December 11 and 12, and special tower lightings. The 2026 announcement doesn't describe the lobby tree itself, so this year's tree size and designer aren't publicly stated. Going past security may require an observatory ticket, so plan on a quick look from the Fifth Avenue doors."
+            "en": "The Empire State Building's Fifth Avenue lobby is one of the city's great Art Deco interiors, and it is the lobby that appears in the movie \"Elf.\" In recent seasons the building has decorated it with hanging lights, wreaths and an oversized Christmas tree. Its Fifth Avenue windows have shown holiday scenes, and on weekdays in December professional pianists play holiday music there. The building is owned by Empire State Realty Trust, which produces the décor.\n\nFor 2026 the building announced \"festive décor\" throughout the Observation Deck Experience. The program includes Santa visits on select dates from December 4 to 20 (on Saturday, December 12, from noon to 3 PM), screenings of \"Home Alone 2\" on December 11 and 12, and special tower lightings. The 2026 announcement doesn't describe the lobby tree itself, so this year's tree size and designer aren't publicly stated. Going past security may require an observatory ticket, so plan on a quick look from the Fifth Avenue doors.",
+            "zh": "帝国大厦第五大道这一侧的大堂，是城里了不起的装饰艺术室内之一，电影《Elf》里出现的就是这个大堂。近几年，大厦用悬挂的灯、花环和一棵超大的圣诞树布置这里。第五大道的橱窗展示节日场景，12 月的工作日有专业钢琴家在那里弹节日音乐。大厦属于 Empire State Realty Trust，布置也由它制作。\n\n2026 年，大厦宣布整个 Observation Deck Experience 都有 “节日布置”。内容包括 12 月 4 日到 20 日选定日期的圣诞老人见面（12 月 12 日周六是中午到下午 3 点），12 月 11 日和 12 日放映《Home Alone 2》，以及特别的塔楼灯光。2026 年的公告没有描述大堂里的树本身，所以今年树的尺寸和设计师都没有公开说明。要过安检，可能需要一张观景台的票，所以准备从第五大道的门口很快看一眼。"
           },
-          "sources": [
-            "https://investors.empirestaterealtytrust.com/news/Press-Releases/news-details/2026/The-Empire-State-Building-Observation-Deck-Announces-2026-Holiday-Celebrations/default.aspx",
-            "https://www.esbnyc.com/press/holiday-press-release-2024"
-          ],
           "transit": {
             "segments": [
               {
@@ -717,15 +656,9 @@
             }
           ],
           "intro": {
-            "en": "Madison Square Park is widely credited with America's first public community Christmas tree. On Christmas Eve 1912, the park lit the \"Tree of Light,\" a 60-foot fir from the Adirondacks, at an event conceived by Emilie D. Lee Herreshoff. She wanted a Christmas tree for everyone, especially New Yorkers who couldn't afford one of their own. At least 20,000 people came. When Washington, D.C. held its first community Christmas tree at the Capitol in 1913, organizers cited the Madison Square tree as their model. In 1916 the city put up the Star of Hope, a lit star on a tall pole near 23rd Street that marks roughly where the first tree stood, and it is still there.\n\nThe 2026 tree is a 40-foot Norway spruce from a fourth-generation upstate New York farm. It stands by the Northern Reflecting Pool, with the Flatiron Building and the Empire State Building in view. It was lit on December 3 during a free Holiday Festival. Madison Square Park Conservancy runs the park and the event, and says the park is funded entirely by its neighbors. Edward P. and Sasha C. Bass donated this year's tree. Sponsors of the festival include the Flatiron/NoMad Partnership, Bialetti, Bindi, FourLeaf Federal Credit Union, Franklin Templeton and ClearBridge Investments, and The Ritz-Carlton New York, NoMad."
+            "en": "Madison Square Park is widely credited with America's first public community Christmas tree. On Christmas Eve 1912, the park lit the \"Tree of Light,\" a 60-foot fir from the Adirondacks, at an event conceived by Emilie D. Lee Herreshoff. She wanted a Christmas tree for everyone, especially New Yorkers who couldn't afford one of their own. At least 20,000 people came. When Washington, D.C. held its first community Christmas tree at the Capitol in 1913, organizers cited the Madison Square tree as their model. In 1916 the city put up the Star of Hope, a lit star on a tall pole near 23rd Street that marks roughly where the first tree stood, and it is still there.\n\nThe 2026 tree is a 40-foot Norway spruce from a fourth-generation upstate New York farm. It stands by the Northern Reflecting Pool, with the Flatiron Building and the Empire State Building in view. It was lit on December 3 during a free Holiday Festival. Madison Square Park Conservancy runs the park and the event, and says the park is funded entirely by its neighbors. Edward P. and Sasha C. Bass donated this year's tree. Sponsors of the festival include the Flatiron/NoMad Partnership, Bialetti, Bindi, FourLeaf Federal Credit Union, Franklin Templeton and ClearBridge Investments, and The Ritz-Carlton New York, NoMad.",
+            "zh": "麦迪逊广场公园被普遍认为点亮了美国第一棵公共的社区圣诞树。1912 年圣诞夜，公园点亮了 “Tree of Light”，一棵从阿迪朗达克运来的 60 英尺冷杉。这场活动是 Emilie D. Lee Herreshoff 发起的。她希望每个人都有圣诞树，尤其是自己买不起的纽约人。至少来了 2 万人。1913 年，华盛顿特区在国会大厦举行第一次社区圣诞树，主办方说是以麦迪逊广场这棵树为榜样。1916 年，市里在 23 街附近立起 Star of Hope：一根高杆上的亮星，大约标出第一棵树站过的位置，现在还在。\n\n2026 年的树是一棵 40 英尺的挪威云杉，来自纽约上州一座传到第四代的农场。树立在北倒影池旁边，看得到熨斗大厦和帝国大厦。12 月 3 日，在一场免费的 Holiday Festival 上点灯。Madison Square Park Conservancy 管理公园和这场活动，并说公园的钱全部来自周围的邻居。今年的树由 Edward P. Bass 和 Sasha C. Bass 捐赠。节日活动的赞助方有 Flatiron/NoMad Partnership、Bialetti、Bindi、FourLeaf Federal Credit Union、Franklin Templeton 和 ClearBridge Investments，以及纽约 NoMad 的丽思卡尔顿。"
           },
-          "sources": [
-            "https://madisonsquarepark.org/community/calendar/event/madison-square-park-holiday-tree-lighting/",
-            "https://www.nycgovparks.org/about/history/holidays",
-            "https://www.nps.gov/whho/learn/historyculture/national-christmas-trees-through-the-years.htm",
-            "https://www.archives.nyc/blog/2017/12/14/new-york-holidays",
-            "https://www.untappedcities.com/on-this-day-in-nyc-history-december-24th-1912-the-first-public-christmas-tree-lighting-in-madison-square-park/"
-          ],
           "transit": {
             "segments": [
               {
@@ -774,16 +707,9 @@
             }
           ],
           "intro": {
-            "en": "The tree under the Washington Square Arch has been a Greenwich Village tradition since December 1924, seven years before the first Rockefeller Center tree. The Washington Square Association started it in cooperation with the city Parks Department. Founded in 1906, the Association was New York's first neighborhood association. At the first ceremony, on Christmas Eve 1924, a living spruce was set up by the Arch with 1,500 amber, green and red lights. Organizers planned to project carol lyrics onto the Arch so the crowd could sing along, and the tree was to be planted in the park afterward.\n\nThe Association still provides the tree and runs both of the season's events. The 2026 tree is a 45-foot tree from Vermont, standing just south of the Arch at the foot of Fifth Avenue. It was lit on December 8 with a brass quartet, songbooks and Santa leading the countdown. It stays lit from 4 PM to 1 AM. The second tradition, carol singing under the Arch, takes place on Christmas Eve at 5 PM, and anyone can join in."
+            "en": "The tree under the Washington Square Arch has been a Greenwich Village tradition since December 1924, seven years before the first Rockefeller Center tree. The Washington Square Association started it in cooperation with the city Parks Department. Founded in 1906, the Association was New York's first neighborhood association. At the first ceremony, on Christmas Eve 1924, a living spruce was set up by the Arch with 1,500 amber, green and red lights. Organizers planned to project carol lyrics onto the Arch so the crowd could sing along, and the tree was to be planted in the park afterward.\n\nThe Association still provides the tree and runs both of the season's events. The 2026 tree is a 45-foot tree from Vermont, standing just south of the Arch at the foot of Fifth Avenue. It was lit on December 8 with a brass quartet, songbooks and Santa leading the countdown. It stays lit from 4 PM to 1 AM. The second tradition, carol singing under the Arch, takes place on Christmas Eve at 5 PM, and anyone can join in.",
+            "zh": "华盛顿广场拱门下的树，从 1924 年 12 月起就是格林尼治村的传统，比洛克菲勒中心的第一棵树早七年。华盛顿广场协会和市公园局一起办起来的。协会成立于 1906 年，是纽约第一个邻里协会。第一次仪式在 1924 年圣诞夜，拱门旁边立了一棵活的云杉，装了 1,500 盏琥珀色、绿色和红色的灯。主办方当时计划把歌词投到拱门上，好让人群跟着唱，仪式结束之后这棵树要种进公园里。\n\n树到现在仍由协会提供，这个节日季的两场活动也由协会主办。2026 年的树高 45 英尺，来自佛蒙特州，立在拱门南边、第五大道的尽头。12 月 8 日点灯，有铜管四重奏和歌本，由圣诞老人带领倒数。灯从下午 4 点亮到凌晨 1 点。第二个传统是在拱门下唱颂歌，圣诞夜下午 5 点，谁都可以参加。"
           },
-          "sources": [
-            "http://www.washingtonsquarenyc.org/events/2019/12/4/tree-lighting-ceremony-ww4ya-38gjh-6e67k-har8h-jsce8-dcwzl-gymzf",
-            "http://www.washingtonsquarenyc.org/about-us",
-            "https://www.nycgovparks.org/about/history/holidays",
-            "https://findingaids.library.nyu.edu/archives/mc_94/",
-            "https://www.washingtonsquareparkblog.com/2011/12/20/the-history-of-the-washington-square-christmas-tree-tree-from-first-tree-lighting-ceremony-in-1924-was-planted-in-the-park-where-if-it-still-exists-is-apparently-unknown/",
-            "https://villagepreservation.org/2024/12/11/a-very-merry-greenwich-village-and-east-village-christmas/"
-          ],
           "transit": {
             "segments": [
               {
@@ -836,15 +762,9 @@
             }
           ],
           "intro": {
-            "en": "The Oculus is the white, rib-winged hall designed by Santiago Calatrava at the center of the World Trade Center transportation hub. It links a dozen subway lines with the PATH trains to New Jersey, and the Westfield World Trade Center shopping center runs beneath its ribs. In recent holiday seasons the hall has held decorated Christmas trees and a holiday market. In 2025 the market ran from late November into early January, with a tree in the main hall.\n\nFor 2026, Westfield's holiday page promotes shopping and dining. Its events page lists Sing for Hope holiday music on select dates from December 2 to 16. As of November 30, though, Westfield hadn't published details of a 2026 tree or market. The tree's size, theme and sponsor aren't publicly stated, and this stop is the least certain on the route. If there's no tree, the hall is still worth a few minutes for its architecture, which looks especially striking at night. Shops close at 8 PM on December 12, but the hall stays open for trains."
+            "en": "The Oculus is the white, rib-winged hall designed by Santiago Calatrava at the center of the World Trade Center transportation hub. It links a dozen subway lines with the PATH trains to New Jersey, and the Westfield World Trade Center shopping center runs beneath its ribs. In recent holiday seasons the hall has held decorated Christmas trees and a holiday market. In 2025 the market ran from late November into early January, with a tree in the main hall.\n\nFor 2026, Westfield's holiday page promotes shopping and dining. Its events page lists Sing for Hope holiday music on select dates from December 2 to 16. As of November 30, though, Westfield hadn't published details of a 2026 tree or market. The tree's size, theme and sponsor aren't publicly stated, and this stop is the least certain on the route. If there's no tree, the hall is still worth a few minutes for its architecture, which looks especially striking at night. Shops close at 8 PM on December 12, but the hall stays open for trains.",
+            "zh": "Oculus 是世贸中心交通枢纽中央那座白色大厅，肋拱张开像翅膀，由圣地亚哥·卡拉特拉瓦设计。十二条地铁线和开往新泽西的 PATH 在这里交会，肋拱下面是 Westfield 世贸中心商场。近几年的节日季，大厅里放过装饰好的圣诞树，也办过节日市集。2025 年的市集从 11 月下旬办到 1 月初，主厅里有一棵树。\n\n2026 年，Westfield 的节日页面主要在推广购物和用餐。活动页面列出 12 月 2 日到 16 日选定日期的 Sing for Hope 节日音乐。不过截至 11 月 30 日，Westfield 还没有公布 2026 年圣诞树或市集的细节。树的尺寸、主题和赞助方都没有公开，这一站是整条路线里最不确定的。就算没有树，大厅本身也值得停几分钟看看建筑，夜里尤其醒目。12 月 12 日商店晚上 8 点关门，大厅为了列车继续开着。"
           },
-          "sources": [
-            "https://www.westfield.com/en/united-states/westfieldworldtradecenter/holiday",
-            "https://www.westfield.com/en/united-states/westfieldworldtradecenter/events",
-            "https://www.westfield.com/en/united-states/westfieldworldtradecenter/opening-hours",
-            "https://theexploreist.com/usa/beautiful-christmas-trees-in-nyc-to-see-this-holiday-season",
-            "https://findthemarkets.com/christmas/oculus-christmas-markets/"
-          ],
           "transit": {
             "segments": [
               {
@@ -889,14 +809,9 @@
             }
           ],
           "intro": {
-            "en": "The New York Stock Exchange held its first Christmas tree lighting in 1923, and it has held one every year since. That makes it one of the city's oldest tree traditions, a year older than Washington Square's and eight years older than Rockefeller Center's. The tree stands at Wall and Broad Streets in front of the Exchange's columned facade, which is hung with an enormous American flag. In 1923 the building made its own electricity, so the first tree was powered by the Exchange's own generator.\n\nThe Exchange still produces the event itself. The 103rd annual lighting was on Thursday, December 3, 2026, with free performances, refreshments and a holiday market of booths from listed companies and charities. The ornaments carry part of the story too. Through the NYSE's Global Giving Campaign, more than 300 listed companies shared their charitable work this year and were recognized with custom ornaments. The tree stays up through the season, and this late at night Broad Street is usually quiet."
+            "en": "The New York Stock Exchange held its first Christmas tree lighting in 1923, and it has held one every year since. That makes it one of the city's oldest tree traditions, a year older than Washington Square's and eight years older than Rockefeller Center's. The tree stands at Wall and Broad Streets in front of the Exchange's columned facade, which is hung with an enormous American flag. In 1923 the building made its own electricity, so the first tree was powered by the Exchange's own generator.\n\nThe Exchange still produces the event itself. The 103rd annual lighting was on Thursday, December 3, 2026, with free performances, refreshments and a holiday market of booths from listed companies and charities. The ornaments carry part of the story too. Through the NYSE's Global Giving Campaign, more than 300 listed companies shared their charitable work this year and were recognized with custom ornaments. The tree stays up through the season, and this late at night Broad Street is usually quiet.",
+            "zh": "纽约证券交易所 1923 年办了第一次圣诞树点灯，此后每年都有。这是城里最老的点树传统之一，比华盛顿广场早一年，比洛克菲勒中心早八年。树在华尔街和布罗德街口，交易所列柱立面的前面，立面上挂着一面很大的美国国旗。1923 年这栋楼自己发电，所以第一棵树用的是交易所自己的发电机。\n\n活动到现在仍由交易所自己主办。第 103 届年度点灯在 2026 年 12 月 3 日星期四，有免费演出、茶点，还有节日市集，摊位来自上市公司和慈善机构。树上的装饰也在讲这件事。通过纽交所的 Global Giving Campaign，今年有三百多家上市公司介绍了自己的慈善工作，并做成单独的装饰挂上去。树会留到这个节日季结束。到了这么晚，布罗德街通常很安静。"
           },
-          "sources": [
-            "https://www.nyse.com/history-of-nyse",
-            "https://www.nyse.com/event/annual-tree-lighting/",
-            "https://www.youtube.com/watch?v=BRdiP-sWRjU",
-            "https://newyork.christmas/nyse-christmas-tree-lighting/"
-          ],
           "transit": {
             "segments": [
               {
@@ -941,14 +856,9 @@
             }
           ],
           "intro": {
-            "en": "The Seaport tree stands on the cobblestones at Fulton and Front Streets, in one of the oldest parts of the city, among 19th-century buildings a block from the East River piers. The Seaport District, including Pier 17, is owned by Seaport Entertainment Group, which was spun off from Howard Hughes Holdings in 2024, and The Seaport produces the tree lighting.\n\nThe 2026 tree was donated by Dan and Darlene Slesinski of Goshen, New York, in Orange County. It was lit on Tuesday, December 1, after a set by the Brass Queens, a Brooklyn brass band led by women. Santa then took wish lists, and neighborhood businesses handed out hot chocolate and cookies. The evening doubled as a winter-clothing drive for the Ali Forney Center, which shelters homeless LGBTQ young people. The decorations change from year to year; in 2016, for example, the theme was \"Constellation,\" with stars and compasses that referred to the port's sailing history. We couldn't confirm when the Seaport tree tradition began, so we don't give a start year."
+            "en": "The Seaport tree stands on the cobblestones at Fulton and Front Streets, in one of the oldest parts of the city, among 19th-century buildings a block from the East River piers. The Seaport District, including Pier 17, is owned by Seaport Entertainment Group, which was spun off from Howard Hughes Holdings in 2024, and The Seaport produces the tree lighting.\n\nThe 2026 tree was donated by Dan and Darlene Slesinski of Goshen, New York, in Orange County. It was lit on Tuesday, December 1, after a set by the Brass Queens, a Brooklyn brass band led by women. Santa then took wish lists, and neighborhood businesses handed out hot chocolate and cookies. The evening doubled as a winter-clothing drive for the Ali Forney Center, which shelters homeless LGBTQ young people. The decorations change from year to year; in 2016, for example, the theme was \"Constellation,\" with stars and compasses that referred to the port's sailing history. We couldn't confirm when the Seaport tree tradition began, so we don't give a start year.",
+            "zh": "海港的树立在富尔顿街与前街的卵石路上，这一带是城里最老的地方之一，周围是十九世纪的房子，离东河的码头一个街区。包括 17 号码头在内的 Seaport District，属于 Seaport Entertainment Group。这家公司 2024 年从霍华德·休斯控股分拆出来。点灯由 The Seaport 主办。\n\n2026 年的树由纽约州奥兰治县 Goshen 的 Dan Slesinski 和 Darlene Slesinski 捐赠。12 月 1 日星期二点灯，点灯前先由 Brass Queens 演出。这是一支布鲁克林的铜管乐队，由女性带领。随后圣诞老人收下愿望清单，附近的店发放热巧克力和饼干。这个晚上同时为 Ali Forney Center 募集冬衣。这家机构收留无家可归的 LGBTQ 年轻人。装饰每年不一样；比如 2016 年的主题是 “Constellation”，星星和罗盘指的是港口的航海史。海港这棵树的传统从哪一年开始，没有能确认，所以这里不写起始年份。"
           },
-          "sources": [
-            "https://newyorkcitywave.com/news/seaport-holiday-tree-lighting-fulton-front-dec-1-2026/",
-            "https://www.eventbrite.com/e/the-seaport-holiday-tree-lighting-tickets-2004794933614",
-            "https://ir.seaportentertainment.com/news-events/press-releases/detail/192/seaport-entertainment-group-completes-separation-from-howard-hughes-holdings",
-            "https://theexploreist.com/usa/beautiful-christmas-trees-in-nyc-to-see-this-holiday-season"
-          ],
           "transit": {
             "segments": [
               {
@@ -993,15 +903,9 @@
             }
           ],
           "intro": {
-            "en": "The last tree of the night is built from whiskey barrels. Jack Daniel's started the tradition in 2011 at its distillery in Lynchburg, Tennessee, with a 26-foot tree made from 140 American white-oak barrels. The idea was to honor the barrels, which shape the whiskey's color and flavor and are used only once. The idea spread, and by 2023 there were 12 barrel trees across the country, including one in New York. In 2026 the barrel tree is back on Pier 17 for the season, with the Brooklyn Bridge behind it.\n\nThe tree also raises money. Jack Daniel's sells the barrels from its trees for $150 each, and all the money goes to Operation Ride Home. The program, run with the Armed Services YMCA, helps junior enlisted service members and their families travel home for the holidays, and it has helped more than 13,000 people since 2011. The tree is a Jack Daniel's program. We couldn't confirm the first year the barrel tree stood on Pier 17. From here, Fulton Street station is about a 15-minute walk."
+            "en": "The last tree of the night is built from whiskey barrels. Jack Daniel's started the tradition in 2011 at its distillery in Lynchburg, Tennessee, with a 26-foot tree made from 140 American white-oak barrels. The idea was to honor the barrels, which shape the whiskey's color and flavor and are used only once. The idea spread, and by 2023 there were 12 barrel trees across the country, including one in New York. In 2026 the barrel tree is back on Pier 17 for the season, with the Brooklyn Bridge behind it.\n\nThe tree also raises money. Jack Daniel's sells the barrels from its trees for $150 each, and all the money goes to Operation Ride Home. The program, run with the Armed Services YMCA, helps junior enlisted service members and their families travel home for the holidays, and it has helped more than 13,000 people since 2011. The tree is a Jack Daniel's program. We couldn't confirm the first year the barrel tree stood on Pier 17. From here, Fulton Street station is about a 15-minute walk.",
+            "zh": "这一晚的最后一棵树，是用威士忌桶搭起来的。杰克丹尼 2011 年在田纳西州林奇堡的酒厂开始这个传统，用 140 只美国白橡木桶搭成一棵 26 英尺的树。意思是向这些桶致敬：桶决定威士忌的颜色和味道，而且只用一次。这个做法后来传开，到 2023 年，全国有 12 棵木桶树，其中一棵在纽约。2026 年，木桶树这个节日季又回到 17 号码头，后面是布鲁克林大桥。\n\n这棵树也在筹款。杰克丹尼把用在树上的桶以每只 150 美元出售，钱全部给 Operation Ride Home。这个项目和 Armed Services YMCA 一起办，帮助初级军衔的现役军人和他们的家人在节日回家，从 2011 年到现在已经帮助了一万三千多人。树是杰克丹尼的项目。木桶树第一次立在 17 号码头是哪一年，没有能确认。从这里走到富尔顿街车站，大约要走 15 分钟。"
           },
-          "sources": [
-            "https://www.jackdaniels.com/en-us/articles/the-jack-daniel's-barrel-tree",
-            "https://pressroom.jackdaniels.com/jack-daniels-bringing-holiday-cheer-to-friends-with-special-barrel-trees-while-helping-our-military-families/",
-            "https://www.fredminnick.com/2023/12/04/jack-daniels-launches-annual-barrel-tree-program/",
-            "https://newyorkcitywave.com/news/seaport-holiday-tree-lighting-fulton-front-dec-1-2026/",
-            "https://newyork.christmas/seaport-christmas-tree-lighting/"
-          ],
           "transit": {
             "segments": [
               {
