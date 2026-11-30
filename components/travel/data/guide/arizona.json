@@ -287,15 +287,19 @@
           "type": "hotel",
           "status": "confirmed",
           "name": {
-            "en": "Dreamcatcher Inn of Sedona, 2986 W State Route 89A, Sedona, AZ 86336",
-            "zh": "Dreamcatcher Inn of Sedona，2986 W State Route 89A, Sedona, AZ 86336"
+            "en": "Dreamcatcher Inn of Sedona",
+            "zh": "Dreamcatcher Inn of Sedona"
           },
           "lat": null,
           "lng": null,
           "arrive": "8:27 PM",
           "leave": "6:50 AM",
           "website": null,
-          "placeId": "DREAMCATCHER"
+          "placeId": "DREAMCATCHER",
+          "directionsQuery": {
+            "en": "Dreamcatcher Inn of Sedona, 2986 W State Route 89A, Sedona, AZ 86336",
+            "zh": "Dreamcatcher Inn of Sedona，2986 W State Route 89A, Sedona, AZ 86336"
+          }
         }
       ],
       "notes": [
@@ -445,8 +449,8 @@
           "type": "sight",
           "status": "confirmed",
           "name": {
-            "en": "McDonald's (turquoise arches), 2380 W State Route 89A, Sedona",
-            "zh": "绿松石麦当劳，2380 W State Route 89A, Sedona"
+            "en": "McDonald's (turquoise arches)",
+            "zh": "绿松石麦当劳"
           },
           "lat": 34.8633,
           "lng": -111.8016,
@@ -511,8 +515,8 @@
           "type": "other",
           "status": "confirmed",
           "name": {
-            "en": "Sedona Fire Station No. 6, 2675 State Route 179, Sedona",
-            "zh": "塞多纳 6 号消防站，2675 State Route 179, Sedona"
+            "en": "Sedona Fire Station No. 6",
+            "zh": "塞多纳 6 号消防站"
           },
           "lat": 34.8315732,
           "lng": -111.7765095,
@@ -585,8 +589,8 @@
           "type": "restaurant",
           "status": "confirmed",
           "name": {
-            "en": "Cowboy Club Grille & Spirits, 241 N State Route 89A, Sedona",
-            "zh": "Cowboy Club Grille & Spirits，241 N State Route 89A, Sedona"
+            "en": "Cowboy Club Grille & Spirits",
+            "zh": "Cowboy Club Grille & Spirits"
           },
           "lat": 34.8707,
           "lng": -111.7613,
@@ -619,8 +623,8 @@
           "type": "cafe",
           "status": "confirmed",
           "name": {
-            "en": "Black Cow Cafe, 229 N State Route 89A, Sedona",
-            "zh": "Black Cow Cafe，229 N State Route 89A, Sedona"
+            "en": "Black Cow Cafe",
+            "zh": "Black Cow Cafe"
           },
           "lat": 34.8694307,
           "lng": -111.7614016,
@@ -690,15 +694,19 @@
           "type": "hotel",
           "status": "confirmed",
           "name": {
-            "en": "Dreamcatcher Inn of Sedona, 2986 W State Route 89A, Sedona, AZ 86336",
-            "zh": "Dreamcatcher Inn of Sedona，2986 W State Route 89A, Sedona, AZ 86336"
+            "en": "Dreamcatcher Inn of Sedona",
+            "zh": "Dreamcatcher Inn of Sedona"
           },
           "lat": null,
           "lng": null,
           "arrive": "9:02 PM",
           "leave": "7:50 AM",
           "website": null,
-          "placeId": "DREAMCATCHER"
+          "placeId": "DREAMCATCHER",
+          "directionsQuery": {
+            "en": "Dreamcatcher Inn of Sedona, 2986 W State Route 89A, Sedona, AZ 86336",
+            "zh": "Dreamcatcher Inn of Sedona，2986 W State Route 89A, Sedona, AZ 86336"
+          }
         }
       ],
       "notes": [
@@ -955,8 +963,8 @@
           "type": "hotel",
           "status": "confirmed",
           "name": {
-            "en": "Red Rock Motel and Dam Motel, 114 8th Ave, Page, AZ 86040",
-            "zh": "Red Rock Motel and Dam Motel，114 8th Ave, Page, AZ 86040"
+            "en": "Red Rock Motel and Dam Motel",
+            "zh": "Red Rock Motel and Dam Motel"
           },
           "lat": null,
           "lng": null,
@@ -986,14 +994,18 @@
                 }
               }
             ]
+          },
+          "directionsQuery": {
+            "en": "Red Rock Motel and Dam Motel, 114 8th Ave, Page, AZ 86040",
+            "zh": "Red Rock Motel and Dam Motel，114 8th Ave, Page, AZ 86040"
           }
         },
         {
           "type": "restaurant",
           "status": "confirmed",
           "name": {
-            "en": "Big John's Texas BBQ, 153 S Lake Powell Blvd, Page",
-            "zh": "Big John's Texas BBQ，153 S Lake Powell Blvd, Page"
+            "en": "Big John's Texas BBQ",
+            "zh": "Big John's Texas BBQ"
           },
           "lat": 36.9152091,
           "lng": -111.4556229,
@@ -1026,8 +1038,8 @@
           "type": "other",
           "status": "confirmed",
           "name": {
-            "en": "Walmart Supercenter, 1017 Haul Rd, Page",
-            "zh": "Walmart Supercenter，1017 Haul Rd, Page"
+            "en": "Walmart Supercenter",
+            "zh": "Walmart Supercenter"
           },
           "lat": 36.9048788,
           "lng": -111.4872055,
@@ -1059,8 +1071,8 @@
           "type": "restaurant",
           "status": "confirmed",
           "name": {
-            "en": "Jack in the Box, 931 US-89, Page",
-            "zh": "Jack in the Box，931 US-89, Page"
+            "en": "Jack in the Box",
+            "zh": "Jack in the Box"
           },
           "lat": 36.903542,
           "lng": -111.4839896,
@@ -1096,15 +1108,19 @@
           "type": "hotel",
           "status": "confirmed",
           "name": {
-            "en": "Red Rock Motel and Dam Motel, 114 8th Ave, Page, AZ 86040",
-            "zh": "Red Rock Motel and Dam Motel，114 8th Ave, Page, AZ 86040"
+            "en": "Red Rock Motel and Dam Motel",
+            "zh": "Red Rock Motel and Dam Motel"
           },
           "lat": null,
           "lng": null,
           "arrive": "11:41 PM",
           "leave": "7:43 AM",
           "website": null,
-          "placeId": "RED_ROCK_MOTEL"
+          "placeId": "RED_ROCK_MOTEL",
+          "directionsQuery": {
+            "en": "Red Rock Motel and Dam Motel, 114 8th Ave, Page, AZ 86040",
+            "zh": "Red Rock Motel and Dam Motel，114 8th Ave, Page, AZ 86040"
+          }
         }
       ],
       "notes": [
@@ -1317,8 +1333,8 @@
           "type": "other",
           "status": "confirmed",
           "name": {
-            "en": "Walmart Supercenter, 1017 Haul Rd, Page",
-            "zh": "Walmart Supercenter，1017 Haul Rd, Page"
+            "en": "Walmart Supercenter",
+            "zh": "Walmart Supercenter"
           },
           "lat": 36.9048788,
           "lng": -111.4872055,
@@ -1455,8 +1471,8 @@
           "type": "restaurant",
           "status": "confirmed",
           "name": {
-            "en": "Texas Roadhouse, 2201 E Route 66, Flagstaff",
-            "zh": "Texas Roadhouse，2201 E Route 66, Flagstaff"
+            "en": "Texas Roadhouse",
+            "zh": "Texas Roadhouse"
           },
           "lat": 35.2031156,
           "lng": -111.6153857,
@@ -1488,15 +1504,19 @@
           "type": "hotel",
           "status": "confirmed",
           "name": {
-            "en": "Ramada by Wyndham Flagstaff East, 2350 E Lucky Ln, Flagstaff, AZ 86004",
-            "zh": "Ramada by Wyndham Flagstaff East，2350 E Lucky Ln, Flagstaff, AZ 86004"
+            "en": "Ramada by Wyndham Flagstaff East",
+            "zh": "Ramada by Wyndham Flagstaff East"
           },
           "lat": null,
           "lng": null,
           "arrive": "9:31 PM",
           "leave": "9:09 AM",
           "website": null,
-          "placeId": "RAMADA"
+          "placeId": "RAMADA",
+          "directionsQuery": {
+            "en": "Ramada by Wyndham Flagstaff East, 2350 E Lucky Ln, Flagstaff, AZ 86004",
+            "zh": "Ramada by Wyndham Flagstaff East，2350 E Lucky Ln, Flagstaff, AZ 86004"
+          }
         }
       ],
       "notes": [
@@ -1575,8 +1595,8 @@
           "type": "sight",
           "status": "confirmed",
           "name": {
-            "en": "Cactus view point, 3906 W New River Rd, New River, AZ 85087",
-            "zh": "Cactus 观景点，3906 W New River Rd, New River, AZ 85087"
+            "en": "Cactus view point",
+            "zh": "Cactus 观景点"
           },
           "lat": 33.9148997,
           "lng": -112.1442907,

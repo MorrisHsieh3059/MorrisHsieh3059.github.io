@@ -291,7 +291,8 @@
 			return 'https://www.google.com/maps/dir/?api=1&destination=' + item.lat + ',' + item.lng;
 		}
 		if (!allowName) return '';
-		var name = (item && item.nativeName) || placeName(item);
+		var query = item && item.directionsQuery ? tx(item.directionsQuery) : '';
+		var name = query || (item && item.nativeName) || placeName(item);
 		if (!name) return '';
 		return 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(name);
 	}
