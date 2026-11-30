@@ -286,6 +286,7 @@
 	}
 
 	function directionsHref(item, allowName) {
+		if (item && item.googleMaps) return item.googleMaps;
 		if (item && typeof item.lat === 'number' && typeof item.lng === 'number') {
 			return 'https://www.google.com/maps/dir/?api=1&destination=' + item.lat + ',' + item.lng;
 		}
@@ -851,6 +852,26 @@
 		}).join('');
 	}
 
+	function aboutHtml(stop, index) {
+		if (!stop || stop.intro == null || stop.intro === '') return '';
+		var raw = typeof stop.intro === 'string'
+			? stop.intro
+			: (stop.intro[state.lang] || stop.intro.en || '');
+		var text = String(raw || '').trim();
+		if (!text) return '';
+		var paras = text.split(/\n{2,}/).map(function (para) {
+			return '<p>' + esc(para).replace(/\n/g, '<br>') + '</p>';
+		}).join('');
+		var label = stop.about === 'stop' ? 'About this stop' : 'About this tree';
+		var block = '<details class="guide-about" data-fold="stop-' + index + '-about"><summary>' + esc(label) + '</summary><div class="guide-about-body">' + paras + '</div></details>';
+		var urls = stop.sources || [];
+		if (!urls.length) return block;
+		var links = urls.map(function (url) {
+			return '<a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(url) + '</a>';
+		}).join('');
+		return block + '<p class="guide-sources">' + links + '</p>';
+	}
+
 	function stopHtml(stop, index) {
 		var active = state.active === index ? ' is-active' : '';
 		var native = stop.nativeName && stop.nativeName !== placeName(stop)
@@ -884,6 +905,7 @@
 						'<p class="guide-chips">' + chips + '</p></div>' +
 					'<div class="guide-stop-actions">' + iconButtons(stop, true) + '</div>' +
 				'</div>' +
+				aboutHtml(stop, index) +
 				notes + hours +
 				mealMeta(stop) +
 				mustBlock('mustSee', stop.mustSee) +
