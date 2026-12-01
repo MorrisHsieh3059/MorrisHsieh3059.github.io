@@ -1,0 +1,12 @@
+---
+description: Travel guide design language for guides, cards, and itineraries
+alwaysApply: true
+---
+
+# Travel guides
+
+When adding or editing a travel guide, city card, or itinerary, follow `docs/travel-guide-design-spec.md`. Match the current Guide CSS and JSON shape.
+
+Before shipping guide JSON, run `node scripts/lint-travel-guide.js`. `npm run build` runs it, and CI runs that build. Findings listed in `scripts/guide-lint-baseline.json` are existing warnings. Do not add baseline rows to hide a new violation. Fix the guide data.
+
+Leave the rendered guide as it is unless Morris asks for a visual change. Guide copy, map links, the timeline, and the language toggle are specified in that doc.
