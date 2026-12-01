@@ -2,9 +2,6 @@
 (function () {
 	'use strict';
 
-	var btn = document.querySelector('.save-image-btn');
-	if (!btn) return;
-
 	var busy = false;
 	var libPromise = null;
 
@@ -12,41 +9,14 @@
 		return window.SiteRouter && SiteRouter.current ? SiteRouter.current() : null;
 	}
 
-	function allowed(current) {
-		if (!current) return false;
-		return current.section === 'about' ||
-			current.section === 'resume' ||
-			current.section === 'travel' ||
-			current.section === 'dining' ||
-			current.section === 'faith';
-	}
-
-	function sync() {
-		if (allowed(route())) btn.removeAttribute('hidden');
-		else btn.setAttribute('hidden', '');
-	}
-
 	function fileName() {
 		var current = route() || {};
-		if (current.section === 'travel' && (current.travelTab || 'journey') === 'guide' && current.guideCity) {
-			var day = document.querySelector('#guide-root .guide-day.is-active');
-			var date = day && day.getAttribute('data-date');
-			if (date) return current.guideCity + '-' + date + '.png';
-			return current.guideCity + '.png';
-		}
-		if (current.section === 'travel') {
-			var tab = current.travelTab || 'journey';
-			return (tab === 'journey' ? 'journey' : tab) + '.png';
-		}
-		if (current.section === 'dining') {
-			var dining = current.diningTab || 'timeline';
-			return dining === 'timeline' ? 'dining.png' : 'dining-' + dining + '.png';
-		}
-		if (current.section === 'faith') {
-			var faith = current.faithTab || 'devotion';
-			return faith === 'devotion' ? 'faith.png' : 'faith-' + faith + '.png';
-		}
-		return (current.section || 'page') + '.png';
+		var day = document.querySelector('#guide-root .guide-day.is-active');
+		var date = day && day.getAttribute('data-date');
+		var city = current.guideCity || '';
+		if (city && date) return city + '-' + date + '.png';
+		if (city) return city + '.png';
+		return 'guide.png';
 	}
 
 	function neutralMaps(root) {
@@ -152,33 +122,32 @@
 		return Promise.resolve();
 	}
 
-	function setBusy(on) {
+	function setBusy(button, on) {
 		busy = on;
-		btn.classList.toggle('is-busy', on);
-		btn.disabled = on;
-		if (on) btn.setAttribute('aria-busy', 'true');
-		else btn.removeAttribute('aria-busy');
+		if (!button) return;
+		button.classList.toggle('is-busy', on);
+		button.disabled = on;
+		if (on) button.setAttribute('aria-busy', 'true');
+		else button.removeAttribute('aria-busy');
 	}
 
-	btn.addEventListener('click', function (event) {
+	document.addEventListener('click', function (event) {
+		var button = event.target.closest && event.target.closest('.save-image-btn');
+		if (!button) return;
 		event.preventDefault();
 		event.stopPropagation();
 		if (busy) return;
-		setBusy(true);
-		btn.classList.remove('is-error');
+		setBusy(button, true);
+		button.classList.remove('is-error');
 		render().then(function (blob) {
 			return shareOrSave(blob, fileName());
 		}).catch(function () {
-			btn.classList.add('is-error');
-			setTimeout(function () { btn.classList.remove('is-error'); }, 1600);
+			button.classList.add('is-error');
+			setTimeout(function () { button.classList.remove('is-error'); }, 1600);
 		}).then(function () {
-			setBusy(false);
+			setBusy(button, false);
 		});
 	});
-
-	document.addEventListener('site:route', sync);
-	if (window.jQuery) jQuery(document).on('site:route', sync);
-	sync();
 
 	window.SaveImage = {
 		render: render,

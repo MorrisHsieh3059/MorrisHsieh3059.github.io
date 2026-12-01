@@ -776,6 +776,14 @@
 			'</div>';
 	}
 
+	function saveImageBtn() {
+		return '<button type="button" class="save-image-btn" aria-label="Save as image" title="Save as image">' +
+			'<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
+				'<rect x="3.5" y="3.5" width="17" height="17" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"></rect>' +
+				'<path d="M12 7.5v7.2M9.2 12.2 12 15.2l2.8-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>' +
+			'</svg></button>';
+	}
+
 	function draftBadge(show) {
 		if (show === false) return '';
 		return '<span class="guide-draft">' + esc(ui('draft')) + '</span>';
@@ -1143,7 +1151,7 @@
 		var html = '<div class="guide-toolbar">' +
 				'<div class="guide-heading"><p class="guide-city-name">' + esc(tx(city.name)) + ' ' + draftBadge(city.draft !== false) + '</p>' +
 					'<p class="guide-city-dates">' + esc(formatRange(city.dates.start, city.dates.end)) + '</p></div>' +
-				langSwitch() +
+				'<div class="guide-toolbar-end">' + saveImageBtn() + langSwitch() + '</div>' +
 			'</div>' +
 			'<div class="guide-days" role="tablist">' + tabs + '</div>' +
 			'<div class="guide-split">' +

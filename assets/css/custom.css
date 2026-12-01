@@ -565,30 +565,21 @@ body.menu-dismissed .menu-btn:hover + .menu {
 	}
 }
 
-/* Save-as-image. The button is taken out of flow so the page does not move.
-   .is-exporting is the offscreen clone; it uses the same expanded layout as print. */
+/* Save-as-image. The guide title row places the button; these rules only
+   draw it. .is-exporting is the offscreen clone of the print layout. */
 .save-image-btn {
-	position: absolute;
-	z-index: 420;
-	top: 28px;
-	right: 112px;
+	position: relative;
+	z-index: 1;
 	display: inline-flex;
 	align-items: center;
 	justify-content: center;
-	width: 28px;
-	height: 28px;
 	margin: 0;
 	padding: 0;
 	border: 0;
-	border-radius: 4px;
 	background: transparent;
 	color: var(--accent, #303F9F);
 	cursor: pointer;
 	line-height: 0;
-}
-
-.save-image-btn[hidden] {
-	display: none !important;
 }
 
 .save-image-btn svg {
@@ -628,13 +619,6 @@ body.menu-dismissed .menu-btn:hover + .menu {
 
 @keyframes save-image-spin {
 	to { transform: rotate(360deg); }
-}
-
-@media (max-width: 768px) {
-	.save-image-btn {
-		top: calc(22px + var(--safe-top));
-		right: calc(100px + var(--safe-right));
-	}
 }
 
 .save-image-stage {

@@ -108,6 +108,27 @@
 	background: #fff;
 }
 
+.guide-toolbar-end {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.35rem;
+	margin-left: auto;
+	flex: 0 0 auto;
+	align-self: flex-start;
+}
+
+.guide-toolbar-end .guide-lang {
+	margin-left: 0;
+}
+
+.guide-toolbar-end .save-image-btn {
+	box-sizing: border-box;
+	width: calc(1.7rem + 2px);
+	height: calc(1.7rem + 2px);
+	flex: 0 0 auto;
+	border-radius: 5px;
+}
+
 .guide-lang-btn {
 	appearance: none;
 	border: 0;
