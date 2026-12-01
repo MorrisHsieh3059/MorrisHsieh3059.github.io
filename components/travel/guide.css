@@ -588,13 +588,14 @@ a.guide-daytrip {
 	display: inline-flex;
 	align-items: center;
 	justify-content: center;
-	width: 32px;
-	height: 32px;
+	width: 1.25rem;
+	height: 1.25rem;
 	border: 0;
 	border-radius: 4px;
 	background: transparent;
 	color: var(--accent, #303F9F);
 	text-decoration: none;
+	line-height: 1;
 }
 
 .guide-icon-btn:hover,
@@ -1110,5 +1111,10 @@ a.guide-daytrip {
 
 	.guide-stop-titles h3 {
 		font-size: 0.95rem;
+	}
+
+	.guide-icon-btn {
+		width: calc(0.95rem * 1.25);
+		height: calc(0.95rem * 1.25);
 	}
 }
