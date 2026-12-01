@@ -291,7 +291,8 @@
 			return 'https://www.google.com/maps/dir/?api=1&destination=' + item.lat + ',' + item.lng;
 		}
 		if (!allowName) return '';
-		var name = (item && item.nativeName) || placeName(item);
+		var query = item && item.directionsQuery ? tx(item.directionsQuery) : '';
+		var name = query || (item && item.nativeName) || placeName(item);
 		if (!name) return '';
 		return 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(name);
 	}
@@ -661,7 +662,8 @@
 			'</div>';
 	}
 
-	function draftBadge() {
+	function draftBadge(show) {
+		if (show === false) return '';
 		return '<span class="guide-draft">' + esc(ui('draft')) + '</span>';
 	}
 
@@ -873,7 +875,10 @@
 		var native = stop.nativeName && stop.nativeName !== placeName(stop)
 			? '<p class="guide-native">' + esc(stop.nativeName) + '</p>' : '';
 		var shown = displayStatus(stop);
-		var chips = '<span class="guide-status ' + statusClass(shown) + '">' + esc(ui(shown) || shown) + '</span>';
+		var chips = '';
+		if (!(state.city && state.city.statusBadges === false)) {
+			chips = '<span class="guide-status ' + statusClass(shown) + '">' + esc(ui(shown) || shown) + '</span>';
+		}
 		if (stop.booked) chips += '<span class="guide-status is-booked">' + esc(ui('booked')) + '</span>';
 		if (stop.optional) chips += '<span class="guide-status is-optional">' + esc(ui('optional')) + '</span>';
 		var notes = stop.notes && tx(stop.notes) ? '<p class="guide-notes">' + esc(tx(stop.notes)) + '</p>' : '';
@@ -898,7 +903,7 @@
 			'<div class="guide-tl-body">' +
 				'<div class="guide-tl-head">' +
 					'<div class="guide-stop-titles"><h3>' + esc(placeName(stop)) + '</h3>' + native +
-						'<p class="guide-chips">' + chips + '</p></div>' +
+						(chips ? '<p class="guide-chips">' + chips + '</p>' : '') + '</div>' +
 					'<div class="guide-stop-actions">' + iconButtons(stop, true) + '</div>' +
 				'</div>' +
 				aboutHtml(stop, index) +
@@ -925,7 +930,7 @@
 			var bits = [];
 			if (area) bits.push(area);
 			if (state.lang === 'zh' && item.distanceZh) bits.push(item.distanceZh);
-			if (item.hoursZh) bits.push(item.hoursZh);
+			if (item.hoursZh && (state.lang === 'zh' || !/[\u3400-\u9fff\uff00-\uffef]/.test(item.hoursZh))) bits.push(item.hoursZh);
 			var linkItem = {
 				name: { en: item.nameEn || item.name || '', zh: item.name || item.nameEn || '' },
 				lat: item.lat,
@@ -1022,7 +1027,7 @@
 			around = '<details class="guide-around" data-fold="around"><summary>' + esc(aroundLabel) + '</summary><p>' + esc(tx(city.gettingAround)) + '</p></details>';
 		}
 		var html = '<div class="guide-toolbar">' +
-				'<div class="guide-heading"><p class="guide-city-name">' + esc(tx(city.name)) + ' ' + draftBadge() + '</p>' +
+				'<div class="guide-heading"><p class="guide-city-name">' + esc(tx(city.name)) + ' ' + draftBadge(city.draft !== false) + '</p>' +
 					'<p class="guide-city-dates">' + esc(formatRange(city.dates.start, city.dates.end)) + '</p></div>' +
 				langSwitch() +
 			'</div>' +

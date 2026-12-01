@@ -1,7 +1,7 @@
 {
   "id": "arizona",
-  "version": "v1.5",
-  "draft": true,
+  "version": "v2.0",
+  "draft": false,
   "country": {
     "en": "United States",
     "zh": "美国"
@@ -18,82 +18,45 @@
     "end": "2026-11-30"
   },
   "gettingAround": {
-    "en": "A driving trip. Times are local. Keep bags in the trunk at trailheads.",
-    "zh": "这是一趟自驾。时间都是当地时间。停在步道口时，行李放进行李箱。"
+    "en": "A driving trip. Times are local.",
+    "zh": "这是一趟自驾。时间都是当地时间。"
   },
+  "changelog": [
+    {
+      "version": "v2.0",
+      "date": "2026-11-30",
+      "text": {
+        "en": "Final as-traveled record for November 26–30, 2026. Sunset on Nov 28 was at Navajo Point, 4:32–5:16 PM. Lipan Point was not visited.",
+        "zh": "2026 年 11 月 26–30 日的实际行程。11 月 28 日日落在 Navajo Point，下午 4:32–5:16。没有去 Lipan Point。"
+      }
+    }
+  ],
   "days": [
     {
       "date": "2026-11-26",
       "weekday": "Thu",
       "title": {
-        "en": "Thanksgiving: land in Phoenix, turkey lunch at Rock Springs at 1:30, Bell Rock, sunset at Airport Mesa, dinner at Rascal",
-        "zh": "感恩节 · 落地 Phoenix → Rock Springs 火鸡午餐（1:30）→ Bell Rock → Airport Mesa 日落 → Rascal 晚餐"
+        "en": "Late Phoenix landing, a short Rock Springs stop, lunch at PJ Fresh Marketplace, Bell Rock, Airport Mesa sunset, Rascal, then Bell Rock again",
+        "zh": "凤凰城晚点落地，Rock Springs 短停，PJ Fresh Marketplace 午餐，Bell Rock，Airport Mesa 日落，Rascal，傍晚再去 Bell Rock"
+      },
+      "section": {
+        "en": "Phoenix → Sedona",
+        "zh": "凤凰城 → 塞多纳"
       },
       "stops": [
         {
           "type": "airport",
           "status": "confirmed",
           "name": {
-            "en": "Phoenix Sky Harbor International Airport (Terminal 4)",
-            "zh": "凤凰城天港机场 T4"
+            "en": "Phoenix Sky Harbor International Airport and Rental Car Center",
+            "zh": "凤凰城天港机场和租车中心"
           },
           "lat": 33.4328486,
           "lng": -112.0067915,
-          "arrive": "11:18 AM",
-          "leave": "11:40 AM",
+          "arrive": "12:06 PM",
+          "leave": "12:14 PM",
           "website": null,
           "placeId": "PHX",
-          "notes": {
-            "en": "Land at Terminal 4 and collect checked bags if you have them",
-            "zh": "落地 T4，取托运行李（如有）"
-          },
-          "hours": {
-            "en": "Flight confirmed",
-            "zh": "航班已订"
-          },
-          "booked": true,
-          "transit": {
-            "segments": [
-              {
-                "mode": "train",
-                "label": {
-                  "en": "Sky Train",
-                  "zh": "机场列车"
-                },
-                "duration": "15 min（基准 13 min，+15%）",
-                "from": "PHX T4",
-                "to": "PHX Rental Car Center",
-                "durationZh": "15 分钟（基准 13 min，+15%）",
-                "note": {
-                  "en": "",
-                  "zh": "T4 出口跟 'PHX Sky Train' 标志 → 坐到 Rental Car Center 站（免费，约 5–8 分钟一班），出站即 Avis 柜台"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "type": "rental",
-          "status": "confirmed",
-          "name": {
-            "en": "Avis – PHX Rental Car Center",
-            "zh": "Avis – PHX Rental Car Center"
-          },
-          "lat": 33.4303846,
-          "lng": -112.0455742,
-          "arrive": "11:55 AM",
-          "leave": "12:20 PM",
-          "website": null,
-          "placeId": "PHX_RCC",
-          "notes": {
-            "en": "Pick up the car at 12:00 PM. The driver brings a physical license and a physical credit card",
-            "zh": "取车（订单 12:00 PM 取；主驾，带实体驾照+实体信用卡+）"
-          },
-          "hours": {
-            "en": "Open 24 hours",
-            "zh": "24 小时"
-          },
-          "booked": true,
           "transit": {
             "segments": [
               {
@@ -102,8 +65,8 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "66 min（基准 59 min，+11%）",
-                "from": "PHX Rental Car Center",
+                "duration": "66 min (baseline 59 min, +11%)",
+                "from": "Phoenix Sky Harbor International Airport and Rental Car Center",
                 "to": "Rock Springs Cafe",
                 "durationZh": "66 分钟（基准 59 min，+11%）",
                 "distanceM": 80000,
@@ -117,120 +80,21 @@
         },
         {
           "type": "restaurant",
-          "status": "tentative",
+          "status": "confirmed",
           "name": {
             "en": "Rock Springs Cafe",
             "zh": "Rock Springs Cafe"
           },
           "lat": 34.0485448,
           "lng": -112.1494018,
-          "arrive": "1:26 PM",
-          "leave": "2:30 PM",
+          "arrive": "12:56 PM",
+          "leave": "1:17 PM",
           "website": "https://rockspringscafe.com/",
           "placeId": "ROCK_SPRINGS",
           "notes": {
-            "en": "Thanksgiving lunch, table at 1:30 PM. The plate is served 11 AM–3 PM. Choose a pie at PieBox afterward",
-            "zh": "感恩节午餐（订 1:30 PM；套餐 11 AM–3 PM），饭后在 PieBox 挑派"
+            "en": "A short stop.",
+            "zh": "短暂停靠。"
           },
-          "hours": {
-            "en": "Official notice: Thanksgiving 11/26 turkey dinner 11 AM–3 PM",
-            "zh": "官网公告：11/26 感恩节 11 AM–3 PM 火鸡大餐，建议订位"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "1918 station building, fireplace, and stone steps by the creek garden",
-                "zh": "1918 年驿站老楼，壁炉+溪边花园石阶"
-              }
-            },
-            {
-              "text": {
-                "en": "PieBox bakery: watch the pies through the window",
-                "zh": "PieBox 派铺：橱窗看烘焙"
-              }
-            },
-            {
-              "text": {
-                "en": "The Thanksgiving turkey plate includes a slice of pie",
-                "zh": "感恩节火鸡套餐自带一片派"
-              }
-            }
-          ],
-          "mustOrder": [
-            {
-              "text": {
-                "en": "Thanksgiving Dinner",
-                "zh": "Thanksgiving Dinner（11/26 限定套餐：turkey、garlic mashed potatoes、gravy、yams、cornbread stuffing、cranberry sauce、dinner roll + a slice of pie）"
-              }
-            },
-            {
-              "text": {
-                "en": "JD Pecan Pie",
-                "zh": "JD Pecan Pie（招牌 Jack Daniel's 山核桃派）"
-              }
-            },
-            {
-              "text": {
-                "en": "Banana Cream Pie / Apple Crumb Pie",
-                "zh": "Banana Cream Pie / Apple Crumb Pie"
-              }
-            }
-          ],
-          "founded": "1918",
-          "cuisine": {
-            "en": "Historic local",
-            "zh": "老字号本地菜"
-          },
-          "backups": [
-            {
-              "name": "Matt's Big Breakfast (PHX T4, B concourse)",
-              "nameEn": "Matt's Big Breakfast (PHX T4, B concourse)",
-              "placeId": "MATTS_PHX",
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "The Chop & Chick",
-                    "zh": "The Chop & Chick（猪排+2 蛋）"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Griddlecakes",
-                    "zh": "Griddlecakes"
-                  }
-                }
-              ],
-              "founded": "2005",
-              "cuisine": {
-                "en": "Historic local",
-                "zh": "老字号本地菜"
-              },
-              "menuSource": [
-                "https://mattsbigbreakfast.com/menu/",
-                "https://www.skyharbor.com/at-the-airport/food-drinks/matts-big-breakfast-324/"
-              ]
-            },
-            {
-              "name": "The Hudson",
-              "nameEn": "The Hudson",
-              "placeId": "HUDSON",
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Thanksgiving Day Menu",
-                    "zh": "Thanksgiving Day Menu（官网页面，菜品现场看）"
-                  }
-                }
-              ],
-              "menuSource": [
-                "https://www.thehudsonsedona.com/menus/thanksgiving-day-menu"
-              ]
-            }
-          ],
-          "menuSource": [
-            "https://rockspringscafe.com/featured-upcoming/thanksgiving-dinner-at-the-rock-2/",
-            "https://rockspringscafe.com/shop/"
-          ],
           "transit": {
             "segments": [
               {
@@ -239,15 +103,48 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "80 min（基准 72 min，+12%）",
+                "duration": "25 min",
+                "durationZh": "25 分钟",
                 "from": "Rock Springs Cafe",
-                "to": "Bell Rock (Courthouse Vista lot)",
-                "durationZh": "80 分钟（基准 72 min，+12%）",
-                "distanceM": 110000,
+                "to": "PJ Fresh Marketplace, Pilot Travel Center #1175, Cordes Junction",
                 "note": {
-                  "en": "",
-                  "zh": "I-17 N → Exit 298 → AZ-179 N 约 8 mi → 右侧 Courthouse Vista / Bell Rock Trailhead 停车场；用 行程主人 的 America the Beautiful 年票挂后视镜即可（不用另买 Red Rock Pass）"
+                  "en": "I-17 north to Cordes Junction.",
+                  "zh": "I-17 北上到 Cordes Junction。"
                 }
+              }
+            ]
+          }
+        },
+        {
+          "type": "restaurant",
+          "status": "confirmed",
+          "name": {
+            "en": "PJ Fresh Marketplace, Pilot Travel Center #1175, Cordes Junction",
+            "zh": "PJ Fresh Marketplace，Pilot Travel Center #1175，Cordes Junction"
+          },
+          "lat": 34.3273858,
+          "lng": -112.1178606,
+          "arrive": "1:42 PM",
+          "leave": "2:31 PM",
+          "website": null,
+          "placeId": "PJ_FRESH",
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "44 min",
+                "durationZh": "44 分钟",
+                "from": "PJ Fresh Marketplace, Pilot Travel Center #1175, Cordes Junction",
+                "to": "Bell Rock and Courthouse Butte",
+                "note": {
+                  "en": "I-17 north to Exit 298, then AZ-179 to Bell Rock.",
+                  "zh": "I-17 北上到 298 号出口，再走 AZ-179 到 Bell Rock。"
+                },
+                "distanceM": 70000
               }
             ]
           }
@@ -256,43 +153,15 @@
           "type": "sight",
           "status": "confirmed",
           "name": {
-            "en": "Bell Rock & Courthouse Butte",
-            "zh": "Bell Rock & Courthouse Butte"
+            "en": "Bell Rock and Courthouse Butte",
+            "zh": "Bell Rock 与 Courthouse Butte"
           },
           "lat": 34.8262,
           "lng": -111.7776,
-          "arrive": "3:50 PM",
-          "leave": "4:15 PM",
+          "arrive": "3:15 PM",
+          "leave": "4:36 PM",
           "website": null,
           "placeId": "BELL_ROCK",
-          "notes": {
-            "en": "Walk Bell Rock Pathway to the base of the bell rock and see Courthouse Butte. Shortened to 25 minutes so sunset at Airport Mesa comes first",
-            "zh": "Bell Rock Pathway 走到钟形岩底部看 Courthouse Butte（缩短为 25 分钟，Airport Mesa 日落优先）"
-          },
-          "hours": {
-            "en": "Outdoors, open 24 hours, including Thanksgiving",
-            "zh": "户外 24h（感恩节照常）"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Bell Rock and Courthouse Butte in one frame",
-                "zh": "钟形岩正面+Courthouse Butte 双岩同框"
-              }
-            },
-            {
-              "text": {
-                "en": "Village of Oak Creek from the lower rock slope",
-                "zh": "下层岩坡上看 Village of Oak Creek 全景"
-              }
-            },
-            {
-              "text": {
-                "en": "One of Sedona's vortex spots",
-                "zh": "Sedona 能量漩涡（vortex）点之一"
-              }
-            }
-          ],
           "transit": {
             "segments": [
               {
@@ -301,9 +170,9 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "12 min（基准 8 min，+52%）",
-                "from": "Bell Rock",
-                "to": "Airport Mesa Scenic Lookout",
+                "duration": "12 min (baseline 8 min, +52%)",
+                "from": "Bell Rock and Courthouse Butte",
+                "to": "Airport Mesa Scenic Overlook",
                 "durationZh": "12 分钟（基准 8 min，+52%）",
                 "distanceM": 8000,
                 "note": {
@@ -323,38 +192,10 @@
           },
           "lat": 34.8558039,
           "lng": -111.7791227,
-          "arrive": "4:27 PM",
-          "leave": "5:30 PM",
+          "arrive": "4:49 PM",
+          "leave": "5:16 PM",
           "website": null,
           "placeId": "AIRPORT_MESA",
-          "notes": {
-            "en": "Sunset, about 5:14 PM on 11/26. A 10-minute walk up the start of Airport Loop reaches the saddle",
-            "zh": "日落（11/26 日落约 5:14 PM）。可走 Airport Loop 起头 10 分钟到鞍部取景"
-          },
-          "hours": {
-            "en": "Outdoors, open all day",
-            "zh": "户外，全天开放"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Cathedral Rock, Bell Rock, and Thunder Mountain turning red at sunset, all in one view",
-                "zh": "360° 看 Cathedral Rock、Bell Rock、Thunder Mountain 被夕阳染红"
-              }
-            },
-            {
-              "text": {
-                "en": "Stay 15 minutes after sunset for blue hour",
-                "zh": "日落后 15 分钟的 'blue hour' 别急着走"
-              }
-            },
-            {
-              "text": {
-                "en": "One of Sedona's four main vortex sites",
-                "zh": "Sedona 四大 vortex 之一"
-              }
-            }
-          ],
           "transit": {
             "segments": [
               {
@@ -363,9 +204,9 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "8 min（基准 4 min，+100%）",
-                "from": "Airport Mesa",
-                "to": "Rascal (The Wilde Resort)",
+                "duration": "8 min (baseline 4 min, +100%)",
+                "from": "Airport Mesa Scenic Overlook",
+                "to": "Rascal at The Wilde Resort and Spa",
                 "durationZh": "8 分钟（基准 4 min，+100%）",
                 "distanceM": 2600,
                 "note": {
@@ -380,102 +221,30 @@
           "type": "restaurant",
           "status": "confirmed",
           "name": {
-            "en": "Rascal Modern American Diner & Bar (The Wilde Resort & Spa)",
-            "zh": "Rascal Modern American Diner & Bar (The Wilde Resort & Spa)"
+            "en": "Rascal at The Wilde Resort and Spa",
+            "zh": "The Wilde Resort and Spa 的 Rascal"
           },
           "lat": 34.8641617,
           "lng": -111.799137,
-          "arrive": "5:38 PM",
-          "leave": "7:30 PM",
+          "arrive": "5:22 PM",
+          "leave": "6:51 PM",
           "website": "https://rascalrestaurantsedona.com/",
           "placeId": "RASCAL",
-          "notes": {
-            "en": "Thanksgiving dinner at 6:00 PM. There is a 15-minute grace period",
-            "zh": "感恩节晚餐（6:00 PM；宽限 15 分钟）"
-          },
-          "hours": {
-            "en": "Confirmed. The Thanksgiving menu is on the official PDF",
-            "zh": "已订；感恩节菜单已公布（官网 PDF）"
-          },
-          "booked": true,
-          "mustOrder": [
-            {
-              "text": {
-                "en": "Roast Turkey Dinner",
-                "zh": "Roast Turkey Dinner（感恩节限定：Red Bird 火鸡、sage bread stuffing、green beans、whipped sweet potatoes、gravy、cranberry relish、dinner roll）"
-              }
-            },
-            {
-              "text": {
-                "en": "Butternut Squash Soup",
-                "zh": "Butternut Squash Soup"
-              }
-            },
-            {
-              "text": {
-                "en": "Pumpkin Pie with Whipped Cream",
-                "zh": "Pumpkin Pie with Whipped Cream"
-              }
-            },
-            {
-              "text": {
-                "en": "Shrimp & Grits",
-                "zh": "Shrimp & Grits（常规晚餐菜单招牌，2022 'Best Twist on an Original'）"
-              }
-            }
-          ],
-          "backups": [
-            {
-              "name": "Cowboy Club Grille & Spirits",
-              "nameEn": "Cowboy Club Grille & Spirits",
-              "placeId": "COWBOY_CLUB",
-              "website": "https://cowboyclub.com/",
-              "founded": "1946",
-              "cuisine": {
-                "en": "Historic local",
-                "zh": "老字号本地菜"
-              },
-              "menuSource": [
-                "https://cowboyclub.com/menus/"
-              ]
-            },
-            {
-              "name": "The Hudson",
-              "nameEn": "The Hudson",
-              "placeId": "HUDSON",
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Thanksgiving Day Menu",
-                    "zh": "Thanksgiving Day Menu"
-                  }
-                }
-              ],
-              "menuSource": [
-                "https://www.thehudsonsedona.com/menus/thanksgiving-day-menu"
-              ]
-            }
-          ],
-          "menuSource": [
-            "https://rascalrestaurantsedona.com/wp-content/uploads/2026/11/Rascal-Final-Thanksgiving-Menu-2026.pdf",
-            "https://rascalrestaurantsedona.com/wp-content/uploads/2026/09/Rascal-Sedona-DINNER-WINTER-Menu.pdf"
-          ],
           "transit": {
             "segments": [
               {
-                "mode": "walk",
+                "mode": "drive",
                 "label": {
-                  "en": "Walk",
-                  "zh": "步行"
+                  "en": "Drive",
+                  "zh": "开车"
                 },
-                "duration": "6 min（基准 3 min，+76%）",
-                "from": "Rascal",
-                "to": "McDonald's (turquoise arches)",
-                "durationZh": "6 分钟（基准 3 min，+76%）",
-                "distanceM": 300,
+                "duration": "19 min",
+                "durationZh": "19 分钟",
+                "from": "Rascal at The Wilde Resort and Spa",
+                "to": "Bell Rock Pathway",
                 "note": {
-                  "en": "",
-                  "zh": "车留在 The Wilde 停车场，沿 89A 人行道往西 300 m"
+                  "en": "Back toward the Village of Oak Creek and Bell Rock.",
+                  "zh": "开回 Village of Oak Creek 和 Bell Rock。"
                 }
               }
             ]
@@ -485,63 +254,30 @@
           "type": "sight",
           "status": "confirmed",
           "name": {
-            "en": "McDonald's (turquoise arches)",
-            "zh": "绿松石麦当劳"
+            "en": "Bell Rock Pathway",
+            "zh": "Bell Rock Pathway"
           },
-          "lat": 34.8633,
-          "lng": -111.8016,
-          "arrive": "7:36 PM",
-          "leave": "7:45 PM",
+          "lat": 34.8262,
+          "lng": -111.7776,
+          "arrive": "7:10 PM",
+          "leave": "8:15 PM",
           "website": null,
-          "placeId": "MCD_TURQ",
-          "notes": {
-            "en": "Photo stop at the turquoise M, the only one of its color. Leave after the picture",
-            "zh": "拍照：全球唯一绿松石色 M 标志（拍完就走，不用吃）"
-          },
-          "hours": {
-            "en": "The sign can be photographed any time. Thanksgiving hours inside the shop were not checked",
-            "zh": "招牌 24h 可拍（店内感恩节营业时间未核实）"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Turquoise M. Sedona does not allow a yellow one",
-                "zh": "绿松石色 M（Sedona 市规不准用黄色）"
-              }
-            }
-          ],
+          "placeId": "BELL_ROCK_EVE",
           "transit": {
             "segments": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "6 min（基准 3 min，+76%）",
-                "from": "McDonald's",
-                "to": "Rascal parking (car)",
-                "durationZh": "6 分钟（基准 3 min，+76%）",
-                "distanceM": 300,
-                "note": {
-                  "en": "",
-                  "zh": "走回 The Wilde 停车场取车"
-                }
-              },
               {
                 "mode": "drive",
                 "label": {
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "4 min（基准 2 min，+111%）",
-                "from": "The Wilde Resort",
-                "to": "Dreamcatcher Inn of Sedona",
-                "durationZh": "4 分钟（基准 2 min，+111%）",
-                "distanceM": 1600,
+                "duration": "12 min",
+                "durationZh": "12 分钟",
+                "from": "Bell Rock Pathway",
+                "to": "Dreamcatcher Inn of Sedona, 2986 W State Route 89A, Sedona, AZ 86336",
                 "note": {
-                  "en": "",
-                  "zh": "89A W 1 mi，右侧；酒店免费停车"
+                  "en": "AZ-179 and 89A west to the inn.",
+                  "zh": "经 AZ-179 和 89A 往西回酒店。"
                 }
               }
             ]
@@ -554,134 +290,71 @@
             "en": "Dreamcatcher Inn of Sedona",
             "zh": "Dreamcatcher Inn of Sedona"
           },
-          "lat": 34.8624924,
-          "lng": -111.8122571,
-          "arrive": "7:55 PM",
-          "leave": null,
+          "lat": null,
+          "lng": null,
+          "arrive": "8:27 PM",
+          "leave": "6:50 AM",
           "website": null,
           "placeId": "DREAMCATCHER",
-          "notes": {
-            "en": "Check in for 2 nights. Bags stay in the trunk all day. At trailheads, put things in the trunk, not in sight",
-            "zh": "入住（2 晚）。行李整天在后备箱：停步道口时把东西收进后备箱、不放车内显眼处"
-          },
-          "hours": {
-            "en": "Confirmed. The hotel said check-in is available from 3 PM",
-            "zh": "已订（酒店回信 3 PM 起可入住）"
-          },
-          "booked": true
+          "directionsQuery": {
+            "en": "Dreamcatcher Inn of Sedona, 2986 W State Route 89A, Sedona, AZ 86336",
+            "zh": "Dreamcatcher Inn of Sedona，2986 W State Route 89A, Sedona, AZ 86336"
+          }
         }
       ],
-      "section": {
-        "en": "Phoenix → Sedona",
-        "zh": "凤凰城 → 塞多纳"
-      },
       "notes": [
         {
-          "en": "Thanksgiving: the Sedona shuttle, Chapel of the Holy Cross, and Montezuma Castle are closed, so none of them are on this day",
-          "zh": "感恩节：Sedona Shuttle 停运、Chapel of the Holy Cross 闭馆、Montezuma Castle 闭馆 → 本日都不排"
-        },
-        {
-          "en": "Rock Springs table at 1:30 PM, arriving at 1:26. Bell Rock is shortened to 25 minutes. Sunset at Airport Mesa comes first",
-          "zh": "Rock Springs 订 1:30 PM（1:26 到）；Bell Rock 缩短为 25 分钟，Airport Mesa 日落优先"
-        },
-        {
-          "en": "Bags stay in the car. Put them in the trunk before a trailhead",
-          "zh": "行李在车上：停步道口前把东西收进后备箱"
-        },
-        {
-          "en": "Sunset about 5:14 PM",
-          "zh": "日落约 5:14 PM"
+          "en": "Landed in Phoenix at 12:06 PM, stopped briefly at Rock Springs, and had lunch at PJ Fresh Marketplace in Cordes Junction. Then Bell Rock, sunset at Airport Mesa, dinner at Rascal, and Bell Rock once more.",
+          "zh": "下午 12:06 在凤凰城落地，在 Rock Springs 短停，午餐在 Cordes Junction 的 PJ Fresh Marketplace。然后是 Bell Rock、Airport Mesa 日落、Rascal 晚餐，再去了一次 Bell Rock。"
         }
-      ]
+      ],
+      "inbound": {
+        "segments": [
+          {
+            "mode": "flight",
+            "label": {
+              "en": "Flight",
+              "zh": "飞机"
+            },
+            "from": "Newark",
+            "to": "Phoenix Sky Harbor",
+            "note": {
+              "en": "Landed at 12:06 PM.",
+              "zh": "下午 12:06 落地。"
+            }
+          }
+        ]
+      }
     },
     {
       "date": "2026-11-27",
       "weekday": "Fri",
       "title": {
-        "en": "Three-trail day in Sedona: Subway Cave in Boynton Canyon, Devil's Bridge on Route 11, lunch at Coffee Pot, Chapel of the Holy Cross, Cathedral Rock on Route 15, and Cowboy Club",
-        "zh": "Sedona 三条步道日 · Subway Cave（Boynton Canyon）→ Devil's Bridge（Route 11）→ Coffee Pot 午餐 → Chapel of the Holy Cross → Cathedral Rock（Route 15）→ Cowboy Club"
+        "en": "Subway Cave, Devil's Bridge, Coffee Pot, the turquoise McDonald's, the Chapel, Fire Station No. 6, Cathedral Rock, Cowboy Club, Black Cow Cafe, and Oak Creek Marketplace",
+        "zh": "Subway Cave，Devil's Bridge，Coffee Pot，绿松石麦当劳，教堂，6 号消防站，Cathedral Rock，Cowboy Club，Black Cow Cafe，Oak Creek Marketplace"
+      },
+      "section": {
+        "en": "Sedona",
+        "zh": "塞多纳"
       },
       "stops": [
         {
-          "type": "hotel",
-          "status": "confirmed",
-          "name": {
-            "en": "Dreamcatcher Inn of Sedona",
-            "zh": "Dreamcatcher Inn of Sedona"
-          },
-          "lat": 34.8624924,
-          "lng": -111.8122571,
-          "arrive": null,
-          "leave": "6:25 AM",
-          "website": null,
-          "placeId": "DREAMCATCHER",
-          "notes": {
-            "en": "Leave at 6:25. Skip a sit-down breakfast and bring a grab-and-go. Hang the America the Beautiful pass on the mirror",
-            "zh": "6:25 出发（不吃坐下早餐，带 grab-and-go）；America the Beautiful 年票挂后视镜"
-          },
-          "booked": true,
-          "transit": {
-            "segments": [
-              {
-                "mode": "drive",
-                "label": {
-                  "en": "Drive",
-                  "zh": "开车"
-                },
-                "duration": "15 min（基准 10 min，+43%）",
-                "from": "Dreamcatcher Inn",
-                "to": "Boynton Canyon Trailhead",
-                "durationZh": "15 分钟（基准 10 min，+43%）",
-                "distanceM": 7900,
-                "note": {
-                  "en": "",
-                  "zh": "89A W 0.2 mi → 右转 Dry Creek Rd 2.0 mi → 靠左上 Boynton Pass Rd 0.9 mi → T 字路口左转（往 Enchantment）1.6 mi → 右转进 Forest Service 停车场（Enchantment Resort 大门前）；Forest Service 小停车场（约 25–36 位，Black Friday 7:00–7:30 就满）；年票有效"
-                }
-              }
-            ]
-          }
-        },
-        {
           "type": "sight",
           "status": "confirmed",
           "name": {
-            "en": "Subway Cave (Boynton Canyon Trail No. 47)",
-            "zh": "Subway Cave (Boynton Canyon Trail No. 47)"
+            "en": "Subway Cave (Boynton Canyon Trail)",
+            "zh": "Subway Cave（Boynton Canyon 步道）"
           },
           "lat": 34.932365,
           "lng": -111.862797,
-          "arrive": "6:40 AM",
-          "leave": "9:30 AM",
+          "arrive": "6:54 AM",
+          "leave": "10:19 AM",
           "website": "https://www.fs.usda.gov/r03/coconino/recreation/trails/boynton-canyon-trail-no-47",
           "placeId": "SUBWAY_CAVE",
           "notes": {
-            "en": "Boynton Canyon Trail No. 47. About 2 miles in, turn right behind the large alligator juniper onto an unmarked path, about 0.3–0.4 miles. People sometimes lay branches across it on purpose. The last stretch is steep slickrock. Use hands and feet to climb into the cave. About 5 miles round trip. Allow 2 hours 50 minutes, including parking, the restroom, and photos in the cave",
-            "zh": "Boynton Canyon Trail No. 47 → 约 2 mi 处左手边大棵 alligator juniper（鳄皮刺柏）后右转进无标志小路（约 0.3–0.4 mi，有人故意横放树枝）→ 最后一段陡滑的 slickrock 手脚并用爬进洞；往返约 5 mi，留 2 小时 50 分（含停车、厕所、洞里拍照）"
+            "en": "Self-drive. No shuttle.",
+            "zh": "自驾，没有接驳车。"
           },
-          "hours": {
-            "en": "The trail is open all day. Sunrise is about 7:11 AM. It is still dark at 6:45, so use a headlamp or phone light for the first 20 minutes",
-            "zh": "步道全天开放；日出约 7:11 AM，6:45 起步天还暗 → 带头灯/手机灯走前 20 分钟"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "The curved red-sandstone subway tunnel at the cave mouth. Stand inside and photograph the half-circle opening",
-                "zh": "洞口弧形红砂岩'地铁隧道'——站在洞内往外拍半圆形洞口"
-              }
-            },
-            {
-              "text": {
-                "en": "The Sinagua cliff dwelling beside the cave is about 800 years old. Look only. Do not touch, enter, or climb the walls. ARPA protects it",
-                "zh": "洞旁 Sinagua 古崖居遗址（800 年；只看不碰、不进、不爬墙，受 ARPA 法保护）"
-              }
-            },
-            {
-              "text": {
-                "en": "Red rock walls on both sides of Boynton Canyon, and Kachina Woman on the way back",
-                "zh": "Boynton Canyon 两侧红岩壁 + 回程看 Kachina Woman 岩柱"
-              }
-            }
-          ],
           "transit": {
             "segments": [
               {
@@ -690,29 +363,13 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "15 min（基准 11 min，+34%）",
-                "from": "Boynton Canyon Trailhead",
-                "to": "West SR-89A Park & Ride",
-                "durationZh": "15 分钟（基准 11 min，+34%）",
-                "distanceM": 9300,
+                "duration": "5 min",
+                "durationZh": "5 分钟",
+                "from": "Subway Cave (Boynton Canyon Trail)",
+                "to": "Devil's Bridge Trail, Dry Creek Vista",
                 "note": {
-                  "en": "",
-                  "zh": "出停车场左转 1.6 mi → 右转 Boynton Pass Rd 0.9 mi → 靠右 Dry Creek Rd 2.0 mi → 右转 89A W 1.1 mi → 左转 Upper Red Rock Loop Rd → 右侧 West SR-89A Park & Ride（905 号）；Park & Ride 免费"
-                }
-              },
-              {
-                "mode": "bus",
-                "label": {
-                  "en": "Shuttle",
-                  "zh": "接驳车"
-                },
-                "duration": "12 min（基准 10 min，+20%）",
-                "from": "West SR-89A Park & Ride",
-                "to": "Dry Creek Vista Trailhead",
-                "durationZh": "12 分钟（基准 10 min，+20%）",
-                "note": {
-                  "en": "",
-                  "zh": "Route 11 每 :00 / :30 发车（免费）→ Dry Creek Vista 10:10"
+                  "en": "Self-drive from Boynton Canyon to Dry Creek Vista. No shuttle.",
+                  "zh": "从 Boynton Canyon 自驾到 Dry Creek Vista，没有接驳车。"
                 }
               }
             ]
@@ -722,74 +379,34 @@
           "type": "sight",
           "status": "confirmed",
           "name": {
-            "en": "Devil's Bridge Trail",
-            "zh": "Devil's Bridge Trail"
+            "en": "Devil's Bridge Trail, Dry Creek Vista",
+            "zh": "Devil's Bridge 步道，Dry Creek Vista"
           },
           "lat": 34.8900834,
           "lng": -111.8209499,
-          "arrive": "10:12 AM",
-          "leave": "12:40 PM",
+          "arrive": "10:24 AM",
+          "leave": "1:27 PM",
           "website": null,
           "placeId": "DEVILS_BRIDGE",
           "notes": {
-            "en": "About 6.4 km round trip, about 55 minutes each way. Start at 10:12, reach the bridge around 11:10, photograph until 11:45, then walk back to Dry Creek Vista for the 12:40 return bus",
-            "zh": "往返约 6.4 km（单程约 55 分钟）。10:12 起步 → ~11:10 到桥 → 拍照到 11:45 → 走回 Dry Creek Vista 赶 12:40 回程车"
+            "en": "Self-drive. No shuttle.",
+            "zh": "自驾，没有接驳车。"
           },
-          "hours": {
-            "en": "⚠ On Black Friday the midday photo line is 40–60 minutes. If it is longer than 35 minutes at 11:10, do not wait. Photograph from beside or below the bridge. Leave the bridge at 11:45 for the 12:40 bus. 12:15 is the latest, which means the 1:10 bus and lunch to go. Coffee Pot closes at 2 PM",
-            "zh": "⚠ Black Friday 中午排队 40–60 分钟：11:10 到桥时队伍 >35 分钟就别排，改在桥侧/桥下拍全景。 11:45 一定离开桥（赶 12:40 车）；最晚 12:15 离开 → 1:10 车（这样午餐只能外带，Coffee Pot 2 PM 关门）"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Stand on the natural stone arch, Sedona's largest sandstone arch",
-                "zh": "站上天然石拱桥（Sedona 最大的砂岩拱）"
-              }
-            },
-            {
-              "text": {
-                "en": "Seven Sisters in the morning side light",
-                "zh": "清晨侧光下的 Seven Sisters 远景"
-              }
-            },
-            {
-              "text": {
-                "en": "A side path under the bridge for the photo of people on the arch",
-                "zh": "桥下侧路可拍'人在桥上'的全景"
-              }
-            }
-          ],
           "transit": {
             "segments": [
-              {
-                "mode": "bus",
-                "label": {
-                  "en": "Shuttle",
-                  "zh": "接驳车"
-                },
-                "duration": "20 min（基准 18 min，+11%）",
-                "from": "Dry Creek Vista Trailhead",
-                "to": "West SR-89A Park & Ride",
-                "durationZh": "20 分钟（基准 18 min，+11%）",
-                "note": {
-                  "en": "",
-                  "zh": "Route 11 回程每 :10 / :40；12:40 → 12:58"
-                }
-              },
               {
                 "mode": "drive",
                 "label": {
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "6 min（基准 3 min，+87%）",
-                "from": "West SR-89A Park & Ride",
+                "duration": "2 min",
+                "durationZh": "2 分钟",
+                "from": "Devil's Bridge Trail, Dry Creek Vista",
                 "to": "Coffee Pot Restaurant",
-                "durationZh": "6 分钟（基准 3 min，+87%）",
-                "distanceM": 3600,
                 "note": {
-                  "en": "",
-                  "zh": "89A E 1.4 mi，左侧（Basha's 和 Safeway 之间）；店前免费停车"
+                  "en": "Self-drive from Dry Creek Vista to Coffee Pot. No shuttle.",
+                  "zh": "从 Dry Creek Vista 自驾到 Coffee Pot，没有接驳车。"
                 }
               }
             ]
@@ -804,103 +421,10 @@
           },
           "lat": 34.8643404,
           "lng": -111.796738,
-          "arrive": "1:06 PM",
-          "leave": "1:50 PM",
+          "arrive": "1:29 PM",
+          "leave": "2:16 PM",
           "website": "https://coffeepotsedona.com/",
           "placeId": "COFFEE_POT",
-          "notes": {
-            "en": "Lunch, about 45 minutes. Breakfast is served all day, and lunch starts at 11 AM. Sign in at the door and wait. If it is crowded, order to go on the website",
-            "zh": "午餐约 45 分钟（全天供应早餐，11 AM 起有午餐；到店先在门口签到候位）；人多就点外带（官网可网上点）"
-          },
-          "hours": {
-            "en": "Official site: daily 6 AM–2 PM",
-            "zh": "官网：每天 6 AM–2 PM"
-          },
-          "mustOrder": [
-            {
-              "text": {
-                "en": "#101 Jelly, Peanut Butter and Banana",
-                "zh": "#101 Jelly, Peanut Butter and Banana（101 号煎蛋卷，Elvis 传说那款）"
-              }
-            },
-            {
-              "text": {
-                "en": "#49 Green Chile and Cheese",
-                "zh": "#49 Green Chile and Cheese（青辣椒芝士煎蛋卷）"
-              }
-            },
-            {
-              "text": {
-                "en": "Huevos Rancheros",
-                "zh": "Huevos Rancheros（green chile sauce）"
-              }
-            }
-          ],
-          "cuisine": {
-            "en": "Historic local",
-            "zh": "老字号本地菜"
-          },
-          "backups": [
-            {
-              "name": "Hideaway House",
-              "nameEn": "Hideaway House",
-              "placeId": "HIDEAWAY",
-              "website": "https://sedonahideawayhouse.com/",
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Roma 或 Blanco Classico",
-                    "zh": "Roma 或 Blanco Classico（14\" 招牌披萨；Blanco Classico 是 House favorite 白披萨）"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Meat Lasagna",
-                    "zh": "Meat Lasagna"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Hideaway Antipasto",
-                    "zh": "Hideaway Antipasto（House favorite 沙拉）"
-                  }
-                }
-              ],
-              "cuisine": {
-                "en": "Historic local",
-                "zh": "老字号本地菜"
-              },
-              "menuSource": [
-                "https://sedonahideawayhouse.com/food-menu"
-              ]
-            },
-            {
-              "name": "Javelina Cantina",
-              "nameEn": "Javelina Cantina",
-              "placeId": "JAVELINA",
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Chicken Mole' Enchiladas",
-                    "zh": "Chicken Mole' Enchiladas"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Javelina Margarita",
-                    "zh": "Javelina Margarita（+prickly pear）"
-                  }
-                }
-              ],
-              "menuSource": [
-                "https://www.javelinacantinasedona.com/menu"
-              ]
-            }
-          ],
-          "menuSource": [
-            "https://coffeepotsedona.com/menu/",
-            "https://coffee-pot-restaurant.hub.biz/app/online-menu"
-          ],
           "transit": {
             "segments": [
               {
@@ -909,14 +433,46 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "15 min（基准 10 min，+43%）",
+                "duration": "1 min",
+                "durationZh": "1 分钟",
                 "from": "Coffee Pot Restaurant",
-                "to": "Chapel of the Holy Cross",
-                "durationZh": "15 分钟（基准 10 min，+43%）",
-                "distanceM": 9200,
+                "to": "McDonald's (turquoise arches), 2380 W State Route 89A, Sedona",
                 "note": {
-                  "en": "",
-                  "zh": "89A E → Y 环岛右转 AZ-179 S 3 mi → Chapel Rd 环岛左转 0.6 mi；停车只有 45 位，满了就坡顶下客"
+                  "en": "West on 89A to the turquoise arches.",
+                  "zh": "沿 89A 往西到绿松石拱门。"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "sight",
+          "status": "confirmed",
+          "name": {
+            "en": "McDonald's (turquoise arches)",
+            "zh": "绿松石麦当劳"
+          },
+          "lat": 34.8633,
+          "lng": -111.8016,
+          "arrive": "2:17 PM",
+          "leave": "2:32 PM",
+          "website": null,
+          "placeId": "MCD_TURQ",
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "31 min",
+                "durationZh": "31 分钟",
+                "from": "McDonald's (turquoise arches), 2380 W State Route 89A, Sedona",
+                "to": "Chapel of the Holy Cross",
+                "note": {
+                  "en": "89A east, then AZ-179 south to the Chapel.",
+                  "zh": "89A 往东，再沿 AZ-179 往南到教堂。"
                 }
               }
             ]
@@ -931,38 +487,10 @@
           },
           "lat": 34.8319894,
           "lng": -111.7667585,
-          "arrive": "2:05 PM",
-          "leave": "2:45 PM",
+          "arrive": "3:03 PM",
+          "leave": "4:01 PM",
           "website": "https://chapeloftheholycross.com/",
           "placeId": "CHAPEL",
-          "notes": {
-            "en": "Walk up the ramp into the chapel, stay quiet, then the outer terrace for the red rocks",
-            "zh": "上坡道进礼拜堂（保持安静），再到外平台看红岩"
-          },
-          "hours": {
-            "en": "Daily 9 AM–5 PM. Last entry at 4:45",
-            "zh": "每天 9 AM–5 PM（最后入场 4:45）"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "The 90-foot cross face set between two red-rock peaks",
-                "zh": "嵌在双峰红岩之间的 90 英尺十字立面"
-              }
-            },
-            {
-              "text": {
-                "en": "Floor-to-ceiling windows inside the chapel, facing the red-rock valley",
-                "zh": "礼拜堂内落地窗正对红岩谷"
-              }
-            },
-            {
-              "text": {
-                "en": "Terrace view of Bell Rock, Courthouse Butte, and Cathedral Rock",
-                "zh": "平台看 Bell Rock / Courthouse Butte / Cathedral Rock"
-              }
-            }
-          ],
           "transit": {
             "segments": [
               {
@@ -971,29 +499,50 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "9 min（基准 6 min，+38%）",
+                "duration": "8 min",
+                "durationZh": "8 分钟",
                 "from": "Chapel of the Holy Cross",
-                "to": "North SR-179 Park & Ride",
-                "durationZh": "9 分钟（基准 6 min，+38%）",
-                "distanceM": 4700,
+                "to": "Sedona Fire Station No. 6, 2675 State Route 179, Sedona",
                 "note": {
-                  "en": "",
-                  "zh": "Chapel Rd → AZ-179 N 约 1.5 mi → 右侧 North SR-179 Park & Ride（1294 SR-179）；Park & Ride 免费"
+                  "en": "Short drive from the Chapel to Fire Station No. 6.",
+                  "zh": "从教堂短程开车到 6 号消防站。"
                 }
-              },
+              }
+            ]
+          }
+        },
+        {
+          "type": "other",
+          "status": "confirmed",
+          "name": {
+            "en": "Sedona Fire Station No. 6",
+            "zh": "塞多纳 6 号消防站"
+          },
+          "lat": 34.8315732,
+          "lng": -111.7765095,
+          "arrive": "4:09 PM",
+          "leave": "4:26 PM",
+          "website": null,
+          "placeId": "FIRE_6",
+          "notes": {
+            "en": "Restroom stop.",
+            "zh": "停下来用洗手间。"
+          },
+          "transit": {
+            "segments": [
               {
-                "mode": "bus",
+                "mode": "drive",
                 "label": {
-                  "en": "Shuttle",
-                  "zh": "接驳车"
+                  "en": "Drive",
+                  "zh": "开车"
                 },
-                "duration": "12 min（基准 10 min，+20%）",
-                "from": "North SR-179 Park & Ride",
-                "to": "Cathedral Rock Trailhead",
-                "durationZh": "12 分钟（基准 10 min，+20%）",
+                "duration": "6 min",
+                "durationZh": "6 分钟",
+                "from": "Sedona Fire Station No. 6, 2675 State Route 179, Sedona",
+                "to": "Cathedral Rock Trail",
                 "note": {
-                  "en": "",
-                  "zh": "Route 15 每 15 分钟（:00/:15/:30/:45）→ Cathedral Rock 3:10"
+                  "en": "Short drive to the Cathedral Rock parking at Bell Rock.",
+                  "zh": "短程开车到 Bell Rock 一带的 Cathedral Rock 停车场。"
                 }
               }
             ]
@@ -1004,96 +553,18 @@
           "status": "confirmed",
           "name": {
             "en": "Cathedral Rock Trail",
-            "zh": "Cathedral Rock Trail"
+            "zh": "Cathedral Rock 步道"
           },
           "lat": 34.8359507,
           "lng": -111.780099,
-          "arrive": "3:12 PM",
-          "leave": "4:52 PM",
+          "arrive": "4:32 PM",
+          "leave": "6:08 PM",
           "website": null,
           "placeId": "CATHEDRAL",
           "notes": {
-            "en": "100 minutes on the trail. About 2 km round trip and about 225 m of climbing. The second half uses hands and feet. At 4:30 start down from the saddle for the 4:52 return bus. The 5:12 is the last bus and only a backup",
-            "zh": "步道 100 分钟：往返约 2 km，爬升 ~225 m，后半段手脚并用； 4:30 一定从鞍部往下走，赶 4:52 回程车（5:12 是末班，只当备用）"
+            "en": "Self-drive. No shuttle.",
+            "zh": "自驾，没有接驳车。"
           },
-          "hours": {
-            "en": "The shuttle runs on 11/27. Last Route 15 bus back is 5:12 PM",
-            "zh": "Shuttle 11/27 运行，Route 15 末班回程 5:12 PM（官网）"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Cathedral spires close on both sides of the saddle",
-                "zh": "鞍部两侧红岩'大教堂'尖塔近在眼前"
-              }
-            },
-            {
-              "text": {
-                "en": "Village of Oak Creek and Bell Rock looking back",
-                "zh": "回望 Village of Oak Creek 与 Bell Rock"
-              }
-            },
-            {
-              "text": {
-                "en": "The walls are reddest from 4 to 5 PM. Sunset is about 5:14",
-                "zh": "下午 4–5 点岩壁最红（日落约 5:14）"
-              }
-            }
-          ],
-          "transit": {
-            "segments": [
-              {
-                "mode": "bus",
-                "label": {
-                  "en": "Shuttle",
-                  "zh": "接驳车"
-                },
-                "duration": "12 min（基准 10 min，+20%）",
-                "from": "Cathedral Rock Trailhead",
-                "to": "North SR-179 Park & Ride",
-                "durationZh": "12 分钟（基准 10 min，+20%）",
-                "note": {
-                  "en": "",
-                  "zh": "Route 15 回程 4:52（末班 5:12 只当备用，误了就要走 ~3 km 公路）"
-                }
-              },
-              {
-                "mode": "drive",
-                "label": {
-                  "en": "Drive",
-                  "zh": "开车"
-                },
-                "duration": "10 min（基准 7 min，+49%）",
-                "from": "North SR-179 Park & Ride",
-                "to": "Dreamcatcher Inn",
-                "durationZh": "10 分钟（基准 7 min，+49%）",
-                "distanceM": 7400,
-                "note": {
-                  "en": "",
-                  "zh": "AZ-179 N → Y 环岛 → 89A W 3.5 mi → 酒店；回房换衣服（傍晚，非午休）"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "type": "hotel",
-          "status": "confirmed",
-          "name": {
-            "en": "Dreamcatcher Inn of Sedona",
-            "zh": "Dreamcatcher Inn of Sedona"
-          },
-          "lat": 34.8624924,
-          "lng": -111.8122571,
-          "arrive": "5:14 PM",
-          "leave": "6:10 PM",
-          "website": null,
-          "placeId": "DREAMCATCHER",
-          "notes": {
-            "en": "Back to the room to wash up and change. This is the evening, not a midday break",
-            "zh": "回房洗把脸、换衣服（傍晚）"
-          },
-          "booked": true,
           "transit": {
             "segments": [
               {
@@ -1102,14 +573,13 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "12 min（基准 5 min，+122%）",
-                "from": "Dreamcatcher Inn",
-                "to": "Cowboy Club (Uptown)",
-                "durationZh": "12 分钟（基准 5 min，+122%）",
-                "distanceM": 5400,
+                "duration": "12 min",
+                "durationZh": "12 分钟",
+                "from": "Cathedral Rock Trail",
+                "to": "Cowboy Club Grille & Spirits, 241 N State Route 89A, Sedona",
                 "note": {
-                  "en": "",
-                  "zh": "89A E 4 mi → Uptown；停 Forest Rd 停车楼"
+                  "en": "North to Uptown Sedona. No return to the hotel first.",
+                  "zh": "往北到 Uptown Sedona，没有先回酒店。"
                 }
               }
             ]
@@ -1117,125 +587,89 @@
         },
         {
           "type": "restaurant",
-          "status": "tentative",
+          "status": "confirmed",
           "name": {
             "en": "Cowboy Club Grille & Spirits",
             "zh": "Cowboy Club Grille & Spirits"
           },
           "lat": 34.8707,
           "lng": -111.7613,
-          "arrive": "6:22 PM",
-          "leave": "8:00 PM",
+          "arrive": "6:20 PM",
+          "leave": "8:10 PM",
           "website": "https://cowboyclub.com/",
           "placeId": "COWBOY_CLUB",
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "1 min",
+                "durationZh": "1 分钟",
+                "from": "Cowboy Club Grille & Spirits, 241 N State Route 89A, Sedona",
+                "to": "Black Cow Cafe, 229 N State Route 89A, Sedona",
+                "note": {
+                  "en": "Next door, inside Oak Creek Marketplace.",
+                  "zh": "隔壁，就在 Oak Creek Marketplace 里。"
+                },
+                "distanceM": 20
+              }
+            ]
+          }
+        },
+        {
+          "type": "cafe",
+          "status": "confirmed",
+          "name": {
+            "en": "Black Cow Cafe",
+            "zh": "Black Cow Cafe"
+          },
+          "lat": 34.8694307,
+          "lng": -111.7614016,
+          "arrive": "8:10 PM",
+          "leave": "8:20 PM",
+          "website": null,
+          "placeId": "BLACK_COW",
           "notes": {
-            "en": "Dinner",
-            "zh": "晚餐"
+            "en": "Prickly pear ice cream.",
+            "zh": "仙人掌梨冰淇淋。"
           },
-          "hours": {
-            "en": "Official site: daily 11 AM–9 PM except Christmas. Seatings are 5:00 and 6:30 only",
-            "zh": "官网：每天 11 AM–9 PM（圣诞除外）；订位仅 5:00 / 6:30"
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "1 min",
+                "durationZh": "1 分钟",
+                "from": "Black Cow Cafe, 229 N State Route 89A, Sedona",
+                "to": "Oak Creek Marketplace, Uptown Sedona",
+                "note": {
+                  "en": "Walk the marketplace block.",
+                  "zh": "在商场这一带走。"
+                },
+                "distanceM": 50
+              }
+            ]
+          }
+        },
+        {
+          "type": "sight",
+          "status": "confirmed",
+          "name": {
+            "en": "Oak Creek Marketplace, Uptown Sedona",
+            "zh": "Oak Creek Marketplace，Uptown Sedona"
           },
-          "mustOrder": [
-            {
-              "text": {
-                "en": "Trail Boss Sampler",
-                "zh": "Trail Boss Sampler（Cactus Fries、Rattlesnake Sausage、Bison Meatballs、BBQ Ribs + pretzel stick）"
-              }
-            },
-            {
-              "text": {
-                "en": "House Smoked Prime Rib",
-                "zh": "House Smoked Prime Rib（The Weekend Roast：周五–周日 4 PM 后限量）"
-              }
-            },
-            {
-              "text": {
-                "en": "Butcher's Cut of Bison",
-                "zh": "Butcher's Cut of Bison（当日野牛部位，问服务员）"
-              }
-            },
-            {
-              "text": {
-                "en": "Famous Cowboy margarita + Prickly Pear",
-                "zh": "Famous Cowboy margarita + Prickly Pear"
-              }
-            }
-          ],
-          "founded": "1946",
-          "cuisine": {
-            "en": "Historic local",
-            "zh": "老字号本地菜"
-          },
-          "backups": [
-            {
-              "name": "René at Tlaquepaque",
-              "nameEn": "René at Tlaquepaque",
-              "placeId": "RENE",
-              "website": "https://renerestaurantsedona.com/",
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Côtelettes d'Agneau Roasted Double Lamb Chops",
-                    "zh": "Côtelettes d'Agneau Roasted Double Lamb Chops（三块双骨羊排）"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "French Onion Soup Gratinee",
-                    "zh": "French Onion Soup Gratinee"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Flaming Bananas Foster",
-                    "zh": "Flaming Bananas Foster（桌边点火甜点）"
-                  }
-                }
-              ],
-              "founded": "1977",
-              "cuisine": {
-                "en": "Historic local",
-                "zh": "老字号本地菜"
-              },
-              "menuSource": [
-                "https://renerestaurantsedona.com/wp-content/uploads/2026/09/Rene-Tlaquepaque-Sedona-WINTER-Menu-2026.pdf"
-              ]
-            },
-            {
-              "name": "Elote Cafe",
-              "nameEn": "Elote Cafe",
-              "placeId": "ELOTE",
-              "website": "https://www.elotecafe.com/",
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Elote",
-                    "zh": "Elote"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Smoked Pork Cheeks",
-                    "zh": "Smoked Pork Cheeks"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Lamb Adobo",
-                    "zh": "Lamb Adobo"
-                  }
-                }
-              ],
-              "founded": "2007",
-              "menuSource": [
-                "https://www.elotecafe.com/eat-1"
-              ]
-            }
-          ],
-          "menuSource": [
-            "https://cowboyclub.com/menus/"
-          ],
+          "lat": 34.8704,
+          "lng": -111.76135,
+          "arrive": "8:20 PM",
+          "leave": "8:57 PM",
+          "website": null,
+          "placeId": "OAK_CREEK_MARKET",
           "transit": {
             "segments": [
               {
@@ -1244,75 +678,18 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "8 min（基准 5 min，+57%）",
-                "from": "Cowboy Club",
-                "to": "Dreamcatcher Inn",
-                "durationZh": "8 分钟（基准 5 min，+57%）",
-                "distanceM": 5300,
+                "duration": "5 min",
+                "durationZh": "5 分钟",
+                "from": "Oak Creek Marketplace, Uptown Sedona",
+                "to": "Dreamcatcher Inn of Sedona, 2986 W State Route 89A, Sedona, AZ 86336",
                 "note": {
-                  "en": "",
-                  "zh": "89A W 4 mi 回酒店"
+                  "en": "89A west back to the inn.",
+                  "zh": "沿 89A 往西回酒店。"
                 }
               }
             ]
           }
-        }
-      ],
-      "section": {
-        "en": "Sedona",
-        "zh": "塞多纳"
-      },
-      "notes": [
-        {
-          "en": "Leave at 6:25 for Boynton Canyon. There is no shuttle, so drive. On Black Friday the lot is full by 7:00–7:30, so arrive at 6:40. No sit-down breakfast. Bring a grab-and-go",
-          "zh": "6:25 出发去 Boynton Canyon（无 shuttle，自驾）；停车场 Black Friday 7:00–7:30 就满 → 6:40 到；坐下早餐取消，带 grab-and-go"
         },
-        {
-          "en": "Subway Cave is in the Red Rock–Secret Mountain Wilderness. No drones. Look at the cliff dwelling beside the cave and do not touch it",
-          "zh": "Subway Cave 在 Red Rock–Secret Mountain Wilderness 内： 无人机；洞旁古崖居只看不碰"
-        },
-        {
-          "en": "Devil's Bridge: the midday photo line is 40–60 minutes. Leave the bridge at 11:45 for the 12:40 bus. 12:15 is the latest, for the 1:10 bus, and then lunch is to go",
-          "zh": "Devil's Bridge：中午拍照排队 40–60 分钟 → 11:45 离开桥（赶 12:40 车）；最晚 12:15 离开（1:10 车，午餐改外带）"
-        },
-        {
-          "en": "Route 11 leaves at :00 and :30 and returns at :10 and :40. Route 15 runs every 15 minutes. Turn back from the saddle at 4:30 and take the 4:52 return. The 5:12 last bus is only a backup",
-          "zh": "Route 11 每 :00/:30 发、:10/:40 回；Route 15 每 15 分钟， 4:30 鞍部回头，坐 4:52 回程，5:12 末班只当备用"
-        },
-        {
-          "en": "The chapel is open 9–5, last entry 4:45. The lot has 45 spaces. If it is full, drop off at the top of the hill",
-          "zh": "Chapel 每天 9–5（最后入场 4:45）；停车只有 45 位，满了就坡顶下客"
-        },
-        {
-          "en": "If the rock is wet or icy, skip the scramble on Cathedral Rock and do not climb the slickrock into Subway Cave",
-          "zh": "路湿/结冰：Cathedral Rock 不上攀岩段、Subway Cave 不爬滑石坡"
-        },
-        {
-          "en": "Parking: the small Forest Service lot, about 25–36 spaces, is outside the Enchantment Resort gate. If it is full, park on the Boynton Pass Rd shoulder with the car fully off the pavement, or at the Fay Canyon trailhead, then walk 0.7 miles along the road, about 15 minutes each way",
-          "zh": "停车：Forest Service 小停车场（约 25–36 位）在 Enchantment Resort 大门外；满了 → 停 Boynton Pass Rd 路肩（车完全离开路面）或 Fay Canyon TH，再沿路走 0.7 mi（+15 分钟/单程）"
-        },
-        {
-          "en": "Do not sit down for breakfast. Pack a grab-and-go the night before, from the hotel or a market: bars, fruit, and coffee. Bring 1.5 L of water each",
-          "zh": "早餐不坐下吃：前一晚备好酒店/超市 grab-and-go（能量棒、水果、咖啡），水每人 1.5 L"
-        },
-        {
-          "en": "No drones. Boynton Canyon Trail and Subway Cave are in the Red Rock–Secret Mountain Wilderness. Federal wilderness rules prohibit takeoff, landing, and flying. The lot is on the boundary. Do not launch from the parking lot either",
-          "zh": "无人机：Boynton Canyon 步道和 Subway Cave 都在 Red Rock–Secret Mountain Wilderness 内，联邦 Wilderness 规定禁止起飞/降落/操作（停车场边界紧贴，也别在停车场起飞）"
-        },
-        {
-          "en": "Drive back at 9:30 to catch the 10:00 Route 11. If you finish early, take the 9:30 bus",
-          "zh": "9:30 一定往回开（赶 10:00 Route 11）；早点下来就坐 9:30 班"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "weekday": "Sat",
-      "title": {
-        "en": "Detour on AZ-179 and I-17 to Flagstaff, then the South Rim: Mather, Trail of Time, El Tovar, Desert View Watchtower, Lipan Point at sunset, dinner at Cameron, then Page",
-        "zh": "AZ-179 → I-17 绕行 → Flagstaff → 大峡谷南缘（Mather · Trail of Time · El Tovar · Desert View 塔楼 · Lipan Point 日落）→ Cameron 晚餐 → Page"
-      },
-      "stops": [
         {
           "type": "hotel",
           "status": "confirmed",
@@ -1320,138 +697,70 @@
             "en": "Dreamcatcher Inn of Sedona",
             "zh": "Dreamcatcher Inn of Sedona"
           },
-          "lat": 34.8624924,
-          "lng": -111.8122571,
-          "arrive": null,
-          "leave": "7:15 AM",
+          "lat": null,
+          "lng": null,
+          "arrive": "9:02 PM",
+          "leave": "7:50 AM",
           "website": null,
           "placeId": "DREAMCATCHER",
-          "notes": {
-            "en": "Check out and leave at 7:15. Bags go in the car the night before. Check az511.gov for road conditions before leaving",
-            "zh": "退房出发 7:15（行李前一晚装好车）；出发前看 az511.gov 路况"
-          },
-          "hours": {
-            "en": "Latest checkout is 11:00",
-            "zh": "退房最晚 11:00"
-          },
-          "booked": true,
-          "transit": {
-            "segments": [
-              {
-                "mode": "drive",
-                "label": {
-                  "en": "Drive",
-                  "zh": "开车"
-                },
-                "duration": "70 min（基准 63 min，+11%）",
-                "from": "Dreamcatcher Inn",
-                "to": "Macy's European Coffeehouse (AZ-179 → I-17 绕行)",
-                "durationZh": "70 分钟（基准 63 min，+11%）",
-                "distanceM": 98000,
-                "note": {
-                  "en": "",
-                  "zh": "89A E → Y 环岛右转 AZ-179 S 15 mi → I-17 N（Exit 298）43 mi → Milton Rd → 市中心 Beaver St。 SR 89A Oak Creek Canyon MP 387–390 无限期封闭（ADOT），不能走 89A；市中心路边计时/免费小停车场"
-                }
-              }
-            ]
+          "directionsQuery": {
+            "en": "Dreamcatcher Inn of Sedona, 2986 W State Route 89A, Sedona, AZ 86336",
+            "zh": "Dreamcatcher Inn of Sedona，2986 W State Route 89A, Sedona, AZ 86336"
           }
-        },
+        }
+      ],
+      "notes": [
+        {
+          "en": "Drove to Subway Cave and Devil's Bridge, then Coffee Pot, the turquoise McDonald's, the Chapel, and Fire Station No. 6 before Cathedral Rock. Dinner was at Cowboy Club, then ice cream at Black Cow Cafe and a walk around Oak Creek Marketplace.",
+          "zh": "自驾去了 Subway Cave 和 Devil's Bridge，然后是 Coffee Pot、绿松石麦当劳、教堂和 6 号消防站，再到 Cathedral Rock。晚餐在 Cowboy Club，接着在 Black Cow Cafe 吃冰淇淋，并在 Oak Creek Marketplace 散步。"
+        }
+      ],
+      "inbound": {
+        "segments": [
+          {
+            "mode": "drive",
+            "label": {
+              "en": "Drive",
+              "zh": "开车"
+            },
+            "duration": "15 min (baseline 10 min, +43%)",
+            "from": "Dreamcatcher Inn of Sedona",
+            "to": "Subway Cave (Boynton Canyon Trail)",
+            "durationZh": "15 分钟（基准 10 min，+43%）",
+            "distanceM": 7900,
+            "note": {
+              "en": "",
+              "zh": "89A W 0.2 mi → 右转 Dry Creek Rd 2.0 mi → 靠左上 Boynton Pass Rd 0.9 mi → T 字路口左转（往 Enchantment）1.6 mi → 右转进 Forest Service 停车场（Enchantment Resort 大门前）；Forest Service 小停车场（约 25–36 位，Black Friday 7:00–7:30 就满）；年票有效"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "weekday": "Sat",
+      "title": {
+        "en": "Macy's in Flagstaff, the South Rim, sunset at Navajo Point, then Big John's Texas BBQ, Walmart, and Jack in the Box in Page",
+        "zh": "Flagstaff 的 Macy's，大峡谷南缘，Navajo Point 日落，然后在 Page 吃 Big John's Texas BBQ，再去 Walmart 和 Jack in the Box"
+      },
+      "section": {
+        "en": "Sedona → Grand Canyon → Page",
+        "zh": "塞多纳 → 大峡谷 → 佩吉"
+      },
+      "stops": [
         {
           "type": "restaurant",
           "status": "confirmed",
           "name": {
-            "en": "Macy's European Coffeehouse & Bakery",
-            "zh": "Macy's European Coffeehouse & Bakery"
+            "en": "Macy's European Coffeehouse & Bakery, Flagstaff",
+            "zh": "Macy's European Coffeehouse & Bakery，Flagstaff"
           },
           "lat": 35.1963564,
           "lng": -111.650788,
-          "arrive": "8:25 AM",
-          "leave": "8:40 AM",
+          "arrive": "9:00 AM",
+          "leave": "9:49 AM",
           "website": "https://macyscoffee.net/",
           "placeId": "MACYS",
-          "notes": {
-            "en": "Takeout breakfast, 15 minutes. It opens at 6:30 AM. Eat in the car",
-            "zh": "早餐外带 15 分钟（6:30 AM 开），车上吃"
-          },
-          "hours": {
-            "en": "Official site: Friday–Sunday 6:30 AM–4 PM",
-            "zh": "官网：周五–周日 6:30 AM–4 PM"
-          },
-          "mustOrder": [
-            {
-              "text": {
-                "en": "House-roasted coffee / Cafe Mexicano",
-                "zh": "House-roasted coffee / Cafe Mexicano（cappuccino+肉桂肉豆蔻）"
-              }
-            },
-            {
-              "text": {
-                "en": "French cinnamon roll",
-                "zh": "French cinnamon roll（柜台糕点，以当天为准）"
-              }
-            },
-            {
-              "text": {
-                "en": "Breakfast Sandwich",
-                "zh": "Breakfast Sandwich（croissant + steamed eggs）"
-              }
-            },
-            {
-              "text": {
-                "en": "Biscuit & Gravy",
-                "zh": "Biscuit & Gravy（素食 gravy，本地招牌）"
-              }
-            }
-          ],
-          "founded": "1980",
-          "cuisine": {
-            "en": "Historic local",
-            "zh": "老字号本地菜"
-          },
-          "backups": [
-            {
-              "name": "Martanne's Burrito Palace",
-              "nameEn": "Martanne's Burrito Palace",
-              "placeId": "MARTANNES",
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Chilaquiles",
-                    "zh": "Chilaquiles（red / green / Christmas sauce，可加 chorizo）"
-                  }
-                }
-              ],
-              "menuSource": [
-                "https://martannes.com/flagstaff-martannes-breakfast-palace-food-menu"
-              ]
-            },
-            {
-              "name": "Biff's Bagels",
-              "nameEn": "Biff's Bagels",
-              "placeId": "BIFFS",
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Egg bagel",
-                    "zh": "Egg bagel（早餐蛋贝果）"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Deli Sandwich",
-                    "zh": "Deli Sandwich"
-                  }
-                }
-              ],
-              "menuSource": [
-                "https://www.biffsbagels.com/biffsmenu"
-              ]
-            }
-          ],
-          "menuSource": [
-            "https://macyscoffee.net/products/breakfast-c176957656",
-            "https://www.yelp.com/menu/macys-european-coffee-house-flagstaff-2"
-          ],
           "transit": {
             "segments": [
               {
@@ -1460,30 +769,47 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "105 min（基准 95 min，+10%）",
-                "from": "Macy's",
-                "to": "Grand Canyon Visitor Center lots (via South Entrance)",
-                "durationZh": "105 分钟（基准 95 min，+10%）",
-                "distanceM": 128000,
+                "duration": "74 min",
+                "durationZh": "74 分钟",
+                "from": "Macy's European Coffeehouse & Bakery, Flagstaff",
+                "to": "Grand Canyon South Entrance",
                 "note": {
-                  "en": "",
-                  "zh": "Humphreys St → US-180 N（Kendrick Park 林区）→ AZ-64 N 过 Tusayan → 南入口约 10:20 到（含排队 10:50 停好车）。用年票走最左边 Lane 1（持票车道，排队较短）；出发前看 NPS 南入口摄像头。时间表已留 25 分钟排队缓冲 → 跟 Visitor Center 标志停 Lot 1–4"
-                }
-              },
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
+                  "en": "US-180 north, then AZ-64 to the South Entrance.",
+                  "zh": "US-180 往北，再走 AZ-64 到南入口。"
                 },
-                "duration": "8 min（基准 5 min，+54%）",
-                "from": "Visitor Center parking",
-                "to": "Mather Point",
-                "durationZh": "8 分钟（基准 5 min，+54%）",
-                "distanceM": 400,
+                "distanceM": 120000
+              }
+            ]
+          }
+        },
+        {
+          "type": "sight",
+          "status": "confirmed",
+          "name": {
+            "en": "Grand Canyon South Entrance",
+            "zh": "大峡谷南入口"
+          },
+          "lat": 36.0000951,
+          "lng": -112.1215554,
+          "arrive": "11:03 AM",
+          "leave": "11:11 AM",
+          "website": null,
+          "placeId": "GC_ENTRANCE",
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "10 min",
+                "durationZh": "10 分钟",
+                "from": "Grand Canyon South Entrance",
+                "to": "Grand Canyon Visitor Center and Mather Point",
                 "note": {
-                  "en": "",
-                  "zh": "Visitor Center 广场往北 400 m 到 Mather Point 栏杆平台"
+                  "en": "From the South Entrance to the Visitor Center.",
+                  "zh": "从南入口到游客中心。"
                 }
               }
             ]
@@ -1493,43 +819,15 @@
           "type": "sight",
           "status": "confirmed",
           "name": {
-            "en": "Mather Point (Grand Canyon Visitor Center)",
-            "zh": "Mather Point (Grand Canyon Visitor Center)"
+            "en": "Grand Canyon Visitor Center and Mather Point",
+            "zh": "大峡谷游客中心与 Mather Point"
           },
           "lat": 36.0617222,
           "lng": -112.1090343,
-          "arrive": "10:58 AM",
-          "leave": "11:10 AM",
+          "arrive": "11:21 AM",
+          "leave": "1:55 PM",
           "website": null,
           "placeId": "MATHER",
-          "notes": {
-            "en": "First look at the canyon: walk from the Visitor Center to the Mather Point rail. If you are not at Mather by 11:00, take the Blue bus to the Village and skip the Trail of Time",
-            "zh": "第一眼大峡谷：从 Visitor Center 走到 Mather Point 栏杆平台（11:00 前没到 Mather → 改坐 Blue 巴士去 Village，不走 Trail of Time）"
-          },
-          "hours": {
-            "en": "South Rim open 24 hours",
-            "zh": "南缘 24h 开放（NPS）"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "A point of rock over the canyon, facing O'Neill Butte",
-                "zh": "伸出峡谷的岩岬平台，正对 O'Neill Butte"
-              }
-            },
-            {
-              "text": {
-                "en": "Looking down toward Bright Angel Canyon",
-                "zh": "向下望 Bright Angel Canyon 方向"
-              }
-            },
-            {
-              "text": {
-                "en": "The first view, with no sense of scale",
-                "zh": "第一次看峡谷的'没有尺度感'"
-              }
-            }
-          ],
           "transit": {
             "segments": [
               {
@@ -1538,127 +836,15 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "15 min（基准 13 min，+19%）",
-                "from": "Mather Point",
-                "to": "Yavapai Geology Museum",
-                "durationZh": "15 分钟（基准 13 min，+19%）",
-                "distanceM": 1100,
+                "duration": "15 min",
+                "durationZh": "15 分钟",
+                "from": "Grand Canyon Visitor Center and Mather Point",
+                "to": "El Tovar Dining Room",
                 "note": {
-                  "en": "",
-                  "zh": "Rim Trail 往西 1.1 km（平坦铺装）"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "type": "sight",
-          "status": "confirmed",
-          "name": {
-            "en": "Yavapai Point & Geology Museum",
-            "zh": "Yavapai Point & Geology Museum"
-          },
-          "lat": 36.0660626,
-          "lng": -112.1176287,
-          "arrive": "11:25 AM",
-          "leave": "11:32 AM",
-          "website": null,
-          "placeId": "YAVAPAI",
-          "notes": {
-            "en": "Geology museum windows and outdoor Yavapai Point. Keep it to 10 minutes",
-            "zh": "地质馆大玻璃窗+室外 Yavapai Point（缩短到 10 分钟）"
-          },
-          "hours": {
-            "en": "Open in the daytime. In November about 8–6",
-            "zh": "日间开放（NPS，11 月约 8–6）"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "A short stretch of the Colorado River visible through the big window",
-                "zh": "大窗看得到谷底 Colorado River 一小段"
-              }
-            },
-            {
-              "text": {
-                "en": "The relief model that explains the canyon",
-                "zh": "立体地形模型看懂峡谷结构"
-              }
-            }
-          ],
-          "transit": {
-            "segments": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
+                  "en": "Along the rim from the Visitor Center to El Tovar.",
+                  "zh": "沿崖边从游客中心走到 El Tovar。"
                 },
-                "duration": "35 min（基准 31 min，+13%）",
-                "from": "Yavapai Point",
-                "to": "Hopi House (Village)",
-                "durationZh": "35 分钟（基准 31 min，+13%）",
-                "distanceM": 2400,
-                "note": {
-                  "en": "",
-                  "zh": "Rim Trail 'Trail of Time' 往西 2.4 km 到 Grand Canyon Village（每 1 m 代表 100 万年）→ Verkamp's → Hopi House"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "type": "sight",
-          "status": "confirmed",
-          "name": {
-            "en": "Hopi House · Lookout Studio",
-            "zh": "Hopi House · Lookout Studio"
-          },
-          "lat": 36.0576,
-          "lng": -112.137,
-          "arrive": "12:07 PM",
-          "leave": "12:36 PM",
-          "website": null,
-          "placeId": "HOPI_LOOKOUT",
-          "notes": {
-            "en": "Before lunch: Hopi House next to El Tovar, then west to Lookout Studio on the rim. Optional. Skip it if the line is long or you are behind",
-            "zh": "午餐前：Hopi House（El Tovar 隔壁）→ 往西到崖边 Lookout Studio（可选，排队/落后就跳过）"
-          },
-          "hours": {
-            "en": "Open in the daytime. Shops reopen gradually from 11/20",
-            "zh": "日间开放（店铺 11/20 起陆续恢复）"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Hopi House, designed by Mary Colter in 1905",
-                "zh": "Mary Colter 设计的 Hopi House（1905）"
-              }
-            },
-            {
-              "text": {
-                "en": "Lookout Studio, a stone room hanging on the rim",
-                "zh": "Lookout Studio 石屋挂在崖边的观景台"
-              }
-            }
-          ],
-          "transit": {
-            "segments": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "6 min（基准 3 min，+107%）",
-                "from": "Lookout Studio",
-                "to": "El Tovar Hotel",
-                "durationZh": "6 分钟（基准 3 min，+107%）",
-                "distanceM": 200,
-                "note": {
-                  "en": "",
-                  "zh": "Rim Trail 往东 200 m 回 El Tovar"
-                }
+                "distanceM": 2400
               }
             ]
           }
@@ -1672,123 +858,20 @@
           },
           "lat": 36.0574373,
           "lng": -112.1376222,
-          "arrive": "12:42 PM",
-          "leave": "1:55 PM",
+          "arrive": "1:55 PM",
+          "leave": "2:33 PM",
           "website": "https://www.grandcanyonlodges.com/dine/el-tovar-dining-room-and-lounge/",
           "placeId": "EL_TOVAR",
-          "notes": {
-            "en": "Lunch at 12:45. Confirmed. 70 minutes",
-            "zh": "午餐 12:45（已订）· 70 分钟"
-          },
-          "hours": {
-            "en": "NPS: from 11/20, lunch is 11 AM–2:30 PM and a table is needed. After 11/20, call to confirm lunch is running and whether the menu changed",
-            "zh": "NPS：11/20 起午餐 11 AM–2:30 PM（须订位）· 11/20 后打电话确认午餐照常、菜单是否换新"
-          },
-          "booked": true,
-          "mustOrder": [
-            {
-              "text": {
-                "en": "Navajo Taco",
-                "zh": "Navajo Taco（Chef's Recommendation：现炸 fry bread）"
-              }
-            },
-            {
-              "text": {
-                "en": "El Tovar's Signature Chili",
-                "zh": "El Tovar's Signature Chili（Beef Chili）"
-              }
-            },
-            {
-              "text": {
-                "en": "Signature Beef Stroganoff",
-                "zh": "Signature Beef Stroganoff"
-              }
-            }
-          ],
-          "founded": "1905",
-          "cuisine": {
-            "en": "Historic local",
-            "zh": "老字号本地菜"
-          },
-          "backups": [
-            {
-              "name": "Harvey House Cafe (Bright Angel Lodge)",
-              "nameEn": "Harvey House Cafe (Bright Angel Lodge)",
-              "placeId": "HARVEY_HOUSE",
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Fred Harvey Double Bacon Cheeseburger",
-                    "zh": "Fred Harvey Double Bacon Cheeseburger"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Pot Roast",
-                    "zh": "Pot Roast"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Tortilla Black Bean Soup",
-                    "zh": "Tortilla Black Bean Soup"
-                  }
-                }
-              ],
-              "founded": "1935",
-              "cuisine": {
-                "en": "Historic local",
-                "zh": "老字号本地菜"
-              },
-              "menuSource": [
-                "https://www.grandcanyonlodges.com/content/uploads/2026/07/HH-All-Day-Dining-Limited-Menu_Jul-2026.pdf"
-              ]
-            }
-          ],
-          "menuSource": [
-            "https://www.grandcanyonlodges.com/content/uploads/2026/07/Limited-Lunch-Menu_Jul-2026.pdf"
-          ],
           "transit": {
             "segments": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "9 min（基准 6 min，+41%）",
-                "from": "El Tovar",
-                "to": "Bright Angel Lodge bus stop",
-                "durationZh": "9 分钟（基准 6 min，+41%）",
-                "distanceM": 300,
-                "note": {
-                  "en": "",
-                  "zh": "Rim Trail 往西 300 m → Bright Angel Lodge 后面的 Blue 巴士站（有空可顺看 Kolb Studio 外观，见备注）"
-                }
-              },
-              {
-                "mode": "bus",
-                "label": {
-                  "en": "Shuttle",
-                  "zh": "接驳车"
-                },
-                "duration": "30 min（基准 26 min，+15%）",
-                "from": "Bright Angel Lodge",
-                "to": "Grand Canyon Visitor Center (car)",
-                "durationZh": "30 分钟（基准 26 min，+15%）",
-                "note": {
-                  "en": "",
-                  "zh": "免费园区巴士 Village (Blue) Route → Visitor Center 下车走回停车场"
-                }
-              },
               {
                 "mode": "drive",
                 "label": {
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "35 min（基准 32 min，+11%）",
-                "from": "Visitor Center",
+                "duration": "35 min (baseline 32 min, +11%)",
+                "from": "El Tovar Dining Room",
                 "to": "Desert View Watchtower",
                 "durationZh": "35 分钟（基准 32 min，+11%）",
                 "distanceM": 36000,
@@ -1805,42 +888,18 @@
           "status": "confirmed",
           "name": {
             "en": "Desert View Watchtower",
-            "zh": "Desert View Watchtower"
+            "zh": "Desert View 瞭望塔"
           },
           "lat": 36.0440087,
           "lng": -111.8262067,
-          "arrive": "3:09 PM",
-          "leave": "4:30 PM",
+          "arrive": "4:03 PM",
+          "leave": "4:32 PM",
           "website": null,
           "placeId": "WATCHTOWER",
           "notes": {
-            "en": "On arrival, pick up the free tower ticket. Last ticket 3:40, last entry 4:00, 25 people for 20 minutes. Then see the bend of the Colorado from the Desert View terrace",
-            "zh": "一到先领免费上塔票（最后发票 3:40，最后入场 4:00，每批 25 人 20 分钟），上塔后在 Desert View 平台看 Colorado River 拐弯"
+            "en": "A tower climb is not confirmed.",
+            "zh": "上塔没有确认。"
           },
-          "hours": {
-            "en": "NPS: the upper level is open 9–5 when staffed. Last ticket at 3:40, last entry at 4:00",
-            "zh": "NPS：上层 9–5 视人手开放，最后发票 3:40、最后入场 4:00"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Mary Colter's 1932 stone tower, with Fred Kabotie murals inside",
-                "zh": "Mary Colter 1932 年石塔，内壁 Hopi 画家 Fred Kabotie 壁画"
-              }
-            },
-            {
-              "text": {
-                "en": "From the top, the big bend of the Colorado and the Painted Desert",
-                "zh": "塔顶能看到 Colorado River 大弯与 Painted Desert"
-              }
-            },
-            {
-              "text": {
-                "en": "Desert View is one of the few South Rim places where you can see the river",
-                "zh": "Desert View 平台是南缘少数看得到河的点"
-              }
-            }
-          ],
           "transit": {
             "segments": [
               {
@@ -1849,14 +908,14 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "13 min（基准 10 min，+25%）",
-                "from": "Desert View",
-                "to": "Lipan Point",
-                "durationZh": "13 分钟（基准 10 min，+25%）",
-                "distanceM": 4000,
+                "duration": "7 min (baseline 5 min, +40%)",
+                "from": "Desert View Watchtower",
+                "to": "Navajo Point",
+                "durationZh": "7 分钟（基准 5 min，+40%）",
+                "distanceM": 1500,
                 "note": {
                   "en": "",
-                  "zh": "Desert View Drive 往西 3 mi（往回开一小段）"
+                  "zh": "Desert View Drive（AZ-64）往西约 1 mi（回程往西一小段）→ 右侧 Navajo Point 停车场；路边观景停车场，免费"
                 }
               }
             ]
@@ -1866,39 +925,19 @@
           "type": "sight",
           "status": "confirmed",
           "name": {
-            "en": "Lipan Point (sunset)",
-            "zh": "Lipan Point (sunset)"
+            "en": "Navajo Point",
+            "zh": "Navajo Point"
           },
-          "lat": 36.0330872,
-          "lng": -111.8530089,
-          "arrive": "4:43 PM",
-          "leave": "5:20 PM",
-          "website": null,
-          "placeId": "LIPAN",
+          "lat": 36.03857,
+          "lng": -111.83736,
+          "arrive": "4:32 PM",
+          "leave": "5:16 PM",
+          "website": "https://www.nps.gov/places/000/navajo-point.htm",
+          "placeId": "NAVAJO_POINT",
           "notes": {
-            "en": "Grand Canyon sunset. On 11/28 sunset is about 5:13 PM",
-            "zh": "大峡谷日落（11/28 日落约 5:13 PM）"
+            "en": "Sunset at 5:14 PM.",
+            "zh": "日落是下午 5:14。"
           },
-          "mustSee": [
-            {
-              "text": {
-                "en": "The longest stretch of the Colorado visible from the South Rim, and Unkar Delta",
-                "zh": "南缘看河最长的一段 Colorado River 与 Unkar Delta"
-              }
-            },
-            {
-              "text": {
-                "en": "Grand Canyon Supergroup layers in color at sunset",
-                "zh": "日落时 Grand Canyon Supergroup 彩色岩层"
-              }
-            },
-            {
-              "text": {
-                "en": "Leave 10 minutes after sunset. The night drive is 2 hours",
-                "zh": "日落后 10 分钟就走（夜路 2 小时）"
-              }
-            }
-          ],
           "transit": {
             "segments": [
               {
@@ -1907,14 +946,122 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "55 min（基准 46 min，+19%）",
-                "from": "Lipan Point",
-                "to": "Cameron Trading Post",
-                "durationZh": "55 分钟（基准 46 min，+19%）",
-                "distanceM": 56000,
+                "duration": "105 min",
+                "durationZh": "105 分钟",
+                "from": "Navajo Point",
+                "to": "Red Rock Motel and Dam Motel, 114 8th Ave, Page, AZ 86040",
                 "note": {
-                  "en": "",
-                  "zh": "Desert View Drive 往东 → AZ-64 E 出东口 → 到 US-89 路口的 Cameron（约 35 mi）。天黑后路上常有鹿/麋鹿，限速内开；贸易站前免费停车"
+                  "en": "AZ-64 east and US-89 north to Page. Cameron was not a stop.",
+                  "zh": "AZ-64 往东，再沿 US-89 往北到 Page。没有在 Cameron 停留。"
+                },
+                "distanceM": 170000
+              }
+            ]
+          }
+        },
+        {
+          "type": "hotel",
+          "status": "confirmed",
+          "name": {
+            "en": "Red Rock Motel and Dam Motel",
+            "zh": "Red Rock Motel and Dam Motel"
+          },
+          "lat": null,
+          "lng": null,
+          "arrive": "7:01 PM",
+          "leave": "7:13 PM",
+          "website": null,
+          "placeId": "RED_ROCK_MOTEL",
+          "notes": {
+            "en": "Brief stop before dinner.",
+            "zh": "晚饭前短暂停一下。"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "6 min",
+                "durationZh": "6 分钟",
+                "from": "Red Rock Motel and Dam Motel, 114 8th Ave, Page, AZ 86040",
+                "to": "Big John's Texas BBQ, 153 S Lake Powell Blvd, Page",
+                "note": {
+                  "en": "Across Page to Big John's.",
+                  "zh": "穿过 Page 到 Big John's。"
+                }
+              }
+            ]
+          },
+          "directionsQuery": {
+            "en": "Red Rock Motel and Dam Motel, 114 8th Ave, Page, AZ 86040",
+            "zh": "Red Rock Motel and Dam Motel，114 8th Ave, Page, AZ 86040"
+          }
+        },
+        {
+          "type": "restaurant",
+          "status": "confirmed",
+          "name": {
+            "en": "Big John's Texas BBQ",
+            "zh": "Big John's Texas BBQ"
+          },
+          "lat": 36.9152091,
+          "lng": -111.4556229,
+          "arrive": "7:19 PM",
+          "leave": "8:20 PM",
+          "website": "https://bigjohnstexasbbq.com/",
+          "placeId": "BIG_JOHNS",
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "6 min",
+                "durationZh": "6 分钟",
+                "from": "Big John's Texas BBQ, 153 S Lake Powell Blvd, Page",
+                "to": "Walmart Supercenter, 1017 Haul Rd, Page",
+                "note": {
+                  "en": "Short drive to Walmart.",
+                  "zh": "短程开车到 Walmart。"
+                },
+                "distanceM": 3000
+              }
+            ]
+          }
+        },
+        {
+          "type": "other",
+          "status": "confirmed",
+          "name": {
+            "en": "Walmart Supercenter",
+            "zh": "Walmart Supercenter"
+          },
+          "lat": 36.9048788,
+          "lng": -111.4872055,
+          "arrive": "8:26 PM",
+          "leave": "8:29 PM",
+          "website": null,
+          "placeId": "WALMART_PAGE",
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "3 min",
+                "durationZh": "3 分钟",
+                "from": "Walmart Supercenter, 1017 Haul Rd, Page",
+                "to": "Jack in the Box, 931 US-89, Page",
+                "note": {
+                  "en": "On to Jack in the Box.",
+                  "zh": "接着到 Jack in the Box。"
                 }
               }
             ]
@@ -1924,109 +1071,19 @@
           "type": "restaurant",
           "status": "confirmed",
           "name": {
-            "en": "Cameron Trading Post Dining Room",
-            "zh": "Cameron Trading Post Dining Room"
+            "en": "Jack in the Box",
+            "zh": "Jack in the Box"
           },
-          "lat": null,
-          "lng": null,
-          "arrive": "6:15 PM",
-          "leave": "7:15 PM",
-          "website": "https://camerontradingpost.com/dinner-menu.html",
-          "placeId": "CAMERON_DINING",
+          "lat": 36.903542,
+          "lng": -111.4839896,
+          "arrive": "8:29 PM",
+          "leave": "9:01 PM",
+          "website": null,
+          "placeId": "JACK_PAGE",
           "notes": {
-            "en": "Dinner. The dining room is open until 9 PM MST",
-            "zh": "晚餐（餐厅开到 9 PM MST）"
+            "en": "Late snack.",
+            "zh": "宵夜。"
           },
-          "hours": {
-            "en": "The dining room is open daily, 6 AM–9 PM MST",
-            "zh": "官网：餐厅每天 6 AM–9 PM（MST）"
-          },
-          "mustOrder": [
-            {
-              "text": {
-                "en": "Navajo Hot Beef",
-                "zh": "Navajo Hot Beef（fry bread + 烤牛肉 + gravy + 整根青辣椒，官网写的店主最爱；菜单表上没单列，点之前问一下）"
-              }
-            },
-            {
-              "text": {
-                "en": "Steak Ranchero",
-                "zh": "Steak Ranchero（ribeye + 融化芝士 + 红或青辣椒酱）"
-              }
-            },
-            {
-              "text": {
-                "en": "Combination Plate",
-                "zh": "Combination Plate（pork tamale + beef taco + cheese enchilada）"
-              }
-            },
-            {
-              "text": {
-                "en": "Fruit Pies",
-                "zh": "Fruit Pies"
-              }
-            }
-          ],
-          "founded": "1916",
-          "cuisine": {
-            "en": "Historic local",
-            "zh": "老字号本地菜"
-          },
-          "backups": [
-            {
-              "name": "El Tapatio",
-              "nameEn": "El Tapatio",
-              "placeId": "EL_TAPATIO",
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Chile Relleno / Especialty Crispy Rellenos",
-                    "zh": "Chile Relleno / Especialty Crispy Rellenos"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Fajitas",
-                    "zh": "Fajitas"
-                  }
-                }
-              ],
-              "menuSource": [
-                "https://www.eltapatiofamilyrestaurants.com/el-tapatio-5",
-                "https://www.restaurantji.com/az/page/el-tapatio-/"
-              ]
-            },
-            {
-              "name": "Big John's Texas BBQ",
-              "nameEn": "Big John's Texas BBQ",
-              "placeId": "BIG_JOHNS",
-              "website": "https://bigjohnstexasbbq.com/",
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "10. Sampler Platter",
-                    "zh": "10. Sampler Platter（brisket、pulled pork、hot link、2 根 baby back ribs + cowboy beans + 土豆沙拉/凉拌卷心菜）"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Fresh Baked Cornbread Muffin",
-                    "zh": "Fresh Baked Cornbread Muffin"
-                  }
-                }
-              ],
-              "cuisine": {
-                "en": "Historic local",
-                "zh": "老字号本地菜"
-              },
-              "menuSource": [
-                "https://bigjohnstexasbbq.com/menus/page-lake-powell-restaurant-menu/"
-              ]
-            }
-          ],
-          "menuSource": [
-            "https://camerontradingpost.com/dinner-menu.html"
-          ],
           "transit": {
             "segments": [
               {
@@ -2035,14 +1092,13 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "100 min（基准 88 min，+14%）",
-                "from": "Cameron",
-                "to": "Red Rock Motel",
-                "durationZh": "100 分钟（基准 88 min，+14%）",
-                "distanceM": 133000,
+                "duration": "10 min",
+                "durationZh": "10 分钟",
+                "from": "Jack in the Box, 931 US-89, Page",
+                "to": "Red Rock Motel and Dam Motel, 114 8th Ave, Page, AZ 86040",
                 "note": {
-                  "en": "",
-                  "zh": "US-89 N 85 mi → Page（AZ-98 不用走）→ Lake Powell Blvd → 8th Ave。整段夜路无路灯，限速内开；Cameron 加满油"
+                  "en": "Back to the motel later in the evening.",
+                  "zh": "晚上回到汽车旅馆。"
                 }
               }
             ]
@@ -2055,146 +1111,70 @@
             "en": "Red Rock Motel and Dam Motel",
             "zh": "Red Rock Motel and Dam Motel"
           },
-          "lat": 36.9177975,
-          "lng": -111.456095,
-          "arrive": "8:55 PM",
-          "leave": null,
+          "lat": null,
+          "lng": null,
+          "arrive": "11:41 PM",
+          "leave": "7:43 AM",
           "website": null,
           "placeId": "RED_ROCK_MOTEL",
-          "notes": {
-            "en": "4:00 PM self check-in",
-            "zh": "下午 4:00 自助入住"
-          },
-          "hours": {
-            "en": "Confirmed",
-            "zh": "已订"
-          },
-          "booked": true
+          "directionsQuery": {
+            "en": "Red Rock Motel and Dam Motel, 114 8th Ave, Page, AZ 86040",
+            "zh": "Red Rock Motel and Dam Motel，114 8th Ave, Page, AZ 86040"
+          }
         }
       ],
-      "section": {
-        "en": "Sedona → Grand Canyon → Page",
-        "zh": "塞多纳 → 大峡谷 → 佩奇"
-      },
       "notes": [
         {
-          "en": "SR 89A through Oak Creek Canyon, mileposts 387–390, is closed indefinitely (ADOT, Nov 12; repairs start in early 2027). Use AZ-179 south to I-17 north. Check az511.gov the night before",
-          "zh": "SR 89A Oak Creek Canyon MP 387–390 无限期封闭（ADOT 11/12，修复 2027 年初才开始）→ 走 AZ-179 S → I-17 N；出发前一晚看 az511.gov"
-        },
-        {
-          "en": "Leave at 7:15. Macy's at 8:25, 25 minutes in the south-entrance line, Visitor Center at 10:50. Use the pass in Lane 1",
-          "zh": "7:15 出发：Macy's 8:25 → 南入口排队 25 分钟 → 10:50 到 Visitor Center；用年票走 Lane 1"
-        },
-        {
-          "en": "Grandview Point is dropped. Desert View and Lipan cover that east-rim view. Lunch is lengthened to 70 minutes",
-          "zh": "Grandview Point 删掉（Desert View / Lipan 同一段东缘视角）；午餐加长到 70 分钟"
-        },
-        {
-          "en": "If you are not at Mather by 11:00, take the Blue bus to the Village and skip the Trail of Time. Skip Hopi and Lookout if you are behind",
-          "zh": "11:00 前没到 Mather → 改坐 Blue 巴士去 Village，不走 Trail of Time；Hopi/Lookout 落后就跳过"
-        },
-        {
-          "en": "Last tower ticket 3:40, last entry 4:00. Arrive at 3:09",
-          "zh": "塔楼最后发票 3:40、最后入场 4:00 → 3:09 到"
-        },
-        {
-          "en": "El Tovar: after 11/20, call to confirm lunch is running and to ask about the menu",
-          "zh": "El Tovar：11/20 后打电话确认午餐照常、菜单"
-        },
-        {
-          "en": "Night drive: fill up at the Desert View pumps, open 24 hours. After Cameron, it is 100 minutes to Page",
-          "zh": "夜路：Desert View 24h 油泵加满；Cameron 吃完再开 100 分钟到 Page"
+          "en": "Drove from Flagstaff to the South Rim for lunch at El Tovar and sunset at Navajo Point. In Page, dinner was at Big John's Texas BBQ, then a short Walmart stop and a late snack at Jack in the Box.",
+          "zh": "从 Flagstaff 开到大峡谷南缘，在 El Tovar 吃午饭，在 Navajo Point 看日落。到 Page 后在 Big John's Texas BBQ 吃晚饭，接着短暂去了 Walmart，并在 Jack in the Box 吃了宵夜。"
         }
-      ]
+      ],
+      "inbound": {
+        "segments": [
+          {
+            "mode": "drive",
+            "label": {
+              "en": "Drive",
+              "zh": "开车"
+            },
+            "duration": "70 min (baseline 63 min, +11%)",
+            "from": "Dreamcatcher Inn of Sedona",
+            "to": "Macy's European Coffeehouse & Bakery, Flagstaff",
+            "durationZh": "70 分钟（基准 63 min，+11%）",
+            "distanceM": 98000,
+            "note": {
+              "en": "",
+              "zh": "89A E → Y 环岛右转 AZ-179 S 15 mi → I-17 N（Exit 298）43 mi → Milton Rd → 市中心 Beaver St。 SR 89A Oak Creek Canyon MP 387–390 无限期封闭（ADOT），不能走 89A；市中心路边计时/免费小停车场"
+            }
+          }
+        ]
+      }
     },
     {
       "date": "2026-11-29",
       "weekday": "Sun",
       "title": {
-        "en": "Morning light at Horseshoe Bend, Ranch House, Sunday service, Lower Antelope Canyon, BirdHouse, Glen Canyon Dam, dinner at Beaver Street, Route 66, then stars at Lowell Observatory",
-        "zh": "Horseshoe Bend 晨光 → Ranch House → 主日崇拜 → Lower Antelope Canyon → BirdHouse → Glen Canyon Dam → Beaver Street 晚餐 → Route 66 → Lowell Observatory 观星"
+        "en": "Horseshoe Bend, McDonald's, Sunday service, Lower Antelope Canyon, BirdHouse, Walmart, Glen Canyon Dam, a downtown Flagstaff walk, Lowell, and Texas Roadhouse",
+        "zh": "Horseshoe Bend，麦当劳，主日崇拜，下羚羊谷，BirdHouse，Walmart，Glen Canyon 大坝，Flagstaff 市中心散步，Lowell，Texas Roadhouse"
+      },
+      "section": {
+        "en": "Page → Flagstaff",
+        "zh": "佩吉 → 弗拉格斯塔夫"
       },
       "stops": [
-        {
-          "type": "hotel",
-          "status": "confirmed",
-          "name": {
-            "en": "Red Rock Motel and Dam Motel",
-            "zh": "Red Rock Motel and Dam Motel"
-          },
-          "lat": 36.9177975,
-          "lng": -111.456095,
-          "arrive": null,
-          "leave": "7:00 AM",
-          "website": null,
-          "placeId": "RED_ROCK_MOTEL",
-          "notes": {
-            "en": "Check out 6–10 AM and load the car",
-            "zh": "退房（6–10 AM），行李上车"
-          },
-          "booked": true,
-          "transit": {
-            "segments": [
-              {
-                "mode": "drive",
-                "label": {
-                  "en": "Drive",
-                  "zh": "开车"
-                },
-                "duration": "12 min（基准 10 min，+24%）",
-                "from": "Red Rock Motel",
-                "to": "Horseshoe Bend parking",
-                "durationZh": "12 分钟（基准 10 min，+24%）",
-                "distanceM": 8000,
-                "note": {
-                  "en": "",
-                  "zh": "US-89 S 2 mi → 右转 Horseshoe Bend 停车场（日出才开门，11/29 日出约 7:13）"
-                }
-              }
-            ]
-          }
-        },
         {
           "type": "sight",
           "status": "confirmed",
           "name": {
             "en": "Horseshoe Bend Overlook",
-            "zh": "Horseshoe Bend Overlook"
+            "zh": "Horseshoe Bend 观景台"
           },
           "lat": 36.8808747,
           "lng": -111.5108627,
-          "arrive": "7:12 AM",
-          "leave": "8:30 AM",
+          "arrive": "7:50 AM",
+          "leave": "9:00 AM",
           "website": null,
           "placeId": "HORSESHOE",
-          "notes": {
-            "en": "A gentle 1 km walk to the rim, 2.4 km round trip, Horseshoe Bend in morning light",
-            "zh": "步行 1 km 到崖边（往返 2.4 km 平缓），晨光看马蹄湾"
-          },
-          "hours": {
-            "en": "NPS and the City of Page: the lot is open sunrise to sunset",
-            "zh": "NPS/City of Page：停车场日出–日落"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "The Colorado's 270-degree turn, 300 m below the rim",
-                "zh": "300 m 高崖下 Colorado River 270° 大回转"
-              }
-            },
-            {
-              "text": {
-                "en": "Morning light on the whole horseshoe. A wide lens fits it",
-                "zh": "早晨顺光，整个马蹄能完整入镜（广角）"
-              }
-            },
-            {
-              "text": {
-                "en": "Walk 100 m along the rail on either side for another angle",
-                "zh": "栏杆两侧沿崖边走 100 m 换角度"
-              }
-            }
-          ],
           "transit": {
             "segments": [
               {
@@ -2203,14 +1183,13 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "12 min（基准 9 min，+29%）",
-                "from": "Horseshoe Bend",
-                "to": "Ranch House Grille",
-                "durationZh": "12 分钟（基准 9 min，+29%）",
-                "distanceM": 8000,
+                "duration": "12 min",
+                "durationZh": "12 分钟",
+                "from": "Horseshoe Bend Overlook",
+                "to": "McDonald's, Page",
                 "note": {
-                  "en": "",
-                  "zh": "US-89 N → Navajo Dr"
+                  "en": "US-89 back into Page.",
+                  "zh": "沿 US-89 回 Page。"
                 }
               }
             ]
@@ -2220,99 +1199,15 @@
           "type": "restaurant",
           "status": "confirmed",
           "name": {
-            "en": "Ranch House Grille",
-            "zh": "Ranch House Grille"
+            "en": "McDonald's, Page",
+            "zh": "麦当劳，Page"
           },
-          "lat": 36.9205264,
-          "lng": -111.458053,
-          "arrive": "8:42 AM",
-          "leave": "9:38 AM",
+          "lat": 36.9056861,
+          "lng": -111.4845868,
+          "arrive": "9:01 AM",
+          "leave": "9:36 AM",
           "website": null,
-          "placeId": "RANCH_HOUSE",
-          "notes": {
-            "en": "A large breakfast",
-            "zh": "早餐（份量大）"
-          },
-          "hours": {
-            "en": "Daily 6 AM–2 PM, from several sources",
-            "zh": "每天 6 AM–2 PM（多来源）"
-          },
-          "mustOrder": [
-            {
-              "text": {
-                "en": "Southwest Country Fried Steak",
-                "zh": "Southwest Country Fried Steak（盖招牌 pork chile verde）"
-              }
-            },
-            {
-              "text": {
-                "en": "Huevos Rancheros",
-                "zh": "Huevos Rancheros（pork chile verde）"
-              }
-            },
-            {
-              "text": {
-                "en": "Biscuits & Gravy",
-                "zh": "Biscuits & Gravy"
-              }
-            }
-          ],
-          "cuisine": {
-            "en": "Historic local",
-            "zh": "老字号本地菜"
-          },
-          "backups": [
-            {
-              "name": "Lake Powell Espresso",
-              "nameEn": "Lake Powell Espresso",
-              "placeId": "LP_ESPRESSO",
-              "website": "https://lpespresso.com/",
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Breakfast Burrito",
-                    "zh": "Breakfast Burrito（bacon 或 chorizo）"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Latte",
-                    "zh": "Latte"
-                  }
-                }
-              ],
-              "menuSource": [
-                "https://lpespresso.com/menu-2024"
-              ]
-            },
-            {
-              "name": "Rustic Thistle Eats",
-              "nameEn": "Rustic Thistle Eats",
-              "placeId": "RUSTIC_THISTLE",
-              "website": "https://rusticthistleeats.com/",
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Southern Shrimp and Grits",
-                    "zh": "Southern Shrimp and Grits"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Biscuits & Gravy",
-                    "zh": "Biscuits & Gravy"
-                  }
-                }
-              ],
-              "menuSource": [
-                "https://rusticthistleeats.com/"
-              ]
-            }
-          ],
-          "menuSource": [
-            "https://www.yelp.com/biz/ranch-house-grille-page",
-            "https://ranchhousegrille.com/menu/"
-          ],
+          "placeId": "MCD_PAGE",
           "transit": {
             "segments": [
               {
@@ -2321,14 +1216,13 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "6 min（基准 3 min，+114%）",
-                "from": "Ranch House Grille",
+                "duration": "4 min",
+                "durationZh": "4 分钟",
+                "from": "McDonald's, Page",
                 "to": "Lake Powell Church of the Nazarene",
-                "durationZh": "6 分钟（基准 3 min，+114%）",
-                "distanceM": 1300,
                 "note": {
-                  "en": "",
-                  "zh": "Navajo Dr → Lake Powell Blvd S"
+                  "en": "Across Page to the church.",
+                  "zh": "穿过 Page 到教堂。"
                 }
               }
             ]
@@ -2343,18 +1237,10 @@
           },
           "lat": 36.9143236,
           "lng": -111.4528169,
-          "arrive": "9:44 AM",
-          "leave": "11:10 AM",
+          "arrive": "9:40 AM",
+          "leave": "11:20 AM",
           "website": null,
           "placeId": "NAZARENE",
-          "notes": {
-            "en": "Sunday service at 10:00 AM. Leave at 11:10 even if it is still going. Slip out quietly after the sermon",
-            "zh": "主日崇拜 10:00 AM（传统礼拜）；11:10 一定要离开（如礼拜还没结束，讲道后安静离场）"
-          },
-          "hours": {
-            "en": "Church site: Sunday at 10 AM and 6 PM. Call ahead and ask what time it usually ends",
-            "zh": "教会网站：主日 10 AM、6 PM · 先打电话问通常几点结束"
-          },
           "transit": {
             "segments": [
               {
@@ -2363,9 +1249,9 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "15 min（基准 12 min，+23%）",
-                "from": "Church",
-                "to": "Dixie's Lower Antelope Canyon Tours",
+                "duration": "15 min (baseline 12 min, +23%)",
+                "from": "Lake Powell Church of the Nazarene",
+                "to": "Lower Antelope Canyon (Dixie's)",
                 "durationZh": "15 分钟（基准 12 min，+23%）",
                 "distanceM": 8000,
                 "note": {
@@ -2380,44 +1266,15 @@
           "type": "sight",
           "status": "confirmed",
           "name": {
-            "en": "Lower Antelope Canyon (Dixie's tour)",
-            "zh": "Lower Antelope Canyon (Dixie's tour)"
+            "en": "Lower Antelope Canyon (Dixie's)",
+            "zh": "下羚羊谷（Dixie's）"
           },
           "lat": 36.9026999,
           "lng": -111.4113945,
-          "arrive": "11:25 AM",
-          "leave": "1:55 PM",
+          "arrive": "11:28 AM",
+          "leave": "1:32 PM",
           "website": null,
           "placeId": "DIXIES",
-          "notes": {
-            "en": "Check in before 11:30. The site asks for 45 minutes early. The 12:15 tour is 60–90 minutes, plus a 10-minute walk back to the kiosk. Leave by 1:55 at the latest",
-            "zh": "11:30 前 check-in（官网：提前 45 分钟）→ 12:15 导览 60–90 分钟 + 步行 10 分钟回服务亭；最晚 1:55 离开"
-          },
-          "hours": {
-            "en": "Confirmed. The site says the tour is 60–90 minutes and asks you to check in 45 minutes early",
-            "zh": "已订；官网：导览 60–90 分钟，提前 45 分钟 check-in"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Light in the slot and the wave-shaped sandstone",
-                "zh": "窄缝里的光线与'波浪'砂岩壁"
-              }
-            },
-            {
-              "text": {
-                "en": "Lower Antelope is a V-shaped slot reached by stairs below ground level",
-                "zh": "Lower 是走楼梯下到地面以下的 V 形缝隙"
-              }
-            },
-            {
-              "text": {
-                "en": "The guide shows how to set a phone for the light",
-                "zh": "导游会教手机拍光的设定"
-              }
-            }
-          ],
-          "booked": true,
           "transit": {
             "segments": [
               {
@@ -2426,9 +1283,9 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "15 min（基准 13 min，+17%）",
-                "from": "Dixie's",
-                "to": "BirdHouse",
+                "duration": "15 min (baseline 13 min, +17%)",
+                "from": "Lower Antelope Canyon (Dixie's)",
+                "to": "BirdHouse, Page",
                 "durationZh": "15 分钟（基准 13 min，+17%）",
                 "distanceM": 9000,
                 "note": {
@@ -2443,96 +1300,15 @@
           "type": "restaurant",
           "status": "confirmed",
           "name": {
-            "en": "BirdHouse",
-            "zh": "BirdHouse"
+            "en": "BirdHouse, Page",
+            "zh": "BirdHouse，Page"
           },
           "lat": 36.9190544,
           "lng": -111.4591645,
-          "arrive": "2:10 PM",
-          "leave": "2:55 PM",
+          "arrive": "1:40 PM",
+          "leave": "2:42 PM",
           "website": "https://www.birdhouseaz.com/",
           "placeId": "BIRDHOUSE",
-          "notes": {
-            "en": "Lunch",
-            "zh": "午餐"
-          },
-          "hours": {
-            "en": "⚠ The same page says Monday–Sunday 11–9 and also says Sunday is closed. Call before you leave. If it is closed, go to El Tapatio (Sunday 10–10)",
-            "zh": "⚠ 官网同页写'周一–周日 11–9'又写'周日休' → 出发前打电话；没开就去 El Tapatio（周日 10–10）"
-          },
-          "mustOrder": [
-            {
-              "text": {
-                "en": "Chicken Box / Half Chicken",
-                "zh": "Chicken Box / Half Chicken（Original、Very Spicy 或 Honey Butter 口味）"
-              }
-            },
-            {
-              "text": {
-                "en": "The Best Chicken Sandwich",
-                "zh": "The Best Chicken Sandwich（brioche + 2 条 tenders + BirdHouse sauce）"
-              }
-            },
-            {
-              "text": {
-                "en": "Honey Butter Chicken Sandwich",
-                "zh": "Honey Butter Chicken Sandwich"
-              }
-            },
-            {
-              "text": {
-                "en": "Mac-N-Cheese & Gravy / Milk Glazed Donut Holes",
-                "zh": "Mac-N-Cheese & Gravy / Milk Glazed Donut Holes"
-              }
-            }
-          ],
-          "cuisine": {
-            "en": "Historic local",
-            "zh": "老字号本地菜"
-          },
-          "backups": [
-            {
-              "name": "El Tapatio",
-              "nameEn": "El Tapatio",
-              "placeId": "EL_TAPATIO",
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Chile Relleno / Especialty Crispy Rellenos",
-                    "zh": "Chile Relleno / Especialty Crispy Rellenos"
-                  }
-                }
-              ],
-              "menuSource": [
-                "https://www.eltapatiofamilyrestaurants.com/el-tapatio-5"
-              ]
-            },
-            {
-              "name": "Big John's Texas BBQ",
-              "nameEn": "Big John's Texas BBQ",
-              "placeId": "BIG_JOHNS",
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "10. Sampler Platter",
-                    "zh": "10. Sampler Platter"
-                  }
-                }
-              ],
-              "cuisine": {
-                "en": "Historic local",
-                "zh": "老字号本地菜"
-              },
-              "menuSource": [
-                "https://bigjohnstexasbbq.com/menus/page-lake-powell-restaurant-menu/"
-              ]
-            }
-          ],
-          "menuSource": [
-            "https://www.menuguide.com/AZ/Page/BirdHouse",
-            "https://www.restaurantji.com/az/page/birdhouse-/",
-            "https://www.birdhouseaz.com/"
-          ],
           "transit": {
             "segments": [
               {
@@ -2541,14 +1317,46 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "7 min（基准 4 min，+59%）",
-                "from": "BirdHouse",
-                "to": "Glen Canyon Dam Overlook",
-                "durationZh": "7 分钟（基准 4 min，+59%）",
-                "distanceM": 2700,
+                "duration": "7 min",
+                "durationZh": "7 分钟",
+                "from": "BirdHouse, Page",
+                "to": "Walmart Supercenter, 1017 Haul Rd, Page",
                 "note": {
-                  "en": "",
-                  "zh": "US-89 N 过 Carl Hayden VC 前 → 左转 Scenic View Rd；免费"
+                  "en": "Across Page to Walmart.",
+                  "zh": "穿过 Page 到 Walmart。"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "other",
+          "status": "confirmed",
+          "name": {
+            "en": "Walmart Supercenter",
+            "zh": "Walmart Supercenter"
+          },
+          "lat": 36.9048788,
+          "lng": -111.4872055,
+          "arrive": "2:49 PM",
+          "leave": "3:13 PM",
+          "website": null,
+          "placeId": "WALMART_PAGE",
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "3 min",
+                "durationZh": "3 分钟",
+                "from": "Walmart Supercenter, 1017 Haul Rd, Page",
+                "to": "Glen Canyon Dam Overlook",
+                "note": {
+                  "en": "US-89 to the dam overlook.",
+                  "zh": "沿 US-89 到大坝观景台。"
                 }
               }
             ]
@@ -2559,36 +1367,14 @@
           "status": "confirmed",
           "name": {
             "en": "Glen Canyon Dam Overlook",
-            "zh": "Glen Canyon Dam Overlook"
+            "zh": "Glen Canyon 大坝观景台"
           },
           "lat": 36.9236351,
           "lng": -111.4770849,
-          "arrive": "3:02 PM",
-          "leave": "3:16 PM",
+          "arrive": "3:16 PM",
+          "leave": "3:36 PM",
           "website": null,
           "placeId": "GC_DAM",
-          "notes": {
-            "en": "Walk 300 m down to the rock terrace for the dam. 15 minutes. Skip it if the tour runs late",
-            "zh": "步行 300 m 下到岩台看大坝（15 分钟；导览拖晚就跳过）"
-          },
-          "hours": {
-            "en": "Outdoors",
-            "zh": "户外"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "The 216 m concrete arch dam framed with Glen Canyon Bridge",
-                "zh": "216 m 高的混凝土拱坝与 Glen Canyon Bridge 同框"
-              }
-            },
-            {
-              "text": {
-                "en": "The green Colorado below the dam",
-                "zh": "坝下翠绿色的 Colorado River"
-              }
-            }
-          ],
           "transit": {
             "segments": [
               {
@@ -2597,9 +1383,9 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "160 min（基准 143 min，+12%）",
+                "duration": "160 min (baseline 143 min, +12%)",
                 "from": "Glen Canyon Dam Overlook",
-                "to": "Beaver Street Brewery (Flagstaff)",
+                "to": "Downtown Flagstaff, Beaver Street, Leroux, and Old Town Shops",
                 "durationZh": "160 分钟（基准 143 min，+12%）",
                 "distanceM": 216000,
                 "note": {
@@ -2611,150 +1397,22 @@
           }
         },
         {
-          "type": "restaurant",
-          "status": "confirmed",
-          "name": {
-            "en": "Beaver Street Brewery",
-            "zh": "Beaver Street Brewery"
-          },
-          "lat": 35.1965239,
-          "lng": -111.6513388,
-          "arrive": "5:56 PM",
-          "leave": "7:05 PM",
-          "website": "https://beaverstreetbrewery.com/",
-          "placeId": "BEAVER_ST",
-          "notes": {
-            "en": "Dinner. It closes at 9 PM on Sunday, so arriving early avoids a rush",
-            "zh": "晚餐（周日 9 PM 打烊，早到不赶）"
-          },
-          "hours": {
-            "en": "Sunday 11 AM–9 PM",
-            "zh": "周日 11 AM–9 PM"
-          },
-          "mustOrder": [
-            {
-              "text": {
-                "en": "Wood-fired pizza: Enchanted Forest or Mexican Street Pizza",
-                "zh": "Wood-fired pizza：Enchanted Forest 或 Mexican Street Pizza"
-              }
-            },
-            {
-              "text": {
-                "en": "Brewer's Platter",
-                "zh": "Brewer's Platter（bratwurst + Louisiana hot link + 红卷心菜 + 苹果酱 + 土豆泥）"
-              }
-            },
-            {
-              "text": {
-                "en": "Railhead Red",
-                "zh": "Railhead Red（招牌 Special Bitter）/ Hopshot Red IPA"
-              }
-            }
-          ],
-          "founded": "1994",
-          "cuisine": {
-            "en": "Historic local",
-            "zh": "老字号本地菜"
-          },
-          "backups": [
-            {
-              "name": "Pizzicletta",
-              "nameEn": "Pizzicletta",
-              "placeId": "PIZZICLETTA",
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Margherita",
-                    "zh": "Margherita（Bianco DiNapoli 番茄、house mozzarella、basil）"
-                  }
-                }
-              ],
-              "menuSource": [
-                "https://www.pizzicletta.com/menu",
-                "https://pizzicletta.square.site/product/margherita/505"
-              ]
-            },
-            {
-              "name": "Black Bart's Steakhouse",
-              "nameEn": "Black Bart's Steakhouse",
-              "placeId": "BLACK_BARTS",
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Prime Rib",
-                    "zh": "Prime Rib（8 oz / 12 oz）"
-                  }
-                }
-              ],
-              "cuisine": {
-                "en": "Historic local",
-                "zh": "老字号本地菜"
-              },
-              "menuSource": [
-                "https://www.blackbartssteakhouse.com/entrees.php"
-              ]
-            }
-          ],
-          "menuSource": [
-            "https://beaverstreetbrewery.com/menu/",
-            "https://beaverstreetbrewery.com/"
-          ],
-          "transit": {
-            "segments": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "6 min（基准 4 min，+50%）",
-                "from": "Beaver Street Brewery",
-                "to": "Route 66 & Flagstaff depot",
-                "durationZh": "6 分钟（基准 4 min，+50%）",
-                "distanceM": 300,
-                "note": {
-                  "en": "",
-                  "zh": "Beaver St 往北 300 m 到 Route 66 和 1926 年老火车站，看一眼就回"
-                }
-              }
-            ]
-          }
-        },
-        {
           "type": "sight",
           "status": "confirmed",
           "name": {
-            "en": "Historic Downtown Flagstaff · Route 66",
-            "zh": "Historic Downtown Flagstaff · Route 66"
+            "en": "Downtown Flagstaff, Beaver Street, Leroux, and Old Town Shops",
+            "zh": "Flagstaff 市中心，Beaver Street、Leroux 和 Old Town Shops"
           },
-          "lat": 35.198,
-          "lng": -111.6495,
-          "arrive": "7:11 PM",
-          "leave": "7:13 PM",
+          "lat": 35.1989177,
+          "lng": -111.6482676,
+          "arrive": "5:47 PM",
+          "leave": "6:59 PM",
           "website": null,
-          "placeId": "FLAG_DOWNTOWN",
+          "placeId": "FLAG_WALK",
           "notes": {
-            "en": "Five minutes after dinner: Route 66 and the old station, then walk back to the car",
-            "zh": "饭后 5 分钟：Route 66 + 老火车站（看完走回车）"
+            "en": "A walk, not dinner.",
+            "zh": "散步，不是晚餐。"
           },
-          "hours": {
-            "en": "Outdoors",
-            "zh": "户外"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "The Hotel Monte Vista neon sign on Route 66",
-                "zh": "Route 66 上的 Hotel Monte Vista 霓虹招牌"
-              }
-            },
-            {
-              "text": {
-                "en": "The 1926 station, with BNSF freight trains passing",
-                "zh": "1926 年火车站（BNSF 货运列车经过）"
-              }
-            }
-          ],
           "transit": {
             "segments": [
               {
@@ -2763,8 +1421,8 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "12 min（基准 7 min，+71%）",
-                "from": "Downtown Flagstaff",
+                "duration": "12 min (baseline 7 min, +71%)",
+                "from": "Downtown Flagstaff, Beaver Street, Leroux, and Old Town Shops",
                 "to": "Lowell Observatory",
                 "durationZh": "12 分钟（基准 7 min，+71%）",
                 "distanceM": 2900,
@@ -2778,45 +1436,17 @@
         },
         {
           "type": "sight",
-          "status": "tentative",
+          "status": "confirmed",
           "name": {
             "en": "Lowell Observatory",
             "zh": "Lowell Observatory"
           },
           "lat": 35.2016874,
           "lng": -111.665276,
-          "arrive": "7:25 PM",
-          "leave": "9:35 PM",
+          "arrive": "7:11 PM",
+          "leave": "7:46 PM",
           "website": "https://lowell.edu/visit/",
           "placeId": "LOWELL",
-          "notes": {
-            "en": "Where Pluto was found. After dark, telescopes on the Giovale Open Deck if it is clear, plus the Pluto Discovery Telescope",
-            "zh": "冥王星发现地：天黑后 Giovale Open Deck 望远镜观星（晴天），加 Pluto Discovery Telescope"
-          },
-          "hours": {
-            "en": "Site: Sunday 12–10 PM. Closed Tuesday and Thanksgiving. A ticket can be used again the same day",
-            "zh": "官网：周日 12–10 PM（周二休、感恩节休）；门票当天可重复进出"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "The Pluto Discovery Telescope, which found Pluto in 1930",
-                "zh": "1930 年发现冥王星的 Pluto Discovery Telescope"
-              }
-            },
-            {
-              "text": {
-                "en": "The 1896 Clark Refractor dome",
-                "zh": "1896 年 Clark Refractor 圆顶"
-              }
-            },
-            {
-              "text": {
-                "en": "Flagstaff was the world's first International Dark Sky City. On a clear night, the Milky Way and Saturn",
-                "zh": "Flagstaff 是世界第一个'国际暗夜城市'，晴天看银河/土星"
-              }
-            }
-          ],
           "transit": {
             "segments": [
               {
@@ -2825,14 +1455,46 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "12 min（基准 10 min，+22%）",
+                "duration": "28 min",
+                "durationZh": "28 分钟",
                 "from": "Lowell Observatory",
-                "to": "Ramada by Wyndham Flagstaff East",
-                "durationZh": "12 分钟（基准 10 min，+22%）",
-                "distanceM": 5500,
+                "to": "Texas Roadhouse, 2201 E Route 66, Flagstaff",
                 "note": {
-                  "en": "",
-                  "zh": "Mars Hill Rd 下山 → Route 66 E → Butler Ave → Lucky Ln"
+                  "en": "Down Mars Hill to Route 66, then east.",
+                  "zh": "从 Mars Hill 下山到 Route 66，再往东。"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "restaurant",
+          "status": "confirmed",
+          "name": {
+            "en": "Texas Roadhouse",
+            "zh": "Texas Roadhouse"
+          },
+          "lat": 35.2031156,
+          "lng": -111.6153857,
+          "arrive": "8:14 PM",
+          "leave": "9:27 PM",
+          "website": null,
+          "placeId": "TEXAS_ROADHOUSE",
+          "transit": {
+            "segments": [
+              {
+                "mode": "drive",
+                "label": {
+                  "en": "Drive",
+                  "zh": "开车"
+                },
+                "duration": "4 min",
+                "durationZh": "4 分钟",
+                "from": "Texas Roadhouse, 2201 E Route 66, Flagstaff",
+                "to": "Ramada by Wyndham Flagstaff East, 2350 E Lucky Ln, Flagstaff, AZ 86004",
+                "note": {
+                  "en": "On to the Ramada.",
+                  "zh": "接着到 Ramada。"
                 }
               }
             ]
@@ -2845,80 +1507,70 @@
             "en": "Ramada by Wyndham Flagstaff East",
             "zh": "Ramada by Wyndham Flagstaff East"
           },
-          "lat": 35.1935621,
-          "lng": -111.6217699,
-          "arrive": "9:47 PM",
-          "leave": null,
+          "lat": null,
+          "lng": null,
+          "arrive": "9:31 PM",
+          "leave": "9:09 AM",
           "website": null,
           "placeId": "RAMADA",
-          "notes": {
-            "en": "Check in. Elevation is 2,100 m and the night is below freezing",
-            "zh": "入住（海拔 2,100 m，夜间低于 0°C）"
-          },
-          "hours": {
-            "en": "Confirmed",
-            "zh": "已订"
-          },
-          "booked": true
+          "directionsQuery": {
+            "en": "Ramada by Wyndham Flagstaff East, 2350 E Lucky Ln, Flagstaff, AZ 86004",
+            "zh": "Ramada by Wyndham Flagstaff East，2350 E Lucky Ln, Flagstaff, AZ 86004"
+          }
         }
       ],
-      "section": {
-        "en": "Page → Flagstaff",
-        "zh": "佩奇 → 弗拉格斯塔夫"
-      },
       "notes": [
         {
-          "en": "Check in at Dixie's 45 minutes early, so leave church at 11:10. The tour is 60–90 minutes. Leave by 1:55 at the latest",
-          "zh": "Dixie's 要提前 45 分钟 check-in → 11:10 离开教会；导览 60–90 分钟，最晚 1:55 离开"
-        },
-        {
-          "en": "Church: ask what time the service usually ends",
-          "zh": "教会：先问礼拜通常几点结束"
-        },
-        {
-          "en": "BirdHouse: the site contradicts itself about Sunday. Call before you leave. If it is closed, go to El Tapatio",
-          "zh": "BirdHouse：官网周日营业自相矛盾，出发前打电话；没开就去 El Tapatio"
-        },
-        {
-          "en": "No stop at Cameron. Dinner was there on Saturday. Eat first, then Lowell, so it is fully dark for the stars",
-          "zh": "不再停 Cameron（周六晚餐已去过）；先吃晚饭再上 Lowell，天全黑观星"
-        },
-        {
-          "en": "Flagstaff nights are below freezing. Dress warmly for Lowell",
-          "zh": "Flagstaff 夜间低于 0°C，Lowell 观星要穿厚外套"
+          "en": "Horseshoe Bend in the morning, then McDonald's, church, Lower Antelope Canyon, BirdHouse, and the dam before the drive to Flagstaff. A downtown walk, Lowell, and dinner at Texas Roadhouse.",
+          "zh": "早上去了 Horseshoe Bend，然后是麦当劳、主日崇拜、下羚羊谷、BirdHouse 和大坝，再开去 Flagstaff。市中心散步、Lowell，晚餐在 Texas Roadhouse。"
         }
-      ]
+      ],
+      "inbound": {
+        "segments": [
+          {
+            "mode": "drive",
+            "label": {
+              "en": "Drive",
+              "zh": "开车"
+            },
+            "duration": "12 min (baseline 10 min, +24%)",
+            "from": "Red Rock Motel and Dam Motel",
+            "to": "Horseshoe Bend Overlook",
+            "durationZh": "12 分钟（基准 10 min，+24%）",
+            "distanceM": 8000,
+            "note": {
+              "en": "",
+              "zh": "US-89 S 2 mi → 右转 Horseshoe Bend 停车场（日出才开门，11/29 日出约 7:13）"
+            }
+          }
+        ]
+      }
     },
     {
       "date": "2026-11-30",
       "weekday": "Mon",
       "title": {
-        "en": "Montezuma Castle opens at 9, then pick up the pie at Rock Springs, return the car at 12:00, and have lunch at Four Peaks in Phoenix",
-        "zh": "Montezuma Castle 9 点开门 → Rock Springs 取派 → 12:00 还车 → PHX Four Peaks 午餐 →"
+        "en": "Montezuma Castle, Cactus view point in New River, then Phoenix Sky Harbor",
+        "zh": "Montezuma Castle，New River 的 Cactus 观景点，然后到凤凰城天港机场"
+      },
+      "section": {
+        "en": "Flagstaff → Phoenix",
+        "zh": "弗拉格斯塔夫 → 凤凰城"
       },
       "stops": [
         {
-          "type": "hotel",
+          "type": "sight",
           "status": "confirmed",
           "name": {
-            "en": "Ramada by Wyndham Flagstaff East",
-            "zh": "Ramada by Wyndham Flagstaff East"
+            "en": "Montezuma Castle National Monument",
+            "zh": "Montezuma Castle 国家纪念地"
           },
-          "lat": 35.1935621,
-          "lng": -111.6217699,
-          "arrive": "7:00 AM",
-          "leave": "7:50 AM",
-          "website": null,
-          "placeId": "RAMADA",
-          "notes": {
-            "en": "Breakfast included, then check out",
-            "zh": "含早餐 → 退房"
-          },
-          "hours": {
-            "en": "Breakfast is included. ⚠ Breakfast hours are not confirmed",
-            "zh": "含早餐（早餐时段 ⚠ 未核实）"
-          },
-          "booked": true,
+          "lat": 34.6130884,
+          "lng": -111.8366661,
+          "arrive": "9:57 AM",
+          "leave": "10:35 AM",
+          "website": "https://www.nps.gov/moca/",
+          "placeId": "MONTEZUMA",
           "transit": {
             "segments": [
               {
@@ -2927,14 +1579,13 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "62 min（基准 56 min，+10%）",
-                "from": "Ramada",
-                "to": "Montezuma Castle",
-                "durationZh": "62 分钟（基准 56 min，+10%）",
-                "distanceM": 89000,
+                "duration": "47 min",
+                "durationZh": "47 分钟",
+                "from": "Montezuma Castle National Monument",
+                "to": "Cactus view point, 3906 W New River Rd, New River, AZ 85087",
                 "note": {
-                  "en": "",
-                  "zh": "I-40 W → I-17 S 50 mi → Exit 289 → Montezuma Castle Rd；免费"
+                  "en": "I-17 south toward New River. Rock Springs was not a stop.",
+                  "zh": "沿 I-17 往南到 New River。没有在 Rock Springs 停留。"
                 }
               }
             ]
@@ -2944,37 +1595,15 @@
           "type": "sight",
           "status": "confirmed",
           "name": {
-            "en": "Montezuma Castle National Monument",
-            "zh": "Montezuma Castle National Monument"
+            "en": "Cactus view point",
+            "zh": "Cactus 观景点"
           },
-          "lat": 34.6130884,
-          "lng": -111.8366661,
-          "arrive": "8:52 AM",
-          "leave": "9:35 AM",
-          "website": "https://www.nps.gov/moca/",
-          "placeId": "MONTEZUMA",
-          "notes": {
-            "en": "Go in when it opens at 9. The paved loop is 0.5 km and takes 35 minutes",
-            "zh": "9 点开门即进，铺装环线 0.5 km（35 分钟）"
-          },
-          "hours": {
-            "en": "November, daily 9 AM–4:45 PM, closed only on Thanksgiving",
-            "zh": "11 月每天 9 AM–4:45 PM（仅感恩节关）"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Sinagua cliff dwelling, 5 stories and 20 rooms, about 1100–1425, 30 m up the cliff",
-                "zh": "悬崖 30 m 高处 Sinagua 人 5 层 20 间的崖居（约 1100–1425 年）"
-              }
-            },
-            {
-              "text": {
-                "en": "The short Beaver Creek loop under the sycamores",
-                "zh": "梧桐溪边的 Beaver Creek 小环线"
-              }
-            }
-          ],
+          "lat": 33.9148997,
+          "lng": -112.1442907,
+          "arrive": "11:22 AM",
+          "leave": "11:52 AM",
+          "website": null,
+          "placeId": "CACTUS_VIEW",
           "transit": {
             "segments": [
               {
@@ -2983,177 +1612,13 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "57 min（基准 51 min，+11%）",
-                "from": "Montezuma Castle",
-                "to": "Rock Springs Cafe (PieBox pickup)",
-                "durationZh": "57 分钟（基准 51 min，+11%）",
-                "distanceM": 81000,
+                "duration": "41 min",
+                "durationZh": "41 分钟",
+                "from": "Cactus view point, 3906 W New River Rd, New River, AZ 85087",
+                "to": "Phoenix Sky Harbor International Airport",
                 "note": {
-                  "en": "",
-                  "zh": "I-17 S 47 mi → Exit 242"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "type": "restaurant",
-          "status": "tentative",
-          "name": {
-            "en": "Rock Springs Cafe – PieBox (pie pickup only)",
-            "zh": "Rock Springs Cafe – PieBox (pie pickup only)"
-          },
-          "lat": 34.0485448,
-          "lng": -112.1494018,
-          "arrive": "10:32 AM",
-          "leave": "10:42 AM",
-          "website": null,
-          "placeId": "ROCK_SPRINGS",
-          "notes": {
-            "en": "Pick up the whole pie only, 10 minutes. Do not sit down to eat",
-            "zh": "只取预订好的整个派（10 分钟），不坐下吃"
-          },
-          "hours": {
-            "en": "Daily 7 AM–8 PM",
-            "zh": "每天 7 AM–8 PM"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "The PieBox window",
-                "zh": "PieBox 橱窗"
-              }
-            }
-          ],
-          "mustOrder": [
-            {
-              "text": {
-                "en": "Thanksgiving Dinner",
-                "zh": "Thanksgiving Dinner（11/26 限定套餐：turkey、garlic mashed potatoes、gravy、yams、cornbread stuffing、cranberry sauce、dinner roll + a slice of pie）"
-              }
-            },
-            {
-              "text": {
-                "en": "JD Pecan Pie",
-                "zh": "JD Pecan Pie（招牌 Jack Daniel's 山核桃派）"
-              }
-            },
-            {
-              "text": {
-                "en": "Banana Cream Pie / Apple Crumb Pie",
-                "zh": "Banana Cream Pie / Apple Crumb Pie"
-              }
-            }
-          ],
-          "founded": "1918",
-          "cuisine": {
-            "en": "Historic local",
-            "zh": "老字号本地菜"
-          },
-          "backups": [
-            {
-              "name": "Matt's Big Breakfast (PHX T4, B concourse)",
-              "nameEn": "Matt's Big Breakfast (PHX T4, B concourse)",
-              "placeId": "MATTS_PHX",
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "The Chop & Chick",
-                    "zh": "The Chop & Chick（猪排+2 蛋）"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Griddlecakes",
-                    "zh": "Griddlecakes"
-                  }
-                }
-              ],
-              "founded": "2005",
-              "cuisine": {
-                "en": "Historic local",
-                "zh": "老字号本地菜"
-              },
-              "menuSource": [
-                "https://mattsbigbreakfast.com/menu/",
-                "https://www.skyharbor.com/at-the-airport/food-drinks/matts-big-breakfast-324/"
-              ]
-            },
-            {
-              "name": "The Hudson",
-              "nameEn": "The Hudson",
-              "placeId": "HUDSON",
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Thanksgiving Day Menu",
-                    "zh": "Thanksgiving Day Menu（官网页面，菜品现场看）"
-                  }
-                }
-              ],
-              "menuSource": [
-                "https://www.thehudsonsedona.com/menus/thanksgiving-day-menu"
-              ]
-            }
-          ],
-          "menuSource": [
-            "https://rockspringscafe.com/featured-upcoming/thanksgiving-dinner-at-the-rock-2/",
-            "https://rockspringscafe.com/shop/"
-          ],
-          "transit": {
-            "segments": [
-              {
-                "mode": "drive",
-                "label": {
-                  "en": "Drive",
-                  "zh": "开车"
-                },
-                "duration": "66 min（基准 59 min，+11%）",
-                "from": "Rock Springs Cafe",
-                "to": "PHX Rental Car Center (加油后还车)",
-                "durationZh": "66 分钟（基准 59 min，+11%）",
-                "distanceM": 78000,
-                "note": {
-                  "en": "",
-                  "zh": "I-17 S 40 mi → I-10 E → AZ-143/Sky Harbor 出口跟 Rental Car Return 标志；还车前在附近加满油"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "type": "rental",
-          "status": "confirmed",
-          "name": {
-            "en": "Avis – PHX Rental Car Center",
-            "zh": "Avis – PHX Rental Car Center"
-          },
-          "lat": 33.4303846,
-          "lng": -112.0455742,
-          "arrive": "11:48 AM",
-          "leave": "11:58 AM",
-          "website": null,
-          "placeId": "PHX_RCC",
-          "notes": {
-            "en": "Return the car. The drop-off is 12:00 PM. Arrive at 11:48",
-            "zh": "还车（订单 12:00 PM，11:48 到）"
-          },
-          "booked": true,
-          "transit": {
-            "segments": [
-              {
-                "mode": "train",
-                "label": {
-                  "en": "Sky Train",
-                  "zh": "机场列车"
-                },
-                "duration": "15 min（基准 13 min，+15%）",
-                "from": "PHX Rental Car Center",
-                "to": "PHX T4",
-                "durationZh": "15 分钟（基准 13 min，+15%）",
-                "note": {
-                  "en": "",
-                  "zh": "PHX Sky Train → Terminal 4（Level 3 直通安检）"
+                  "en": "I-17 south to Sky Harbor.",
+                  "zh": "沿 I-17 往南到天港机场。"
                 }
               }
             ]
@@ -3163,973 +1628,61 @@
           "type": "airport",
           "status": "confirmed",
           "name": {
-            "en": "Phoenix Sky Harbor T4 (A/B concourse)",
-            "zh": "Phoenix Sky Harbor T4 (A/B concourse)"
+            "en": "Phoenix Sky Harbor International Airport",
+            "zh": "凤凰城天港机场"
           },
           "lat": 33.4328486,
           "lng": -112.0067915,
-          "arrive": "12:13 PM",
-          "leave": "3:29 PM",
+          "arrive": "12:33 PM",
+          "leave": "3:30 PM",
           "website": null,
           "placeId": "PHX",
-          "notes": {
-            "en": "Security at T4, then lunch at Four Peaks (A20), departing 3:29 PM and arriving at JFK at 10:14 PM ET",
-            "zh": "T4 安检 → 午餐 Four Peaks（A20，见）→ 3:29 PM 起飞 → JFK 10:14 PM ET"
-          },
-          "hours": {
-            "en": "Flight confirmed",
-            "zh": "航班已订"
-          },
-          "booked": true
+          "transit": {
+            "segments": [
+              {
+                "mode": "flight",
+                "label": {
+                  "en": "Flight",
+                  "zh": "飞机"
+                },
+                "from": "Phoenix Sky Harbor",
+                "to": "New York",
+                "note": {
+                  "en": "Departure.",
+                  "zh": "起飞离开。"
+                }
+              }
+            ]
+          }
         }
       ],
-      "section": {
-        "en": "Flagstaff → Camp Verde → Phoenix",
-        "zh": "弗拉格斯塔夫 → 坎普弗德 → 凤凰城"
-      },
       "notes": [
         {
-          "en": "Plan A: return the Avis car at 12:00 PM at 12:00 PM. Do not change the time",
-          "zh": "已定方案 A：按 Avis 订单 12:00 PM 还车（不改时间、不加费）"
-        },
-        {
-          "en": "Montezuma is shortened to 35 minutes. Arrive at the car return at 11:48, including 10 minutes for fuel",
-          "zh": "Montezuma 缩短为 35 分钟；11:48 到还车点（含加油 10 分钟）"
+          "en": "Montezuma Castle in the morning, then Cactus view point in New River, and on to Phoenix Sky Harbor.",
+          "zh": "上午去了 Montezuma Castle，然后在 New River 的 Cactus 观景点停留，再到凤凰城天港机场。"
         }
-      ]
+      ],
+      "inbound": {
+        "segments": [
+          {
+            "mode": "drive",
+            "label": {
+              "en": "Drive",
+              "zh": "开车"
+            },
+            "duration": "62 min (baseline 56 min, +10%)",
+            "from": "Ramada by Wyndham Flagstaff East",
+            "to": "Montezuma Castle National Monument",
+            "durationZh": "62 分钟（基准 56 min，+10%）",
+            "distanceM": 89000,
+            "note": {
+              "en": "",
+              "zh": "I-40 W → I-17 S 50 mi → Exit 289 → Montezuma Castle Rd；免费"
+            }
+          }
+        ]
+      }
     }
   ],
-  "menuCheck": [
-    {
-      "place": "Rock Springs Cafe",
-      "dishes": [
-        {
-          "en": "Thanksgiving Dinner",
-          "zh": "Thanksgiving Dinner"
-        },
-        {
-          "en": "JD Pecan Pie",
-          "zh": "JD Pecan Pie"
-        },
-        {
-          "en": "Banana Cream Pie",
-          "zh": "Banana Cream Pie"
-        },
-        {
-          "en": "Apple Crumb Pie",
-          "zh": "Apple Crumb Pie"
-        }
-      ],
-      "sources": [
-        "https://rockspringscafe.com/featured-upcoming/thanksgiving-dinner-at-the-rock-2/",
-        "https://rockspringscafe.com/shop/"
-      ],
-      "hours": {
-        "en": "11/26 11–3",
-        "zh": "11/26 11–3"
-      },
-      "note": {
-        "en": "Pie names now match the menu: JD Pecan Pie, Banana Cream Pie, and Apple Crumb Pie. The plate follows the site announcement",
-        "zh": "派名改成菜单写法 JD Pecan Pie / Banana Cream Pie / Apple Crumb Pie；套餐内容按官网公告"
-      }
-    },
-    {
-      "place": "Matt's Big Breakfast (PHX T4, B concourse)",
-      "dishes": [
-        {
-          "en": "The Chop & Chick",
-          "zh": "The Chop & Chick"
-        },
-        {
-          "en": "Griddlecakes",
-          "zh": "Griddlecakes"
-        }
-      ],
-      "sources": [
-        "https://mattsbigbreakfast.com/menu/",
-        "https://www.skyharbor.com/at-the-airport/food-drinks/matts-big-breakfast-324/"
-      ],
-      "hours": {
-        "en": "Airport site: daily from 5 AM until the last flight. Thanksgiving hours are not listed separately",
-        "zh": "机场官网：每天 5 AM–末班机（感恩节未单独公告）"
-      },
-      "note": {
-        "en": "Names are now The Chop & Chick and Griddlecakes",
-        "zh": "名称改为 The Chop & Chick / Griddlecakes"
-      }
-    },
-    {
-      "place": "The Hudson",
-      "dishes": [
-        {
-          "en": "Thanksgiving Day Menu",
-          "zh": "Thanksgiving Day Menu（具体菜名官网未列出）"
-        }
-      ],
-      "sources": [
-        "https://www.thehudsonsedona.com/menus/thanksgiving-day-menu"
-      ],
-      "hours": {
-        "en": "11/26 12–8",
-        "zh": "11/26 12–8"
-      },
-      "note": {
-        "en": "Dropped the unverified smoked salmon and signature burger. Only the holiday menu is listed",
-        "zh": "删掉未核实的 Smoked salmon/招牌汉堡；只写节日菜单"
-      }
-    },
-    {
-      "place": "Rascal Modern American Diner & Bar",
-      "dishes": [
-        {
-          "en": "Roast Turkey Dinner",
-          "zh": "Roast Turkey Dinner"
-        },
-        {
-          "en": "Butternut Squash Soup",
-          "zh": "Butternut Squash Soup"
-        },
-        {
-          "en": "Pumpkin Pie with Whipped Cream",
-          "zh": "Pumpkin Pie with Whipped Cream"
-        },
-        {
-          "en": "Shrimp & Grits",
-          "zh": "Shrimp & Grits（常规菜单）"
-        },
-        {
-          "en": "Hot Flaky Rolls",
-          "zh": "Hot Flaky Rolls（原写法，只在常规菜单）"
-        }
-      ],
-      "sources": [
-        "https://rascalrestaurantsedona.com/wp-content/uploads/2026/11/Rascal-Final-Thanksgiving-Menu-2026.pdf",
-        "https://rascalrestaurantsedona.com/wp-content/uploads/2026/09/Rascal-Sedona-DINNER-WINTER-Menu.pdf"
-      ],
-      "hours": {
-        "en": "Confirmed",
-        "zh": "已订"
-      },
-      "note": {
-        "en": "Dropped Hot Flaky Rolls and the Old Fashioned. The turkey plate already includes a roll, and the drink list was not checked. The Thanksgiving menu is three courses. ⚠ Ask when you sit whether the regular menu is also served",
-        "zh": "去掉 Hot Flaky Rolls 和 Old Fashioned（火鸡套餐已含面包卷；酒单没核）；加说明：感恩节菜单只有 3 道，常规菜单当晚是否同时供应 ⚠ 入座时问"
-      }
-    },
-    {
-      "place": "The Hudson",
-      "dishes": [
-        {
-          "en": "Thanksgiving Day Menu",
-          "zh": "Thanksgiving Day Menu（具体菜名官网未列出）"
-        }
-      ],
-      "sources": [
-        "https://www.thehudsonsedona.com/menus/thanksgiving-day-menu"
-      ],
-      "hours": {
-        "en": "11/26 12–8",
-        "zh": "11/26 12–8"
-      },
-      "note": {
-        "en": "Holiday menu only. Individual dishes are not listed",
-        "zh": "只写节日菜单，不列具体菜"
-      }
-    },
-    {
-      "place": "Cowboy Club Grille & Spirits",
-      "dishes": [
-        {
-          "en": "See Nov 27",
-          "zh": "见 11/27"
-        }
-      ],
-      "sources": [
-        "https://cowboyclub.com/menus/"
-      ],
-      "hours": {
-        "en": "Daily 11–9. ⚠ Thanksgiving hours are not listed separately",
-        "zh": "每天 11–9（感恩节当天 ⚠ 未单独公告）"
-      },
-      "note": {
-        "en": "—",
-        "zh": "—"
-      }
-    },
-    {
-      "place": "Coffee Pot Restaurant",
-      "dishes": [
-        {
-          "en": "#101 Jelly, Peanut Butter and Banana",
-          "zh": "#101 Jelly, Peanut Butter and Banana"
-        },
-        {
-          "en": "#49 Green Chile and Cheese",
-          "zh": "#49 Green Chile and Cheese"
-        },
-        {
-          "en": "Huevos Rancheros",
-          "zh": "Huevos Rancheros"
-        }
-      ],
-      "sources": [
-        "https://coffeepotsedona.com/menu/",
-        "https://coffee-pot-restaurant.hub.biz/app/online-menu"
-      ],
-      "hours": {
-        "en": "6 AM",
-        "zh": "6 AM"
-      },
-      "note": {
-        "en": "Menu names and numbers: #101 Jelly, Peanut Butter and Banana. There is no Southwest omelette, so it is #49 Green Chile and Cheese. In v1.5 this moves from breakfast on 11/27 to lunch on 11/27. The site serves breakfast all day",
-        "zh": "改成菜单原名和编号：#101 Jelly, Peanut Butter and Banana；'Southwest 煎蛋卷' 菜单没有 → 换成 #49 Green Chile and Cheese；v1.5：从 11/27 早餐挪到 11/27 午餐（官网：全天早餐）"
-      }
-    },
-    {
-      "place": "Hideaway House",
-      "dishes": [
-        {
-          "en": "Roma",
-          "zh": "Roma (14\")"
-        },
-        {
-          "en": "Blanco Classico",
-          "zh": "Blanco Classico (14\")"
-        },
-        {
-          "en": "Meat Lasagna",
-          "zh": "Meat Lasagna"
-        },
-        {
-          "en": "Hideaway Antipasto",
-          "zh": "Hideaway Antipasto"
-        }
-      ],
-      "sources": [
-        "https://sedonahideawayhouse.com/food-menu"
-      ],
-      "hours": {
-        "en": "11 AM",
-        "zh": "11 AM"
-      },
-      "note": {
-        "en": "There is no House Special pizza or Hideaway salad. It is Roma or Blanco Classico, plus Hideaway Antipasto. Lasagna is Meat Lasagna",
-        "zh": "菜单没有 'House Special' 披萨和 'Hideaway 沙拉' → 换成 Roma/Blanco Classico 和 Hideaway Antipasto；Lasagna 改为 Meat Lasagna"
-      }
-    },
-    {
-      "place": "Javelina Cantina",
-      "dishes": [
-        {
-          "en": "Chicken Mole' Enchiladas",
-          "zh": "Chicken Mole' Enchiladas"
-        },
-        {
-          "en": "Javelina Margarita",
-          "zh": "Javelina Margarita (prickly pear +)"
-        }
-      ],
-      "sources": [
-        "https://www.javelinacantinasedona.com/menu"
-      ],
-      "hours": {
-        "en": "11 AM",
-        "zh": "11 AM"
-      },
-      "note": {
-        "en": "Sonoran enchiladas are now Chicken Mole' Enchiladas. The prickly pear margarita is a Javelina Margarita with prickly pear",
-        "zh": "'Sonoran 风 enchiladas' → Chicken Mole' Enchiladas；Prickly pear margarita → Javelina Margarita 加 prickly pear"
-      }
-    },
-    {
-      "place": "Cowboy Club Grille & Spirits",
-      "dishes": [
-        {
-          "en": "Trail Boss Sampler",
-          "zh": "Trail Boss Sampler"
-        },
-        {
-          "en": "Cactus Fries",
-          "zh": "Cactus Fries"
-        },
-        {
-          "en": "House Smoked Prime Rib",
-          "zh": "House Smoked Prime Rib (Weekend Roast)"
-        },
-        {
-          "en": "Butcher's Cut of Bison",
-          "zh": "Butcher's Cut of Bison"
-        },
-        {
-          "en": "Famous Cowboy margarita",
-          "zh": "Famous Cowboy margarita (+Prickly Pear)"
-        },
-        {
-          "en": "'Prickly Pear Margarita'",
-          "zh": "'Prickly Pear Margarita'（原写法）"
-        }
-      ],
-      "sources": [
-        "https://cowboyclub.com/menus/"
-      ],
-      "hours": {
-        "en": "Friday night",
-        "zh": "周五晚"
-      },
-      "note": {
-        "en": "The bison plate is Butcher's Cut of Bison, plus House Smoked Prime Rib on Friday. There is no drink named Prickly Pear Margarita. Order a Famous Cowboy with prickly pear",
-        "zh": "'野牛主菜' → Butcher's Cut of Bison；新增周五才有的 House Smoked Prime Rib；'Prickly Pear Margarita' 菜单没有这个名字 → Famous Cowboy 加 Prickly Pear"
-      }
-    },
-    {
-      "place": "René at Tlaquepaque",
-      "dishes": [
-        {
-          "en": "Côtelettes d'Agneau Roasted Double Lamb Chops",
-          "zh": "Côtelettes d'Agneau Roasted Double Lamb Chops"
-        },
-        {
-          "en": "French Onion Soup Gratinee",
-          "zh": "French Onion Soup Gratinee"
-        },
-        {
-          "en": "Flaming Bananas Foster",
-          "zh": "Flaming Bananas Foster"
-        },
-        {
-          "en": "Tableside Caesar Salad (previous name)",
-          "zh": "桌边 Caesar Salad（原写法）"
-        }
-      ],
-      "sources": [
-        "https://renerestaurantsedona.com/wp-content/uploads/2026/09/Rene-Tlaquepaque-Sedona-WINTER-Menu-2026.pdf"
-      ],
-      "hours": {
-        "en": "Site: Friday dinner 3:30–9 PM",
-        "zh": "官网：周五晚餐 3:30–9 PM"
-      },
-      "note": {
-        "en": "The winter menu has no tableside Caesar. It is French Onion Soup Gratinee and Flaming Bananas Foster. Rack of Lamb is now Double Lamb Chops",
-        "zh": "冬季菜单没有桌边 Caesar → 换成 French Onion Soup Gratinee + Flaming Bananas Foster；Rack of Lamb → Double Lamb Chops"
-      }
-    },
-    {
-      "place": "Elote Cafe",
-      "dishes": [
-        {
-          "en": "Elote",
-          "zh": "Elote"
-        },
-        {
-          "en": "Smoked Pork Cheeks",
-          "zh": "Smoked Pork Cheeks"
-        },
-        {
-          "en": "Lamb Adobo",
-          "zh": "Lamb Adobo"
-        }
-      ],
-      "sources": [
-        "https://www.elotecafe.com/eat-1"
-      ],
-      "hours": {
-        "en": "From 5 PM, per the site",
-        "zh": "5 PM 起（官网）"
-      },
-      "note": {
-        "en": "Capitalization follows the site",
-        "zh": "名称按官网大小写"
-      }
-    },
-    {
-      "place": "Macy's European Coffeehouse & Bakery",
-      "dishes": [
-        {
-          "en": "Breakfast Sandwich",
-          "zh": "Breakfast Sandwich"
-        },
-        {
-          "en": "Biscuit & Gravy",
-          "zh": "Biscuit & Gravy"
-        },
-        {
-          "en": "Cafe Mexicano",
-          "zh": "Cafe Mexicano"
-        },
-        {
-          "en": "French cinnamon roll",
-          "zh": "French cinnamon roll（评论/柜台，非菜单项）"
-        },
-        {
-          "en": "Scone",
-          "zh": "Scone（原写法）"
-        },
-        {
-          "en": "Breakfast burrito",
-          "zh": "Breakfast burrito（原写法）"
-        }
-      ],
-      "sources": [
-        "https://macyscoffee.net/products/breakfast-c176957656",
-        "https://www.yelp.com/menu/macys-european-coffee-house-flagstaff-2"
-      ],
-      "hours": {
-        "en": "6:30",
-        "zh": "6:30"
-      },
-      "note": {
-        "en": "No scone and no breakfast burrito. It is a Breakfast Sandwich and Biscuit & Gravy. The cinnamon roll stays, from recent notes",
-        "zh": "菜单没有 Scone 和 breakfast burrito → 换成 Breakfast Sandwich + Biscuit & Gravy；cinnamon roll 按评论保留"
-      }
-    },
-    {
-      "place": "Martanne's Burrito Palace",
-      "dishes": [
-        {
-          "en": "Chilaquiles",
-          "zh": "Chilaquiles"
-        }
-      ],
-      "sources": [
-        "https://martannes.com/flagstaff-martannes-breakfast-palace-food-menu"
-      ],
-      "hours": {
-        "en": "7:30",
-        "zh": "7:30"
-      },
-      "note": {
-        "en": "Sauce choices added. Saturday opening at 7:30 is confirmed",
-        "zh": "补酱汁选项；核实周六 7:30 开"
-      }
-    },
-    {
-      "place": "Biff's Bagels",
-      "dishes": [
-        {
-          "en": "Breakfast egg bagel",
-          "zh": "Breakfast egg bagel"
-        },
-        {
-          "en": "Deli Sandwich",
-          "zh": "Deli Sandwich"
-        }
-      ],
-      "sources": [
-        "https://www.biffsbagels.com/biffsmenu"
-      ],
-      "hours": {
-        "en": "7 AM",
-        "zh": "7 AM"
-      },
-      "note": {
-        "en": "Address added: 1 S Beaver St. Dish names follow the site",
-        "zh": "补地址 1 S Beaver St；菜名按官网"
-      }
-    },
-    {
-      "place": "El Tovar Dining Room",
-      "dishes": [
-        {
-          "en": "Navajo Taco",
-          "zh": "Navajo Taco"
-        },
-        {
-          "en": "El Tovar's Signature Chili",
-          "zh": "El Tovar's Signature Chili"
-        },
-        {
-          "en": "Signature Beef Stroganoff",
-          "zh": "Signature Beef Stroganoff"
-        }
-      ],
-      "sources": [
-        "https://www.grandcanyonlodges.com/content/uploads/2026/07/Limited-Lunch-Menu_Jul-2026.pdf"
-      ],
-      "hours": {
-        "en": "Confirmed",
-        "zh": "已订"
-      },
-      "note": {
-        "en": "Lunch-menu names: Navajo Taco, El Tovar's Signature Chili, and Signature Beef Stroganoff. These are lunch dishes",
-        "zh": "名称按午餐菜单：Navajo Taco / El Tovar's Signature Chili / Signature Beef Stroganoff（都是午餐菜单，不是晚餐）"
-      }
-    },
-    {
-      "place": "Harvey House Cafe (Bright Angel Lodge)",
-      "dishes": [
-        {
-          "en": "Fred Harvey Double Bacon Cheeseburger",
-          "zh": "Fred Harvey Double Bacon Cheeseburger"
-        },
-        {
-          "en": "Pot Roast",
-          "zh": "Pot Roast"
-        },
-        {
-          "en": "Tortilla Black Bean Soup",
-          "zh": "Tortilla Black Bean Soup"
-        },
-        {
-          "en": "Navajo taco",
-          "zh": "Navajo taco（原写法）"
-        },
-        {
-          "en": "Chili",
-          "zh": "Chili（原写法）"
-        }
-      ],
-      "sources": [
-        "https://www.grandcanyonlodges.com/content/uploads/2026/07/HH-All-Day-Dining-Limited-Menu_Jul-2026.pdf"
-      ],
-      "hours": {
-        "en": "All Day Dining 11 AM–9 PM, from the July menu. ⚠ Confirm again after the Nov 20 reopening",
-        "zh": "All Day Dining 11 AM–9 PM（7 月菜单；11/20 复业后 ⚠ 再确认）"
-      },
-      "note": {
-        "en": "Harvey House has no Navajo taco or chili. It is the Fred Harvey Double Bacon Cheeseburger, Pot Roast, and Tortilla Black Bean Soup. NPS: from 11/20, 11 AM–8 PM",
-        "zh": "Harvey House 菜单没有 Navajo taco 和 chili → 换成 Fred Harvey Double Bacon Cheeseburger / Pot Roast / Tortilla Black Bean Soup；NPS 11/20 起 11 AM–8 PM"
-      }
-    },
-    {
-      "place": "Cameron Trading Post Dining Room",
-      "dishes": [
-        {
-          "en": "Navajo Hot Beef",
-          "zh": "Navajo Hot Beef（官网介绍文字，非菜单表）"
-        },
-        {
-          "en": "Steak Ranchero",
-          "zh": "Steak Ranchero"
-        },
-        {
-          "en": "Combination Plate",
-          "zh": "Combination Plate"
-        },
-        {
-          "en": "Enchilada Plate",
-          "zh": "Enchilada Plate"
-        },
-        {
-          "en": "Fruit Pies",
-          "zh": "Fruit Pies"
-        }
-      ],
-      "sources": [
-        "https://camerontradingpost.com/dinner-menu.html"
-      ],
-      "hours": {
-        "en": "6 AM–9 PM",
-        "zh": "6 AM–9 PM"
-      },
-      "note": {
-        "en": "v1.4: Prime Rib is now Steak Ranchero, so it is not the same plate as Friday's prime rib at Cowboy Club",
-        "zh": "v1.4：Prime Rib 换成 Steak Ranchero（避免与周五 Cowboy Club 的 prime rib 重复）"
-      }
-    },
-    {
-      "place": "El Tapatio",
-      "dishes": [
-        {
-          "en": "Chile Relleno",
-          "zh": "Chile Relleno"
-        },
-        {
-          "en": "Fajitas",
-          "zh": "Fajitas"
-        }
-      ],
-      "sources": [
-        "https://www.eltapatiofamilyrestaurants.com/el-tapatio-5",
-        "https://www.restaurantji.com/az/page/el-tapatio-/"
-      ],
-      "hours": {
-        "en": "Until 11 PM",
-        "zh": "到 11 PM"
-      },
-      "note": {
-        "en": "Saturday hours confirmed through 11 PM. A backup if you reach Page late",
-        "zh": "核实周六开到 11 PM；作为 Page 晚到时的备选"
-      }
-    },
-    {
-      "place": "Big John's Texas BBQ",
-      "dishes": [
-        {
-          "en": "Sampler Platter",
-          "zh": "Sampler Platter"
-        },
-        {
-          "en": "Fresh Baked Cornbread Muffin",
-          "zh": "Fresh Baked Cornbread Muffin"
-        },
-        {
-          "en": "Mac & cheese",
-          "zh": "Mac & cheese（原写法：只有儿童 Kraft 款）"
-        },
-        {
-          "en": "Two-meat plate (previous name)",
-          "zh": "双肉拼盘（原写法）"
-        }
-      ],
-      "sources": [
-        "https://bigjohnstexasbbq.com/menus/page-lake-powell-restaurant-menu/"
-      ],
-      "hours": {
-        "en": "⚠ Closes at 8 PM",
-        "zh": "⚠ 8 PM 关"
-      },
-      "note": {
-        "en": "Now a backup. Closes at 8 PM. Dishes are Sampler Platter and a Cornbread Muffin. The mac and cheese side is not on the menu",
-        "zh": "降为备选：8 PM 关门；菜名改为 Sampler Platter / Cornbread Muffin，删掉菜单没有的 Mac & cheese 配菜"
-      }
-    },
-    {
-      "place": "Ranch House Grille",
-      "dishes": [
-        {
-          "en": "Southwest Country Fried Steak",
-          "zh": "Southwest Country Fried Steak"
-        },
-        {
-          "en": "Huevos Rancheros",
-          "zh": "Huevos Rancheros"
-        },
-        {
-          "en": "Biscuits & Gravy",
-          "zh": "Biscuits & Gravy"
-        },
-        {
-          "en": "Pancakes",
-          "zh": "Pancakes（Page 店菜单未见原写法）"
-        }
-      ],
-      "sources": [
-        "https://www.yelp.com/biz/ranch-house-grille-page",
-        "https://ranchhousegrille.com/menu/"
-      ],
-      "hours": {
-        "en": "6 AM",
-        "zh": "6 AM"
-      },
-      "note": {
-        "en": "Country Fried Steak & Eggs is now Southwest Country Fried Steak, the chile verde plate. Pancakes are now Huevos Rancheros, the two plates mentioned most often in Page",
-        "zh": "Country Fried Steak & Eggs → Southwest Country Fried Steak（招牌 chile verde 版）；Pancakes 换成 Huevos Rancheros（Page 店评论最多的两道）"
-      }
-    },
-    {
-      "place": "Lake Powell Espresso",
-      "dishes": [
-        {
-          "en": "Breakfast Burrito",
-          "zh": "Breakfast Burrito"
-        },
-        {
-          "en": "Latte",
-          "zh": "Latte"
-        }
-      ],
-      "sources": [
-        "https://lpespresso.com/menu-2024"
-      ],
-      "hours": {
-        "en": "6 AM",
-        "zh": "6 AM"
-      },
-      "note": {
-        "en": "Sunday 6 AM opening confirmed",
-        "zh": "核实周日 6 AM"
-      }
-    },
-    {
-      "place": "Rustic Thistle Eats",
-      "dishes": [
-        {
-          "en": "Southern Shrimp and Grits",
-          "zh": "Southern Shrimp and Grits"
-        },
-        {
-          "en": "Biscuits & Gravy",
-          "zh": "Biscuits & Gravy"
-        }
-      ],
-      "sources": [
-        "https://rusticthistleeats.com/"
-      ],
-      "hours": {
-        "en": "7 AM",
-        "zh": "7 AM"
-      },
-      "note": {
-        "en": "Names follow the site. Sunday 7 AM–3 PM",
-        "zh": "名称按官网；周日 7 AM–3 PM"
-      }
-    },
-    {
-      "place": "BirdHouse",
-      "dishes": [
-        {
-          "en": "Half Chicken",
-          "zh": "Half Chicken"
-        },
-        {
-          "en": "The Best Chicken Sandwich",
-          "zh": "The Best Chicken Sandwich"
-        },
-        {
-          "en": "Honey Butter Chicken Sandwich",
-          "zh": "Honey Butter Chicken Sandwich"
-        },
-        {
-          "en": "Mac-N-Cheese & Gravy",
-          "zh": "Mac-N-Cheese & Gravy"
-        },
-        {
-          "en": "Milk Glazed Donut Holes",
-          "zh": "Milk Glazed Donut Holes"
-        },
-        {
-          "en": "Honey butter biscuit",
-          "zh": "Honey butter biscuit（原写法）"
-        }
-      ],
-      "sources": [
-        "https://www.menuguide.com/AZ/Page/BirdHouse",
-        "https://www.restaurantji.com/az/page/birdhouse-/",
-        "https://www.birdhouseaz.com/"
-      ],
-      "hours": {
-        "en": "⚠ The Sunday hours on the site disagree",
-        "zh": "⚠ 周日官网矛盾"
-      },
-      "note": {
-        "en": "No honey-butter biscuit. It is Half Chicken, The Best Chicken Sandwich, Mac-N-Cheese & Gravy, and Milk Glazed Donut Holes. The site contradicts itself on Sunday hours. ⚠",
-        "zh": "菜单没有 honey butter biscuit → 改成 Half Chicken / The Best Chicken Sandwich / Mac-N-Cheese & Gravy / Milk Glazed Donut Holes；周日营业时间官网自相矛盾 → 标 ⚠"
-      }
-    },
-    {
-      "place": "El Tapatio",
-      "dishes": [
-        {
-          "en": "Chile Relleno",
-          "zh": "Chile Relleno"
-        }
-      ],
-      "sources": [
-        "https://www.eltapatiofamilyrestaurants.com/el-tapatio-5"
-      ],
-      "hours": {
-        "en": "Sunday 10 AM–10 PM",
-        "zh": "周日 10 AM–10 PM"
-      },
-      "note": {
-        "en": "—",
-        "zh": "—"
-      }
-    },
-    {
-      "place": "Big John's Texas BBQ",
-      "dishes": [
-        {
-          "en": "Sampler Platter",
-          "zh": "Sampler Platter"
-        }
-      ],
-      "sources": [
-        "https://bigjohnstexasbbq.com/menus/page-lake-powell-restaurant-menu/"
-      ],
-      "hours": {
-        "en": "Daily 11 AM–8 PM",
-        "zh": "每天 11 AM–8 PM"
-      },
-      "note": {
-        "en": "—",
-        "zh": "—"
-      }
-    },
-    {
-      "place": "Beaver Street Brewery",
-      "dishes": [
-        {
-          "en": "Enchanted Forest pizza",
-          "zh": "Enchanted Forest pizza"
-        },
-        {
-          "en": "Mexican Street Pizza",
-          "zh": "Mexican Street Pizza"
-        },
-        {
-          "en": "Brewer's Platter",
-          "zh": "Brewer's Platter"
-        },
-        {
-          "en": "Elote Dip and Chips",
-          "zh": "Elote Dip and Chips"
-        },
-        {
-          "en": "Railhead Red",
-          "zh": "Railhead Red"
-        },
-        {
-          "en": "Swiss fondue",
-          "zh": "Swiss fondue（原写法）"
-        },
-        {
-          "en": "beer flight",
-          "zh": "beer flight（原写法）"
-        }
-      ],
-      "sources": [
-        "https://beaverstreetbrewery.com/menu/",
-        "https://beaverstreetbrewery.com/"
-      ],
-      "hours": {
-        "en": "Sunday 11–9",
-        "zh": "周日 11–9"
-      },
-      "note": {
-        "en": "No fondue or beer flight on the site menu. It is Brewer's Platter and Elote Dip. The pizzas are Enchanted Forest and Mexican Street Pizza",
-        "zh": "官网菜单没有 fondue 和 beer flight → 换成 Brewer's Platter + Elote Dip；披萨写明 Enchanted Forest / Mexican Street Pizza"
-      }
-    },
-    {
-      "place": "Pizzicletta",
-      "dishes": [
-        {
-          "en": "Margherita",
-          "zh": "Margherita"
-        },
-        {
-          "en": "Amatriciana",
-          "zh": "Amatriciana（原写法）"
-        }
-      ],
-      "sources": [
-        "https://www.pizzicletta.com/menu",
-        "https://pizzicletta.square.site/product/margherita/505"
-      ],
-      "hours": {
-        "en": "12–9",
-        "zh": "12–9"
-      },
-      "note": {
-        "en": "Amatriciana is not on the menu, so it is dropped. Sunday 12–9 is confirmed",
-        "zh": "Amatriciana 菜单上找不到 → 删掉；核实周日 12–9"
-      }
-    },
-    {
-      "place": "Black Bart's Steakhouse",
-      "dishes": [
-        {
-          "en": "Prime Rib",
-          "zh": "Prime Rib"
-        }
-      ],
-      "sources": [
-        "https://www.blackbartssteakhouse.com/entrees.php"
-      ],
-      "hours": {
-        "en": "5–9",
-        "zh": "5–9"
-      },
-      "note": {
-        "en": "Menu and Sunday hours confirmed",
-        "zh": "核实菜单和周日时间"
-      }
-    },
-    {
-      "place": "Four Peaks Brewing Company (PHX T4, A concourse)",
-      "dishes": [
-        {
-          "en": "Chicken Enchiladas",
-          "zh": "Chicken Enchiladas"
-        },
-        {
-          "en": "8th Street Pale Ale Chicken Strips",
-          "zh": "8th Street Pale Ale Chicken Strips"
-        },
-        {
-          "en": "Brick House Wings",
-          "zh": "Brick House Wings"
-        },
-        {
-          "en": "Bavarian Pretzel",
-          "zh": "Bavarian Pretzel"
-        },
-        {
-          "en": "Kilt Lifter",
-          "zh": "Kilt Lifter"
-        },
-        {
-          "en": "Pub Fish & Chips",
-          "zh": "Pub Fish & Chips（原写法，只在 Tempe 8th St 店菜单）"
-        }
-      ],
-      "sources": [
-        "https://www.fourpeaks.com/sky-harbor",
-        "https://www.skyharbor.com/at-the-airport/food-drinks/four-peaks-brewing-company-255/",
-        "https://www.checkle.com/biz/four-peaks-brewing-company-airport-phoenix/menu"
-      ],
-      "hours": {
-        "en": "7:30–7:30",
-        "zh": "7:30–7:30"
-      },
-      "note": {
-        "en": "v1.4: now the first choice. The airport Matt's has a Google rating of 3.7. Pub Fish & Chips was on the Tempe menu and is not at the airport. Use the airport menu: Chicken Enchiladas, Chicken Strips, Wings, and a Pretzel",
-        "zh": "v1.4：升为首选（Matt's 机场店 Google 3.7★）；v1.3 的 Pub Fish & Chips 来源是 Tempe 店菜单，机场店没有 → 换成机场菜单上的 Chicken Enchiladas / Chicken Strips / Wings / Pretzel"
-      }
-    },
-    {
-      "place": "Matt's Big Breakfast (PHX T4)",
-      "dishes": [
-        {
-          "en": "The Chop & Chick",
-          "zh": "The Chop & Chick"
-        },
-        {
-          "en": "The Hog & Chick",
-          "zh": "The Hog & Chick"
-        },
-        {
-          "en": "Griddlecakes",
-          "zh": "Griddlecakes"
-        }
-      ],
-      "sources": [
-        "https://mattsbigbreakfast.com/menu/",
-        "https://www.skyharbor.com/at-the-airport/food-drinks/matts-big-breakfast-324/"
-      ],
-      "hours": {
-        "en": "Airport site: daily from 5 AM until the last flight",
-        "zh": "机场官网：每天 5 AM–末班机"
-      },
-      "note": {
-        "en": "v1.4: now a backup, Google rating 3.7. Names are The Hog & Chick and Griddlecakes. The airport menu may be shorter",
-        "zh": "v1.4：降为备选（Google 3.7★）；名称改为 The Hog & Chick / Griddlecakes（机场店菜单可能是精简版）"
-      }
-    },
-    {
-      "place": "Barrio Café (PHX T4, D concourse)",
-      "dishes": [
-        {
-          "en": "Cochinita Pibil",
-          "zh": "Cochinita Pibil"
-        },
-        {
-          "en": "Guacamole Barrio",
-          "zh": "Guacamole Barrio"
-        }
-      ],
-      "sources": [
-        "https://www.skyharbor.com/at-the-airport/food-drinks/barrio-cafe-428/",
-        "https://barrio-cafe.res-menu.com/menu"
-      ],
-      "hours": {
-        "en": "Airport site: 4 AM–9 PM",
-        "zh": "机场官网：4 AM–9 PM"
-      },
-      "note": {
-        "en": "Names follow the menu",
-        "zh": "名称按菜单"
-      }
-    }
-  ]
+  "statusBadges": false
 }
