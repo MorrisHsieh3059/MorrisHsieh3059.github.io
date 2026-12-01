@@ -60,7 +60,7 @@
                   "en": "Sky Train",
                   "zh": "机场列车"
                 },
-                "duration": "15 min（基准 13 min，+15%）",
+                "duration": "15 min (base 13 min, +15%)",
                 "from": "PHX T4",
                 "to": "PHX Rental Car Center",
                 "durationZh": "15 分钟（基准 13 min，+15%）",
@@ -102,7 +102,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "66 min（基准 59 min，+11%）",
+                "duration": "66 min (base 59 min, +11%)",
                 "from": "PHX Rental Car Center",
                 "to": "Rock Springs Cafe",
                 "durationZh": "66 分钟（基准 59 min，+11%）",
@@ -239,7 +239,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "80 min（基准 72 min，+12%）",
+                "duration": "80 min (base 72 min, +12%)",
                 "from": "Rock Springs Cafe",
                 "to": "Bell Rock (Courthouse Vista lot)",
                 "durationZh": "80 分钟（基准 72 min，+12%）",
@@ -301,7 +301,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "12 min（基准 8 min，+52%）",
+                "duration": "12 min (base 8 min, +52%)",
                 "from": "Bell Rock",
                 "to": "Airport Mesa Scenic Lookout",
                 "durationZh": "12 分钟（基准 8 min，+52%）",
@@ -363,7 +363,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "8 min（基准 4 min，+100%）",
+                "duration": "8 min (base 4 min, +100%)",
                 "from": "Airport Mesa",
                 "to": "Rascal (The Wilde Resort)",
                 "durationZh": "8 分钟（基准 4 min，+100%）",
@@ -468,7 +468,7 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "6 min（基准 3 min，+76%）",
+                "duration": "6 min (base 3 min, +76%)",
                 "from": "Rascal",
                 "to": "McDonald's (turquoise arches)",
                 "durationZh": "6 分钟（基准 3 min，+76%）",
@@ -518,7 +518,7 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "6 min（基准 3 min，+76%）",
+                "duration": "6 min (base 3 min, +76%)",
                 "from": "McDonald's",
                 "to": "Rascal parking (car)",
                 "durationZh": "6 分钟（基准 3 min，+76%）",
@@ -534,7 +534,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "4 min（基准 2 min，+111%）",
+                "duration": "4 min (base 2 min, +111%)",
                 "from": "The Wilde Resort",
                 "to": "Dreamcatcher Inn of Sedona",
                 "durationZh": "4 分钟（基准 2 min，+111%）",
@@ -628,7 +628,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "15 min（基准 10 min，+43%）",
+                "duration": "15 min (base 10 min, +43%)",
                 "from": "Dreamcatcher Inn",
                 "to": "Boynton Canyon Trailhead",
                 "durationZh": "15 分钟（基准 10 min，+43%）",
@@ -690,7 +690,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "15 min（基准 11 min，+34%）",
+                "duration": "15 min (base 11 min, +34%)",
                 "from": "Boynton Canyon Trailhead",
                 "to": "West SR-89A Park & Ride",
                 "durationZh": "15 分钟（基准 11 min，+34%）",
@@ -706,7 +706,7 @@
                   "en": "Shuttle",
                   "zh": "接驳车"
                 },
-                "duration": "12 min（基准 10 min，+20%）",
+                "duration": "12 min (base 10 min, +20%)",
                 "from": "West SR-89A Park & Ride",
                 "to": "Dry Creek Vista Trailhead",
                 "durationZh": "12 分钟（基准 10 min，+20%）",
@@ -767,7 +767,7 @@
                   "en": "Shuttle",
                   "zh": "接驳车"
                 },
-                "duration": "20 min（基准 18 min，+11%）",
+                "duration": "20 min (base 18 min, +11%)",
                 "from": "Dry Creek Vista Trailhead",
                 "to": "West SR-89A Park & Ride",
                 "durationZh": "20 分钟（基准 18 min，+11%）",
@@ -782,7 +782,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "6 min（基准 3 min，+87%）",
+                "duration": "6 min (base 3 min, +87%)",
                 "from": "West SR-89A Park & Ride",
                 "to": "Coffee Pot Restaurant",
                 "durationZh": "6 分钟（基准 3 min，+87%）",
@@ -849,7 +849,7 @@
               "mustOrder": [
                 {
                   "text": {
-                    "en": "Roma 或 Blanco Classico",
+                    "en": "Roma or Blanco Classico",
                     "zh": "Roma 或 Blanco Classico（14\" 招牌披萨；Blanco Classico 是 House favorite 白披萨）"
                   }
                 },
@@ -909,7 +909,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "15 min（基准 10 min，+43%）",
+                "duration": "15 min (base 10 min, +43%)",
                 "from": "Coffee Pot Restaurant",
                 "to": "Chapel of the Holy Cross",
                 "durationZh": "15 分钟（基准 10 min，+43%）",
@@ -971,7 +971,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "9 min（基准 6 min，+38%）",
+                "duration": "9 min (base 6 min, +38%)",
                 "from": "Chapel of the Holy Cross",
                 "to": "North SR-179 Park & Ride",
                 "durationZh": "9 分钟（基准 6 min，+38%）",
@@ -987,7 +987,7 @@
                   "en": "Shuttle",
                   "zh": "接驳车"
                 },
-                "duration": "12 min（基准 10 min，+20%）",
+                "duration": "12 min (base 10 min, +20%)",
                 "from": "North SR-179 Park & Ride",
                 "to": "Cathedral Rock Trailhead",
                 "durationZh": "12 分钟（基准 10 min，+20%）",
@@ -1048,7 +1048,7 @@
                   "en": "Shuttle",
                   "zh": "接驳车"
                 },
-                "duration": "12 min（基准 10 min，+20%）",
+                "duration": "12 min (base 10 min, +20%)",
                 "from": "Cathedral Rock Trailhead",
                 "to": "North SR-179 Park & Ride",
                 "durationZh": "12 分钟（基准 10 min，+20%）",
@@ -1063,7 +1063,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "10 min（基准 7 min，+49%）",
+                "duration": "10 min (base 7 min, +49%)",
                 "from": "North SR-179 Park & Ride",
                 "to": "Dreamcatcher Inn",
                 "durationZh": "10 分钟（基准 7 min，+49%）",
@@ -1102,7 +1102,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "12 min（基准 5 min，+122%）",
+                "duration": "12 min (base 5 min, +122%)",
                 "from": "Dreamcatcher Inn",
                 "to": "Cowboy Club (Uptown)",
                 "durationZh": "12 分钟（基准 5 min，+122%）",
@@ -1244,7 +1244,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "8 min（基准 5 min，+57%）",
+                "duration": "8 min (base 5 min, +57%)",
                 "from": "Cowboy Club",
                 "to": "Dreamcatcher Inn",
                 "durationZh": "8 分钟（基准 5 min，+57%）",
@@ -1343,9 +1343,12 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "70 min（基准 63 min，+11%）",
+                "duration": "70 min (base 63 min, +11%)",
                 "from": "Dreamcatcher Inn",
-                "to": "Macy's European Coffeehouse (AZ-179 → I-17 绕行)",
+                "to": {
+                  "en": "Macy's European Coffeehouse (AZ-179 → I-17 detour)",
+                  "zh": "Macy's European Coffeehouse (AZ-179 → I-17 绕行)"
+                },
                 "durationZh": "70 分钟（基准 63 min，+11%）",
                 "distanceM": 98000,
                 "note": {
@@ -1460,7 +1463,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "105 min（基准 95 min，+10%）",
+                "duration": "105 min (base 95 min, +10%)",
                 "from": "Macy's",
                 "to": "Grand Canyon Visitor Center lots (via South Entrance)",
                 "durationZh": "105 分钟（基准 95 min，+10%）",
@@ -1476,7 +1479,7 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "8 min（基准 5 min，+54%）",
+                "duration": "8 min (base 5 min, +54%)",
                 "from": "Visitor Center parking",
                 "to": "Mather Point",
                 "durationZh": "8 分钟（基准 5 min，+54%）",
@@ -1538,7 +1541,7 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "15 min（基准 13 min，+19%）",
+                "duration": "15 min (base 13 min, +19%)",
                 "from": "Mather Point",
                 "to": "Yavapai Geology Museum",
                 "durationZh": "15 分钟（基准 13 min，+19%）",
@@ -1594,7 +1597,7 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "35 min（基准 31 min，+13%）",
+                "duration": "35 min (base 31 min, +13%)",
                 "from": "Yavapai Point",
                 "to": "Hopi House (Village)",
                 "durationZh": "35 分钟（基准 31 min，+13%）",
@@ -1650,7 +1653,7 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "6 min（基准 3 min，+107%）",
+                "duration": "6 min (base 3 min, +107%)",
                 "from": "Lookout Studio",
                 "to": "El Tovar Hotel",
                 "durationZh": "6 分钟（基准 3 min，+107%）",
@@ -1756,7 +1759,7 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "9 min（基准 6 min，+41%）",
+                "duration": "9 min (base 6 min, +41%)",
                 "from": "El Tovar",
                 "to": "Bright Angel Lodge bus stop",
                 "durationZh": "9 分钟（基准 6 min，+41%）",
@@ -1772,7 +1775,7 @@
                   "en": "Shuttle",
                   "zh": "接驳车"
                 },
-                "duration": "30 min（基准 26 min，+15%）",
+                "duration": "30 min (base 26 min, +15%)",
                 "from": "Bright Angel Lodge",
                 "to": "Grand Canyon Visitor Center (car)",
                 "durationZh": "30 分钟（基准 26 min，+15%）",
@@ -1787,7 +1790,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "35 min（基准 32 min，+11%）",
+                "duration": "35 min (base 32 min, +11%)",
                 "from": "Visitor Center",
                 "to": "Desert View Watchtower",
                 "durationZh": "35 分钟（基准 32 min，+11%）",
@@ -1849,7 +1852,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "13 min（基准 10 min，+25%）",
+                "duration": "13 min (base 10 min, +25%)",
                 "from": "Desert View",
                 "to": "Lipan Point",
                 "durationZh": "13 分钟（基准 10 min，+25%）",
@@ -1907,7 +1910,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "55 min（基准 46 min，+19%）",
+                "duration": "55 min (base 46 min, +19%)",
                 "from": "Lipan Point",
                 "to": "Cameron Trading Post",
                 "durationZh": "55 分钟（基准 46 min，+19%）",
@@ -2035,7 +2038,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "100 min（基准 88 min，+14%）",
+                "duration": "100 min (base 88 min, +14%)",
                 "from": "Cameron",
                 "to": "Red Rock Motel",
                 "durationZh": "100 分钟（基准 88 min，+14%）",
@@ -2141,7 +2144,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "12 min（基准 10 min，+24%）",
+                "duration": "12 min (base 10 min, +24%)",
                 "from": "Red Rock Motel",
                 "to": "Horseshoe Bend parking",
                 "durationZh": "12 分钟（基准 10 min，+24%）",
@@ -2203,7 +2206,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "12 min（基准 9 min，+29%）",
+                "duration": "12 min (base 9 min, +29%)",
                 "from": "Horseshoe Bend",
                 "to": "Ranch House Grille",
                 "durationZh": "12 分钟（基准 9 min，+29%）",
@@ -2321,7 +2324,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "6 min（基准 3 min，+114%）",
+                "duration": "6 min (base 3 min, +114%)",
                 "from": "Ranch House Grille",
                 "to": "Lake Powell Church of the Nazarene",
                 "durationZh": "6 分钟（基准 3 min，+114%）",
@@ -2363,7 +2366,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "15 min（基准 12 min，+23%）",
+                "duration": "15 min (base 12 min, +23%)",
                 "from": "Church",
                 "to": "Dixie's Lower Antelope Canyon Tours",
                 "durationZh": "15 分钟（基准 12 min，+23%）",
@@ -2426,7 +2429,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "15 min（基准 13 min，+17%）",
+                "duration": "15 min (base 13 min, +17%)",
                 "from": "Dixie's",
                 "to": "BirdHouse",
                 "durationZh": "15 分钟（基准 13 min，+17%）",
@@ -2541,7 +2544,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "7 min（基准 4 min，+59%）",
+                "duration": "7 min (base 4 min, +59%)",
                 "from": "BirdHouse",
                 "to": "Glen Canyon Dam Overlook",
                 "durationZh": "7 分钟（基准 4 min，+59%）",
@@ -2597,7 +2600,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "160 min（基准 143 min，+12%）",
+                "duration": "160 min (base 143 min, +12%)",
                 "from": "Glen Canyon Dam Overlook",
                 "to": "Beaver Street Brewery (Flagstaff)",
                 "durationZh": "160 分钟（基准 143 min，+12%）",
@@ -2707,7 +2710,7 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "6 min（基准 4 min，+50%）",
+                "duration": "6 min (base 4 min, +50%)",
                 "from": "Beaver Street Brewery",
                 "to": "Route 66 & Flagstaff depot",
                 "durationZh": "6 分钟（基准 4 min，+50%）",
@@ -2763,7 +2766,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "12 min（基准 7 min，+71%）",
+                "duration": "12 min (base 7 min, +71%)",
                 "from": "Downtown Flagstaff",
                 "to": "Lowell Observatory",
                 "durationZh": "12 分钟（基准 7 min，+71%）",
@@ -2825,7 +2828,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "12 min（基准 10 min，+22%）",
+                "duration": "12 min (base 10 min, +22%)",
                 "from": "Lowell Observatory",
                 "to": "Ramada by Wyndham Flagstaff East",
                 "durationZh": "12 分钟（基准 10 min，+22%）",
@@ -2927,7 +2930,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "62 min（基准 56 min，+10%）",
+                "duration": "62 min (base 56 min, +10%)",
                 "from": "Ramada",
                 "to": "Montezuma Castle",
                 "durationZh": "62 分钟（基准 56 min，+10%）",
@@ -2983,7 +2986,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "57 min（基准 51 min，+11%）",
+                "duration": "57 min (base 51 min, +11%)",
                 "from": "Montezuma Castle",
                 "to": "Rock Springs Cafe (PieBox pickup)",
                 "durationZh": "57 分钟（基准 51 min，+11%）",
@@ -3108,9 +3111,12 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "66 min（基准 59 min，+11%）",
+                "duration": "66 min (base 59 min, +11%)",
                 "from": "Rock Springs Cafe",
-                "to": "PHX Rental Car Center (加油后还车)",
+                "to": {
+                  "en": "PHX Rental Car Center (return after fueling)",
+                  "zh": "PHX Rental Car Center (加油后还车)"
+                },
                 "durationZh": "66 分钟（基准 59 min，+11%）",
                 "distanceM": 78000,
                 "note": {
@@ -3147,7 +3153,7 @@
                   "en": "Sky Train",
                   "zh": "机场列车"
                 },
-                "duration": "15 min（基准 13 min，+15%）",
+                "duration": "15 min (base 13 min, +15%)",
                 "from": "PHX Rental Car Center",
                 "to": "PHX T4",
                 "durationZh": "15 分钟（基准 13 min，+15%）",
