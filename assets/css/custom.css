@@ -413,3 +413,286 @@ body.menu-dismissed .menu-btn:hover + .menu {
 		font-size: 14px;
 	}
 }
+
+/* Print only. Screen layout is unchanged: the fixed viewport frame
+   and its inner scrollers. Printing lays the active section out at
+   full length inside the same double border. */
+@media print {
+	*,
+	*::before,
+	*::after {
+		text-shadow: none !important;
+	}
+
+	html,
+	body {
+		height: auto !important;
+		min-height: 0 !important;
+		overflow: visible !important;
+		width: auto !important;
+		background: #f0f0f0 !important;
+		-webkit-print-color-adjust: exact;
+		print-color-adjust: exact;
+	}
+
+	body {
+		position: static !important;
+	}
+
+	/* In flow, not fixed to the viewport. The absolute rules stay on
+	   this box, so the double border grows with the content. */
+	.main-content {
+		position: relative !important;
+		top: auto !important;
+		right: auto !important;
+		bottom: auto !important;
+		left: auto !important;
+		width: auto !important;
+		height: auto !important;
+		min-height: 0 !important;
+		margin: 0 !important;
+		overflow: visible !important;
+		background-color: var(--frame-gutter) !important;
+		box-shadow: 0 0 0 10px #fff !important;
+	}
+
+	.main-content > .sections {
+		position: relative !important;
+		top: auto !important;
+		right: auto !important;
+		bottom: auto !important;
+		left: auto !important;
+		width: auto !important;
+		height: auto !important;
+		min-height: 0 !important;
+		margin: 0 !important;
+		padding: var(--frame-inset);
+		box-sizing: border-box;
+	}
+
+	.section:not(.active) {
+		display: none !important;
+	}
+
+	.section.active {
+		position: relative !important;
+		top: auto !important;
+		right: auto !important;
+		bottom: auto !important;
+		left: auto !important;
+		width: auto !important;
+		height: auto !important;
+		min-height: 0 !important;
+		overflow: visible !important;
+		visibility: visible !important;
+	}
+
+	.section-main,
+	.section-main > .container-fluid,
+	.v-align,
+	.v-align > .inner {
+		height: auto !important;
+		min-height: 0 !important;
+	}
+
+	.section.active {
+		background-color: #f0f0f0 !important;
+	}
+
+	.section-main.section {
+		background-color: #303f9f !important;
+		background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.55)),
+			url('../img/home/hero-skyline.jpg') !important;
+		background-size: cover !important;
+		background-position: center !important;
+	}
+
+	/* Closed drawer has no boxes, so its links are not in the print text. */
+	.menu,
+	.menu-btn,
+	#preloader {
+		display: none !important;
+	}
+
+	.mfp-hide,
+	.popup,
+	.mfp-wrap,
+	.mfp-bg,
+	.dining-timeline-popups {
+		display: none !important;
+	}
+
+	a,
+	a:visited {
+		text-decoration: none !important;
+	}
+
+	a[href]::after,
+	a[href]:after,
+	abbr[title]::after,
+	abbr[title]:after {
+		content: none !important;
+	}
+
+	.guide-tl-stop,
+	.guide-tl-leg,
+	.trip-card,
+	.hotel-card,
+	.hotel-timeline-station,
+	.michelin-card,
+	.award-card,
+	.devotion-card,
+	.timeline > li,
+	.guide-card {
+		break-inside: avoid;
+		page-break-inside: avoid;
+	}
+
+	h2,
+	h3,
+	.guide-day-section,
+	.section-header {
+		break-after: avoid;
+		page-break-after: avoid;
+	}
+
+	@page {
+		margin: 0;
+	}
+
+	.save-image-btn {
+		display: none !important;
+	}
+}
+
+/* Save-as-image. The guide title row places the button; these rules only
+   draw it. .is-exporting is the offscreen clone of the print layout. */
+.save-image-btn {
+	position: relative;
+	z-index: 1;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	color: var(--accent, #303F9F);
+	cursor: pointer;
+	line-height: 0;
+}
+
+.save-image-btn svg {
+	display: block;
+	width: 18px;
+	height: 18px;
+}
+
+.save-image-btn:hover,
+.save-image-btn:focus-visible {
+	background: rgba(48, 63, 159, 0.08);
+	outline: none;
+}
+
+.save-image-btn.is-busy {
+	cursor: progress;
+}
+
+.save-image-btn.is-busy svg {
+	visibility: hidden;
+}
+
+.save-image-btn.is-busy::after {
+	content: '';
+	position: absolute;
+	width: 12px;
+	height: 12px;
+	border: 2px solid currentColor;
+	border-right-color: transparent;
+	border-radius: 50%;
+	animation: save-image-spin 0.7s linear infinite;
+}
+
+.save-image-btn.is-error {
+	color: #8a2a2a;
+}
+
+@keyframes save-image-spin {
+	to { transform: rotate(360deg); }
+}
+
+.save-image-stage {
+	position: fixed;
+	left: 0;
+	top: 0;
+	z-index: 0;
+	pointer-events: none;
+	overflow: visible;
+}
+
+html.is-saving,
+html.is-saving body {
+	overflow: visible !important;
+	height: auto !important;
+}
+
+.save-image-stage .is-exporting {
+	position: relative !important;
+	top: auto !important;
+	right: auto !important;
+	bottom: auto !important;
+	left: auto !important;
+	height: auto !important;
+	min-height: 0 !important;
+	margin: 0 !important;
+	overflow: visible !important;
+	background-color: var(--frame-gutter) !important;
+	box-shadow: 0 0 0 10px #fff !important;
+}
+
+.save-image-frame {
+	display: inline-block;
+	padding: 10px;
+	background: #fff;
+}
+
+.is-exporting > .sections {
+	position: relative !important;
+	top: auto !important;
+	right: auto !important;
+	bottom: auto !important;
+	left: auto !important;
+	width: auto !important;
+	height: auto !important;
+	min-height: 0 !important;
+	margin: 0 !important;
+	padding: var(--frame-inset);
+	box-sizing: border-box;
+}
+
+.is-exporting .section:not(.active) {
+	display: none !important;
+}
+
+.is-exporting .section.active {
+	position: relative !important;
+	top: auto !important;
+	right: auto !important;
+	bottom: auto !important;
+	left: auto !important;
+	width: auto !important;
+	height: auto !important;
+	min-height: 0 !important;
+	overflow: visible !important;
+	visibility: visible !important;
+	background-color: #f0f0f0 !important;
+}
+
+.is-exporting .menu,
+.is-exporting .menu-btn,
+.is-exporting .save-image-btn,
+.is-exporting .mfp-hide,
+.is-exporting .popup,
+.is-exporting .dining-timeline-popups {
+	display: none !important;
+}

@@ -1598,3 +1598,122 @@
 	}
 }
 
+@media print {
+	.travel-section.section,
+	.travel-section .section-block,
+	.travel-section .container-fluid,
+	.travel-panel.active,
+	.travel-layout,
+	.hotel-layout,
+	.travel-cards-sidebar,
+	.hotel-timeline {
+		display: block !important;
+		flex: none !important;
+		height: auto !important;
+		min-height: auto !important;
+		max-height: none !important;
+		overflow: visible !important;
+	}
+
+	.travel-map-panel,
+	.hotel-map-panel {
+		position: relative !important;
+		display: block !important;
+		flex: none !important;
+		width: auto !important;
+		height: 200px !important;
+		min-height: 0 !important;
+		max-height: 200px !important;
+		overflow: hidden !important;
+		contain: paint !important;
+		clip-path: inset(0);
+		break-inside: avoid;
+		page-break-inside: avoid;
+	}
+
+	.travel-map-wrap,
+	.hotel-map-wrap,
+	#travel-map,
+	#hotel-map {
+		height: 100% !important;
+		min-height: 0 !important;
+		overflow: hidden !important;
+	}
+
+	.travel-cards-panel,
+	.hotel-timeline-scroller {
+		display: block !important;
+		flex: none !important;
+		height: auto !important;
+		min-height: auto !important;
+		max-height: none !important;
+		overflow: visible !important;
+	}
+
+	.travel-stats-tip,
+	.hotel-select-list {
+		display: none !important;
+	}
+
+	.trip-card,
+	.hotel-card,
+	.hotel-timeline-station {
+		break-inside: avoid;
+		page-break-inside: avoid;
+	}
+}
+
+.is-exporting .travel-section.section,
+.is-exporting .travel-section .section-block,
+.is-exporting .travel-section .container-fluid,
+.is-exporting .travel-panel.active,
+.is-exporting .travel-layout,
+.is-exporting .hotel-layout,
+.is-exporting .travel-cards-sidebar,
+.is-exporting .hotel-timeline {
+	display: block !important;
+	flex: none !important;
+	height: auto !important;
+	min-height: auto !important;
+	max-height: none !important;
+	overflow: visible !important;
+}
+
+.is-exporting .travel-map-panel,
+.is-exporting .hotel-map-panel {
+	position: relative !important;
+	display: block !important;
+	flex: none !important;
+	width: auto !important;
+	height: 200px !important;
+	min-height: 0 !important;
+	max-height: 200px !important;
+	overflow: hidden !important;
+	contain: paint !important;
+}
+
+.is-exporting .travel-map-wrap,
+.is-exporting .hotel-map-wrap,
+.is-exporting #travel-map,
+.is-exporting #hotel-map {
+	height: 100% !important;
+	min-height: 0 !important;
+	overflow: hidden !important;
+	background: #d5d5d5 !important;
+}
+
+.is-exporting .travel-cards-panel,
+.is-exporting .hotel-timeline-scroller {
+	display: block !important;
+	flex: none !important;
+	height: auto !important;
+	min-height: auto !important;
+	max-height: none !important;
+	overflow: visible !important;
+}
+
+.is-exporting .travel-stats-tip,
+.is-exporting .hotel-select-list {
+	display: none !important;
+}
+

@@ -108,6 +108,27 @@
 	background: #fff;
 }
 
+.guide-toolbar-end {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.35rem;
+	margin-left: auto;
+	flex: 0 0 auto;
+	align-self: flex-start;
+}
+
+.guide-toolbar-end .guide-lang {
+	margin-left: 0;
+}
+
+.guide-toolbar-end .save-image-btn {
+	box-sizing: border-box;
+	width: calc(1.7rem + 2px);
+	height: calc(1.7rem + 2px);
+	flex: 0 0 auto;
+	border-radius: 5px;
+}
+
 .guide-lang-btn {
 	appearance: none;
 	border: 0;
@@ -582,7 +603,7 @@ a.guide-daytrip {
 .guide-stop-actions {
 	display: flex;
 	flex: 0 0 auto;
-	gap: 0;
+	gap: 0.4rem;
 }
 
 .guide-icon-btn {
@@ -1132,4 +1153,101 @@ a.guide-daytrip {
 	.guide-tl > :last-child .guide-tl-axis::before {
 		height: 7.5px;
 	}
+}
+
+@media print {
+	.travel-panel[data-travel-panel="guide"].active,
+	.guide-root,
+	.guide-scroll,
+	.guide-split,
+	.guide-timeline {
+		display: flex !important;
+		flex-direction: column !important;
+		flex: none !important;
+		height: auto !important;
+		min-height: auto !important;
+		max-height: none !important;
+		overflow: visible !important;
+	}
+
+	.guide-root {
+		display: block !important;
+	}
+
+	.guide-days {
+		flex-wrap: wrap;
+		overflow: visible !important;
+		max-height: none !important;
+	}
+
+	.guide-map-panel {
+		position: relative !important;
+		flex: none !important;
+		align-self: stretch !important;
+		width: auto !important;
+		height: 200px !important;
+		min-height: 0 !important;
+		max-height: 200px !important;
+		overflow: hidden !important;
+		contain: paint !important;
+		clip-path: inset(0);
+		break-inside: avoid;
+		page-break-inside: avoid;
+	}
+
+	.guide-map {
+		height: 100% !important;
+		overflow: hidden !important;
+	}
+
+	.guide-tl-stop,
+	.guide-tl-leg {
+		break-inside: avoid;
+		page-break-inside: avoid;
+	}
+}
+
+.is-exporting .travel-panel[data-travel-panel="guide"].active,
+.is-exporting .guide-scroll,
+.is-exporting .guide-split,
+.is-exporting .guide-timeline {
+	display: flex !important;
+	flex-direction: column !important;
+	flex: none !important;
+	height: auto !important;
+	min-height: auto !important;
+	max-height: none !important;
+	overflow: visible !important;
+}
+
+.is-exporting .guide-root {
+	display: block !important;
+	height: auto !important;
+	min-height: auto !important;
+	max-height: none !important;
+	overflow: visible !important;
+}
+
+.is-exporting .guide-days {
+	flex-wrap: wrap;
+	overflow: visible !important;
+	max-height: none !important;
+}
+
+.is-exporting .guide-map-panel {
+	position: relative !important;
+	flex: none !important;
+	align-self: stretch !important;
+	width: auto !important;
+	height: 200px !important;
+	min-height: 0 !important;
+	max-height: 200px !important;
+	overflow: hidden !important;
+	contain: paint !important;
+}
+
+.is-exporting .guide-map {
+	height: 100% !important;
+	overflow: hidden !important;
+	background: #d5d5d5 !important;
 }

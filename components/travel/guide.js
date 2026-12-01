@@ -710,7 +710,8 @@
 		});
 		L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
 			attribution: '&copy; OpenStreetMap',
-			maxZoom: 19
+			maxZoom: 19,
+			crossOrigin: true
 		}).addTo(state.map);
 		state.map.on('zoomend moveend', spreadMarkers);
 
@@ -774,6 +775,14 @@
 			'<button type="button" class="guide-lang-btn' + (state.lang === 'en' ? ' is-active' : '') + '" data-lang="en" aria-pressed="' + (state.lang === 'en') + '">EN</button>' +
 			'<button type="button" class="guide-lang-btn' + (state.lang === 'zh' ? ' is-active' : '') + '" data-lang="zh" aria-pressed="' + (state.lang === 'zh') + '">中文</button>' +
 			'</div>';
+	}
+
+	function saveImageBtn() {
+		return '<button type="button" class="save-image-btn" aria-label="Save as image" title="Save as image">' +
+			'<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
+				'<rect x="3.5" y="3.5" width="17" height="17" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"></rect>' +
+				'<path d="M12 7.5v7.2M9.2 12.2 12 15.2l2.8-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>' +
+			'</svg></button>';
 	}
 
 	function draftBadge(show) {
@@ -1115,7 +1124,7 @@
 			}
 			var week = weekText ? '<span class="guide-day-weekday">' + esc(weekText) + '</span>' : '';
 			var dateHtml = state.lang === 'zh' ? esc(dateText) + week : week + esc(dateText);
-			return '<button type="button" class="guide-day' + (on ? ' is-active' : '') + '" role="tab" data-day="' + i + '" aria-selected="' + on + '">' +
+			return '<button type="button" class="guide-day' + (on ? ' is-active' : '') + '" role="tab" data-day="' + i + '" data-date="' + esc(d.date || '') + '" aria-selected="' + on + '">' +
 				'<span class="guide-day-kicker">' + esc(dayLabel(i)) + '</span>' +
 				'<span class="guide-day-date">' + dateHtml + '</span></button>';
 		}).join('');
@@ -1143,7 +1152,7 @@
 		var html = '<div class="guide-toolbar">' +
 				'<div class="guide-heading"><p class="guide-city-name">' + esc(tx(city.name)) + ' ' + draftBadge(city.draft !== false) + '</p>' +
 					'<p class="guide-city-dates">' + esc(formatRange(city.dates.start, city.dates.end)) + '</p></div>' +
-				langSwitch() +
+				'<div class="guide-toolbar-end">' + saveImageBtn() + langSwitch() + '</div>' +
 			'</div>' +
 			'<div class="guide-days" role="tablist">' + tabs + '</div>' +
 			'<div class="guide-split">' +
