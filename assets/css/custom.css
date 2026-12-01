@@ -559,4 +559,156 @@ body.menu-dismissed .menu-btn:hover + .menu {
 	@page {
 		margin: 0;
 	}
+
+	.save-image-btn {
+		display: none !important;
+	}
+}
+
+/* Save-as-image. The button is taken out of flow so the page does not move.
+   .is-exporting is the offscreen clone; it uses the same expanded layout as print. */
+.save-image-btn {
+	position: absolute;
+	z-index: 420;
+	top: 28px;
+	right: 112px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 28px;
+	height: 28px;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	border-radius: 4px;
+	background: transparent;
+	color: var(--accent, #303F9F);
+	cursor: pointer;
+	line-height: 0;
+}
+
+.save-image-btn[hidden] {
+	display: none !important;
+}
+
+.save-image-btn svg {
+	display: block;
+	width: 18px;
+	height: 18px;
+}
+
+.save-image-btn:hover,
+.save-image-btn:focus-visible {
+	background: rgba(48, 63, 159, 0.08);
+	outline: none;
+}
+
+.save-image-btn.is-busy {
+	cursor: progress;
+}
+
+.save-image-btn.is-busy svg {
+	visibility: hidden;
+}
+
+.save-image-btn.is-busy::after {
+	content: '';
+	position: absolute;
+	width: 12px;
+	height: 12px;
+	border: 2px solid currentColor;
+	border-right-color: transparent;
+	border-radius: 50%;
+	animation: save-image-spin 0.7s linear infinite;
+}
+
+.save-image-btn.is-error {
+	color: #8a2a2a;
+}
+
+@keyframes save-image-spin {
+	to { transform: rotate(360deg); }
+}
+
+@media (max-width: 768px) {
+	.save-image-btn {
+		top: calc(22px + var(--safe-top));
+		right: calc(100px + var(--safe-right));
+	}
+}
+
+.save-image-stage {
+	position: fixed;
+	left: 0;
+	top: 0;
+	z-index: 0;
+	pointer-events: none;
+	overflow: visible;
+}
+
+html.is-saving,
+html.is-saving body {
+	overflow: visible !important;
+	height: auto !important;
+}
+
+.save-image-stage .is-exporting {
+	position: relative !important;
+	top: auto !important;
+	right: auto !important;
+	bottom: auto !important;
+	left: auto !important;
+	height: auto !important;
+	min-height: 0 !important;
+	margin: 0 !important;
+	overflow: visible !important;
+	background-color: var(--frame-gutter) !important;
+	box-shadow: 0 0 0 10px #fff !important;
+}
+
+.save-image-frame {
+	display: inline-block;
+	padding: 10px;
+	background: #fff;
+}
+
+.is-exporting > .sections {
+	position: relative !important;
+	top: auto !important;
+	right: auto !important;
+	bottom: auto !important;
+	left: auto !important;
+	width: auto !important;
+	height: auto !important;
+	min-height: 0 !important;
+	margin: 0 !important;
+	padding: var(--frame-inset);
+	box-sizing: border-box;
+}
+
+.is-exporting .section:not(.active) {
+	display: none !important;
+}
+
+.is-exporting .section.active {
+	position: relative !important;
+	top: auto !important;
+	right: auto !important;
+	bottom: auto !important;
+	left: auto !important;
+	width: auto !important;
+	height: auto !important;
+	min-height: 0 !important;
+	overflow: visible !important;
+	visibility: visible !important;
+	background-color: #f0f0f0 !important;
+}
+
+.is-exporting .menu,
+.is-exporting .menu-btn,
+.is-exporting .save-image-btn,
+.is-exporting .mfp-hide,
+.is-exporting .popup,
+.is-exporting .dining-timeline-popups {
+	display: none !important;
 }

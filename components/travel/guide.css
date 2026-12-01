@@ -1185,3 +1185,48 @@ a.guide-daytrip {
 		page-break-inside: avoid;
 	}
 }
+
+.is-exporting .travel-panel[data-travel-panel="guide"].active,
+.is-exporting .guide-scroll,
+.is-exporting .guide-split,
+.is-exporting .guide-timeline {
+	display: flex !important;
+	flex-direction: column !important;
+	flex: none !important;
+	height: auto !important;
+	min-height: auto !important;
+	max-height: none !important;
+	overflow: visible !important;
+}
+
+.is-exporting .guide-root {
+	display: block !important;
+	height: auto !important;
+	min-height: auto !important;
+	max-height: none !important;
+	overflow: visible !important;
+}
+
+.is-exporting .guide-days {
+	flex-wrap: wrap;
+	overflow: visible !important;
+	max-height: none !important;
+}
+
+.is-exporting .guide-map-panel {
+	position: relative !important;
+	flex: none !important;
+	align-self: stretch !important;
+	width: auto !important;
+	height: 200px !important;
+	min-height: 0 !important;
+	max-height: 200px !important;
+	overflow: hidden !important;
+	contain: paint !important;
+}
+
+.is-exporting .guide-map {
+	height: 100% !important;
+	overflow: hidden !important;
+	background: #d5d5d5 !important;
+}

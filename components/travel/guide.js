@@ -1115,7 +1115,7 @@
 			}
 			var week = weekText ? '<span class="guide-day-weekday">' + esc(weekText) + '</span>' : '';
 			var dateHtml = state.lang === 'zh' ? esc(dateText) + week : week + esc(dateText);
-			return '<button type="button" class="guide-day' + (on ? ' is-active' : '') + '" role="tab" data-day="' + i + '" aria-selected="' + on + '">' +
+			return '<button type="button" class="guide-day' + (on ? ' is-active' : '') + '" role="tab" data-day="' + i + '" data-date="' + esc(d.date || '') + '" aria-selected="' + on + '">' +
 				'<span class="guide-day-kicker">' + esc(dayLabel(i)) + '</span>' +
 				'<span class="guide-day-date">' + dateHtml + '</span></button>';
 		}).join('');
