@@ -604,25 +604,13 @@
 		spreadMarkers();
 	}
 
-	function elementScrolls(el) {
-		return !!(el && el.scrollHeight > el.clientHeight + 1);
-	}
-
 	function scrollStopIntoView(el) {
-		if (!el) return;
 		var scroller = document.getElementById('guide-timeline');
+		if (!el || !scroller) return;
 		var elRect = el.getBoundingClientRect();
-		if (elementScrolls(scroller)) {
-			var box = scroller.getBoundingClientRect();
-			if (elRect.top < box.top + 4 || elRect.bottom > box.bottom - 4) {
-				scroller.scrollTop += elRect.top - box.top - 12;
-			}
-			return;
-		}
-		var margin = 12;
-		if (elRect.top < margin || elRect.bottom > window.innerHeight - margin) {
-			var top = window.pageYOffset || document.documentElement.scrollTop || 0;
-			window.scrollTo(0, Math.max(0, top + elRect.top - margin));
+		var box = scroller.getBoundingClientRect();
+		if (elRect.top < box.top + 4 || elRect.bottom > box.bottom - 4) {
+			scroller.scrollTop += elRect.top - box.top - 12;
 		}
 	}
 
@@ -1302,7 +1290,7 @@
 			for (i = 0; i < rows.length; i++) {
 				var rect = rows[i].getBoundingClientRect();
 				if (rect.bottom > box.top + 1) {
-					anchor = { index: i, offset: rect.top - box.top, viewportTop: rect.top };
+					anchor = { index: i, offset: rect.top - box.top };
 					break;
 				}
 			}
@@ -1327,22 +1315,13 @@
 			if (el) el.open = true;
 		});
 		var timeline = document.getElementById('guide-timeline');
-		var usedWindowAnchor = false;
-		if (timeline && view.anchor && !elementScrolls(timeline) && view.anchor.viewportTop != null) {
-			var rows = timeline.querySelectorAll('.guide-stop, .guide-tl-leg');
-			var row = rows[view.anchor.index];
-			if (row) {
-				var top = window.pageYOffset || document.documentElement.scrollTop || 0;
-				window.scrollTo(0, Math.max(0, top + row.getBoundingClientRect().top - view.anchor.viewportTop));
-				usedWindowAnchor = true;
-			}
-		} else if (timeline) {
+		if (timeline) {
 			if (view.anchor) {
-				var rowsInner = timeline.querySelectorAll('.guide-stop, .guide-tl-leg');
-				var rowInner = rowsInner[view.anchor.index];
-				if (rowInner) {
+				var rows = timeline.querySelectorAll('.guide-stop, .guide-tl-leg');
+				var row = rows[view.anchor.index];
+				if (row) {
 					var box = timeline.getBoundingClientRect();
-					var rect = rowInner.getBoundingClientRect();
+					var rect = row.getBoundingClientRect();
 					timeline.scrollTop += (rect.top - box.top) - view.anchor.offset;
 				} else if (view.timeline != null) {
 					timeline.scrollTop = view.timeline;
@@ -1352,12 +1331,12 @@
 			}
 		}
 		var scroller = document.querySelector('#guide-root .guide-scroll');
-		if (scroller && elementScrolls(scroller) && view.scroll != null) scroller.scrollTop = view.scroll;
+		if (scroller && view.scroll != null) scroller.scrollTop = view.scroll;
 		var days = document.querySelector('#guide-root .guide-days');
 		if (days && view.days != null) days.scrollLeft = view.days;
 		var section = document.querySelector('.section.active');
-		if (section && elementScrolls(section) && view.section != null) section.scrollTop = view.section;
-		if (!usedWindowAnchor && view.windowY) window.scrollTo(window.pageXOffset || 0, view.windowY);
+		if (section && view.section != null) section.scrollTop = view.section;
+		if (view.windowY) window.scrollTo(window.pageXOffset || 0, view.windowY);
 	}
 
 	function setLang(lang) {

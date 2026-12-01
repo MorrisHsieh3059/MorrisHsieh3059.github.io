@@ -4,11 +4,13 @@
 	display: flex;
 	flex-direction: column;
 	flex: 1 1 auto;
-	overflow: visible;
+	min-height: 0;
+	overflow: hidden;
 }
 
 .guide-root {
 	flex: 1 1 auto;
+	min-height: 0;
 	min-width: 0;
 	display: flex;
 	flex-direction: column;
@@ -136,9 +138,11 @@
 }
 
 .guide-scroll {
-	flex: none;
-	height: auto;
-	overflow: visible;
+	flex: 1 1 auto;
+	min-height: 0;
+	overflow: auto;
+	-webkit-overflow-scrolling: touch;
+	overscroll-behavior: contain;
 }
 
 .guide-trip + .guide-trip {
@@ -277,11 +281,11 @@
 }
 
 .guide-split {
-	flex: none;
+	flex: 1 1 auto;
+	min-height: 0;
 	display: flex;
 	flex-direction: column;
 	gap: 0.6rem;
-	overflow: visible;
 }
 
 .guide-map-panel {
@@ -376,9 +380,11 @@
 	--tl-time: 4.4rem;
 	--tl-gap: 0.45rem;
 	--tl-dot: 22px;
-	flex: none;
-	height: auto;
-	overflow: visible;
+	flex: 1 1 auto;
+	min-height: 0;
+	overflow: auto;
+	-webkit-overflow-scrolling: touch;
+	overscroll-behavior: contain;
 	background: transparent;
 	border: 0;
 }
@@ -1046,25 +1052,20 @@ a.guide-daytrip {
 @media (min-width: 992px) {
 	.guide-split {
 		flex-direction: row;
-		align-items: flex-start;
+		align-items: stretch;
 		gap: 0.75rem;
 	}
 
 	.guide-map-panel {
-		position: sticky;
-		top: 12px;
-		align-self: flex-start;
 		flex: 1.15 1 0;
-		height: calc(100dvh - 300px);
+		height: auto;
 		max-height: none;
-		min-height: 320px;
+		min-height: 0;
 	}
 
 	.guide-timeline {
 		flex: 0.9 1 0;
 		min-width: 280px;
-		height: auto;
-		overflow: visible;
 	}
 }
 
@@ -1130,5 +1131,57 @@ a.guide-daytrip {
 
 	.guide-tl > :last-child .guide-tl-axis::before {
 		height: 7.5px;
+	}
+}
+
+@media print {
+	.travel-panel[data-travel-panel="guide"].active,
+	.guide-root,
+	.guide-scroll,
+	.guide-split,
+	.guide-timeline {
+		display: flex !important;
+		flex-direction: column !important;
+		flex: none !important;
+		height: auto !important;
+		min-height: auto !important;
+		max-height: none !important;
+		overflow: visible !important;
+	}
+
+	.guide-root {
+		display: block !important;
+	}
+
+	.guide-days {
+		flex-wrap: wrap;
+		overflow: visible !important;
+		max-height: none !important;
+	}
+
+	.guide-map-panel {
+		position: relative !important;
+		flex: none !important;
+		align-self: stretch !important;
+		width: auto !important;
+		height: 200px !important;
+		min-height: 0 !important;
+		max-height: 200px !important;
+		overflow: hidden !important;
+		contain: paint !important;
+		clip-path: inset(0);
+		break-inside: avoid;
+		page-break-inside: avoid;
+	}
+
+	.guide-map {
+		height: 100% !important;
+		overflow: hidden !important;
+	}
+
+	.guide-tl-stop,
+	.guide-tl-leg {
+		break-inside: avoid;
+		page-break-inside: avoid;
 	}
 }

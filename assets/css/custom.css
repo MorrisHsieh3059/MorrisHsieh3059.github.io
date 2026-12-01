@@ -29,159 +29,6 @@ html {
 	background-color: var(--frame-gutter);
 }
 
-/* The theme locks every page to the viewport: html/body are height 100%,
-   body overflow is hidden, and .main-content is position:fixed to the
-   window. Safari's full-page capture only records document scroll, so
-   that frame clipped each page to one screen. The same double border
-   stays; the frame grows with the active section and the document is
-   the only vertical scroller. */
-html,
-body {
-	height: auto;
-	min-height: 100%;
-}
-
-/* Clip sideways overflow (a closed tooltip, the preloader panels) so it
-   cannot widen the document. clip does not turn vertical overflow into
-   a second scroller. */
-html {
-	overflow-x: clip;
-}
-
-body {
-	overflow: visible;
-}
-
-/* The preloader's panels slide off the viewport. Without a clip they
-   widen the document, so a full-page capture gains an empty side. */
-#preloader {
-	overflow: hidden;
-}
-
-.main-content {
-	position: relative;
-	top: auto;
-	right: auto;
-	bottom: auto;
-	left: auto;
-	overflow: visible;
-	display: flow-root;
-	width: auto;
-	margin: 40px;
-	min-height: calc(100vh - 80px);
-	min-height: calc(100dvh - 80px);
-}
-
-.main-content > .sections {
-	position: relative;
-	top: auto;
-	right: auto;
-	bottom: auto;
-	left: auto;
-	width: auto;
-	height: auto;
-	margin: 0;
-	padding: var(--frame-inset);
-	box-sizing: border-box;
-	display: flex;
-	flex-direction: column;
-	min-height: calc(100vh - 80px);
-	min-height: calc(100dvh - 80px);
-}
-
-/* Inactive sections stay out of the page height and out of the capture.
-   Only the active section is in flow, so the frame's height is its content. */
-.section {
-	position: absolute;
-	top: 0;
-	right: 0;
-	left: 0;
-	bottom: auto;
-	width: 100%;
-	height: 0;
-	min-height: 0;
-	overflow: hidden;
-	visibility: hidden;
-	content-visibility: hidden;
-	pointer-events: none;
-}
-
-.section.active {
-	position: relative;
-	top: auto;
-	right: auto;
-	bottom: auto;
-	left: auto;
-	width: auto;
-	height: auto;
-	flex: 1 0 auto;
-	overflow: visible;
-	visibility: visible;
-	content-visibility: visible;
-	pointer-events: auto;
-	z-index: 99;
-}
-
-/* Home still fills the frame. Percentage heights in the theme need a
-   definite parent; the section's min-height is that parent. */
-.section-main.active {
-	display: flex;
-	flex-direction: column;
-}
-
-.section-main.active > .container-fluid {
-	flex: 1 1 auto;
-	display: flex;
-	flex-direction: column;
-	width: 100%;
-	height: auto;
-	min-height: 0;
-}
-
-.section-main.active .v-align {
-	flex: 1 1 auto;
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	width: 100%;
-	height: auto;
-	min-height: 100%;
-}
-
-.section-main.active .v-align > .inner {
-	display: block;
-	width: 100%;
-	height: auto;
-}
-
-/* Closed menu is a viewport overlay, not a page-tall box. Width 0 and
-   overflow hidden still lay the link text out over the page, and Safari
-   puts that text in the full-page PDF. content-visibility removes it
-   from the render until the menu opens, and fixed positioning keeps it
-   from stretching the frame. */
-.menu {
-	position: fixed;
-	top: 40px;
-	right: 40px;
-	bottom: 40px;
-	height: auto;
-	width: 0;
-	overflow: hidden;
-	display: none;
-	visibility: hidden;
-	content-visibility: hidden;
-	pointer-events: none;
-}
-
-.menu:hover,
-.menu-btn:hover + .menu,
-body.menu-open .menu {
-	display: block;
-	visibility: visible;
-	content-visibility: visible;
-	pointer-events: auto;
-}
-
 /* Theme opens the drawer via :hover; touch devices need the class.
    After a page click, menu-dismissed keeps it closed even if the
    pointer is still over the panel (CSS :hover would otherwise hold
@@ -193,11 +40,17 @@ body.menu-open .menu {
 body.menu-dismissed .menu,
 body.menu-dismissed .menu:hover,
 body.menu-dismissed .menu-btn:hover + .menu {
-	display: none;
 	width: 0;
-	visibility: hidden;
-	content-visibility: hidden;
-	pointer-events: none;
+}
+
+.main-content > .sections {
+	position: absolute;
+	top: var(--frame-inset);
+	left: var(--frame-inset);
+	right: var(--frame-inset);
+	bottom: var(--frame-inset);
+	width: auto;
+	height: auto;
 }
 
 .section-main {
@@ -491,31 +344,12 @@ body.menu-dismissed .menu-btn:hover + .menu {
 		--frame-inset: 14px;
 	}
 
-	/* Theme zeros the frame on small screens; keep notch / home-indicator clearance.
-	   The frame is in flow now, so the inset is padding, not a fixed offset. */
+	/* Theme zeros the frame on small screens; keep notch / home-indicator clearance. */
 	.main-content {
-		top: auto;
-		right: auto;
-		bottom: auto;
-		left: auto;
-		margin: 0;
-		min-height: 100vh;
-		min-height: 100dvh;
-		padding-top: var(--safe-top);
-		padding-right: var(--safe-right);
-		padding-bottom: var(--safe-bottom);
-		padding-left: var(--safe-left);
-	}
-
-	.main-content > .sections {
-		min-height: calc(100vh - var(--safe-top) - var(--safe-bottom));
-		min-height: calc(100dvh - var(--safe-top) - var(--safe-bottom));
-	}
-
-	.menu {
 		top: max(0px, var(--safe-top));
 		right: max(0px, var(--safe-right));
 		bottom: max(0px, var(--safe-bottom));
+		left: max(0px, var(--safe-left));
 	}
 
 	.menu-btn {
@@ -577,5 +411,152 @@ body.menu-dismissed .menu-btn:hover + .menu {
 	.submenu > li > a {
 		padding: 10px 0;
 		font-size: 14px;
+	}
+}
+
+/* Print only. Screen layout is unchanged: the fixed viewport frame
+   and its inner scrollers. Printing lays the active section out at
+   full length inside the same double border. */
+@media print {
+	*,
+	*::before,
+	*::after {
+		text-shadow: none !important;
+	}
+
+	html,
+	body {
+		height: auto !important;
+		min-height: 0 !important;
+		overflow: visible !important;
+		width: auto !important;
+		background: #f0f0f0 !important;
+		-webkit-print-color-adjust: exact;
+		print-color-adjust: exact;
+	}
+
+	body {
+		position: static !important;
+	}
+
+	/* In flow, not fixed to the viewport. The absolute rules stay on
+	   this box, so the double border grows with the content. */
+	.main-content {
+		position: relative !important;
+		top: auto !important;
+		right: auto !important;
+		bottom: auto !important;
+		left: auto !important;
+		width: auto !important;
+		height: auto !important;
+		min-height: 0 !important;
+		margin: 0 !important;
+		overflow: visible !important;
+		background-color: var(--frame-gutter) !important;
+		box-shadow: 0 0 0 10px #fff !important;
+	}
+
+	.main-content > .sections {
+		position: relative !important;
+		top: auto !important;
+		right: auto !important;
+		bottom: auto !important;
+		left: auto !important;
+		width: auto !important;
+		height: auto !important;
+		min-height: 0 !important;
+		margin: 0 !important;
+		padding: var(--frame-inset);
+		box-sizing: border-box;
+	}
+
+	.section:not(.active) {
+		display: none !important;
+	}
+
+	.section.active {
+		position: relative !important;
+		top: auto !important;
+		right: auto !important;
+		bottom: auto !important;
+		left: auto !important;
+		width: auto !important;
+		height: auto !important;
+		min-height: 0 !important;
+		overflow: visible !important;
+		visibility: visible !important;
+	}
+
+	.section-main,
+	.section-main > .container-fluid,
+	.v-align,
+	.v-align > .inner {
+		height: auto !important;
+		min-height: 0 !important;
+	}
+
+	.section.active {
+		background-color: #f0f0f0 !important;
+	}
+
+	.section-main.section {
+		background-color: #303f9f !important;
+		background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.55)),
+			url('../img/home/hero-skyline.jpg') !important;
+		background-size: cover !important;
+		background-position: center !important;
+	}
+
+	/* Closed drawer has no boxes, so its links are not in the print text. */
+	.menu,
+	.menu-btn,
+	#preloader {
+		display: none !important;
+	}
+
+	.mfp-hide,
+	.popup,
+	.mfp-wrap,
+	.mfp-bg,
+	.dining-timeline-popups {
+		display: none !important;
+	}
+
+	a,
+	a:visited {
+		text-decoration: none !important;
+	}
+
+	a[href]::after,
+	a[href]:after,
+	abbr[title]::after,
+	abbr[title]:after {
+		content: none !important;
+	}
+
+	.guide-tl-stop,
+	.guide-tl-leg,
+	.trip-card,
+	.hotel-card,
+	.hotel-timeline-station,
+	.michelin-card,
+	.award-card,
+	.devotion-card,
+	.timeline > li,
+	.guide-card {
+		break-inside: avoid;
+		page-break-inside: avoid;
+	}
+
+	h2,
+	h3,
+	.guide-day-section,
+	.section-header {
+		break-after: avoid;
+		page-break-after: avoid;
+	}
+
+	@page {
+		margin: 0;
 	}
 }

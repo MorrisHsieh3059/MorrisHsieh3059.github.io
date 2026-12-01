@@ -14,24 +14,24 @@ Guides are client-rendered. `build/build.js` copies the same `index.html` to `/t
 
 ## Page and section layout
 
-The Travel section sits in the blue page frame. The frame is the white outer edge and the inset double rule. It grows with the section, and the document is what scrolls. There is no inner vertical scroll on the city list or the day timeline. Inside the section, top to bottom:
+The Travel section fills the blue page frame (`height: 100%`, column flex, `overflow: hidden`). Inside it, top to bottom:
 
 1. Section header, “My **Travel** Journey”. The `h2` is the theme’s 28px, weight 200, uppercase, `letter-spacing: 4px`.
 2. Pill tabs: Journey, Hotel, Guide. A tab is Roboto Mono, 0.8rem, weight 700, uppercase, `letter-spacing: 1px`, `padding: 0.45rem 1.2rem`, `border: 1px solid #ddd`, `border-radius: 999px`, color `#777`. The active tab is white on `--accent`.
-3. The active panel. The Guide panel (`#guide-root.guide-root`) is a column flex child in normal page flow (`overflow: visible`). Body color `#333`. The font stack is Lora, then `"PingFang SC"`, `"Hiragino Sans GB"`, `"Noto Sans CJK SC"`, `"Noto Sans SC"`, `"Microsoft YaHei"`, `"WenQuanYi Micro Hei"`, sans-serif.
+3. The active panel. The Guide panel (`#guide-root.guide-root`) is a column flex child with `min-height: 0` and `overflow: hidden`. Body color `#333`. The font stack is Lora, then `"PingFang SC"`, `"Hiragino Sans GB"`, `"Noto Sans CJK SC"`, `"Noto Sans SC"`, `"Microsoft YaHei"`, `"WenQuanYi Micro Hei"`, sans-serif.
 
-The theme gives the section block `padding: 0 60px 110px`. Travel overrides the right edge to 44px and the bottom to `2.5dvh`, and leaves the 60px left padding. The city list (`.guide-scroll`) and the day timeline (`#guide-timeline`) are as tall as their content. The day tab strip (`.guide-days`) still scrolls horizontally.
+The theme gives the section block `padding: 0 60px 110px`. Travel overrides the right edge to 44px and the bottom to `2.5dvh`, and leaves the 60px left padding. The guide itself does not scroll the whole page. The city list scrolls in `.guide-scroll`. On a city, the day timeline scrolls in `#guide-timeline`.
 
 **City list** (`/travel/guide/`). A toolbar with the language switch, then one `<section class="guide-trip">` per trip in `index.json`. The trip name is an `h2.guide-trip-name` (Lora, 1.2rem, weight 700, `#222`, `margin: 0 0 0.65rem`). Cards stack in a column with `gap: 0.65rem`.
 
 **City guide.** Toolbar, day tab strip, then `.guide-split`:
 
-- Phone and tablet (under 992px): the map sits above the timeline. Column flex, `gap: 0.6rem`. The timeline is in the page flow.
-- Desktop (992px and up): one row, `gap: 0.75rem`, `align-items: flex-start`. The map takes `flex: 1.15` and sticks (`top: 12px`) at about the leftover viewport height (`calc(100dvh - 300px)`, minimum `320px`). The timeline takes `flex: 0.9` with `min-width: 280px` and grows with the day.
+- Phone and tablet (under 992px): the map sits above the timeline. Column flex, `gap: 0.6rem`.
+- Desktop (992px and up): one row, `gap: 0.75rem`. The map takes `flex: 1.15`. The timeline takes `flex: 0.9` with `min-width: 280px`.
 
 The map is a Leaflet map (`#guide-map`) on OpenStreetMap tiles. Numbered markers match the stop numbers. The marker is a 30×30 circle, 2px accent border, white fill, Roboto Mono 12px / 700. A dining stop (restaurant, bar, cafe) is `#C45C26` with white type. The route line is `#303F9F`, 4px, opacity 0.8. Stop `lat` / `lng` exist only to place these pins. They are not the Google Maps link.
 
-Under the timeline, still in that column: day notes, the train table, return options, “Getting around”, and the menu-check table, when that data exists.
+Under the timeline, still inside the scrolling column: day notes, the train table, return options, “Getting around”, and the menu-check table, when that data exists.
 
 ## City cards and the country flag
 
@@ -290,7 +290,7 @@ Spacing that repeats: toolbar `gap` and bottom margin `0.65rem`; card and trip-n
 
 - Section padding is 16px on the left and right. Bottom padding is `2dvh` plus the safe-area inset. The header `h2` is 18px with `letter-spacing: 1px` (22px and `letter-spacing: 2px` from 768px through 991px).
 - Guide tabs do not wrap. Tab padding is `0.32rem 0.48rem`, type 0.68rem, `letter-spacing: 0.04em`.
-- The map is above the timeline, a fixed-height block that does not trap the page scroll. Its height is `calc(38dvh * 0.7)`, minimum `140px`, maximum `224px`. The city list and the day timeline are part of the page height.
+- The map is above the timeline. Its height is `calc(38dvh * 0.7)`, minimum `140px`, maximum `224px`.
 - Day tabs show the date only. “Day N” and the weekday are hidden.
 - The timeline time column is 3.65rem, the column gap is 0.32rem, and times are 0.58rem.
 - The stop title is 0.95rem / 1.25 (a 16.625px line). The circle uses `translateY(-5.5px)`. The buttons are `calc(0.95rem * 1.25)` with `translateY(-0.81px)`. The rail meets the circle at 7.5px.
@@ -299,7 +299,7 @@ Spacing that repeats: toolbar `gap` and bottom margin `0.65rem`; card and trip-n
 
 **Desktop** (992px and up; cards reflow at 768px):
 
-- Map and timeline sit side by side. The timeline is as tall as the day. The map is a sticky column beside it, with no 320px cap.
+- Map and timeline sit side by side. The map’s height is the column, with no 320px cap.
 - Day tabs show “Day N” and the weekday.
 - The title is 1rem / 1.25 (17.5px). The circle uses `translateY(-5px)`. The buttons are 1.25rem with `translateY(-0.75px)`. The rail meets the circle at 8px.
 - City cards are a wrapping grid. The flag is a 120px-tall contain-fit cover.

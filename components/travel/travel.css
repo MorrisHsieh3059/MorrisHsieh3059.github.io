@@ -87,7 +87,8 @@
 	display: flex;
 	flex-direction: column;
 	flex: 1 1 auto;
-	overflow: visible;
+	min-height: 0;
+	overflow: hidden;
 }
 
 .hotel-totals {
@@ -263,22 +264,20 @@
 .hotel-layout {
 	display: grid;
 	grid-template-columns: minmax(0, 7fr) minmax(0, 3fr);
-	grid-template-rows: auto;
+	grid-template-rows: minmax(0, 1fr);
 	gap: 0.85rem;
-	align-items: start;
+	align-items: stretch;
 	flex: 1 1 auto;
-	overflow: visible;
+	min-height: 0;
+	overflow: hidden;
 }
 
 .hotel-map-panel {
 	display: flex;
 	flex-direction: column;
 	min-width: 0;
-	position: sticky;
-	top: 12px;
-	align-self: start;
-	height: calc(100dvh - 280px);
-	min-height: 320px;
+	min-height: 0;
+	height: 100%;
 }
 
 .hotel-map-wrap {
@@ -395,16 +394,18 @@
 
 .hotel-timeline {
 	min-width: 0;
-	height: auto;
+	min-height: 0;
+	height: 100%;
 	display: flex;
 	flex-direction: column;
-	overflow: visible;
+	overflow: hidden;
 }
 
 .hotel-timeline-scroller {
-	flex: none;
-	height: auto;
-	overflow: visible;
+	flex: 1 1 auto;
+	min-height: 0;
+	overflow-y: auto;
+	overflow-x: hidden;
 	padding-right: 0.2rem;
 }
 
@@ -685,14 +686,15 @@
 }
 
 @media (max-width: 991px) {
-	/* Map stays a fixed-height block. The hotel list flows with the page. */
+	/* Pin chrome + map; journey cards / hotel timeline scroll in-box. */
 	.travel-panel[data-travel-panel="journey"].active,
 	.travel-panel[data-travel-panel="hotels"].active {
 		display: flex;
 		flex-direction: column;
 		flex: 1 1 auto;
+		min-height: 0;
 		max-width: 100%;
-		overflow: visible;
+		overflow: hidden;
 	}
 
 	.hotel-totals,
@@ -729,7 +731,7 @@
 		width: 18px;
 	}
 
-	/* One compact filter row above the map. */
+	/* One compact filter row so map + timeline keep the viewport. */
 	.hotel-filters {
 		flex-wrap: nowrap;
 		gap: 0.35rem;
@@ -773,15 +775,14 @@
 	.hotel-layout {
 		display: flex;
 		flex-direction: column;
-		flex: none;
+		flex: 1 1 auto;
+		min-height: 0;
 		max-width: 100%;
 		min-width: 0;
-		overflow: visible;
+		overflow: hidden;
 	}
 
 	.hotel-map-panel {
-		position: relative;
-		top: auto;
 		flex: 0 0 auto;
 		height: 38vh;
 		height: 38dvh;
@@ -801,18 +802,23 @@
 		overflow: hidden;
 	}
 
+	/* Mirror .travel-cards-sidebar: leftover height only, never grow the page. */
 	.hotel-timeline {
-		flex: none;
+		flex: 1 1 0;
+		min-height: 0;
 		height: auto;
 		max-width: 100%;
 		min-width: 0;
-		overflow: visible;
+		overflow: hidden;
 	}
 
 	.hotel-timeline-scroller {
-		flex: none;
-		height: auto;
-		overflow: visible;
+		flex: 1 1 auto;
+		min-height: 0;
+		-webkit-overflow-scrolling: touch;
+		overscroll-behavior: contain;
+		overflow-x: hidden;
+		overflow-y: auto;
 	}
 }
 
@@ -838,17 +844,19 @@
 	margin-left: 0.35rem;
 }
 
-/* The blue page frame grows with this section. The document scrolls. */
+/* Fill the blue page frame; map + sidebar take leftover height with a bottom gutter. */
 .travel-section.section {
-	overflow: visible;
+	overflow: hidden;
+	overscroll-behavior: none;
 	display: flex;
 	flex-direction: column;
-	height: auto;
+	height: 100%;
 	max-width: 100%;
 }
 
 .travel-section .section-block {
 	flex: 1 1 auto;
+	min-height: 0;
 	display: flex;
 	flex-direction: column;
 	padding-right: 44px;
@@ -860,6 +868,7 @@
 .travel-section .container-fluid {
 	flex: 1 1 auto;
 	min-width: 0;
+	min-height: 0;
 	max-width: 100%;
 	width: 100%;
 	display: flex;
@@ -884,23 +893,21 @@
 .travel-layout {
 	display: grid;
 	grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
-	grid-template-rows: auto;
+	grid-template-rows: minmax(0, 1fr);
 	gap: 0.75rem;
 	margin-top: 1rem;
-	align-items: start;
+	align-items: stretch;
 	flex: 1 1 auto;
-	overflow: visible;
+	min-height: 0;
+	overflow: hidden;
 }
 
 .travel-map-panel {
 	display: flex;
 	flex-direction: column;
 	min-width: 0;
-	position: sticky;
-	top: 12px;
-	align-self: start;
-	height: calc(100dvh - 260px);
-	min-height: 320px;
+	min-height: 0;
+	height: 100%;
 }
 
 .travel-map-wrap {
@@ -1095,11 +1102,12 @@
 
 .travel-cards-sidebar {
 	min-width: 0;
-	height: auto;
+	min-height: 0;
+	height: 100%;
 	display: flex;
 	flex-direction: column;
 	padding: 0;
-	overflow: visible;
+	overflow: hidden;
 }
 
 .travel-stats {
@@ -1160,10 +1168,7 @@
 	flex-direction: column;
 	gap: 0.4rem;
 	width: max-content;
-	/* Stay inside the frame. The tab sits past the section padding,
-	   the frame inset, and Bootstrap's container padding; a 100vw tip
-	   would widen the document by that offset. */
-	max-width: min(26rem, calc(100vw - 16px - 30px - (2 * var(--frame-inset)) - 12px));
+	max-width: min(26rem, calc(100vw - 2.5rem));
 	padding: 0.75rem 0.9rem;
 	background: #fff;
 	border-left: 4px solid var(--accent, #303F9F);
@@ -1174,7 +1179,6 @@
 	color: #444;
 	line-height: 1.45;
 	text-align: left;
-	white-space: normal;
 	opacity: 0;
 	visibility: hidden;
 	pointer-events: none;
@@ -1198,9 +1202,10 @@
 }
 
 .travel-cards-panel {
-	flex: none;
-	height: auto;
-	overflow: visible;
+	flex: 1;
+	min-height: 0;
+	overflow-y: auto;
+	overflow-x: hidden;
 	padding-right: 0.35rem;
 }
 
@@ -1352,19 +1357,21 @@
 }
 
 @media (max-width: 991px) {
-	/* Map stays a fixed-height block. Lists flow with the page.
+	/* Pin title / stats / map; only the trip-journey cards scroll.
 	   min-width:0 on the flex chain so long titles cannot blow past the page frame. */
 	.travel-section.section {
-		overflow: visible;
+		overflow: hidden;
+		overscroll-behavior: none;
 		display: flex;
 		flex-direction: column;
 		max-width: 100%;
-		height: auto;
+		height: 100%;
 	}
 
 	.travel-section .section-block {
 		flex: 1 1 auto;
 		min-width: 0;
+		min-height: 0;
 		max-width: 100%;
 		display: flex;
 		flex-direction: column;
@@ -1377,6 +1384,7 @@
 	.travel-section .container-fluid {
 		flex: 1 1 auto;
 		min-width: 0;
+		min-height: 0;
 		max-width: 100%;
 		width: 100%;
 		display: flex;
@@ -1436,14 +1444,13 @@
 	.travel-layout {
 		display: flex;
 		flex-direction: column;
-		flex: none;
+		flex: 1 1 auto;
+		min-height: 0;
 		margin-top: 0.75rem;
-		overflow: visible;
+		overflow: hidden;
 	}
 
 	.travel-map-panel {
-		position: relative;
-		top: auto;
 		flex: 0 0 auto;
 		height: 38vh;
 		height: 38dvh;
@@ -1473,16 +1480,17 @@
 		margin-right: 0;
 	}
 
+	/* flex-basis 0 so card content cannot steal height from the map */
 	.travel-cards-sidebar {
-		flex: none;
+		flex: 1 1 0;
+		min-height: 0;
 		height: auto;
-		overflow: visible;
 	}
 
 	.travel-cards-panel {
-		flex: none;
-		height: auto;
-		overflow: visible;
+		-webkit-overflow-scrolling: touch;
+		overscroll-behavior: contain;
+		overflow-x: hidden;
 	}
 
 	.travel-hover-card {
@@ -1587,6 +1595,71 @@
 		bottom: 0.7rem;
 		right: 0.65rem;
 		font-size: 0.68rem;
+	}
+}
+
+@media print {
+	.travel-section.section,
+	.travel-section .section-block,
+	.travel-section .container-fluid,
+	.travel-panel.active,
+	.travel-layout,
+	.hotel-layout,
+	.travel-cards-sidebar,
+	.hotel-timeline {
+		display: block !important;
+		flex: none !important;
+		height: auto !important;
+		min-height: auto !important;
+		max-height: none !important;
+		overflow: visible !important;
+	}
+
+	.travel-map-panel,
+	.hotel-map-panel {
+		position: relative !important;
+		display: block !important;
+		flex: none !important;
+		width: auto !important;
+		height: 200px !important;
+		min-height: 0 !important;
+		max-height: 200px !important;
+		overflow: hidden !important;
+		contain: paint !important;
+		clip-path: inset(0);
+		break-inside: avoid;
+		page-break-inside: avoid;
+	}
+
+	.travel-map-wrap,
+	.hotel-map-wrap,
+	#travel-map,
+	#hotel-map {
+		height: 100% !important;
+		min-height: 0 !important;
+		overflow: hidden !important;
+	}
+
+	.travel-cards-panel,
+	.hotel-timeline-scroller {
+		display: block !important;
+		flex: none !important;
+		height: auto !important;
+		min-height: auto !important;
+		max-height: none !important;
+		overflow: visible !important;
+	}
+
+	.travel-stats-tip,
+	.hotel-select-list {
+		display: none !important;
+	}
+
+	.trip-card,
+	.hotel-card,
+	.hotel-timeline-station {
+		break-inside: avoid;
+		page-break-inside: avoid;
 	}
 }
 
