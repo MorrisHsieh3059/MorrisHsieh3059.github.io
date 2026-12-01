@@ -285,16 +285,130 @@
 		return tx(item && item.name) || '';
 	}
 
-	function directionsHref(item, allowName) {
-		if (item && item.googleMaps) return item.googleMaps;
-		if (item && typeof item.lat === 'number' && typeof item.lng === 'number') {
-			return 'https://www.google.com/maps/dir/?api=1&destination=' + item.lat + ',' + item.lng;
+	// Town or city appended when the English name does not already say it.
+	// "Page, Arizona" keeps "McDonald's, Page" from matching Page as a word.
+	var MAPS_AREA = {
+		ROCK_SPRINGS: 'Arizona',
+		BELL_ROCK: 'Sedona',
+		AIRPORT_MESA: 'Sedona',
+		RASCAL: 'Sedona',
+		BELL_ROCK_EVE: 'Sedona',
+		SUBWAY_CAVE: 'Sedona',
+		COFFEE_POT: 'Sedona',
+		CHAPEL: 'Sedona',
+		CATHEDRAL: 'Sedona',
+		COWBOY_CLUB: 'Sedona',
+		BLACK_COW: 'Sedona',
+		EL_TOVAR: 'Grand Canyon',
+		WATCHTOWER: 'Grand Canyon',
+		NAVAJO_POINT: 'Grand Canyon',
+		RED_ROCK_MOTEL: 'Page, Arizona',
+		BIG_JOHNS: 'Page, Arizona',
+		WALMART_PAGE: 'Page, Arizona',
+		JACK_PAGE: 'Page, Arizona',
+		MCD_PAGE: 'Page, Arizona',
+		DIXIES: 'Page, Arizona',
+		BIRDHOUSE: 'Arizona',
+		LOWELL: 'Flagstaff',
+		TEXAS_ROADHOUSE: 'Flagstaff',
+		MONTEZUMA: 'Arizona',
+		CACTUS_VIEW: 'New River, Arizona'
+	};
+
+	var GUIDE_CITY = {
+		berlin: 'Berlin',
+		vienna: 'Vienna',
+		bratislava: 'Bratislava',
+		brussels: 'Brussels',
+		'new-york-city': 'New York'
+	};
+
+	// Names that do not open the right listing on their own.
+	var MAPS_QUERY = {
+		MCD_TURQ: "McDonald's, Sedona",
+		FIRE_6: 'Sedona Fire Station No. 6, Sedona',
+		DEVILS_BRIDGE: "Devil's Bridge Trailhead, Sedona",
+		HORSESHOE: 'Horseshoe Bend, Arizona',
+		FLAG_WALK: 'Downtown Flagstaff',
+		DAYTRIP_BRATISLAVA: 'Bratislava',
+		'The Plaza + Bergdorf Goodman windows': 'The Plaza, New York',
+		'Park Avenue memorial trees': 'Park Avenue and 54th Street, New York',
+		'Fox News All-American Christmas Tree': 'Fox News Channel, New York',
+		'Radio City Music Hall LED tree': 'Radio City Music Hall, New York',
+		'Rockefeller Center Christmas Tree + Saks light show': 'Rockefeller Center, New York',
+		'Bryant Park Winter Village tree (+ the market)': 'Bryant Park, New York',
+		'Madison Square Park tree': 'Madison Square Park, New York',
+		'Washington Square Arch tree': 'Washington Square Park, New York',
+		'Empire State Building lobby': 'Empire State Building, New York',
+		'Seaport Holiday Tree': 'South Street Seaport District, New York',
+		"Pier 17 Jack Daniel's barrel tree": 'Pier 17, New York',
+		'Lotte New York Palace courtyard': 'Lotte New York Palace',
+		'New York Stock Exchange tree': 'New York Stock Exchange',
+		'Kohlmarkt → Michaelerplatz (Michaelerkirche, Roman ruins, Hofburg Michaelertor)': 'Michaelerplatz, Vienna',
+		'Schweizerhof – buy Swan Lake standing tickets at the 10:00 online release': 'Hofburg Schweizerhof, Vienna'
+	};
+
+	function englishName(item) {
+		if (!item) return '';
+		if (item.name && typeof item.name === 'object') return item.name.en || '';
+		if (item.nameEn) return item.nameEn;
+		if (typeof item.name === 'string') return item.name;
+		return '';
+	}
+
+	function stripAddressParen(name) {
+		var m = name.match(/^(.*?)(\s*\(([^()]*)\))\s*$/);
+		if (!m) return name;
+		var inner = m[3];
+		if (/\d/.test(inner) && /stra(?:ß|ss)e|strasse|\bstr\.|\bstreet\b|\bavenue\b|\bave\b|\brue\b|gasse|\broad\b|\bblvd\b|\bboulevard\b/i.test(inner)) {
+			return m[1].trim();
 		}
-		if (!allowName) return '';
-		var query = item && item.directionsQuery ? tx(item.directionsQuery) : '';
-		var name = query || (item && item.nativeName) || placeName(item);
+		return name;
+	}
+
+	function mapsArea(item) {
+		if (item && item.placeId && Object.prototype.hasOwnProperty.call(MAPS_AREA, item.placeId)) {
+			return MAPS_AREA[item.placeId];
+		}
+		var id = state.city && state.city.id;
+		return GUIDE_CITY[id] || '';
+	}
+
+	function withArea(name, area) {
+		if (!area) return name;
+		var lower = name.toLowerCase();
+		var missing = area.split(',').map(function (part) {
+			return part.trim();
+		}).filter(function (part) {
+			return part && lower.indexOf(part.toLowerCase()) === -1;
+		});
+		if (!missing.length) return name;
+		return name + ', ' + missing.join(', ');
+	}
+
+	function mapsSearchQuery(item) {
+		if (!item) return '';
+		var name = englishName(item).trim();
+		if (item.placeId && MAPS_QUERY[item.placeId]) return MAPS_QUERY[item.placeId];
+		if (name && MAPS_QUERY[name]) return MAPS_QUERY[name];
 		if (!name) return '';
-		return 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(name);
+		return withArea(stripAddressParen(name), mapsArea(item));
+	}
+
+	function googlePlaceParam(item) {
+		var pid = item && item.googlePlaceId;
+		if (pid && /^ChI[A-Za-z0-9_-]+$/.test(String(pid))) return String(pid);
+		return '';
+	}
+
+	function directionsHref(item, allowName) {
+		if (!allowName) return '';
+		var query = mapsSearchQuery(item);
+		if (!query) return '';
+		var url = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(query);
+		var place = googlePlaceParam(item);
+		if (place) url += '&query_place_id=' + encodeURIComponent(place);
+		return url;
 	}
 
 	function iconButtons(item, allowName) {
