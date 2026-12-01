@@ -603,7 +603,7 @@ a.guide-daytrip {
 .guide-stop-actions {
 	display: flex;
 	flex: 0 0 auto;
-	gap: 0;
+	gap: 0.4rem;
 }
 
 .guide-icon-btn {
