@@ -29,6 +29,7 @@
 			if (isTimelineVertical()) {
 				var diningEl = document.getElementById('dining');
 				if (diningEl) diningEl.scrollTop = 0;
+				window.scrollTo(0, 0);
 			}
 		} else if (tab === 'michelin' || tab === 'gourmand') {
 			ensureInit();

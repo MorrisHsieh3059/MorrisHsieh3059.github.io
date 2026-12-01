@@ -4,13 +4,11 @@
 	display: flex;
 	flex-direction: column;
 	flex: 1 1 auto;
-	min-height: 0;
-	overflow: hidden;
+	overflow: visible;
 }
 
 .guide-root {
 	flex: 1 1 auto;
-	min-height: 0;
 	min-width: 0;
 	display: flex;
 	flex-direction: column;
@@ -138,11 +136,9 @@
 }
 
 .guide-scroll {
-	flex: 1 1 auto;
-	min-height: 0;
-	overflow: auto;
-	-webkit-overflow-scrolling: touch;
-	overscroll-behavior: contain;
+	flex: none;
+	height: auto;
+	overflow: visible;
 }
 
 .guide-trip + .guide-trip {
@@ -281,11 +277,11 @@
 }
 
 .guide-split {
-	flex: 1 1 auto;
-	min-height: 0;
+	flex: none;
 	display: flex;
 	flex-direction: column;
 	gap: 0.6rem;
+	overflow: visible;
 }
 
 .guide-map-panel {
@@ -380,11 +376,9 @@
 	--tl-time: 4.4rem;
 	--tl-gap: 0.45rem;
 	--tl-dot: 22px;
-	flex: 1 1 auto;
-	min-height: 0;
-	overflow: auto;
-	-webkit-overflow-scrolling: touch;
-	overscroll-behavior: contain;
+	flex: none;
+	height: auto;
+	overflow: visible;
 	background: transparent;
 	border: 0;
 }
@@ -1052,20 +1046,25 @@ a.guide-daytrip {
 @media (min-width: 992px) {
 	.guide-split {
 		flex-direction: row;
-		align-items: stretch;
+		align-items: flex-start;
 		gap: 0.75rem;
 	}
 
 	.guide-map-panel {
+		position: sticky;
+		top: 12px;
+		align-self: flex-start;
 		flex: 1.15 1 0;
-		height: auto;
+		height: calc(100dvh - 300px);
 		max-height: none;
-		min-height: 0;
+		min-height: 320px;
 	}
 
 	.guide-timeline {
 		flex: 0.9 1 0;
 		min-width: 280px;
+		height: auto;
+		overflow: visible;
 	}
 }
 
