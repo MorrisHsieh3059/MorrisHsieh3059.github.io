@@ -5,7 +5,8 @@
   "private": true,
   "scripts": {
     "postinstall": "node scripts/vendor-assets.js",
-    "build": "node build/build.js",
+    "lint-guide": "node scripts/lint-travel-guide.js",
+    "build": "node scripts/lint-travel-guide.js && node build/build.js",
     "build-travel": "python3 components/travel/scripts/parse-timeline.py ../Downloads/location-history.json",
     "import-timeline": "python3 scripts/import-timeline-trips.py",
     "import-guide": "node scripts/import-guide.js",
