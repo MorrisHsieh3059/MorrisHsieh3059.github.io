@@ -930,7 +930,7 @@
 			var bits = [];
 			if (area) bits.push(area);
 			if (state.lang === 'zh' && item.distanceZh) bits.push(item.distanceZh);
-			if (item.hoursZh) bits.push(item.hoursZh);
+			if (item.hoursZh && (state.lang === 'zh' || !/[\u3400-\u9fff\uff00-\uffef]/.test(item.hoursZh))) bits.push(item.hoursZh);
 			var linkItem = {
 				name: { en: item.nameEn || item.name || '', zh: item.name || item.nameEn || '' },
 				lat: item.lat,

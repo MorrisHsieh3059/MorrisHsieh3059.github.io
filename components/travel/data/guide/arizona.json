@@ -65,7 +65,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "66 min（基准 59 min，+11%）",
+                "duration": "66 min (baseline 59 min, +11%)",
                 "from": "Phoenix Sky Harbor International Airport and Rental Car Center",
                 "to": "Rock Springs Cafe",
                 "durationZh": "66 分钟（基准 59 min，+11%）",
@@ -170,7 +170,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "12 min（基准 8 min，+52%）",
+                "duration": "12 min (baseline 8 min, +52%)",
                 "from": "Bell Rock and Courthouse Butte",
                 "to": "Airport Mesa Scenic Overlook",
                 "durationZh": "12 分钟（基准 8 min，+52%）",
@@ -204,7 +204,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "8 min（基准 4 min，+100%）",
+                "duration": "8 min (baseline 4 min, +100%)",
                 "from": "Airport Mesa Scenic Overlook",
                 "to": "Rascal at The Wilde Resort and Spa",
                 "durationZh": "8 分钟（基准 4 min，+100%）",
@@ -723,7 +723,7 @@
               "en": "Drive",
               "zh": "开车"
             },
-            "duration": "15 min（基准 10 min，+43%）",
+            "duration": "15 min (baseline 10 min, +43%)",
             "from": "Dreamcatcher Inn of Sedona",
             "to": "Subway Cave (Boynton Canyon Trail)",
             "durationZh": "15 分钟（基准 10 min，+43%）",
@@ -870,7 +870,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "35 min（基准 32 min，+11%）",
+                "duration": "35 min (baseline 32 min, +11%)",
                 "from": "El Tovar Dining Room",
                 "to": "Desert View Watchtower",
                 "durationZh": "35 分钟（基准 32 min，+11%）",
@@ -908,7 +908,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "7 min（基准 5 min，+40%）",
+                "duration": "7 min (baseline 5 min, +40%)",
                 "from": "Desert View Watchtower",
                 "to": "Navajo Point",
                 "durationZh": "7 分钟（基准 5 min，+40%）",
@@ -1137,7 +1137,7 @@
               "en": "Drive",
               "zh": "开车"
             },
-            "duration": "70 min（基准 63 min，+11%）",
+            "duration": "70 min (baseline 63 min, +11%)",
             "from": "Dreamcatcher Inn of Sedona",
             "to": "Macy's European Coffeehouse & Bakery, Flagstaff",
             "durationZh": "70 分钟（基准 63 min，+11%）",
@@ -1249,7 +1249,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "15 min（基准 12 min，+23%）",
+                "duration": "15 min (baseline 12 min, +23%)",
                 "from": "Lake Powell Church of the Nazarene",
                 "to": "Lower Antelope Canyon (Dixie's)",
                 "durationZh": "15 分钟（基准 12 min，+23%）",
@@ -1283,7 +1283,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "15 min（基准 13 min，+17%）",
+                "duration": "15 min (baseline 13 min, +17%)",
                 "from": "Lower Antelope Canyon (Dixie's)",
                 "to": "BirdHouse, Page",
                 "durationZh": "15 分钟（基准 13 min，+17%）",
@@ -1383,7 +1383,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "160 min（基准 143 min，+12%）",
+                "duration": "160 min (baseline 143 min, +12%)",
                 "from": "Glen Canyon Dam Overlook",
                 "to": "Downtown Flagstaff, Beaver Street, Leroux, and Old Town Shops",
                 "durationZh": "160 分钟（基准 143 min，+12%）",
@@ -1421,7 +1421,7 @@
                   "en": "Drive",
                   "zh": "开车"
                 },
-                "duration": "12 min（基准 7 min，+71%）",
+                "duration": "12 min (baseline 7 min, +71%)",
                 "from": "Downtown Flagstaff, Beaver Street, Leroux, and Old Town Shops",
                 "to": "Lowell Observatory",
                 "durationZh": "12 分钟（基准 7 min，+71%）",
@@ -1533,7 +1533,7 @@
               "en": "Drive",
               "zh": "开车"
             },
-            "duration": "12 min（基准 10 min，+24%）",
+            "duration": "12 min (baseline 10 min, +24%)",
             "from": "Red Rock Motel and Dam Motel",
             "to": "Horseshoe Bend Overlook",
             "durationZh": "12 分钟（基准 10 min，+24%）",
@@ -1670,7 +1670,7 @@
               "en": "Drive",
               "zh": "开车"
             },
-            "duration": "62 min（基准 56 min，+10%）",
+            "duration": "62 min (baseline 56 min, +10%)",
             "from": "Ramada by Wyndham Flagstaff East",
             "to": "Montezuma Castle National Monument",
             "durationZh": "62 分钟（基准 56 min，+10%）",
