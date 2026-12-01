@@ -767,12 +767,20 @@
 			.replace(/holiday timetable/gi, '假日时刻表');
 	}
 
+	function segPlace(value) {
+		if (value == null || value === '') return '';
+		if (typeof value === 'object') return tx(value);
+		return String(value);
+	}
+
 	function segDetail(seg) {
 		if (!seg) return '';
 		var bits = [];
-		if (seg.from && seg.to) bits.push(seg.from + ' → ' + seg.to);
-		else if (seg.from) bits.push(seg.from);
-		else if (seg.to) bits.push(seg.to);
+		var from = segPlace(seg.from);
+		var to = segPlace(seg.to);
+		if (from && to) bits.push(from + ' → ' + to);
+		else if (from) bits.push(from);
+		else if (to) bits.push(to);
 		if (seg.stops) bits.push(state.lang === 'zh' ? seg.stops + ' 站' : seg.stops + (seg.stops === 1 ? ' stop' : ' stops'));
 		if (seg.distanceM) {
 			bits.push(seg.distanceM >= 1000
@@ -925,7 +933,7 @@
 			var bits = [];
 			if (area) bits.push(area);
 			if (state.lang === 'zh' && item.distanceZh) bits.push(item.distanceZh);
-			if (item.hoursZh) bits.push(item.hoursZh);
+			if (state.lang === 'zh' && item.hoursZh) bits.push(item.hoursZh);
 			var linkItem = {
 				name: { en: item.nameEn || item.name || '', zh: item.name || item.nameEn || '' },
 				lat: item.lat,
