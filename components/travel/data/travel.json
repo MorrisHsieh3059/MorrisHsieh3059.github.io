@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T03:26:50.909651+00:00",
+  "generatedAt": "2026-12-02T04:16:50.901962+00:00",
   "sourceNote": "Parsed 10065 visits from location-history.json; Merged 1 trip from an on-device Timeline export; Merged 9 trips from an on-device Timeline export",
   "homeBases": [
     {
@@ -1556,9 +1556,351 @@
       "tripIds": [
         "trip-057"
       ]
+    },
+    {
+      "id": "black-canyon-city-united-states",
+      "city": "Black Canyon City",
+      "country": "United States",
+      "lat": 34.04863,
+      "lng": -112.14934,
+      "visits": 1,
+      "firstVisit": "2026-11-26",
+      "lastVisit": "2026-11-26",
+      "tripIds": [
+        "trip-058"
+      ]
+    },
+    {
+      "id": "cordes-lakes-united-states",
+      "city": "Cordes Lakes",
+      "country": "United States",
+      "lat": 34.3263,
+      "lng": -112.11897,
+      "visits": 1,
+      "firstVisit": "2026-11-26",
+      "lastVisit": "2026-11-26",
+      "tripIds": [
+        "trip-058"
+      ]
+    },
+    {
+      "id": "sedona-united-states",
+      "city": "Sedona",
+      "country": "United States",
+      "lat": 34.83526,
+      "lng": -111.77307,
+      "visits": 1,
+      "firstVisit": "2026-11-26",
+      "lastVisit": "2026-11-27",
+      "tripIds": [
+        "trip-058"
+      ]
+    },
+    {
+      "id": "west-sedona-united-states",
+      "city": "West Sedona",
+      "country": "United States",
+      "lat": 34.8714,
+      "lng": -111.81081,
+      "visits": 1,
+      "firstVisit": "2026-11-26",
+      "lastVisit": "2026-11-27",
+      "tripIds": [
+        "trip-058"
+      ]
+    },
+    {
+      "id": "village-of-oak-creek-big-park-united-states",
+      "city": "Village of Oak Creek (Big Park)",
+      "country": "United States",
+      "lat": 34.82415,
+      "lng": -111.77565,
+      "visits": 1,
+      "firstVisit": "2026-11-26",
+      "lastVisit": "2026-11-26",
+      "tripIds": [
+        "trip-058"
+      ]
+    },
+    {
+      "id": "flagstaff-united-states",
+      "city": "Flagstaff",
+      "country": "United States",
+      "lat": 35.1987,
+      "lng": -111.64088,
+      "visits": 1,
+      "firstVisit": "2026-11-28",
+      "lastVisit": "2026-11-29",
+      "tripIds": [
+        "trip-058"
+      ]
+    },
+    {
+      "id": "grand-canyon-united-states",
+      "city": "Grand Canyon",
+      "country": "United States",
+      "lat": 36.0489,
+      "lng": -111.97798,
+      "visits": 1,
+      "firstVisit": "2026-11-28",
+      "lastVisit": "2026-11-28",
+      "tripIds": [
+        "trip-058"
+      ]
+    },
+    {
+      "id": "page-united-states",
+      "city": "Page",
+      "country": "United States",
+      "lat": 36.91216,
+      "lng": -111.47082,
+      "visits": 1,
+      "firstVisit": "2026-11-28",
+      "lastVisit": "2026-11-29",
+      "tripIds": [
+        "trip-058"
+      ]
+    },
+    {
+      "id": "lechee-united-states",
+      "city": "LeChee",
+      "country": "United States",
+      "lat": 36.90132,
+      "lng": -111.41026,
+      "visits": 1,
+      "firstVisit": "2026-11-29",
+      "lastVisit": "2026-11-29",
+      "tripIds": [
+        "trip-058"
+      ]
+    },
+    {
+      "id": "tuba-city-united-states",
+      "city": "Tuba City",
+      "country": "United States",
+      "lat": 36.30508,
+      "lng": -111.46148,
+      "visits": 1,
+      "firstVisit": "2026-11-29",
+      "lastVisit": "2026-11-29",
+      "tripIds": [
+        "trip-058"
+      ]
+    },
+    {
+      "id": "camp-verde-united-states",
+      "city": "Camp Verde",
+      "country": "United States",
+      "lat": 34.61158,
+      "lng": -111.83499,
+      "visits": 1,
+      "firstVisit": "2026-11-30",
+      "lastVisit": "2026-11-30",
+      "tripIds": [
+        "trip-058"
+      ]
+    },
+    {
+      "id": "new-river-united-states",
+      "city": "New River",
+      "country": "United States",
+      "lat": 33.9152,
+      "lng": -112.14399,
+      "visits": 1,
+      "firstVisit": "2026-11-30",
+      "lastVisit": "2026-11-30",
+      "tripIds": [
+        "trip-058"
+      ]
+    },
+    {
+      "id": "phoenix-united-states",
+      "city": "Phoenix",
+      "country": "United States",
+      "lat": 33.43525,
+      "lng": -112.01012,
+      "visits": 1,
+      "firstVisit": "2026-11-30",
+      "lastVisit": "2026-11-30",
+      "tripIds": [
+        "trip-058"
+      ]
     }
   ],
   "trips": [
+    {
+      "id": "trip-058",
+      "title": "2026 (Nov 26 - Nov 30): United States",
+      "startDate": "2026-11-26",
+      "endDate": "2026-11-30",
+      "cities": [
+        "Black Canyon City",
+        "Cordes Lakes",
+        "Sedona",
+        "West Sedona",
+        "Village of Oak Creek (Big Park)",
+        "West Sedona",
+        "Sedona",
+        "West Sedona",
+        "Flagstaff",
+        "Grand Canyon",
+        "Page",
+        "LeChee",
+        "Page",
+        "Tuba City",
+        "Flagstaff",
+        "Camp Verde",
+        "New River",
+        "Phoenix"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "cityIds": [
+        "black-canyon-city-united-states",
+        "camp-verde-united-states",
+        "cordes-lakes-united-states",
+        "flagstaff-united-states",
+        "grand-canyon-united-states",
+        "lechee-united-states",
+        "new-river-united-states",
+        "page-united-states",
+        "phoenix-united-states",
+        "sedona-united-states",
+        "tuba-city-united-states",
+        "village-of-oak-creek-big-park-united-states",
+        "west-sedona-united-states"
+      ],
+      "route": [
+        {
+          "cityId": "black-canyon-city-united-states",
+          "city": "Black Canyon City",
+          "country": "United States",
+          "lat": 34.04863,
+          "lng": -112.14934
+        },
+        {
+          "cityId": "cordes-lakes-united-states",
+          "city": "Cordes Lakes",
+          "country": "United States",
+          "lat": 34.3263,
+          "lng": -112.11897
+        },
+        {
+          "cityId": "sedona-united-states",
+          "city": "Sedona",
+          "country": "United States",
+          "lat": 34.82604,
+          "lng": -111.77777
+        },
+        {
+          "cityId": "west-sedona-united-states",
+          "city": "West Sedona",
+          "country": "United States",
+          "lat": 34.86411,
+          "lng": -111.7992
+        },
+        {
+          "cityId": "village-of-oak-creek-big-park-united-states",
+          "city": "Village of Oak Creek (Big Park)",
+          "country": "United States",
+          "lat": 34.82415,
+          "lng": -111.77565
+        },
+        {
+          "cityId": "west-sedona-united-states",
+          "city": "West Sedona",
+          "country": "United States",
+          "lat": 34.86244,
+          "lng": -111.81225
+        },
+        {
+          "cityId": "sedona-united-states",
+          "city": "Sedona",
+          "country": "United States",
+          "lat": 34.832,
+          "lng": -111.76676
+        },
+        {
+          "cityId": "west-sedona-united-states",
+          "city": "West Sedona",
+          "country": "United States",
+          "lat": 34.86244,
+          "lng": -111.81225
+        },
+        {
+          "cityId": "flagstaff-united-states",
+          "city": "Flagstaff",
+          "country": "United States",
+          "lat": 35.1963,
+          "lng": -111.65073
+        },
+        {
+          "cityId": "grand-canyon-united-states",
+          "city": "Grand Canyon",
+          "country": "United States",
+          "lat": 36.05917,
+          "lng": -112.10926
+        },
+        {
+          "cityId": "page-united-states",
+          "city": "Page",
+          "country": "United States",
+          "lat": 36.91737,
+          "lng": -111.45594
+        },
+        {
+          "cityId": "lechee-united-states",
+          "city": "LeChee",
+          "country": "United States",
+          "lat": 36.90132,
+          "lng": -111.41026
+        },
+        {
+          "cityId": "page-united-states",
+          "city": "Page",
+          "country": "United States",
+          "lat": 36.9171,
+          "lng": -111.45751
+        },
+        {
+          "cityId": "tuba-city-united-states",
+          "city": "Tuba City",
+          "country": "United States",
+          "lat": 36.30508,
+          "lng": -111.46148
+        },
+        {
+          "cityId": "flagstaff-united-states",
+          "city": "Flagstaff",
+          "country": "United States",
+          "lat": 35.19902,
+          "lng": -111.64809
+        },
+        {
+          "cityId": "camp-verde-united-states",
+          "city": "Camp Verde",
+          "country": "United States",
+          "lat": 34.61158,
+          "lng": -111.83499
+        },
+        {
+          "cityId": "new-river-united-states",
+          "city": "New River",
+          "country": "United States",
+          "lat": 33.9152,
+          "lng": -112.14399
+        },
+        {
+          "cityId": "phoenix-united-states",
+          "city": "Phoenix",
+          "country": "United States",
+          "lat": 33.43525,
+          "lng": -112.01012
+        }
+      ],
+      "photos": []
+    },
     {
       "id": "trip-057",
       "title": "2026 (Oct 16 - Oct 18): Canada",
@@ -4125,9 +4467,9 @@
     }
   ],
   "stats": {
-    "totalTrips": 66,
-    "totalTripDays": 263,
-    "totalCities": 116,
+    "totalTrips": 67,
+    "totalTripDays": 268,
+    "totalCities": 129,
     "totalCountries": 21
   }
 }
