@@ -22,6 +22,13 @@ Do not commit the export. It is private location data.
 Usage:
     python3 scripts/import-timeline-trips.py /path/to/Timeline.json
     python3 scripts/import-timeline-trips.py /path/to/Timeline.json --write
+    python3 scripts/import-timeline-trips.py /path/to/Timeline.json --only 2024-06-01 --id-start 59 --write
+
+``--only`` keeps an away-stretch only when its local start and end both
+fall inside that inclusive range. Repeat it to allow several ranges.
+Stretches that overlap a card already on the site are still skipped.
+``--id-start`` sets the first ``trip-NNN`` instead of one past the highest
+id in travel.json, so a number reserved on another branch can be left open.
 """
 
 from __future__ import annotations
@@ -177,6 +184,32 @@ def next_trip_number(trips: list[dict]) -> int:
             except ValueError:
                 continue
     return highest + 1
+
+
+def parse_only_range(value: str) -> tuple[str, str]:
+    """``YYYY-MM-DD`` or ``YYYY-MM-DD:YYYY-MM-DD``, inclusive."""
+    text = value.strip()
+    if ":" in text:
+        start, _, end = text.partition(":")
+    else:
+        start = end = text
+    start, end = start.strip(), end.strip()
+    try:
+        datetime.fromisoformat(start)
+        datetime.fromisoformat(end)
+    except ValueError as exc:
+        raise argparse.ArgumentTypeError(
+            f"Expected YYYY-MM-DD or YYYY-MM-DD:YYYY-MM-DD, got {value!r}"
+        ) from exc
+    if start > end:
+        raise argparse.ArgumentTypeError(f"Range starts after it ends: {value}")
+    return start, end
+
+
+def group_inside_ranges(group: list[dict], ranges: list[tuple[str, str]]) -> bool:
+    start = min(visit["start"] for visit in group).date().isoformat()
+    end = max(visit["end"] for visit in group).date().isoformat()
+    return any(lo <= start and end <= hi for lo, hi in ranges)
 
 
 def build_trips(pt, groups: list[list[dict]], start_number: int) -> tuple[list[dict], list[dict]]:
@@ -346,6 +379,27 @@ def main() -> int:
         action="store_true",
         help=f"Merge new trips into {TRAVEL_JSON.relative_to(ROOT)}",
     )
+    parser.add_argument(
+        "--only",
+        action="append",
+        type=parse_only_range,
+        default=[],
+        metavar="START[:END]",
+        help=(
+            "Only merge an away-stretch when its local dates fall entirely "
+            "inside this inclusive range. Repeat for several ranges."
+        ),
+    )
+    parser.add_argument(
+        "--id-start",
+        type=int,
+        default=None,
+        metavar="N",
+        help=(
+            "First trip-NNN for this import. Default is one past the highest "
+            "id already in travel.json."
+        ),
+    )
     args = parser.parse_args()
 
     if not args.timeline.is_file():
@@ -366,12 +420,38 @@ def main() -> int:
         return 1
 
     groups = cluster_away(pt, visits)
+    if args.only:
+        before = len(groups)
+        groups = [group for group in groups if group_inside_ranges(group, args.only)]
+        print(
+            f"Date filter kept {len(groups)} of {before} away stretch(es).",
+            file=sys.stderr,
+        )
     if not TRAVEL_JSON.is_file():
         print(f"Travel data not found: {TRAVEL_JSON}", file=sys.stderr)
         return 1
 
     data = json.loads(TRAVEL_JSON.read_text(encoding="utf-8"))
-    start_number = next_trip_number(data.get("trips") or [])
+    next_number = next_trip_number(data.get("trips") or [])
+    start_number = next_number if args.id_start is None else args.id_start
+    if start_number < 1:
+        print("--id-start must be at least 1.", file=sys.stderr)
+        return 1
+    planned = {f"trip-{start_number + offset:03d}" for offset in range(len(groups))}
+    taken = {str(trip.get("id") or "") for trip in data.get("trips") or []}
+    clash = sorted(planned & taken)
+    if clash:
+        print(
+            f"Trip ids already on the site: {', '.join(clash)}. Not writing.",
+            file=sys.stderr,
+        )
+        return 1
+    if args.id_start is not None and start_number != next_number:
+        print(
+            f"Numbering from trip-{start_number:03d} "
+            f"(next free id in this file is trip-{next_number:03d}).",
+            file=sys.stderr,
+        )
     trips, cities = build_trips(pt, groups, start_number)
 
     unknown = [trip["id"] for trip in trips if any(stop["country"] == "Unknown" for stop in trip["route"])]

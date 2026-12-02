@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-10-21T01:43:31.660543+00:00",
-  "sourceNote": "Parsed 10065 visits from location-history.json; Merged 1 trip from an on-device Timeline export",
+  "generatedAt": "2026-12-02T03:26:50.909651+00:00",
+  "sourceNote": "Parsed 10065 visits from location-history.json; Merged 1 trip from an on-device Timeline export; Merged 9 trips from an on-device Timeline export",
   "homeBases": [
     {
       "id": "home-taipei",
@@ -468,11 +468,12 @@
       "country": "United States",
       "lat": 41.84357,
       "lng": -71.4121,
-      "visits": 1,
+      "visits": 2,
       "firstVisit": "2023-08-11",
-      "lastVisit": "2023-08-11",
+      "lastVisit": "2025-09-20",
       "tripIds": [
-        "trip-019"
+        "trip-019",
+        "trip-065"
       ]
     },
     {
@@ -583,6 +584,19 @@
       ]
     },
     {
+      "id": "harriman-united-states",
+      "city": "Harriman",
+      "country": "United States",
+      "lat": 41.24036,
+      "lng": -74.09734,
+      "visits": 1,
+      "firstVisit": "2023-10-28",
+      "lastVisit": "2023-10-28",
+      "tripIds": [
+        "trip-059"
+      ]
+    },
+    {
       "id": "detroit-united-states",
       "city": "Detroit",
       "country": "United States",
@@ -674,17 +688,45 @@
       ]
     },
     {
+      "id": "lambertville-united-states",
+      "city": "Lambertville",
+      "country": "United States",
+      "lat": 40.33358,
+      "lng": -74.93381,
+      "visits": 1,
+      "firstVisit": "2024-02-03",
+      "lastVisit": "2024-02-03",
+      "tripIds": [
+        "trip-060"
+      ]
+    },
+    {
+      "id": "new-hope-united-states",
+      "city": "New Hope",
+      "country": "United States",
+      "lat": 40.36439,
+      "lng": -74.95223,
+      "visits": 1,
+      "firstVisit": "2024-02-03",
+      "lastVisit": "2024-02-03",
+      "tripIds": [
+        "trip-060"
+      ]
+    },
+    {
       "id": "princeton-united-states",
       "city": "Princeton",
       "country": "United States",
       "lat": 40.34661,
       "lng": -74.66583,
-      "visits": 2,
+      "visits": 4,
       "firstVisit": "2024-02-17",
-      "lastVisit": "2025-06-07",
+      "lastVisit": "2026-04-18",
       "tripIds": [
         "trip-025",
-        "trip-041"
+        "trip-041",
+        "trip-063",
+        "trip-067"
       ]
     },
     {
@@ -745,11 +787,12 @@
       "country": "United States",
       "lat": 40.13606,
       "lng": -74.43616,
-      "visits": 1,
+      "visits": 2,
       "firstVisit": "2024-04-13",
-      "lastVisit": "2024-04-13",
+      "lastVisit": "2024-06-01",
       "tripIds": [
-        "trip-028"
+        "trip-028",
+        "trip-063"
       ]
     },
     {
@@ -763,6 +806,84 @@
       "lastVisit": "2024-04-24",
       "tripIds": [
         "trip-029"
+      ]
+    },
+    {
+      "id": "lindenhurst-united-states",
+      "city": "Lindenhurst",
+      "country": "United States",
+      "lat": 40.6328,
+      "lng": -73.34207,
+      "visits": 1,
+      "firstVisit": "2024-05-18",
+      "lastVisit": "2024-05-18",
+      "tripIds": [
+        "trip-062"
+      ]
+    },
+    {
+      "id": "west-bay-shore-united-states",
+      "city": "West Bay Shore",
+      "country": "United States",
+      "lat": 40.6416,
+      "lng": -73.25483,
+      "visits": 1,
+      "firstVisit": "2024-05-18",
+      "lastVisit": "2024-05-18",
+      "tripIds": [
+        "trip-062"
+      ]
+    },
+    {
+      "id": "brightwaters-united-states",
+      "city": "Brightwaters",
+      "country": "United States",
+      "lat": 40.72748,
+      "lng": -73.27847,
+      "visits": 1,
+      "firstVisit": "2024-05-18",
+      "lastVisit": "2024-05-18",
+      "tripIds": [
+        "trip-062"
+      ]
+    },
+    {
+      "id": "princeton-junction-united-states",
+      "city": "Princeton Junction",
+      "country": "United States",
+      "lat": 40.31636,
+      "lng": -74.62383,
+      "visits": 1,
+      "firstVisit": "2024-06-01",
+      "lastVisit": "2024-06-01",
+      "tripIds": [
+        "trip-063"
+      ]
+    },
+    {
+      "id": "lawrenceville-united-states",
+      "city": "Lawrenceville",
+      "country": "United States",
+      "lat": 40.2978,
+      "lng": -74.68372,
+      "visits": 1,
+      "firstVisit": "2024-06-01",
+      "lastVisit": "2024-06-01",
+      "tripIds": [
+        "trip-063"
+      ]
+    },
+    {
+      "id": "lake-carmel-united-states",
+      "city": "Lake Carmel",
+      "country": "United States",
+      "lat": 41.51117,
+      "lng": -73.65854,
+      "visits": 1,
+      "firstVisit": "2024-06-05",
+      "lastVisit": "2024-06-05",
+      "tripIds": [
+        "trip-064"
       ]
     },
     {
@@ -957,11 +1078,13 @@
       "country": "United States",
       "lat": 41.31694,
       "lng": -74.12505,
-      "visits": 1,
-      "firstVisit": "2025-05-10",
-      "lastVisit": "2025-05-10",
+      "visits": 3,
+      "firstVisit": "2024-05-11",
+      "lastVisit": "2026-02-21",
       "tripIds": [
-        "trip-038"
+        "trip-038",
+        "trip-061",
+        "trip-066"
       ]
     },
     {
@@ -1080,6 +1203,45 @@
       "lastVisit": "2025-08-03",
       "tripIds": [
         "trip-044"
+      ]
+    },
+    {
+      "id": "quincy-united-states",
+      "city": "Quincy",
+      "country": "United States",
+      "lat": 42.25191,
+      "lng": -71.00335,
+      "visits": 1,
+      "firstVisit": "2025-09-20",
+      "lastVisit": "2025-09-20",
+      "tripIds": [
+        "trip-065"
+      ]
+    },
+    {
+      "id": "somerville-united-states",
+      "city": "Somerville",
+      "country": "United States",
+      "lat": 42.38504,
+      "lng": -71.07551,
+      "visits": 1,
+      "firstVisit": "2025-09-20",
+      "lastVisit": "2025-09-20",
+      "tripIds": [
+        "trip-065"
+      ]
+    },
+    {
+      "id": "winthrop-united-states",
+      "city": "Winthrop",
+      "country": "United States",
+      "lat": 42.3656,
+      "lng": -71.00961,
+      "visits": 1,
+      "firstVisit": "2025-09-20",
+      "lastVisit": "2025-09-20",
+      "tripIds": [
+        "trip-065"
       ]
     },
     {
@@ -1374,11 +1536,12 @@
       "country": "United States",
       "lat": 42.34742,
       "lng": -71.08172,
-      "visits": 1,
-      "firstVisit": "2026-09-07",
+      "visits": 2,
+      "firstVisit": "2025-09-20",
       "lastVisit": "2026-09-07",
       "tripIds": [
-        "trip-056"
+        "trip-056",
+        "trip-065"
       ]
     },
     {
@@ -1658,6 +1821,31 @@
       "photos": []
     },
     {
+      "id": "trip-067",
+      "title": "2026 (Apr 18 - Apr 18): United States",
+      "startDate": "2026-04-18",
+      "endDate": "2026-04-18",
+      "cities": [
+        "Princeton"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "cityIds": [
+        "princeton-united-states"
+      ],
+      "route": [
+        {
+          "cityId": "princeton-united-states",
+          "city": "Princeton",
+          "country": "United States",
+          "lat": 40.34722,
+          "lng": -74.65817
+        }
+      ],
+      "photos": []
+    },
+    {
       "id": "trip-051",
       "title": "2026 (Mar 07 - Mar 08): United States",
       "startDate": "2026-03-07",
@@ -1678,6 +1866,31 @@
           "country": "United States",
           "lat": 33.76338,
           "lng": -84.39511
+        }
+      ],
+      "photos": []
+    },
+    {
+      "id": "trip-066",
+      "title": "2026 (Feb 21 - Feb 21): United States",
+      "startDate": "2026-02-21",
+      "endDate": "2026-02-21",
+      "cities": [
+        "Central Valley"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "cityIds": [
+        "central-valley-united-states"
+      ],
+      "route": [
+        {
+          "cityId": "central-valley-united-states",
+          "city": "Central Valley",
+          "country": "United States",
+          "lat": 41.31694,
+          "lng": -74.12505
         }
       ],
       "photos": []
@@ -1883,6 +2096,67 @@
           "country": "United States",
           "lat": 41.89029,
           "lng": -74.06133
+        }
+      ],
+      "photos": []
+    },
+    {
+      "id": "trip-065",
+      "title": "2025 (Sep 20 - Sep 20): United States",
+      "startDate": "2025-09-20",
+      "endDate": "2025-09-20",
+      "cities": [
+        "Providence",
+        "Quincy",
+        "Somerville",
+        "Boston",
+        "Winthrop"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "cityIds": [
+        "boston-united-states",
+        "providence-united-states",
+        "quincy-united-states",
+        "somerville-united-states",
+        "winthrop-united-states"
+      ],
+      "route": [
+        {
+          "cityId": "providence-united-states",
+          "city": "Providence",
+          "country": "United States",
+          "lat": 41.82677,
+          "lng": -71.40255
+        },
+        {
+          "cityId": "quincy-united-states",
+          "city": "Quincy",
+          "country": "United States",
+          "lat": 42.25191,
+          "lng": -71.00335
+        },
+        {
+          "cityId": "somerville-united-states",
+          "city": "Somerville",
+          "country": "United States",
+          "lat": 42.38504,
+          "lng": -71.07551
+        },
+        {
+          "cityId": "boston-united-states",
+          "city": "Boston",
+          "country": "United States",
+          "lat": 42.36019,
+          "lng": -71.05512
+        },
+        {
+          "cityId": "winthrop-united-states",
+          "city": "Winthrop",
+          "country": "United States",
+          "lat": 42.3656,
+          "lng": -71.00961
         }
       ],
       "photos": []
@@ -2455,6 +2729,159 @@
       "photos": []
     },
     {
+      "id": "trip-064",
+      "title": "2024 (Jun 05 - Jun 05): United States",
+      "startDate": "2024-06-05",
+      "endDate": "2024-06-05",
+      "cities": [
+        "Lake Carmel"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "cityIds": [
+        "lake-carmel-united-states"
+      ],
+      "route": [
+        {
+          "cityId": "lake-carmel-united-states",
+          "city": "Lake Carmel",
+          "country": "United States",
+          "lat": 41.51117,
+          "lng": -73.65854
+        }
+      ],
+      "photos": []
+    },
+    {
+      "id": "trip-063",
+      "title": "2024 (Jun 01 - Jun 01): United States",
+      "startDate": "2024-06-01",
+      "endDate": "2024-06-01",
+      "cities": [
+        "Princeton Junction",
+        "Shrewsbury",
+        "Lawrenceville",
+        "Princeton",
+        "Princeton Junction"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "cityIds": [
+        "lawrenceville-united-states",
+        "princeton-junction-united-states",
+        "princeton-united-states",
+        "shrewsbury-united-states"
+      ],
+      "route": [
+        {
+          "cityId": "princeton-junction-united-states",
+          "city": "Princeton Junction",
+          "country": "United States",
+          "lat": 40.31636,
+          "lng": -74.62383
+        },
+        {
+          "cityId": "shrewsbury-united-states",
+          "city": "Shrewsbury",
+          "country": "United States",
+          "lat": 40.13606,
+          "lng": -74.43616
+        },
+        {
+          "cityId": "lawrenceville-united-states",
+          "city": "Lawrenceville",
+          "country": "United States",
+          "lat": 40.2978,
+          "lng": -74.68372
+        },
+        {
+          "cityId": "princeton-united-states",
+          "city": "Princeton",
+          "country": "United States",
+          "lat": 40.34309,
+          "lng": -74.65507
+        },
+        {
+          "cityId": "princeton-junction-united-states",
+          "city": "Princeton Junction",
+          "country": "United States",
+          "lat": 40.31636,
+          "lng": -74.62383
+        }
+      ],
+      "photos": []
+    },
+    {
+      "id": "trip-062",
+      "title": "2024 (May 18 - May 18): United States",
+      "startDate": "2024-05-18",
+      "endDate": "2024-05-18",
+      "cities": [
+        "Lindenhurst",
+        "West Bay Shore",
+        "Brightwaters"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "cityIds": [
+        "brightwaters-united-states",
+        "lindenhurst-united-states",
+        "west-bay-shore-united-states"
+      ],
+      "route": [
+        {
+          "cityId": "lindenhurst-united-states",
+          "city": "Lindenhurst",
+          "country": "United States",
+          "lat": 40.6328,
+          "lng": -73.34207
+        },
+        {
+          "cityId": "west-bay-shore-united-states",
+          "city": "West Bay Shore",
+          "country": "United States",
+          "lat": 40.6416,
+          "lng": -73.25483
+        },
+        {
+          "cityId": "brightwaters-united-states",
+          "city": "Brightwaters",
+          "country": "United States",
+          "lat": 40.72748,
+          "lng": -73.27847
+        }
+      ],
+      "photos": []
+    },
+    {
+      "id": "trip-061",
+      "title": "2024 (May 11 - May 12): United States",
+      "startDate": "2024-05-11",
+      "endDate": "2024-05-12",
+      "cities": [
+        "Central Valley"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "cityIds": [
+        "central-valley-united-states"
+      ],
+      "route": [
+        {
+          "cityId": "central-valley-united-states",
+          "city": "Central Valley",
+          "country": "United States",
+          "lat": 41.27555,
+          "lng": -74.08795
+        }
+      ],
+      "photos": []
+    },
+    {
       "id": "trip-029",
       "title": "2024 (Apr 24 - Apr 24): United States",
       "startDate": "2024-04-24",
@@ -2598,6 +3025,40 @@
       "photos": []
     },
     {
+      "id": "trip-060",
+      "title": "2024 (Feb 03 - Feb 03): United States",
+      "startDate": "2024-02-03",
+      "endDate": "2024-02-03",
+      "cities": [
+        "Lambertville",
+        "New Hope"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "cityIds": [
+        "lambertville-united-states",
+        "new-hope-united-states"
+      ],
+      "route": [
+        {
+          "cityId": "lambertville-united-states",
+          "city": "Lambertville",
+          "country": "United States",
+          "lat": 40.34035,
+          "lng": -74.93581
+        },
+        {
+          "cityId": "new-hope-united-states",
+          "city": "New Hope",
+          "country": "United States",
+          "lat": 40.36449,
+          "lng": -74.95135
+        }
+      ],
+      "photos": []
+    },
+    {
       "id": "trip-024",
       "title": "2023 (Nov 22 - Nov 28): Italy",
       "startDate": "2023-11-22",
@@ -2704,6 +3165,31 @@
           "country": "United States",
           "lat": 41.79045,
           "lng": -87.6004
+        }
+      ],
+      "photos": []
+    },
+    {
+      "id": "trip-059",
+      "title": "2023 (Oct 28 - Oct 28): United States",
+      "startDate": "2023-10-28",
+      "endDate": "2023-10-28",
+      "cities": [
+        "Harriman"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "cityIds": [
+        "harriman-united-states"
+      ],
+      "route": [
+        {
+          "cityId": "harriman-united-states",
+          "city": "Harriman",
+          "country": "United States",
+          "lat": 41.24036,
+          "lng": -74.09734
         }
       ],
       "photos": []
@@ -3639,9 +4125,9 @@
     }
   ],
   "stats": {
-    "totalTrips": 57,
-    "totalTripDays": 253,
-    "totalCities": 104,
+    "totalTrips": 66,
+    "totalTripDays": 263,
+    "totalCities": 116,
     "totalCountries": 21
   }
 }
