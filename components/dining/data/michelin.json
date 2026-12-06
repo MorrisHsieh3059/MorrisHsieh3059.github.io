@@ -1,5 +1,27 @@
 [
   {
+    "id": "jeju-noodle-bar-120526",
+    "name": "Jeju Noodle Bar",
+    "date": "2026-12-05",
+    "stars": 1,
+    "status": "current",
+    "cuisines": [
+      "Korean"
+    ],
+    "menu": "à la carte",
+    "city": "New York, NY",
+    "pictures": [
+      "0.jpeg",
+      "1.jpeg",
+      "2.jpeg",
+      "3.jpeg",
+      "4.jpeg",
+      "5.jpeg",
+      "6.jpeg",
+      "7.jpeg"
+    ]
+  },
+  {
     "id": "carbone-112026",
     "name": "Carbone",
     "date": "2026-11-20",

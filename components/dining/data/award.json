@@ -1,5 +1,44 @@
 [
   {
+    "id": "jeju-noodle-bar-120526",
+    "name": "Jeju Noodle Bar",
+    "city": "New York, NY",
+    "date": "2026-12-05",
+    "menu": "à la carte",
+    "cuisines": [
+      "Korean"
+    ],
+    "pictures": [
+      "0.jpeg",
+      "1.jpeg",
+      "2.jpeg",
+      "3.jpeg",
+      "4.jpeg",
+      "5.jpeg",
+      "6.jpeg",
+      "7.jpeg"
+    ],
+    "accolades": [
+      {
+        "list": "nyt-100-best-restaurants",
+        "region": "New York",
+        "year": 2025
+      },
+      {
+        "list": "nyt-100-best-restaurants",
+        "region": "New York",
+        "year": 2024,
+        "rank": 16
+      },
+      {
+        "list": "nyt-100-best-restaurants",
+        "region": "New York",
+        "year": 2023,
+        "rank": 32
+      }
+    ]
+  },
+  {
     "id": "carbone-112026",
     "name": "Carbone",
     "city": "New York, NY",
