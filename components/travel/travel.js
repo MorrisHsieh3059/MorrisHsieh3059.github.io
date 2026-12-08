@@ -10,6 +10,8 @@
 	var defaultCenter = null;
 	var defaultZoom = null;
 	var activeTripId = null;
+	// Set only by clicking a journey card. Hover cannot change or clear it.
+	var lockedTripId = null;
 	var hideCardTimer = null;
 	var pinnedCityId = null;
 	var CITY_TRIPS_PREVIEW = 5;
@@ -18,8 +20,10 @@
 	var MAP_PAD = [36, 36];
 	var TRIP_FOCUS_PAD = [24, 24];
 
-	// Desktop keeps hover; phones/tablets use tap. Synthetic mouseenter after
-	// touch would otherwise toggle trip focus off on the following click.
+	// Hover previews a journey only when none is locked. Click and tap lock
+	// the camera on that journey until a different card is clicked. Touch
+	// browsers emit a synthetic mouseenter after tap — ignore hover unless
+	// the pointer can actually hover, or that event would fight the click.
 	function finePointerHover() {
 		return window.matchMedia &&
 			window.matchMedia('(hover: hover) and (pointer: fine)').matches;
@@ -173,29 +177,27 @@
 			}
 			$card.on('mouseenter', function () {
 				if (!finePointerHover()) return;
+				// A locked journey keeps the camera. CSS :hover is the card hint.
+				if (lockedTripId) return;
 				activeTripId = trip.id;
 				hideHoverCard();
-				highlightTrip(trip.id);
+				highlightTrip(trip.id, true);
 			});
 			$card.on('mouseleave', function () {
 				if (!finePointerHover()) return;
+				if (lockedTripId) return;
 				activeTripId = null;
 				clearTripFocus();
 			});
 			$card.on('click', function () {
-				if (finePointerHover()) return;
-				if (activeTripId === trip.id) {
-					activeTripId = null;
-					$panel.find('.trip-card').removeClass('active');
-					clearTripFocus();
-					return;
-				}
+				// Re-click keeps the lock and does not refit over a pan or zoom.
+				if (lockedTripId === trip.id) return;
+				var alreadyFramed = !lockedTripId && activeTripId === trip.id;
+				lockedTripId = trip.id;
 				activeTripId = trip.id;
 				pinnedCityId = null;
-				$panel.find('.trip-card').removeClass('active');
-				$card.addClass('active');
 				hideHoverCard();
-				highlightTrip(trip.id);
+				highlightTrip(trip.id, !alreadyFramed);
 			});
 			$panel.append($card);
 		});
@@ -553,7 +555,9 @@
 		}
 	}
 
-	function highlightTrip(tripId) {
+	// fitMap is true only for a new preview or a newly locked card. Restoring
+	// the route after a marker hover must not pull the camera back.
+	function highlightTrip(tripId, fitMap) {
 		clearHighlights();
 		$('.trip-card[data-trip-id="' + tripId + '"]').addClass('active');
 
@@ -584,7 +588,14 @@
 		});
 
 		drawTripRoute(tripId);
-		fitMapToTrip(trip);
+		if (fitMap) fitMapToTrip(trip);
+	}
+
+	function restoreTripHighlight() {
+		var id = lockedTripId || activeTripId;
+		if (!id) return false;
+		highlightTrip(id, false);
+		return true;
 	}
 
 	function clearHighlights() {
@@ -596,6 +607,7 @@
 	}
 
 	function clearTripFocus() {
+		if (lockedTripId) return;
 		pinnedCityId = null;
 		clearHighlights();
 		hideHoverCard();
@@ -626,9 +638,7 @@
 			if (!finePointerHover()) return;
 			if (pinnedCityId) return;
 			hideHoverCard();
-			if (activeTripId) {
-				highlightTrip(activeTripId);
-			} else {
+			if (!restoreTripHighlight()) {
 				Object.keys(markers).forEach(function (id) {
 					if (!markers[id].isHome) {
 						markers[id].el.classList.remove('highlight');
@@ -645,11 +655,7 @@
 			if (finePointerHover()) return;
 			pinnedCityId = null;
 			hideHoverCard();
-			if (activeTripId) {
-				highlightTrip(activeTripId);
-			} else {
-				clearHighlights();
-			}
+			if (!restoreTripHighlight()) clearHighlights();
 		});
 
 		(travelData.homeBases || []).forEach(function (home) {
@@ -724,24 +730,26 @@
 			} else {
 				scheduleHideHoverCard();
 			}
-			if (activeTripId) {
-				highlightTrip(activeTripId);
-			}
+			restoreTripHighlight();
 		});
 		marker.on('click', function (e) {
 			L.DomEvent.stopPropagation(e);
+			// Desktop still opens the city card on hover. Tap pins it, and a
+			// locked journey keeps its route and camera either way.
 			if (finePointerHover()) return;
 			if (pinnedCityId === id) {
 				pinnedCityId = null;
 				hideHoverCard();
-				if (activeTripId) {
-					highlightTrip(activeTripId);
-				} else {
-					clearHighlights();
-				}
+				if (!restoreTripHighlight()) clearHighlights();
 				return;
 			}
 			pinnedCityId = id;
+			// A locked journey stays framed. The marker popup still opens.
+			if (lockedTripId) {
+				if (isHome) showHoverCard(homeCardHtml(data), true, true);
+				else showHoverCard(cityCardHtml(data, trips), false, true);
+				return;
+			}
 			$('#travel-cards .trip-card').removeClass('active');
 			activeTripId = null;
 			clearRouteLine();
