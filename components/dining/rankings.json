@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-21",
+  "updated": "2026-12-09",
   "entries": [
     {
       "name": "Hundred Burgers",
@@ -32031,6 +32031,15 @@
       "rank": 100,
       "city": "New York, NY",
       "source": "Morris NYT 100 Best table (official ranks; 2025 top 10 ranked, rest listed unranked)"
+    },
+    {
+      "name": "Theodora",
+      "list": "oad-casual",
+      "region": "North America",
+      "year": 2026,
+      "rank": 90,
+      "city": "New York, NY",
+      "source": "https://www.oadguides.com/lists/north-america/casual/2026"
     },
     {
       "name": "Carbone",
