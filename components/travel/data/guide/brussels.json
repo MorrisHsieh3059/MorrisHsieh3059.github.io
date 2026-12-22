@@ -1,6 +1,6 @@
 {
   "id": "brussels",
-  "version": "v4.0.8",
+  "version": "v4.0.11",
   "draft": true,
   "country": {
     "en": "Belgium",
@@ -135,7 +135,10 @@
                 "from": "Hilton Brussels Grand Place",
                 "to": "Grand-Place",
                 "distanceM": 300,
-                "note": "Rue de la Colline"
+                "note": {
+                  "en": "Rue de la Colline",
+                  "zh": "Rue de la Colline"
+                }
               }
             ]
           }
@@ -192,7 +195,10 @@
                 "from": "Grand-Place",
                 "to": "Galerie de la Reine",
                 "distanceM": 200,
-                "note": "Rue de la Colline / Rue des Bouchers"
+                "note": {
+                  "en": "Rue de la Colline / Rue des Bouchers",
+                  "zh": "Rue de la Colline / Rue des Bouchers"
+                }
               }
             ]
           }
@@ -467,7 +473,10 @@
                 "from": "Maison Vincent",
                 "to": "Manneken Pis",
                 "distanceM": 550,
-                "note": "Rue des Bouchers → Grand-Place → Rue Charles Buls → Rue de l'Étuve"
+                "note": {
+                  "en": "Rue des Bouchers → Grand-Place → Rue Charles Buls → Rue de l'Étuve",
+                  "zh": "Rue des Bouchers → Grand-Place → Rue Charles Buls → Rue de l'Étuve"
+                }
               }
             ]
           }
@@ -523,7 +532,10 @@
                 "from": "Manneken Pis",
                 "to": "Hilton Brussels Grand Place",
                 "distanceM": 600,
-                "note": "Rue de l'Étuve → Rue du Lombard → Rue de la Madeleine"
+                "note": {
+                  "en": "Rue de l'Étuve → Rue du Lombard → Rue de la Madeleine",
+                  "zh": "Rue de l'Étuve → Rue du Lombard → Rue de la Madeleine"
+                }
               }
             ]
           }
@@ -604,20 +616,6 @@
             "en": "Hotel breakfast 8:00 AM",
             "zh": "酒店早餐 8:00"
           },
-          "mustOrder": [
-            {
-              "text": {
-                "en": "Belgian waffles",
-                "zh": "比利时华夫"
-              }
-            },
-            {
-              "text": {
-                "en": "Croissant",
-                "zh": "可颂"
-              }
-            }
-          ],
           "booked": true,
           "transit": {
             "segments": [
@@ -832,6 +830,10 @@
               "mustOrderNote": {
                 "en": "Signature dish first; the others are the house classics",
                 "zh": "第一道是招牌，其余是店里经典"
+              },
+              "hours": {
+                "en": "7:30–18:30",
+                "zh": "7:30–18:30"
               }
             }
           ],
@@ -1220,6 +1222,10 @@
               "mustOrderNote": {
                 "en": "Signature dish first; the others are the house classics",
                 "zh": "第一道是招牌，其余是店里经典"
+              },
+              "hours": {
+                "en": "Dec 31 10–24",
+                "zh": "Dec 31 10–24"
               }
             }
           ],
@@ -1235,7 +1241,10 @@
                 "from": "Aux Armes de Bruxelles",
                 "to": "Magritte Museum entrance (Place Royale 2)",
                 "distanceM": 857,
-                "note": "foot routing (OSRM foot profile, routing.openstreetmap.de) + OSM street names"
+                "note": {
+                  "en": "foot routing (OSRM foot profile, routing.openstreetmap.de) + OSM street names",
+                  "zh": "步行路线（OSRM 步行模式，routing.openstreetmap.de）+ OSM 街道名"
+                }
               }
             ]
           }
@@ -1364,7 +1373,10 @@
                 "from": "Place Royale",
                 "to": "Petit Sablon / Notre-Dame du Sablon",
                 "distanceM": 582,
-                "note": "foot routing (OSRM foot profile, routing.openstreetmap.de) + OSM street names"
+                "note": {
+                  "en": "foot routing (OSRM foot profile, routing.openstreetmap.de) + OSM street names",
+                  "zh": "步行路线（OSRM 步行模式，routing.openstreetmap.de）+ OSM 街道名"
+                }
               }
             ]
           }
@@ -1490,7 +1502,10 @@
                 "from": "Notre-Dame de la Chapelle",
                 "to": "Place Breughel (Marolles lift, bottom)",
                 "distanceM": 626,
-                "note": "foot routing (OSRM foot profile, routing.openstreetmap.de) + OSM street names – Rue des Brigittines → Rue des Visitandines → Rue du Miroir → Rue Haute (Maison Bruegel at no. 132 is a short detour)"
+                "note": {
+                  "en": "foot routing (OSRM foot profile, routing.openstreetmap.de) + OSM street names – Rue des Brigittines → Rue des Visitandines → Rue du Miroir → Rue Haute (Maison Bruegel at no. 132 is a short detour)",
+                  "zh": "步行路线（OSRM 步行模式，routing.openstreetmap.de）+ OSM 街道名 – Rue des Brigittines → Rue des Visitandines → Rue du Miroir → Rue Haute (Maison Bruegel at no. 132 is a short detour)"
+                }
               },
               {
                 "mode": "lift",
@@ -1579,7 +1594,10 @@
                 "from": "Place Breughel",
                 "to": "Place Sainte-Catherine",
                 "distanceM": 1850,
-                "note": "foot routing (OSRM foot profile, routing.openstreetmap.de) + OSM street names – Rue Haute → Place de la Chapelle → Rue de l'Étuve (Manneken Pis by daylight, 1 min) → Rue des Grands Carmes → Place de la Bourse → Rue Sainte-Catherine"
+                "note": {
+                  "en": "foot routing (OSRM foot profile, routing.openstreetmap.de) + OSM street names – Rue Haute → Place de la Chapelle → Rue de l'Étuve (Manneken Pis by daylight, 1 min) → Rue des Grands Carmes → Place de la Bourse → Rue Sainte-Catherine",
+                  "zh": "步行路线（OSRM 步行模式，routing.openstreetmap.de）+ OSM 街道名 – Rue Haute → Place de la Chapelle → Rue de l'Étuve (Manneken Pis by daylight, 1 min) → Rue des Grands Carmes → Place de la Bourse → Rue Sainte-Catherine"
+                }
               }
             ],
             "alternative": [
@@ -1653,7 +1671,10 @@
                 "from": "Winter Wonders, Sainte-Catherine",
                 "to": "La Taverne du Passage (Galerie de la Reine 30)",
                 "distanceM": 700,
-                "note": "foot routing (OSRM foot profile) + OSM street names"
+                "note": {
+                  "en": "foot routing (OSRM foot profile) + OSM street names",
+                  "zh": "步行路线（OSRM 步行模式）+ OSM 街道名"
+                }
               }
             ]
           }
@@ -1685,14 +1706,14 @@
           "mustOrder": [
             {
               "text": {
-                "en": "Creamy morel risotto with morel foam (starter)",
-                "zh": "羊肚菌奶油炖饭配羊肚菌泡沫（前菜）"
+                "en": "Scallop carpaccio, citrus condiment, dill & dulse (starter)",
+                "zh": "扇贝薄片，柑橘调味、莳萝和红藻（前菜）"
               }
             },
             {
               "text": {
-                "en": "Roasted turbot with artichoke mousseline (main)",
-                "zh": "烤多宝鱼配朝鲜蓟泥（主菜）"
+                "en": "John Dory (Saint-Pierre) fillet with artichoke mousseline & shellfish jus (main; chef replaced the turbot on Dec 10)",
+                "zh": "海鲂鱼排配朝鲜蓟泥和贝类汁（主菜；主厨 12 月 10 日把多宝鱼换成海鲂）"
               }
             },
             {
@@ -2135,6 +2156,10 @@
         {
           "en": "v4.0.3: Magritte + Old Masters combo 1:30 PM (museums close 3 PM on Dec 31 – verified on). Lunch shortened to 12:15–1:10 · afternoon Place Royale → Sablon → Notre-Dame de la Chapelle (Bruegel's grave, before its 4 PM closing) → Marolles lift → Palace of Justice sunset → walk to Sainte-Catherine 5:17. The daytime Mont des Arts stop is now walked through on the way to the museum (night visit 9:08 PM stays).",
           "zh": "v4.0.3: Magritte + Old Masters combo 1:30 PM (museums close 3 PM on Dec 31 – verified on). Lunch shortened to 12:15–1:10 · afternoon Place Royale → Sablon → Notre-Dame de la Chapelle (Bruegel's grave, before its 4 PM closing) → Marolles lift → Palace of Justice sunset → walk to Sainte-Catherine 5:17. The daytime Mont des Arts stop is now walked through on the way to the museum (night visit 9:08 PM stays)."
+        },
+        {
+          "en": "v4.0.11: Boulevard de Waterloo (Hermès, Gucci, Loro Piana, Brunello Cucinelli) is only a backup if a size was sold out in Vienna – Dec 31 is fully planned, so do not count on it.",
+          "zh": "v4.0.11：滑铁卢大道（Hermès、Gucci、Loro Piana、Brunello Cucinelli）只在维也纳尺码售罄时作为备选——12 月 31 日行程已排满，不要指望它。"
         }
       ]
     },
@@ -2156,7 +2181,10 @@
           "lat": 50.845819,
           "lng": 4.355727,
           "arrive": null,
-          "leave": "8:15 AM",
+          "leave": {
+            "en": "7:45–8:00 AM",
+            "zh": "7:45– 8:00"
+          },
           "website": "https://www.hilton.com/en/hotels/brugrhi-hilton-brussels-grand-place/",
           "placeId": "HILTON_BXL",
           "hours": {
@@ -2164,8 +2192,8 @@
             "zh": "平日 7:00–10:00，假日时间另说"
           },
           "notes": {
-            "en": "Breakfast 7:00 AM; check out",
-            "zh": "7:00 早餐，然后退房"
+            "en": "Breakfast 7:00 AM; check out. Leave by 7:45–8:00 AM (instead of 8:15) if you bought coats or a wallet in Vienna: validate the Tax-Free forms at Belgian Customs at BRU before check-in, with the goods unworn and reachable.",
+            "zh": "7:00 早餐；退房。如果在维也纳买了大衣或钱包，7:45–8:00 前离开（而不是 8:15）：值机前在布鲁塞尔机场的比利时海关盖退税章，商品不要穿过，放在容易取出的地方。"
           },
           "booked": true,
           "transit": {
@@ -2227,6 +2255,10 @@
         {
           "en": "Most shops, museums and restaurants closed Jan 1 morning · no sightseeing planned.",
           "zh": "1 月 1 日上午商店、博物馆、餐厅大多不开。这天早上不安排景点。"
+        },
+        {
+          "en": "v4.0.11: EU VAT refund – BRU is the last EU departure, so Tax-Free forms (Global Blue / Planet) from Vienna purchases are validated at Belgian Customs at Brussels Airport on Jan 1. Bring the passport and the goods.",
+          "zh": "v4.0.11：欧盟增值税退税——BRU 是离开欧盟的最后一站，所以维也纳购物的退税单（Global Blue / Planet）于 1 月 1 日在布鲁塞尔机场的比利时海关盖章。带上护照和商品。"
         }
       ]
     }
