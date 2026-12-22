@@ -1,6 +1,6 @@
 {
   "id": "vienna",
-  "version": "v4.0.8",
+  "version": "v4.0.11",
   "draft": true,
   "country": {
     "en": "Austria",
@@ -60,7 +60,10 @@
                 "to": "Wien Marxergasse (stop 1B)",
                 "stops": 1,
                 "frequency": "every 15 min in the evening (9:07 / 9:22 / 9:37 PM)",
-                "note": "the CAT train is replaced by buses until Oct 2027 (S-Bahn trunk-line closure)"
+                "note": {
+                  "en": "the CAT train is replaced by buses until Oct 2027 (S-Bahn trunk-line closure)",
+                  "zh": "CAT 列车在 2027 年 10 月前由巴士替代（城市快铁主干线关闭）"
+                }
               },
               {
                 "mode": "walk",
@@ -231,8 +234,8 @@
       "date": "2026-12-28",
       "weekday": "Mon",
       "title": {
-        "en": "Monday · Hundertwasserhaus at dawn, Stephansplatz, Graben, Peterskirche, Michaelerplatz, Sisi Museum, Imperial Treasury, Ankeruhr, Tafelspitz, Stephansdom, Imperial Crypt, KHM, Haus der Musik, Staatsoper ballet",
-        "zh": "Monday · Hundertwasserhaus at dawn, Stephansplatz, Graben, Peterskirche, Michaelerplatz, Sisi Museum, Imperial Treasury, Ankeruhr, Tafelspitz, Stephansdom, Imperial Crypt, KHM, Haus der Musik, Staatsoper ballet"
+        "en": "Monday · Hundertwasserhaus at dawn, Stephansplatz, Graben, Peterskirche, Michaelerplatz, Sisi Museum, Imperial Treasury, Ankeruhr, Tafelspitz, Stephansdom, KHM, luxury shopping loop (Goldenes Quartier · Kohlmarkt · Graben), Zum Schwarzen Kameel, Staatsoper ballet",
+        "zh": "周一 · 清晨的百水公寓、Stephansplatz、Graben、圣彼得教堂、Michaelerplatz、茜茜博物馆、帝国宝库、Ankeruhr、Tafelspitz、圣斯蒂芬大教堂、艺术史博物馆、奢侈品购物环线（金色街区 · Kohlmarkt · Graben）、Zum Schwarzen Kameel、国家歌剧院芭蕾"
       },
       "stops": [
         {
@@ -265,7 +268,10 @@
                 "from": "Hampton by Hilton Vienna Messe",
                 "to": "Hundertwasser House",
                 "distanceM": 1870,
-                "note": "foot routing (OSRM foot profile, routing.openstreetmap.de) + street names via OSM Nominatim"
+                "note": {
+                  "en": "foot routing (OSRM foot profile, routing.openstreetmap.de) + street names via OSM Nominatim",
+                  "zh": "步行路线（OSRM 步行模式，routing.openstreetmap.de）+ OSM Nominatim 街道名"
+                }
               }
             ]
           }
@@ -322,7 +328,10 @@
                 "from": "Hundertwasser House",
                 "to": "Stephansplatz",
                 "distanceM": 2072,
-                "note": "foot routing (OSRM foot profile, routing.openstreetmap.de) + street names via OSM Nominatim"
+                "note": {
+                  "en": "foot routing (OSRM foot profile, routing.openstreetmap.de) + street names via OSM Nominatim",
+                  "zh": "步行路线（OSRM 步行模式，routing.openstreetmap.de）+ OSM Nominatim 街道名"
+                }
               }
             ]
           }
@@ -497,7 +506,10 @@
                 "from": "Peterskirche",
                 "to": "Michaelerplatz",
                 "distanceM": 450,
-                "note": "Graben → Kohlmarkt"
+                "note": {
+                  "en": "Graben → Kohlmarkt",
+                  "zh": "Graben → Kohlmarkt"
+                }
               }
             ]
           }
@@ -742,7 +754,10 @@
                 "from": "Schweizerhof",
                 "to": "Ankeruhr (Hoher Markt)",
                 "distanceM": 1300,
-                "note": "Michaelerplatz → Kohlmarkt → Graben → Tuchlauben → Hoher Markt"
+                "note": {
+                  "en": "Michaelerplatz → Kohlmarkt → Graben → Tuchlauben → Hoher Markt",
+                  "zh": "Michaelerplatz → Kohlmarkt → Graben → Tuchlauben → Hoher Markt"
+                }
               }
             ]
           },
@@ -800,7 +815,10 @@
                 "from": "Hoher Markt",
                 "to": "Plachutta Wollzeile 38",
                 "distanceM": 650,
-                "note": "Rotenturmstraße → Wollzeile"
+                "note": {
+                  "en": "Rotenturmstraße → Wollzeile",
+                  "zh": "Rotenturmstraße → Wollzeile"
+                }
               }
             ]
           }
@@ -965,7 +983,10 @@
                 "from": "Plachutta Wollzeile",
                 "to": "Stephansdom (main entrance)",
                 "distanceM": 550,
-                "note": "Wollzeile west"
+                "note": {
+                  "en": "Wollzeile west",
+                  "zh": "沿 Wollzeile 向西"
+                }
               }
             ]
           }
@@ -1024,73 +1045,18 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "6 min",
+                "duration": "18 min",
                 "from": "Stephansdom",
-                "to": "Kapuzinergruft (Neuer Markt)",
-                "distanceM": 450,
-                "note": "Kärntner Str. → Neuer Markt"
+                "to": "Kunsthistorisches Museum (KHM)",
+                "distanceM": 1315,
+                "note": {
+                  "en": "direct route after dropping the Imperial Crypt (v4.0.11)",
+                  "zh": "取消皇家墓穴后的直达路线（v4.0.11）"
+                }
               }
             ]
           },
           "bookingUrl": "https://stephansdom-wien.at/"
-        },
-        {
-          "type": "sight",
-          "status": "tentative",
-          "name": {
-            "en": "Imperial Crypt",
-            "zh": "嘉布遣会皇家墓穴"
-          },
-          "lat": 48.2057727,
-          "lng": 16.3701652,
-          "arrive": "1:57 PM",
-          "leave": "2:20 PM",
-          "website": "https://www.kaisergruft.com/",
-          "nativeName": "Kapuzinergruft (Kaisergruft)",
-          "placeId": "KAPUZINERGRUFT",
-          "hours": {
-            "en": "Official: daily 10:00–18:00, last entry 17:30 (special hours only Dec 24/25/31)",
-            "zh": "Official: daily 10:00–18:00, last entry 17:30 (special hours only Dec 24/25/31)"
-          },
-          "notes": {
-            "en": "Imperial Crypt (20 min): Habsburg sarcophagi incl. Maria Theresa's double tomb, Franz Joseph, Sisi",
-            "zh": "Imperial Crypt (20 min): Habsburg sarcophagi incl. Maria Theresa's double tomb, Franz Joseph, Sisi"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Maria Theresa & Franz I double sarcophagus",
-                "zh": "玛丽亚·特蕾莎与弗朗茨一世双人石棺"
-              }
-            },
-            {
-              "text": {
-                "en": "Franz Joseph, Sisi and Crown Prince Rudolf",
-                "zh": "弗朗茨·约瑟夫、茜茜与鲁道夫皇储"
-              }
-            }
-          ],
-          "ticket": {
-            "en": "Pay at the door – no booking",
-            "zh": "现场买票，无需预订"
-          },
-          "transit": {
-            "segments": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "10 min",
-                "from": "Neuer Markt",
-                "to": "Kunsthistorisches Museum",
-                "distanceM": 800,
-                "note": "via Albertina → Burggarten edge → across the Ring to Maria-Theresien-Platz"
-              }
-            ]
-          },
-          "bookingUrl": "https://www.kaisergruft.com/"
         },
         {
           "type": "sight",
@@ -1101,8 +1067,11 @@
           },
           "lat": 48.203739,
           "lng": 16.361782,
-          "arrive": "2:30 PM",
-          "leave": "4:15 PM",
+          "arrive": {
+            "en": "~2:08 PM (planned 2:00 PM)",
+            "zh": "约 14:08（planned14:00）"
+          },
+          "leave": "3:30 PM",
           "website": "https://www.khm.at/en/",
           "nativeName": "Kunsthistorisches Museum Wien",
           "placeId": "KHM",
@@ -1111,8 +1080,8 @@
             "zh": "Dec 28 10:00–18:00 (open Mondays in December)"
           },
           "notes": {
-            "en": "Kunsthistorisches Museum (1 h 45): Picture Gallery – Bruegel room (Tower of Babel, Hunters in the Snow), Vermeer, Raphael, Caravaggio; Kunstkammer (Saliera)",
-            "zh": "Kunsthistorisches Museum (1 h 45): Picture Gallery – Bruegel room (Tower of Babel, Hunters in the Snow), Vermeer, Raphael, Caravaggio; Kunstkammer (Saliera)"
+            "en": "Kunsthistorisches Museum (~1 h 20): Picture Gallery – Bruegel room (Tower of Babel, Hunters in the Snow), Vermeer, Raphael, Caravaggio; Kunstkammer (Saliera). Moved earlier (v4.0.11) to free 3:45–6:15 PM for the luxury shopping loop.",
+            "zh": "艺术史博物馆（约 1 小时 20 分）：绘画馆——勃鲁盖尔展厅（《巴别塔》《雪中猎人》）、维米尔、拉斐尔、卡拉瓦乔；珍宝馆（盐罐）。v4.0.11 提前，把 15:45–18:15 留给奢侈品购物环线。"
           },
           "mustSee": [
             {
@@ -1146,161 +1115,88 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "0 min",
-                "from": "KHM galleries",
-                "to": "Cupola Hall café (1st floor)"
+                "duration": "13 min",
+                "from": "Kunsthistorisches Museum (KHM)",
+                "to": "Max Mara (Graben 14)",
+                "distanceM": 964,
+                "note": {
+                  "en": "Burgtor → Heldenplatz → Michaelerplatz → Kohlmarkt → Graben",
+                  "zh": "Burgtor → Heldenplatz → Michaelerplatz → Kohlmarkt → Graben"
+                }
               }
             ]
           }
         },
         {
-          "type": "restaurant",
+          "type": "shopping",
           "status": "tentative",
           "name": {
-            "en": "KHM Cupola Hall Café",
-            "zh": "KHM Cupola Hall Café"
+            "en": "Luxury shopping loop: Goldenes Quartier, Kohlmarkt & Graben (coats + LOEWE wallet)",
+            "zh": "奢侈品购物环线：金色街区、Kohlmarkt 与 Graben（大衣 + LOEWE 钱包）"
           },
-          "lat": 48.2037395,
-          "lng": 16.3617819,
-          "arrive": "4:15 PM",
-          "leave": "4:35 PM",
-          "website": "https://www.khm.at/besuch/cafe-restaurant",
-          "nativeName": "Café-Restaurant im Kunsthistorischen Museum (Kuppelhalle)",
-          "placeId": "KHMCAFE",
+          "lat": 48.2086236,
+          "lng": 16.3695207,
+          "arrive": "3:45 PM",
+          "leave": "6:15 PM",
+          "website": "https://goldenesquartier.com/en/",
+          "nativeName": "Goldenes Quartier · Kohlmarkt · Graben",
+          "placeId": "LUXURY_SHOPPING_LOOP",
           "hours": {
-            "en": "Official: café 10:00–17:30, kitchen to 16:30 (museum ticket needed)",
-            "zh": "Official: café 10:00–17:30, kitchen to 16:30 (museum ticket needed)"
+            "en": "Mon Dec 28 10:00–19:00 at all 7 boutiques (official store pages: Gucci, Hermès – incl. Dec 2026 special hours, LOEWE; wien.info / Shopping Guide Austria / store listings: Max Mara, Bottega Veneta, Brunello Cucinelli, Loro Piana). Closed Sundays.",
+            "zh": "7 家精品店 12 月 28 日周一均为 10:00–19:00（官方门店页面：Gucci、Hermès——含 2026 年 12 月特别营业时间、LOEWE；wien.info / Shopping Guide Austria / 门店列表：Max Mara、Bottega Veneta、Brunello Cucinelli、Loro Piana）。周日关门。"
           },
           "notes": {
-            "en": "Coffee + cake under the KHM cupola (20 min, inside the museum)",
-            "zh": "Coffee + cake under the KHM cupola (20 min, inside the museum)"
+            "en": "2.5-hour luxury coat and wallet shopping loop (3:45–6:15 PM) through Goldenes Quartier, Kohlmarkt and Graben: the 7 boutiques are all within ~450 m of each other. Order: 1 Max Mara (Graben 14, women's lines only) → 2 Hermès (Graben 22) → 3 Bottega Veneta (Tuchlauben 5) → 4 Brunello Cucinelli (Bognergasse 4, right across from Zum Schwarzen Kameel) → 5 Gucci (Kohlmarkt 5) → 6 Loro Piana (Kohlmarkt 6, new two-floor flagship) → 7 LOEWE (Kohlmarkt 8–10, men's small leather goods and wallets, plus menswear). ~20 min per boutique. EU VAT Tax-Free: bring your physical passport and ask for a Tax-Free form (Global Blue / Planet) at each purchase; keep coats unworn with tags. Validate the forms at Belgian Customs at Brussels Airport (BRU) on Jan 1 before check-in – leave the Hilton by 7:45–8:00 AM that morning. Bought coats: ask the boutique to hold them for pickup or deliver to the hotel rather than carrying them into the opera; otherwise use the opera cloakroom. If a size is sold out, Brussels Boulevard de Waterloo (Hermès, Gucci, Loro Piana, Brunello Cucinelli) on Dec 31 is only a backup.",
+            "zh": "2.5 小时奢侈品大衣和钱包购物环线（15:45–18:15），走金色街区、Kohlmarkt 和 Graben：7 家精品店彼此都在约 450 米内。顺序：1 Max Mara（Graben 14，只有女装系列）→ 2 Hermès（Graben 22）→ 3 Bottega Veneta（Tuchlauben 5）→ 4 Brunello Cucinelli（Bognergasse 4，就在 Zum Schwarzen Kameel 对面）→ 5 Gucci（Kohlmarkt 5）→ 6 Loro Piana（Kohlmarkt 6，新开的两层旗舰店）→ 7 LOEWE（Kohlmarkt 8–10，男士小皮具和钱包，以及男装）。每家约 20 分钟。欧盟增值税退税：带上实体护照，每次购物时索取退税单（Global Blue / Planet）；大衣不要穿，保留吊牌。1 月 1 日值机前在布鲁塞尔机场（BRU）的比利时海关盖章——当天早上 7:45–8:00 前离开 Hilton。买了大衣：请精品店代为保管稍后再取，或送到酒店，不要带进歌剧院；否则存在歌剧院衣帽间。如果尺码售罄，12 月 31 日布鲁塞尔滑铁卢大道（Hermès、Gucci、Loro Piana、Brunello Cucinelli）只作为备选。"
           },
-          "mustOrder": [
+          "mustSee": [
             {
               "text": {
-                "en": "Melange",
-                "zh": "维也纳米朗琪咖啡"
+                "en": "1. Max Mara – Graben 14: Women's lines only (Max Mara, Weekend Max Mara, S Max Mara) – camel and cashmere coats such as the 101801 and Manuela.",
+                "zh": "1. Max Mara – Graben 14：只有女装系列（Max Mara、Weekend Max Mara、S Max Mara）——驼色和羊绒大衣，例如 101801 和 Manuela。"
               }
             },
             {
               "text": {
-                "en": "Sachertorte / Apfelstrudel",
-                "zh": "萨赫蛋糕／苹果卷"
+                "en": "2. Hermès – Graben 22: Men's and women's cashmere and double-face wool coats.",
+                "zh": "2. Hermès – Graben 22：男女装羊绒和双面羊毛大衣。"
               }
             },
             {
               "text": {
-                "en": "Kaiserschmarrn",
-                "zh": "皇帝煎饼"
+                "en": "3. Bottega Veneta – Tuchlauben 5: Wool and leather-trimmed coats in the Goldenes Quartier boutique.",
+                "zh": "3. Bottega Veneta – Tuchlauben 5：金色街区店内的羊毛和皮革镶边大衣。"
+              }
+            },
+            {
+              "text": {
+                "en": "4. Brunello Cucinelli – Bognergasse 4: Two-floor boutique: cashmere and shearling coats. Right across from Zum Schwarzen Kameel (Bognergasse 5).",
+                "zh": "4. Brunello Cucinelli – Bognergasse 4：两层楼的店：羊绒和羊羔毛大衣。就在 Zum Schwarzen Kameel（Bognergasse 5）对面。"
+              }
+            },
+            {
+              "text": {
+                "en": "5. Gucci – Kohlmarkt 5: Men's and women's outerwear on Kohlmarkt.",
+                "zh": "5. Gucci – Kohlmarkt 5：Kohlmarkt 店的男女装外套。"
+              }
+            },
+            {
+              "text": {
+                "en": "6. Loro Piana – Kohlmarkt 6: New two-floor Vienna flagship (opened mid-October 2026), across from Gucci: cashmere coats and Storm System outerwear.",
+                "zh": "6. Loro Piana – Kohlmarkt 6：2026 年 10 月中旬开业的两层楼维也纳旗舰店，在 Gucci 对面：羊绒大衣和 Storm System 防风雨外套。"
+              }
+            },
+            {
+              "text": {
+                "en": "7. LOEWE – Kohlmarkt 8–10: Men's small leather goods and wallets, plus menswear and coats.",
+                "zh": "7. LOEWE – Kohlmarkt 8–10：男士小皮具和钱包，以及男装和外套。"
               }
             }
           ],
-          "founded": "1891",
-          "cuisine": {
-            "en": "Historic local",
-            "zh": "老字号本地菜"
-          },
-          "mustOrderNote": {
-            "en": "Signature dish first; the others are the house classics",
-            "zh": "第一道是招牌，其余是店里经典"
-          },
           "ticket": {
-            "en": "Walk in",
-            "zh": "无需订位——直接去"
+            "en": "Walk in. Bring your physical passport for Tax-Free forms (non-EU residents).",
+            "zh": "直接进店。非欧盟居民办退税要带实体护照。"
           },
-          "backups": [
-            {
-              "name": "Demel",
-              "nameEn": "Demel (k.u.k. Hofzuckerbäcker)",
-              "area": "Innere Stadt · Hofburg",
-              "areaZh": "Innere Stadt · Hofburg",
-              "hoursZh": "官网：每天 10–19",
-              "distanceZh": "🚶 10 分钟（Kohlmarkt）",
-              "lat": 48.208605,
-              "lng": 16.367211,
-              "website": "https://www.demel.com/",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Demel+Kohlmarkt+14%2C+1010+Wien",
-              "placeId": "DEMEL",
-              "note": {
-                "en": "Backup for coffee 2026-12-28 · ~10 min walk",
-                "zh": "Backup for coffee 2026-12-28 · ~10 min walk"
-              },
-              "founded": "1786",
-              "cuisine": {
-                "en": "Historic local",
-                "zh": "老字号本地菜"
-              },
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Annatorte",
-                    "zh": "安娜蛋糕"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Kaiserschmarrn",
-                    "zh": "皇帝煎饼"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Demel-Sachertorte",
-                    "zh": "Demel 萨赫蛋糕"
-                  }
-                }
-              ],
-              "mustOrderNote": {
-                "en": "Signature dish first; the others are the house classics",
-                "zh": "第一道是招牌，其余是店里经典"
-              }
-            },
-            {
-              "name": "Café Bräunerhof",
-              "nameEn": "Café Bräunerhof",
-              "area": "Innere Stadt · Hofburg",
-              "areaZh": "Innere Stadt · Hofburg",
-              "hoursZh": "周一 8–22:30",
-              "distanceZh": "🚶 10 分钟",
-              "lat": 48.207204,
-              "lng": 16.36865,
-              "website": "https://cafebraeunerhof.at/",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Br%C3%A4unerhof+Stallburggasse+2%2C+1010+Wien",
-              "placeId": "BRAEUNERHOF",
-              "note": {
-                "en": "Backup for coffee 2026-12-28 · ~10 min walk",
-                "zh": "Backup for coffee 2026-12-28 · ~10 min walk"
-              },
-              "cuisine": {
-                "en": "Historic local",
-                "zh": "老字号本地菜"
-              },
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Melange",
-                    "zh": "维也纳米朗琪咖啡"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Apfelstrudel",
-                    "zh": "苹果卷"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Topfenstrudel",
-                    "zh": "凝乳奶酪卷"
-                  }
-                }
-              ],
-              "mustOrderNote": {
-                "en": "Signature dish first; the others are the house classics",
-                "zh": "第一道是招牌，其余是店里经典"
-              }
-            }
-          ],
           "transit": {
             "segments": [
               {
@@ -1309,26 +1205,30 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "13 min",
-                "from": "KHM",
+                "duration": "4 min",
+                "from": "LOEWE (Kohlmarkt 8–10)",
                 "to": "Zum Schwarzen Kameel (Bognergasse 5)",
-                "distanceM": 1000,
-                "note": "Burgtor → Heldenplatz → Michaelerplatz → Kohlmarkt → Bognergasse"
+                "distanceM": 240,
+                "note": {
+                  "en": "via Kohlmarkt → Bognergasse",
+                  "zh": "经 Kohlmarkt → Bognergasse"
+                }
               }
             ]
-          }
+          },
+          "googleMaps": "https://www.google.com/maps/search/?api=1&query=Goldenes+Quartier+Vienna"
         },
         {
           "type": "restaurant",
-          "status": "needs-decision",
+          "status": "tentative",
           "name": {
             "en": "Zum Schwarzen Kameel",
             "zh": "Zum Schwarzen Kameel"
           },
           "lat": 48.209995,
           "lng": 16.368317,
-          "arrive": "4:48 PM",
-          "leave": "5:25 PM",
+          "arrive": "6:19 PM",
+          "leave": "6:34 PM",
           "website": "https://schwarzeskameel.at/",
           "placeId": "KAMEEL",
           "hours": {
@@ -1336,8 +1236,8 @@
             "zh": "每天 8:00–24:00（12月24日到 14:00，12月25日关；12月28日不受影响）"
           },
           "notes": {
-            "en": "Pre-opera supper at the bar (37 min) – the evening's main meal before the 7:00 PM ballet; Bitzinger sausage after",
-            "zh": "Pre-opera supper at the bar (37 min) – the evening's main meal before the 7:00 PM ballet; Bitzinger sausage after"
+            "en": "Quick pre-opera bite at the standing bar (15 min) after the shopping loop – open sandwiches and a glass of wine before the 7:00 PM ballet",
+            "zh": "购物环线后在站立吧台快速吃点东西（15 分钟）——19:00 芭蕾开演前吃开放式三明治、喝一杯酒"
           },
           "mustOrder": [
             {
@@ -1383,7 +1283,7 @@
               "lat": 48.208028,
               "lng": 16.370189,
               "website": "https://www.trzesniewski.at/",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Trze%C5%9Bniewski+Dorotheergasse+Dorotheergasse+1%2C+1010+Wien",
+              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Trześniewski+Vienna",
               "placeId": "TRZESNIEWSKI",
               "note": {
                 "en": "Backup for pre-opera snack 2026-12-28 · ~4 min walk",
@@ -1475,93 +1375,16 @@
                   "zh": "步行"
                 },
                 "duration": "12 min",
-                "from": "Zum Schwarzen Kameel (Bognergasse)",
-                "to": "Haus der Musik (Seilerstätte 30)",
-                "distanceM": 950,
-                "note": "Graben → Kärntner Str. → Annagasse → Seilerstätte"
-              }
-            ]
-          },
-          "alternatives": [
-            {
-              "name": {
-                "en": "St. Charles's Church",
-                "zh": "卡尔教堂"
-              },
-              "lat": 48.198279,
-              "lng": 16.371895,
-              "website": "https://www.karlskirche.at/",
-              "nativeName": "Karlskirche",
-              "note": {
-                "en": "Karlskirche before the opera (5 min from the Staatsoper)",
-                "zh": "歌剧前去卡尔教堂（离国家歌剧院走 5 分钟）"
-              }
-            }
-          ]
-        },
-        {
-          "type": "sight",
-          "status": "tentative",
-          "name": {
-            "en": "House of Music",
-            "zh": "音乐之家"
-          },
-          "lat": 48.203792,
-          "lng": 16.3731547,
-          "arrive": "5:37 PM",
-          "leave": "6:20 PM",
-          "website": "https://www.hdm.at/",
-          "nativeName": "Haus der Musik",
-          "placeId": "HAUSDERMUSIK",
-          "hours": {
-            "en": "Official: daily 10:00–22:00, last entry 21:00 (only Dec 24 shorter)",
-            "zh": "Official: daily 10:00–22:00, last entry 21:00 (only Dec 24 shorter)"
-          },
-          "notes": {
-            "en": "Interactive sound museum (43 min): Vienna Philharmonic floor (conduct the orchestra virtually), Mozart/Beethoven/Strauss rooms – skip if queuing for standing room",
-            "zh": "Interactive sound museum (43 min): Vienna Philharmonic floor (conduct the orchestra virtually), Mozart/Beethoven/Strauss rooms – skip if queuing for standing room"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Virtual conductor",
-                "zh": "虚拟指挥"
-              }
-            },
-            {
-              "text": {
-                "en": "Vienna Philharmonic museum",
-                "zh": "维也纳爱乐乐团展厅"
-              }
-            },
-            {
-              "text": {
-                "en": "Sonosphere floor",
-                "zh": "声音空间楼层"
-              }
-            }
-          ],
-          "ticket": {
-            "en": "Pay at the door – no slot; skip it if you need to queue for standing room",
-            "zh": "现场买票，无时段；如果要去排站票就跳过"
-          },
-          "transit": {
-            "segments": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "9 min",
-                "from": "Haus der Musik",
+                "from": "Zum Schwarzen Kameel (Bognergasse 5)",
                 "to": "Vienna State Opera",
-                "distanceM": 700,
-                "note": "Annagasse → Kärntner Str."
+                "distanceM": 892,
+                "note": {
+                  "en": "Bognergasse → Graben → Kärntner Str.",
+                  "zh": "Bognergasse → Graben → Kärntner Str."
+                }
               }
             ]
-          },
-          "bookingUrl": "https://www.hdm.at/en/"
+          }
         },
         {
           "type": "sight",
@@ -1573,8 +1396,8 @@
           "lat": 48.203286,
           "lng": 16.369194,
           "arrive": {
-            "en": "6:29 PM (doors 6:00; curtain 7:00)",
-            "zh": "18:29（开门 6:00; 开演 7:00）"
+            "en": "~6:46 PM (doors 6:00; curtain 7:00)",
+            "zh": "约 18:46（开门 6:00; 开演 7:00）"
           },
           "leave": "10:15 PM",
           "website": "https://www.wiener-staatsoper.at/en/",
@@ -1691,7 +1514,7 @@
               "lat": 48.207956,
               "lng": 16.369805,
               "website": "https://hawelka.at/",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Hawelka+Dorotheergasse+6%2C+1010+Wien",
+              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Café+Hawelka+Vienna",
               "placeId": "HAWELKA",
               "note": {
                 "en": "Backup for late-night snack 2026-12-28 · ~4 min walk",
@@ -1719,6 +1542,10 @@
               "mustOrderNote": {
                 "en": "Signature dish first; the others are the house classics",
                 "zh": "第一道是招牌，其余是店里经典"
+              },
+              "hours": {
+                "en": "Monday 9:00–24:00 (Buchteln after 22:00)",
+                "zh": "周一 9–24（22 点后有 Buchteln）"
               }
             },
             {
@@ -1731,7 +1558,7 @@
               "lat": 48.210616,
               "lng": 16.373221,
               "website": "https://www.falstaff.com/at/streetfood/wuerstelstand-am-hohen-markt-1",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=W%C3%BCrstelstand+am+Hohen+Markt+Hoher+Markt%2C+1010+Wien",
+              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Würstelstand+am+Hohen+Markt+Vienna",
               "placeId": "HOHERMARKT",
               "note": {
                 "en": "Backup for late-night snack 2026-12-28 · ~12 min walk",
@@ -1758,6 +1585,10 @@
               "mustOrderNote": {
                 "en": "Signature dish first; the others are the house classics",
                 "zh": "第一道是招牌，其余是店里经典"
+              },
+              "hours": {
+                "en": "Open until 4:00 AM",
+                "zh": "开到凌晨 4 点"
               }
             }
           ],
@@ -1808,7 +1639,7 @@
         },
         {
           "type": "hotel",
-          "status": "confirmed",
+          "status": "tentative",
           "name": {
             "en": "Hampton by Hilton Vienna Messe",
             "zh": "维也纳会展希尔顿欢朋"
@@ -1838,6 +1669,10 @@
         {
           "en": "v4.0.1: the morning is now fully on foot – hotel → Hundertwasserhaus (25 min, Prater edge + Rotundenbrücke) → Stephansplatz (28 min via Landstraßer Hauptstraße and the Stadtpark).",
           "zh": "v4.0.1: the morning is now fully on foot – hotel → Hundertwasserhaus (25 min, Prater edge + Rotundenbrücke) → Stephansplatz (28 min via Landstraßer Hauptstraße and the Stadtpark)."
+        },
+        {
+          "en": "v4.0.11: afternoon rebuilt for the traveler's 2.5-hour luxury shopping request – Imperial Crypt, KHM Cupola Hall Café and House of Music dropped (see archive) · KHM ~2:08–3:30 PM · shopping loop 3:45–6:15 PM (7 boutiques, all open Mon 10:00–19:00) · quick bite at Zum Schwarzen Kameel 6:19–6:34 PM · walk ~12 min to the Staatsoper (~6:46 PM, doors 6:00, curtain 7:00). Standing room for Swan Lake is still bought on the day (10:00 online release).",
+          "zh": "v4.0.11：按 2.5 小时奢侈品购物的要求重排下午——取消皇家墓穴、艺术史博物馆圆顶咖啡厅和音乐之家（见存档）· 艺术史博物馆约 14:08–15:30 · 购物环线 15:45–18:15（7 家精品店，周一均 10:00–19:00 营业）· 18:19–18:34 在 Zum Schwarzen Kameel 快速吃点 · 步行约 12 分钟到国家歌剧院（约 18:46 到，18:00 开门，19:00 开演）。《天鹅湖》站票仍当天购买（10:00 网上开售）。"
         }
       ]
     },
@@ -1845,8 +1680,8 @@
       "date": "2026-12-29",
       "weekday": "Tuesday",
       "title": {
-        "en": "Tuesday · Upper Belvedere (The Kiss), Musikverein, Karlskirche, Naschmarkt, Albertina, National Library State Hall → Bratislava afternoon + Mirror Bar → Figlmüller 7:30 PM → Riesenrad → Sacher-Torte at Café Sacher",
-        "zh": "Tuesday · Upper Belvedere (The Kiss), Musikverein, Karlskirche, Naschmarkt, Albertina, National Library State Hall → Bratislava afternoon + Mirror Bar → Figlmüller 7:30 PM → Riesenrad → Sacher-Torte at Café Sacher"
+        "en": "Tuesday · Upper Belvedere (The Kiss), Musikverein, Karlskirche, Naschmarkt, Albertina, National Library State Hall → Bratislava afternoon + Mirror Bar → Figlmüller Bäckerstraße 7:30 PM → Riesenrad → Sacher-Torte at Café Sacher → Votivkirche “Infinity of Light” at night",
+        "zh": "周二 · 美景宫上宫（《吻》）、音乐协会、卡尔教堂、纳什市场、阿尔贝蒂娜、国家图书馆大厅 → 下午布拉迪斯拉发 + Mirror Bar → 19:30 Figlmüller Bäckerstraße → 摩天轮 → Café Sacher 的萨赫蛋糕 → 夜里的还愿教堂“光之无限”"
       },
       "stops": [
         {
@@ -1879,7 +1714,10 @@
                 "from": "Hampton by Hilton Vienna Messe",
                 "to": "Messe-Prater (U2)",
                 "distanceM": 320,
-                "note": "Perspektivstraße → Messestraße"
+                "note": {
+                  "en": "Perspektivstraße → Messestraße",
+                  "zh": "Perspektivstraße → Messestraße"
+                }
               },
               {
                 "mode": "metro",
@@ -1988,7 +1826,10 @@
                 "from": "Upper Belvedere",
                 "to": "Musikverein (Bösendorferstraße)",
                 "distanceM": 1300,
-                "note": "Prinz-Eugen-Str. → Schwarzenbergplatz → Bösendorferstr."
+                "note": {
+                  "en": "Prinz-Eugen-Str. → Schwarzenbergplatz → Bösendorferstr.",
+                  "zh": "Prinz-Eugen-Str. → Schwarzenbergplatz → Bösendorferstr."
+                }
               }
             ]
           },
@@ -2164,7 +2005,10 @@
                 "from": "Naschmarkt",
                 "to": "Albertina (Albertinaplatz)",
                 "distanceM": 1000,
-                "note": "Operngasse → Staatsoper → Albertinaplatz"
+                "note": {
+                  "en": "Operngasse → Staatsoper → Albertinaplatz",
+                  "zh": "Operngasse → Staatsoper → Albertinaplatz"
+                }
               }
             ]
           }
@@ -2220,7 +2064,10 @@
                 "from": "Albertina",
                 "to": "Prunksaal (Josefsplatz 1)",
                 "distanceM": 250,
-                "note": "Augustinerstraße"
+                "note": {
+                  "en": "Augustinerstraße",
+                  "zh": "Augustinerstraße"
+                }
               }
             ]
           },
@@ -2278,7 +2125,10 @@
                 "from": "Josefsplatz",
                 "to": "U Karlsplatz (U1, Oper exit)",
                 "distanceM": 700,
-                "note": "Augustinerstr. → Albertinaplatz → Opernpassage"
+                "note": {
+                  "en": "Augustinerstr. → Albertinaplatz → Opernpassage",
+                  "zh": "Augustinerstr. → Albertinaplatz → Opernpassage"
+                }
               },
               {
                 "mode": "metro",
@@ -2396,7 +2246,10 @@
                 "to": "Wien Hbf (platforms 3–12)",
                 "stops": 8,
                 "frequency": "hourly (:50; no 21:50)",
-                "note": "no seat – Bratislava-Ticket bought before boarding"
+                "note": {
+                  "en": "no seat – Bratislava-Ticket bought before boarding",
+                  "zh": "不对号入座——上车前买好 Bratislava-Ticket"
+                }
               }
             ],
             "ticket": {
@@ -2457,10 +2310,10 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "5 min",
+                "duration": "7 min",
                 "from": "Stephansplatz",
-                "to": "Figlmüller (Wollzeile 5)",
-                "distanceM": 300
+                "to": "Figlmüller Bäckerstraße (Bäckerstraße 6)",
+                "distanceM": 530
               }
             ],
             "ticket": {
@@ -2473,26 +2326,25 @@
           "type": "restaurant",
           "status": "confirmed",
           "name": {
-            "en": "Figlmüller (Wollzeile)",
-            "zh": "Figlmüller (Wollzeile)"
+            "en": "Figlmüller Bäckerstraße",
+            "zh": "Figlmüller Bäckerstraße（烤猪排）"
           },
-          "lat": 48.209421,
-          "lng": 16.374843,
+          "lat": 48.2092948,
+          "lng": 16.3755253,
           "arrive": {
             "en": "~7:10 PM (table 7:30 PM)",
             "zh": "约 19:10（入座 19:30）"
           },
           "leave": "8:35 PM",
-          "website": "https://www.figlmueller.at/en/wollzeile/",
-          "nativeName": "Figlmüller Wollzeile",
+          "website": "https://www.figlmueller.at/en/baeckerstrasse/",
           "placeId": "FIGLMUELLER",
           "hours": {
             "en": "Official: daily 11:00–22:30, kitchen to 21:30",
             "zh": "Official: daily 11:00–22:30, kitchen to 21:30"
           },
           "notes": {
-            "en": "Dinner at the 1905 home of the plate-sized Wiener Schnitzel (Wollzeile original)",
-            "zh": "Dinner at the 1905 home of the plate-sized Wiener Schnitzel (Wollzeile original)"
+            "en": "Dinner at Figlmüller Bäckerstraße, the sister house of the 1905 schnitzel restaurant, a few steps from Stephansplatz (the booking is at Bäckerstraße, not Wollzeile)",
+            "zh": "在 Figlmüller Bäckerstraße 吃晚饭，这是 1905 年炸猪排老店的姐妹店，离 Stephansplatz 几步路（预订的是 Bäckerstraße 店，不是 Wollzeile 店）"
           },
           "mustOrder": [
             {
@@ -2623,13 +2475,45 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "30 min",
-                "from": "Figlmüller (Wollzeile)",
+                "duration": "7 min",
+                "from": "Figlmüller Bäckerstraße (Bäckerstraße 6)",
+                "to": "Stephansplatz (U1)",
+                "distanceM": 530,
+                "note": {
+                  "en": "via Bäckerstraße → Wollzeile → Stephansplatz",
+                  "zh": "经 Bäckerstraße → Wollzeile → Stephansplatz"
+                }
+              },
+              {
+                "mode": "metro",
+                "label": {
+                  "en": "Metro",
+                  "zh": "地铁"
+                },
+                "duration": "5 min",
+                "line": "U1",
+                "direction": "Leopoldau",
+                "from": "Stephansplatz",
+                "to": "Praterstern",
+                "stops": 3,
+                "frequency": "every 3–5 min"
+              },
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "8 min",
+                "from": "Praterstern (U1)",
                 "to": "Giant Ferris Wheel (Riesenrad)",
-                "distanceM": 2223,
-                "note": "foot routing (OSRM foot profile, routing.openstreetmap.de) + street names via OSM Nominatim"
+                "distanceM": 580
               }
-            ]
+            ],
+            "ticket": {
+              "en": "Vienna core-zone ticket: single ride (80 min) or 24 Stunden WIEN, in the WienMobil app.",
+              "zh": "维也纳市区票：单程 80 分钟，或 24 小时票。用 WienMobil。"
+            }
           }
         },
         {
@@ -2739,8 +2623,8 @@
           "nativeName": "Café Sacher Wien",
           "placeId": "SACHER",
           "hours": {
-            "en": "Official : daily 7:00–23:00",
-            "zh": "Official : daily 7:00–23:00"
+            "en": "Official: daily 7:00–23:00",
+            "zh": "官网：每天 7:00–23:00"
           },
           "notes": {
             "en": "Original Sacher-Torte with whipped cream + Sacher Melange in the red-velvet coffee house of the Hotel Sacher (replaces the Rote Bar – a fine-dining room, not a dessert-only stop)",
@@ -2795,10 +2679,10 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "6 min",
-                "from": "Café Sacher",
+                "duration": "5 min",
+                "from": "Café Sacher Wien",
                 "to": "Karlsplatz (U2)",
-                "distanceM": 450
+                "distanceM": 350
               },
               {
                 "mode": "metro",
@@ -2806,13 +2690,108 @@
                   "en": "Metro",
                   "zh": "地铁"
                 },
-                "duration": "13 min",
+                "duration": "6 min",
                 "line": "U2",
                 "direction": "Seestadt",
                 "from": "Karlsplatz",
+                "to": "Schottentor",
+                "stops": 4,
+                "frequency": "every ~5 min",
+                "note": {
+                  "en": "Schottentor is the stop for the Votivkirche",
+                  "zh": "Schottentor 是还愿教堂那一站"
+                }
+              },
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "3 min",
+                "from": "Schottentor (U2)",
+                "to": "Votivkirche (Rooseveltplatz)",
+                "distanceM": 200
+              }
+            ],
+            "ticket": {
+              "en": "Vienna core-zone ticket: single ride (80 min) or 24 Stunden WIEN, in the WienMobil app.",
+              "zh": "维也纳市区票：单程 80 分钟，或 24 小时票。用 WienMobil。"
+            }
+          }
+        },
+        {
+          "type": "sight",
+          "status": "confirmed",
+          "name": {
+            "en": "Votivkirche at night – “Infinity of Light”",
+            "zh": "夜访感恩教堂——“光之无限”灯光装置"
+          },
+          "lat": 48.2154147,
+          "lng": 16.3591401,
+          "arrive": "~10:40 PM",
+          "leave": "~10:50 PM",
+          "website": "https://www.votivkirche.at/",
+          "nativeName": "Votivkirche",
+          "placeId": "VOTIVKIRCHE_NIGHT",
+          "hours": {
+            "en": "Exterior – the light sculpture is lit at night (dusk onwards)",
+            "zh": "外观——灯光装置夜间点亮（黄昏起）"
+          },
+          "notes": {
+            "en": "Night photo stop (10 min): the lit “Infinity of Light” (Unendlichkeit des Lichtes) by Billi Thanner – a 28 m wide, warm-white LED infinity loop suspended between the two neo-Gothic towers at ~80–90 m, switched on from dusk. Extended until May 2027. Exterior view from Rooseveltplatz; the church interior is closed at this hour.",
+            "zh": "夜间拍照（10 分钟）：Billi Thanner 的“光之无限”（Unendlichkeit des Lichtes）——宽 28 米的暖白色 LED 无限符号光环，悬挂在两座新哥特式塔楼之间约 80–90 米高处，黄昏起亮灯。已延长至 2027 年 5 月。从 Rooseveltplatz 外观欣赏；此时教堂内部已关闭。"
+          },
+          "mustSee": [
+            {
+              "text": {
+                "en": "“Infinity of Light” loop between the twin towers",
+                "zh": "双塔之间的“光之无限”光环"
+              }
+            },
+            {
+              "text": {
+                "en": "Neo-Gothic twin spires lit at night",
+                "zh": "夜里亮灯的新哥特式双尖塔"
+              }
+            },
+            {
+              "text": {
+                "en": "View from Rooseveltplatz / Sigmund-Freud-Park side",
+                "zh": "从 Rooseveltplatz / 弗洛伊德公园一侧观看"
+              }
+            }
+          ],
+          "ticket": {
+            "en": "Free – outdoor night view",
+            "zh": "免费——户外夜景"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "3 min",
+                "from": "Votivkirche (Rooseveltplatz)",
+                "to": "Schottentor (U2)",
+                "distanceM": 200
+              },
+              {
+                "mode": "metro",
+                "label": {
+                  "en": "Metro",
+                  "zh": "地铁"
+                },
+                "duration": "7 min",
+                "line": "U2",
+                "direction": "Seestadt",
+                "from": "Schottentor",
                 "to": "Messe-Prater",
-                "stops": 8,
-                "frequency": "every ~7–8 min late evening"
+                "stops": 5,
+                "frequency": "every ~5–8 min"
               },
               {
                 "mode": "walk",
@@ -2834,14 +2813,14 @@
         },
         {
           "type": "hotel",
-          "status": "confirmed",
+          "status": "tentative",
           "name": {
             "en": "Hampton by Hilton Vienna Messe",
             "zh": "维也纳会展希尔顿欢朋"
           },
           "lat": 48.215855,
           "lng": 16.403732,
-          "arrive": "~10:55 PM",
+          "arrive": "~11:05 PM",
           "leave": null,
           "website": "https://www.hilton.com/en/hotels/vienahx-hampton-vienna-messe/",
           "placeId": "VIENNA_HOTEL",
@@ -2872,6 +2851,10 @@
         {
           "en": "v4.0.8 (traveler's final plan): back on 5:50 PM → Wien Hbf 6:46 → U1 → Figlmüller ~7:10, table 7:30 PM (moved from 7:00, confirmed) → dinner to 8:35 → walk 30 min along the Danube Canal → Riesenrad 9:05–9:30 (closes 10:15) → U1 Praterstern → Karlsplatz → Café Sacher ~9:50–10:25 (closes 23:00 · replaces the Rote Bar) → U2 → hotel ~10:55 PM.",
           "zh": "v4.0.8：17:50 出发，18:46 到维也纳火车总站，乘 U1，大约 19:10 到 Figlmüller，19:30 入座（从 19:00 改过来，已确认）。晚饭到 20:35，沿多瑙运河步行 30 分钟，摩天轮 21:05–21:30（22:15 关门），U1 到 Praterstern 再转到 Karlsplatz，大约 21:50–22:25 在 Café Sacher（23:00 关门，替代 Rote Bar），U2 回酒店，大约 22:55。"
+        },
+        {
+          "en": "v4.0.11: added the Votivkirche “Infinity of Light” night photo stop (~10:40–10:50 PM) after Café Sacher – U2 Karlsplatz → Schottentor, then U2 Schottentor → Messe-Prater to the hotel (~11:05 PM). Chosen over Dec 28 because the opera night already ends ~11:15 PM, and over a stop straight after Figlmüller because the Riesenrad follows dinner.",
+          "zh": "v4.0.11：在 Café Sacher 之后加入还愿教堂“光之无限”夜间拍照（约 22:40–22:50）——U2 Karlsplatz → Schottentor，再乘 U2 Schottentor → Messe-Prater 回酒店（约 23:05）。没放在 12 月 28 日，是因为歌剧那晚已约 23:15 结束；也没放在 Figlmüller 之后，因为晚饭后接着去摩天轮。"
         }
       ]
     },
@@ -2879,8 +2862,8 @@
       "date": "2026-12-30",
       "weekday": "Wed",
       "title": {
-        "en": "Wednesday · Café Landtmann, Votivkirche, Schönbrunn Palace + Gloriette, Steirereck lunch (to 2:45 PM) → taxi via hotel (bags) → VIE ~3:30 PM, 5:25 PM to Brussels",
-        "zh": "Wednesday · Café Landtmann, Votivkirche, Schönbrunn Palace + Gloriette, Steirereck lunch (to 2:45 PM) → taxi via hotel (bags) → VIE ~3:30 PM, 5:25 PM to Brussels"
+        "en": "Wednesday · Café Landtmann, Votivkirche, Schönbrunn Palace + Gloriette, Steirereck lunch (leave by 2:30 PM) → Wien Mitte lockers (bags) → VIE ~3:10 PM, 5:25 PM to Brussels",
+        "zh": "周三 · Café Landtmann、还愿教堂、美泉宫 + 凯旋门观景台、Steirereck 午饭（14:30 前离开）→ Wien Mitte 储物柜（取行李）→ 约 15:10 到 VIE，17:25 飞布鲁塞尔"
       },
       "stops": [
         {
@@ -2897,8 +2880,8 @@
           "website": "https://www.hilton.com/en/hotels/vienahx-hampton-vienna-messe/",
           "placeId": "VIENNA_HOTEL",
           "notes": {
-            "en": "Check out (~7:05 AM) and leave bags at the front desk (collected ~3:00 PM by taxi on the way to the airport)",
-            "zh": "大约 7:05 退房，行李放前台（下午大约 3:00 打车去机场时再取）"
+            "en": "Hotel breakfast; check out and take the suitcase to the ÖBB lockers at Wien Mitte (Landstraße) on the way into town – or arrange with the hotel to forward/hold it – so there is no trip back to Messe after lunch",
+            "zh": "酒店早餐；退房后在进城路上把行李箱存到 Wien Mitte（Landstraße）的奥铁储物柜——或请酒店转寄/代存——这样午饭后不用再回 Messe"
           },
           "booked": true,
           "transit": {
@@ -2913,7 +2896,10 @@
                 "from": "Hampton by Hilton Vienna Messe",
                 "to": "Messe-Prater (U2)",
                 "distanceM": 320,
-                "note": "Perspektivstraße → Messestraße"
+                "note": {
+                  "en": "Perspektivstraße → Messestraße",
+                  "zh": "Perspektivstraße → Messestraße"
+                }
               },
               {
                 "mode": "metro",
@@ -3107,7 +3093,10 @@
                 "from": "Café Landtmann",
                 "to": "Votivkirche (Rooseveltplatz)",
                 "distanceM": 400,
-                "note": "Universitätsring north past the University"
+                "note": {
+                  "en": "Universitätsring north past the University",
+                  "zh": "沿 Universitätsring 向北经过大学"
+                }
               }
             ]
           }
@@ -3284,7 +3273,10 @@
                 "from": "Palace garden exit",
                 "to": "Gloriette",
                 "distanceM": 1000,
-                "note": "Great Parterre → Neptune Fountain → zigzag path uphill"
+                "note": {
+                  "en": "Great Parterre → Neptune Fountain → zigzag path uphill",
+                  "zh": "大花坛 → 海神喷泉 → 之字形上坡路"
+                }
               }
             ]
           },
@@ -3342,7 +3334,10 @@
                 "from": "Gloriette",
                 "to": "U Hietzing",
                 "distanceM": 918,
-                "note": "downhill west through the park to the Hietzinger Tor"
+                "note": {
+                  "en": "downhill west through the park to the Hietzinger Tor",
+                  "zh": "向西穿过公园下坡到 Hietzinger Tor"
+                }
               },
               {
                 "mode": "metro",
@@ -3386,7 +3381,7 @@
           "lat": 48.20446,
           "lng": 16.381279,
           "arrive": "11:30 AM",
-          "leave": "2:45 PM",
+          "leave": "2:30 PM",
           "website": "https://www.steirereck.at/",
           "nativeName": "Steirereck im Stadtpark",
           "placeId": "STEIRERECK",
@@ -3395,8 +3390,8 @@
             "zh": "官网：午饭 11:30–14:30，最后入座 12:45（12 月 30 日开）"
           },
           "notes": {
-            "en": "Steirereck lunch (Michelin 3★, World's 50 Best #30) – the trip's one 3-star",
-            "zh": "Steirereck 午饭（米其林三星，世界 50 最佳第 30）。这趟唯一的一顿三星"
+            "en": "Steirereck lunch (Michelin 3★, World's 50 Best #30) – the trip's one 3-star · Tell the server when seated that you must leave by 2:30 PM.",
+            "zh": "Steirereck 午饭（米其林三星，世界 50 最佳第 30）。这趟唯一的一顿三星 · 入座时告诉服务员 14:30 必须离开。"
           },
           "mustOrder": [
             {
@@ -3416,12 +3411,6 @@
                 "en": "Käsewagen",
                 "zh": "奶酪推车"
               }
-            },
-            {
-              "name": "Bread trolley: Blunzenbrot, Laugenbrezel, Lavendel-Weißbrot"
-            },
-            {
-              "name": "Tea/herb trolley"
             }
           ],
           "founded": "1970",
@@ -3435,7 +3424,7 @@
           },
           "ticket": {
             "en": "11:30 AM; free cancellation until 48 h before",
-            "zh": "已订——11:30，1 位；48 小时前可免费取消"
+            "zh": "已订——11:30；48 小时前可免费取消"
           },
           "booked": true,
           "backups": [
@@ -3535,43 +3524,63 @@
           "transit": {
             "segments": [
               {
-                "mode": "taxi",
+                "mode": "walk",
                 "label": {
-                  "en": "Taxi",
-                  "zh": "出租车"
+                  "en": "Walk",
+                  "zh": "步行"
                 },
-                "duration": "7 min",
-                "line": "Taxi / Uber / taxi",
-                "direction": "—",
-                "from": "Steirereck (Am Heumarkt 2A)",
-                "to": "Hampton by Hilton Vienna Messe",
-                "frequency": "order at 2:40 PM or ask Steirereck to call one"
+                "duration": "6 min",
+                "from": "Steirereck im Stadtpark",
+                "to": "Wien Mitte (ÖBB lockers)",
+                "distanceM": 422,
+                "note": {
+                  "en": "Am Heumarkt → Landstraßer Hauptstraße",
+                  "zh": "Am Heumarkt → Landstraßer Hauptstraße"
+                }
               }
-            ],
-            "ticket": {
-              "en": "Taxi. Pay in the app or by card.",
-              "zh": "出租车，用 App 或刷卡。"
-            }
+            ]
           }
         },
         {
-          "type": "hotel",
-          "status": "confirmed",
+          "type": "sight",
+          "status": "tentative",
           "name": {
-            "en": "Hampton by Hilton Vienna Messe",
-            "zh": "维也纳会展希尔顿欢朋"
+            "en": "Wien Mitte – collect bags from the ÖBB lockers",
+            "zh": "维也纳中站——从奥铁储物柜取行李"
           },
-          "lat": 48.215855,
-          "lng": 16.403732,
-          "arrive": "~2:57 PM",
-          "leave": "~3:05 PM",
-          "website": "https://www.hilton.com/en/hotels/vienahx-hampton-vienna-messe/",
-          "placeId": "VIENNA_HOTEL",
+          "lat": 48.2056315,
+          "lng": 16.3842468,
+          "arrive": "~2:37 PM",
+          "leave": "~2:45 PM",
+          "website": "https://wienmitte-themall.at/en/services-en/",
+          "nativeName": "Wien Mitte – ÖBB Schließfächer",
+          "placeId": "WIEN_MITTE_LOCKERS",
+          "hours": {
+            "en": "Lockers in the external area on Level 0 (WIEN MITTE The Mall services page)",
+            "zh": "0 层外部区域的储物柜（WIEN MITTE The Mall 服务页面）"
+          },
           "notes": {
-            "en": "Collect bags from the front desk (taxi waits or order a new one)",
-            "zh": "Collect bags from the front desk (taxi waits or order a new one)"
+            "en": "Walk ~6 min from Steirereck to Wien Mitte and collect the suitcase from the ÖBB lockers (Level 0, opposite the U3 entrance). Backup: leave the suitcase in Steirereck's cloakroom at lunch and pick it up when leaving. Then taxi to VIE.",
+            "zh": "从 Steirereck 步行约 6 分钟到 Wien Mitte，从奥铁储物柜取行李箱（0 层，U3 入口对面）。备选：午饭时把行李箱放在 Steirereck 的衣帽间，离开时取回。然后打车去 VIE。"
           },
-          "booked": true,
+          "mustSee": [
+            {
+              "text": {
+                "en": "ÖBB lockers on Level 0 opposite the U3 entrance",
+                "zh": "0 层 U3 入口对面的奥铁储物柜"
+              }
+            },
+            {
+              "text": {
+                "en": "Short walk from Steirereck (~420 m)",
+                "zh": "离 Steirereck 很近（约 420 米）"
+              }
+            }
+          ],
+          "ticket": {
+            "en": "Keep the locker code private; check the locker size fits the suitcase",
+            "zh": "储物柜密码不要外传；确认柜子大小放得下行李箱"
+          },
           "transit": {
             "segments": [
               {
@@ -3580,10 +3589,10 @@
                   "en": "Taxi",
                   "zh": "出租车"
                 },
-                "duration": "21 min",
+                "duration": "20 min",
                 "line": "Taxi / Uber / taxi",
                 "direction": "—",
-                "from": "Hampton by Hilton Vienna Messe",
+                "from": "Wien Mitte",
                 "to": "Vienna International Airport, Terminal 3 departures",
                 "frequency": "on demand"
               }
@@ -3603,7 +3612,7 @@
           },
           "lat": 48.104997,
           "lng": 16.584899,
-          "arrive": "~3:30 PM",
+          "arrive": "~3:10 PM",
           "leave": "5:25 PM",
           "website": "https://www.viennaairport.com/",
           "nativeName": "Flughafen Wien-Schwechat",
@@ -3617,10 +3626,6 @@
       ],
       "notes": [
         {
-          "en": "No mid-day hotel return: check out at ~7:05 AM and leave the suitcase with the front desk · the only hotel stop is the ~2:57 PM suitcase pickup on the way to the airport (taxi).",
-          "zh": "No mid-day hotel return: check out at ~7:05 AM and leave the suitcase with the front desk · the only hotel stop is the ~2:57 PM suitcase pickup on the way to the airport (taxi)."
-        },
-        {
           "en": "bag drop at T3 is fine with a ~3:30 PM arrival).",
           "zh": "bag drop at T3 is fine with a ~3:30 PM arrival)."
         },
@@ -3631,6 +3636,10 @@
         {
           "en": "v4.0: the traveler brings a suitcase → Steirereck 2:45 PM → taxi to Hampton Messe for the bag (~7–12 min) → taxi to VIE T3 (~21–25 min, arrive ~3:30 PM). Buy a cabin or checked bag on (Economy Basic includes only a personal item) before travel.",
           "zh": "v4.0: the traveler brings a suitcase → Steirereck 2:45 PM → taxi to Hampton Messe for the bag (~7–12 min) → taxi to VIE T3 (~21–25 min, arrive ~3:30 PM). Buy a cabin or checked bag on (Economy Basic includes only a personal item) before travel."
+        },
+        {
+          "en": "v4.0.11: no afternoon return to Hampton Messe. Check out in the morning and store the suitcase in the ÖBB lockers at Wien Mitte (6 min from Steirereck) or in Steirereck's cloakroom · tell the server at seating you must leave by 2:30 PM · collect the bag and taxi to VIE, arriving ~3:10 PM for the 5:25 PM flight. The airport rail line through Wien Mitte is closed for works until Oct 2027, so use a taxi or the CAT bus from Marxergasse.",
+          "zh": "v4.0.11：下午不再回 Hampton Messe。早上退房，把行李箱存在 Wien Mitte 的奥铁储物柜（离 Steirereck 6 分钟）或 Steirereck 的衣帽间 · 入座时告诉服务员 14:30 必须离开 · 取行李后打车去 VIE，约 15:10 到，赶 17:25 的航班。经过 Wien Mitte 的机场铁路线施工关闭至 2027 年 10 月，所以打车或坐 Marxergasse 的 CAT 巴士。"
         }
       ]
     }

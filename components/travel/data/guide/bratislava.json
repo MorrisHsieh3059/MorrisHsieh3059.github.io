@@ -1,6 +1,6 @@
 {
   "id": "bratislava",
-  "version": "v4.0.8",
+  "version": "v4.0.11",
   "draft": true,
   "country": {
     "en": "Slovakia",
@@ -56,7 +56,10 @@
                 "from": "Bratislava main station",
                 "to": "Slovak Pub",
                 "distanceM": 1534,
-                "note": "foot routing (OSRM foot profile, routing.openstreetmap.de) + street names via OSM Nominatim"
+                "note": {
+                  "en": "foot routing (OSRM foot profile, routing.openstreetmap.de) + street names via OSM Nominatim",
+                  "zh": "步行路线（OSRM 步行模式，routing.openstreetmap.de）+ OSM Nominatim 街道名"
+                }
               }
             ]
           }
@@ -221,7 +224,10 @@
                 "from": "Slovak Pub (Obchodná 62)",
                 "to": "Bratislava Castle (north gate)",
                 "distanceM": 1100,
-                "note": "Obchodná → Kapucínska → Zámocká → castle steps"
+                "note": {
+                  "en": "Obchodná → Kapucínska → Zámocká → castle steps",
+                  "zh": "Obchodná → Kapucínska → Zámocká → 城堡台阶"
+                }
               }
             ]
           }
@@ -284,7 +290,10 @@
                 "from": "Bratislava Castle",
                 "to": "St. Martin's Cathedral",
                 "distanceM": 670,
-                "note": "Zámocké schody"
+                "note": {
+                  "en": "Zámocké schody",
+                  "zh": "Zámocké schody（城堡台阶）"
+                }
               }
             ]
           }
@@ -436,8 +445,8 @@
           "nativeName": "Mirror Bar",
           "placeId": "MIRROR_BAR",
           "hours": {
-            "en": "Official : Tuesday 9:00–24:00",
-            "zh": "Official : Tuesday 9:00–24:00"
+            "en": "Official: Tuesday 9:00–24:00",
+            "zh": "官网：周二 9:00–24:00"
           },
           "notes": {
             "en": "🍸 Mirror Bar – World's 50 Best Bars 2026 No. 34 (No. 25 in 2025): ~45 min, one or two drinks, in the Carlton's emerald 'secret garden' room. Order the signature Lux (gin, passion fruit, rue berry liqueur, sherry, prosecco – served under a bonsai); second drink if time: Lantern of Infinity. Leave by 5:14 PM for the 5:18 PM tram 1.",
@@ -512,7 +521,10 @@
                 "to": "Bratislava hl.st. (tram loop)",
                 "stops": 8,
                 "frequency": "every 10 min (5:18 / 5:28 PM)",
-                "note": "same tram, no change needed at Nám. Ľ. Štúra"
+                "note": {
+                  "en": "same tram, no change needed at Nám. Ľ. Štúra",
+                  "zh": "同一辆电车，在 Nám. Ľ. Štúra 不用换车"
+                }
               },
               {
                 "mode": "walk",
