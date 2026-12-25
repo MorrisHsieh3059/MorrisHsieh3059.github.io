@@ -1,6 +1,6 @@
 {
   "id": "berlin",
-  "version": "v4.0.11",
+  "version": "v4.0.15",
   "draft": true,
   "country": {
     "en": "Germany",
@@ -22,8 +22,8 @@
       "date": "2026-12-24",
       "weekday": "Thu",
       "title": {
-        "en": "Christmas Eve · arrive BER 1:25 PM → 14:16 airport express → hotel bag drop → Reichstag, Holocaust Memorial, Brandenburg Gate, Unter den Linden, Gendarmenmarkt → Lutter & Wegner 4:30 PM (confirmed) → Wax On from 7 PM (Lang Bar fallback) → U7 + U2 to St George's Midnight Mass",
-        "zh": "平安夜 · 13:25 抵达 BER → 14:16 机场快线 → 酒店放行李 → 国会大厦、欧洲被害犹太人纪念碑、勃兰登堡门、菩提树下大街、宪兵广场 → 16:30 Lutter & Wegner（已订）→ 19:00 起 Wax On（备选 Lang Bar）→ U7 + U2 去 St George's 午夜弥撒"
+        "en": "Christmas Eve (finalized as it happened) · arrive BER 1:25 PM → hotel bag drop → East Side Gallery (Fraternal Kiss) + Oberbaumbrücke → Lutter & Wegner 4:30 PM → night walk: Bebelplatz, Unter den Linden, Brandenburg Gate, Reichstag (exterior), Holocaust Memorial → hotel freshen up → Breitscheidplatz & Kaiser Wilhelm Memorial Church → walk to U Deutsche Oper → U2 to St George's Midnight Mass",
+        "zh": "平安夜（已按实际行程定稿）· 13:25 抵达 BER → 酒店放行李 → 东边画廊（兄弟之吻）+ 奥伯鲍姆桥 → 16:30 Lutter & Wegner → 夜间漫步：倍倍尔广场、菩提树下大街、勃兰登堡门、国会大厦（外观）、犹太人纪念碑 → 回酒店整理 → Breitscheidplatz 与威廉皇帝纪念教堂 → 步行到 U Deutsche Oper → U2 去 St George's 午夜弥撒"
       },
       "stops": [
         {
@@ -142,8 +142,8 @@
           "website": "https://www.hilton.com/en/hotels/berwawa-waldorf-astoria-berlin/",
           "placeId": "WALDORF",
           "notes": {
-            "en": "Drop the luggage first, then lunch. Early check-in at noon if the room is ready; otherwise leave the bags at the desk. Standard check-in is 3 PM.",
-            "zh": "先把行李放酒店再去吃饭。房间若已备好，中午就能提前入住；否则把行李寄在前台。正常入住时间是下午 3 点。"
+            "en": "Bag drop (~2:55 PM). Early check-in if the room is ready; otherwise leave the bags at the desk (standard check-in 3 PM). Leave ~3:08 PM for the East Side Gallery.",
+            "zh": "放行李（约 14:55）。房间备好可提前入住，否则寄存在前台（正常 15:00 入住）。约 15:08 出发去东边画廊。"
           },
           "booked": true,
           "transit": {
@@ -154,56 +154,10 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "3 min",
+                "duration": "4 min",
                 "from": "Waldorf Astoria Berlin",
-                "to": "S+U Zoologischer Garten bus terminal (Hardenbergplatz, bus 100 stop)",
+                "to": "S+U Zoologischer Garten (S-Bahn platform, eastbound)",
                 "distanceM": 250
-              },
-              {
-                "mode": "bus",
-                "label": {
-                  "en": "Bus",
-                  "zh": "公交"
-                },
-                "duration": "18 min",
-                "line": "100",
-                "direction": "S+U Alexanderplatz / Memhardstr.",
-                "from": "S+U Zoologischer Garten (Hardenbergplatz)",
-                "to": "Reichstag/Bundestag",
-                "stops": 10,
-                "frequency": "every 10 min on Dec 24 (planned 15:13 → 15:31)",
-                "note": {
-                  "en": "bus 100 starts here – sit upstairs on the right for the Victory Column and Bellevue Palace",
-                  "zh": "100 路公交从这里始发——坐上层右侧，可看胜利柱和贝尔维尤宫"
-                }
-              },
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "2 min",
-                "from": "Reichstag/Bundestag",
-                "to": "Platz der Republik (Reichstag west front)",
-                "distanceM": 130
-              }
-            ],
-            "ticket": {
-              "en": "Berlin ABC ticket. The airport is zone C. BVG app, DB Navigator, or a station machine.",
-              "zh": "柏林 ABC 票，机场在 C 区。BVG、DB Navigator 或站内机器。"
-            },
-            "alternative": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "2 min",
-                "from": "Waldorf / Hardenbergplatz",
-                "to": "S+U Zoologischer Garten",
-                "distanceM": 120
               },
               {
                 "mode": "train",
@@ -211,13 +165,13 @@
                   "en": "Train",
                   "zh": "火车"
                 },
-                "duration": "9 min",
-                "line": "S3 / S5 / S7 / S9",
-                "direction": "Ahrensfelde / Strausberg / Erkner",
+                "duration": "20 min",
                 "from": "S+U Zoologischer Garten",
-                "to": "S+U Friedrichstraße",
-                "stops": 4,
-                "frequency": "every ~5 min"
+                "to": "S+U Warschauer Straße",
+                "line": "S3 / S5 / S7 / S9",
+                "direction": "Erkner / Strausberg / Ahrensfelde / Flughafen BER (eastbound)",
+                "stops": 10,
+                "frequency": "BVG, Dec 24 (Saturday timetable): S7 15:11 → 15:31, S5 15:14 → 15:34, S3 15:19 → 15:39; combined every ~3–5 min. Planned: 15:14 → 15:34"
               },
               {
                 "mode": "walk",
@@ -225,66 +179,34 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "12 min",
-                "from": "S+U Friedrichstraße",
-                "to": "Reichstag",
-                "distanceM": 876
+                "duration": "10 min",
+                "from": "S+U Warschauer Straße",
+                "to": "Fraternal Kiss mural, East Side Gallery (Mühlenstraße, eastern end)",
+                "distanceM": 704,
+                "note": {
+                  "en": "down Warschauer Straße to the river, right into Mühlenstraße – the Kiss is near this end (OSRM foot routing 9–10 min)",
+                  "zh": "沿 Warschauer Straße 往河边走，右转进 Mühlenstraße——兄弟之吻就在这一端（OSRM 步行 9–10 分钟）"
+                }
               }
-            ]
-          }
-        },
-        {
-          "type": "sight",
-          "status": "tentative",
-          "name": {
-            "en": "Reichstag Building (exterior)",
-            "zh": "国会大厦（外观）"
-          },
-          "lat": 52.518654,
-          "lng": 13.376102,
-          "arrive": "3:33 PM",
-          "leave": "3:38 PM",
-          "website": "https://www.bundestag.de/en/visittheBundestag",
-          "nativeName": "Reichstagsgebäude (Außen) · Platz der Republik",
-          "placeId": "REICHSTAG_EXT",
-          "hours": {
-            "en": "Outdoor · dome closed all day Dec 24 (dome visit stays Dec 25 2:15 PM)",
-            "zh": "户外 · 穹顶 12 月 24 日全天关闭（穹顶仍在 12 月 25 日 14:15）"
-          },
-          "notes": {
-            "en": "Reichstag west front + 'Dem deutschen Volke' inscription (photo stop, 5 min; dome closed Dec 24)",
-            "zh": "国会大厦西立面和“Dem deutschen Volke”铭文（拍照 5 分钟；12 月 24 日穹顶不开放）"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "\"Dem Deutschen Volke\" facade",
-                "zh": "「献给德意志人民」门楣"
-              }
+            ],
+            "ticket": {
+              "en": "Berlin AB ticket (city). BVG app, DB Navigator, or a station machine.",
+              "zh": "柏林 AB 票（市区）。BVG、DB Navigator 或站内机器。"
             },
-            {
-              "text": {
-                "en": "Platz der Republik",
-                "zh": "共和国广场"
-              }
-            }
-          ],
-          "ticket": {
-            "en": "Free – no ticket needed",
-            "zh": "免费，无需门票"
-          },
-          "transit": {
-            "segments": [
+            "alternative": [
               {
-                "mode": "walk",
+                "mode": "taxi",
                 "label": {
-                  "en": "Walk",
-                  "zh": "步行"
+                  "en": "Taxi",
+                  "zh": "出租车"
                 },
-                "duration": "11 min",
-                "from": "Reichstag",
-                "to": "Holocaust Memorial (Ebertstr. side)",
-                "distanceM": 900
+                "duration": "~20–25 min",
+                "from": "Waldorf Astoria Berlin",
+                "to": "Fraternal Kiss mural (East Side Gallery)",
+                "note": {
+                  "en": "only if you leave the hotel after ~3:20 PM",
+                  "zh": "只有 15:20 以后才离开酒店时才考虑"
+                }
               }
             ]
           }
@@ -293,35 +215,40 @@
           "type": "sight",
           "status": "confirmed",
           "name": {
-            "en": "Memorial to the Murdered Jews of Europe (Holocaust Memorial)",
-            "zh": "欧洲被害犹太人纪念碑"
+            "en": "East Side Gallery",
+            "zh": "东边画廊"
           },
-          "lat": 52.5138731,
-          "lng": 13.3787346,
-          "arrive": "3:50 PM",
-          "leave": "3:58 PM",
-          "website": "https://www.stiftung-denkmal.de/en/",
-          "nativeName": "Denkmal für die ermordeten Juden Europas",
-          "placeId": "HOLOCAUST_MEMORIAL",
+          "lat": 52.504454,
+          "lng": 13.440839,
+          "arrive": "~3:44 PM",
+          "leave": "~3:56 PM",
+          "website": "https://www.stiftung-berliner-mauer.de/en/east-side-gallery",
+          "placeId": "EAST_SIDE_GALLERY",
           "hours": {
-            "en": "Field open 24 h · underground information centre closed Dec 24",
-            "zh": "石柱场地全天开放 · 地下信息中心 12 月 24 日关闭"
+            "en": "Open-air, accessible 24 h every day (Museumsportal Berlin, Dec 2026) · sunset ~3:55 PM",
+            "zh": "露天，每天 24 小时可进入（柏林博物馆门户网站，2026 年 12 月）· 日落约 15:55"
           },
           "notes": {
-            "en": "Walk into the 2,711-stelae field at dusk (8 min)",
-            "zh": "黄昏时走进 2,711 根石柱的纪念碑场地（8 分钟）"
+            "en": "Moved from Dec 26 to Dec 24 (v4.0.12, traveler's request): The Fraternal Kiss at dusk, just before sunset (~3:55 PM). About 12 min here, then walk east to the Oberbaumbrücke.",
+            "zh": "从 12 月 26 日移到 12 月 24 日（v4.0.12，按要求）：黄昏、日落（约 15:55）前看兄弟之吻。停留约 12 分钟，然后向东走到奥伯鲍姆桥。"
           },
           "mustSee": [
             {
               "text": {
-                "en": "Stelae field (walk into the middle)",
-                "zh": "石碑阵（走进中央）"
+                "en": "Longest surviving stretch of the Berlin Wall, painted murals",
+                "zh": "现存最长的柏林墙及壁画"
               }
             },
             {
               "text": {
-                "en": "2,711 concrete stelae seen from the Ebertstraße edge",
-                "zh": "从 Ebert 街一侧看 2711 块混凝土石碑"
+                "en": "Brezhnev–Honecker 'Fraternal Kiss' mural",
+                "zh": "勃列日涅夫与昂纳克「兄弟之吻」壁画"
+              }
+            },
+            {
+              "text": {
+                "en": "'Trabant breaking through the Wall' mural",
+                "zh": "「卫星牌汽车冲破柏林墙」壁画"
               }
             }
           ],
@@ -337,10 +264,10 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "5 min",
-                "from": "Holocaust Memorial",
-                "to": "Pariser Platz",
-                "distanceM": 400
+                "duration": "6 min",
+                "from": "Fraternal Kiss mural",
+                "to": "Oberbaumbrücke (east end of the East Side Gallery)",
+                "distanceM": 415
               }
             ]
           }
@@ -349,41 +276,41 @@
           "type": "sight",
           "status": "confirmed",
           "name": {
-            "en": "Brandenburg Gate",
-            "zh": "勃兰登堡门"
+            "en": "Oberbaumbrücke (Spree bridge, Molecule Man view)",
+            "zh": "奥伯鲍姆桥"
           },
-          "lat": 52.51627,
-          "lng": 13.377703,
-          "arrive": "4:04 PM",
-          "leave": "4:08 PM",
-          "website": "https://www.berlin.de/sehenswuerdigkeiten/3560266-3558930-brandenburger-tor.html",
-          "nativeName": "Brandenburger Tor",
-          "placeId": "BRANDENBURGER_TOR",
+          "lat": 52.501729,
+          "lng": 13.445731,
+          "arrive": "~4:02 PM",
+          "leave": "~4:07 PM",
+          "website": "https://www.visitberlin.de/en/oberbaumbrucke",
+          "nativeName": "Oberbaumbrücke",
+          "placeId": "OBERBAUM",
           "hours": {
-            "en": "Outdoor (open 24 h)",
-            "zh": "户外，全天开放"
+            "en": "Outdoor",
+            "zh": "户外"
           },
           "notes": {
-            "en": "Brandenburg Gate + Pariser Platz at dusk (sunset ~3:55 PM; 4 min photo stop)",
-            "zh": "黄昏的勃兰登堡门和巴黎广场（日落约 15:55；拍照 4 分钟）"
+            "en": "Moved from Dec 26 to Dec 24 (v4.0.12): 5-min photo stop on the red-brick double-deck bridge right at the east end of the gallery, view down the Spree to the Molecule Man. Leave by ~4:07 PM for the 4:30 PM dinner.",
+            "zh": "从 12 月 26 日移到 12 月 24 日（v4.0.12）：画廊东端的红砖双层桥，拍照 5 分钟，沿施普雷河看分子人雕塑。为了 16:30 的晚餐，最晚约 16:07 离开。"
           },
           "mustSee": [
             {
               "text": {
-                "en": "Gate from the Pariser Platz side, lit after sunset",
-                "zh": "从巴黎广场一侧看夜间亮灯的城门"
+                "en": "Brick Gothic towers",
+                "zh": "红砖哥特塔楼"
               }
             },
             {
               "text": {
-                "en": "Quadriga on top",
-                "zh": "门顶四马战车"
+                "en": "U1 viaduct",
+                "zh": "U1 高架桥"
               }
             },
             {
               "text": {
-                "en": "Pariser Platz (Hotel Adlon, embassies)",
-                "zh": "巴黎广场（阿德隆酒店、各国使馆）"
+                "en": "Molecule Man view",
+                "zh": "分子人雕塑远景"
               }
             }
           ],
@@ -399,129 +326,76 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "1 min",
-                "from": "Pariser Platz",
-                "to": "Unter den Linden (eastbound)"
-              }
-            ]
-          }
-        },
-        {
-          "type": "sight",
-          "status": "confirmed",
-          "name": {
-            "en": "Unter den Linden boulevard",
-            "zh": "菩提树下大街"
-          },
-          "lat": 52.517,
-          "lng": 13.3889,
-          "arrive": "4:08 PM",
-          "leave": "4:19 PM",
-          "website": "https://www.berlin.de/en/attractions-and-sights/3560249-3104052-unter-den-linden.html",
-          "nativeName": "Unter den Linden",
-          "placeId": "UNTER_DEN_LINDEN",
-          "hours": {
-            "en": "Outdoor (shops already closed after 2 PM)",
-            "zh": "户外（商店 14:00 后已关门）"
-          },
-          "notes": {
-            "en": "Walk east along Unter den Linden to Friedrichstraße (900 m, ~11 min incl. 10% buffer)",
-            "zh": "沿菩提树下大街向东走到腓特烈大街（900 米，含 10% 缓冲约 11 分钟）"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Unter den Linden boulevard (Christmas lights only if the 2026 sponsorship comes through)",
-                "zh": "椴树上的圣诞灯"
-              }
-            },
-            {
-              "text": {
-                "en": "Friedrichstraße corner",
-                "zh": "腓特烈大街路口"
-              }
-            }
-          ],
-          "ticket": {
-            "en": "Free – no ticket needed",
-            "zh": "免费，无需门票"
-          },
-          "transit": {
-            "segments": [
+                "duration": "8 min",
+                "from": "Oberbaumbrücke",
+                "to": "S+U Warschauer Straße (S-Bahn platform, westbound)",
+                "distanceM": 534
+              },
               {
-                "mode": "walk",
+                "mode": "train",
                 "label": {
-                  "en": "Walk",
-                  "zh": "步行"
+                  "en": "Train",
+                  "zh": "火车"
                 },
-                "duration": "7 min",
-                "from": "Unter den Linden / Friedrichstr.",
-                "to": "Gendarmenmarkt",
-                "distanceM": 600
-              }
-            ]
-          }
-        },
-        {
-          "type": "sight",
-          "status": "optional",
-          "name": {
-            "en": "Gendarmenmarkt Christmas market",
-            "zh": "御林广场圣诞市集"
-          },
-          "lat": 52.51357,
-          "lng": 13.392297,
-          "arrive": "4:27 PM",
-          "leave": "4:28 PM",
-          "website": "https://www.weihnachtsmarkt-berlin.de/en/",
-          "nativeName": "WeihnachtsZauber Gendarmenmarkt",
-          "placeId": "GENDARMENMARKT_XMAS",
-          "hours": {
-            "en": "Official 2026 hours: Dec 24 11 AM–6 PM",
-            "zh": "2026 年官方时间：12月24日 11:00–18:00"
-          },
-          "notes": {
-            "en": "Walk past the Gendarmenmarkt Christmas market (Konzerthaus + two cathedrals) on the way to dinner – go in (paid entry, closes 6 PM on Dec 24) only if you caught the 14:01 airport express and have ~15 spare minutes",
-            "zh": "去吃晚饭的路上经过宪兵广场圣诞市集（音乐厅和两座大教堂）——只有赶上 14:01 的机场快线、多出约 15 分钟时才进去（付费入场，12 月 24 日 18:00 关闭）"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "WeihnachtsZauber market stalls",
-                "zh": "WeihnachtsZauber 市集摊位"
-              }
-            },
-            {
-              "text": {
-                "en": "Glühwein",
-                "zh": "热红酒"
-              }
-            }
-          ],
-          "ticket": {
-            "en": "Optional – small entry fee at the gate, only if time allows",
-            "zh": "入口现场付小额门票，无需预订"
-          },
-          "transit": {
-            "segments": [
+                "duration": "10 min",
+                "from": "S+U Warschauer Straße",
+                "to": "S+U Friedrichstraße",
+                "line": "S3 / S5 / S7 / S9",
+                "direction": "Spandau / Westkreuz / Potsdam (westbound)",
+                "stops": 6,
+                "frequency": "BVG, Dec 24: S7 16:13 → 16:23, S9 16:16 → 16:26, S5 16:21 → 16:31; planned S7 16:13"
+              },
               {
-                "mode": "walk",
+                "mode": "metro",
                 "label": {
-                  "en": "Walk",
-                  "zh": "步行"
+                  "en": "Metro",
+                  "zh": "地铁"
                 },
                 "duration": "2 min",
-                "from": "Gendarmenmarkt",
-                "to": "Lutter & Wegner (Charlottenstr. 56)",
-                "distanceM": 150
+                "from": "S+U Friedrichstraße",
+                "to": "U Stadtmitte",
+                "line": "U6",
+                "direction": "Alt-Mariendorf",
+                "stops": 1,
+                "frequency": "every ~5 min on Christmas Eve afternoon"
+              },
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "4 min",
+                "from": "U Stadtmitte",
+                "to": "Lutter & Wegner (Gendarmenmarkt)",
+                "distanceM": 250
+              }
+            ],
+            "ticket": {
+              "en": "Berlin AB ticket (city). BVG app, DB Navigator, or a station machine.",
+              "zh": "柏林 AB 票（市区）。BVG、DB Navigator 或站内机器。"
+            },
+            "alternative": [
+              {
+                "mode": "taxi",
+                "label": {
+                  "en": "Taxi",
+                  "zh": "出租车"
+                },
+                "duration": "~12–15 min",
+                "from": "Oberbaumbrücke",
+                "to": "Lutter & Wegner (Gendarmenmarkt)",
+                "note": {
+                  "en": "recommended if you leave the bridge after ~4:07 PM – by car ~10 min without holiday traffic; arrive ~4:20–4:25 PM",
+                  "zh": "如果 16:07 以后才离开桥，建议打车——不堵车约 10 分钟；约 16:20–16:25 到"
+                }
               }
             ]
-          },
-          "bookingUrl": "https://www.weihnachtsmarkt-berlin.de/en/"
+          }
         },
         {
           "type": "restaurant",
-          "status": "tentative",
+          "status": "confirmed",
           "name": {
             "en": "Lutter & Wegner",
             "zh": "Lutter & Wegner"
@@ -684,130 +558,64 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "4 min",
+                "duration": "~7 min",
                 "from": "Lutter & Wegner",
-                "to": "U Stadtmitte (U6)",
-                "distanceM": 320
-              },
-              {
-                "mode": "metro",
-                "label": {
-                  "en": "Metro",
-                  "zh": "地铁"
-                },
-                "duration": "4 min",
-                "line": "U6",
-                "direction": "Alt-Mariendorf",
-                "from": "Stadtmitte",
-                "to": "Mehringdamm",
-                "stops": 3,
-                "frequency": "every ~10 min on Christmas Eve"
-              },
-              {
-                "mode": "metro",
-                "label": {
-                  "en": "Metro",
-                  "zh": "地铁"
-                },
-                "duration": "5 min",
-                "line": "U7",
-                "direction": "Rudow",
-                "from": "Mehringdamm",
-                "to": "Hermannplatz",
-                "stops": 3,
-                "frequency": "every ~10 min"
-              },
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "7 min",
-                "from": "U Hermannplatz",
-                "to": "Wax On (Weserstr. 208)",
-                "distanceM": 490
+                "to": "Bebelplatz",
+                "distanceM": 530,
+                "note": {
+                  "en": "Straight to Bebelplatz – the Gendarmenmarkt Christmas market was already closed after dinner (stalls close 6 PM on Christmas Eve). OSRM foot routing: 533 m, ~7 min",
+                  "zh": "直接去倍倍尔广场——晚饭后御林广场圣诞市集已经关门（平安夜摊位 18:00 关闭）。OSRM 步行路线：533 米，约 7 分钟"
+                }
               }
-            ],
-            "ticket": {
-              "en": "Berlin ABC ticket. The airport is zone C. BVG app, DB Navigator, or a station machine.",
-              "zh": "柏林 ABC 票，机场在 C 区。BVG、DB Navigator 或站内机器。"
-            }
+            ]
           },
           "booked": true
         },
         {
-          "type": "bar",
-          "status": "tentative",
+          "type": "sight",
+          "status": "confirmed",
           "name": {
-            "en": "Wax On (cocktail bar, Neukölln)",
-            "zh": "Wax On 鸡尾酒吧"
+            "en": "Bebelplatz (Empty Library memorial, St. Hedwig's Cathedral, old State Library)",
+            "zh": "倍倍尔广场（空图书馆纪念地、圣海德薇希大教堂、老国家图书馆）"
           },
-          "lat": 52.488176,
-          "lng": 13.429861,
-          "arrive": {
-            "en": "6:57 PM (doors 7:00 PM)",
-            "zh": "18:57（开门 19:00）"
-          },
-          "leave": "~9:15 PM",
-          "website": "http://waxonwaxoff.berlin/bar/",
-          "nativeName": "Wax On",
-          "placeId": "WAXON",
+          "lat": 52.5164872,
+          "lng": 13.3938262,
+          "arrive": "~6:48 PM",
+          "leave": "~6:54 PM",
+          "website": "https://www.visitberlin.de/en/bebelplatz",
+          "nativeName": "Bebelplatz",
+          "placeId": "BEBELPLATZ",
           "hours": {
-            "en": "Christmas Eve 2026 hours NOT confirmed – regular Thu 19:00–01:00 (Falstaff Bar Guide); the official site waxonwaxoff.berlin was down when re-checked Nov 20. Check Instagram ~Dec 20. Fallback: Lang Bar (Waldorf Astoria) – see alternatives.",
-            "zh": "2026 平安夜营业时间未确认——平时周四 19:00–01:00（Falstaff 酒吧指南）；11 月 20 日复查时官网 waxonwaxoff.berlin 无法打开。约 12 月 20 日查 Instagram。备选：Waldorf Astoria 的 Lang Bar——见备选方案。"
+            "en": "Outdoor, always open",
+            "zh": "户外，全天开放"
           },
           "notes": {
-            "en": "World-ranked cocktail bar from the 7 PM opening (walk-in only – arriving at opening is the only reliable way to skip a queue). Europe's 50 Best Bars 2026 No. 17, Best Bar in Germany 2026, World's 50 Best Bars 2025 No. 57 (51–100). Order the signature Go Apes (rum, clarified banana, coffee distillate, soda); later rounds: the cherry Paloma or the peanut butter & strawberry Old Fashioned. With the night walk dropped (v4.0.9) there is time for 2–3 rounds before the U-Bahn to Midnight Mass.",
-            "zh": "世界排名的鸡尾酒吧，19:00 开门就到（只接待直接上门——开门时到是唯一可靠的免排队方式）。2026 欧洲 50 佳酒吧第 17 名、2026 德国最佳酒吧、2025 世界 50 佳酒吧第 57 名（51–100）。点招牌 Go Apes（朗姆、澄清香蕉、咖啡蒸馏液、苏打）；之后可点樱桃 Paloma 或花生酱草莓 Old Fashioned。夜间散步取消后（v4.0.9），坐地铁去午夜弥撒前有时间喝两三轮。"
+            "en": "First stop of the night walk, straight from Lutter & Wegner. The glass panel in the ground marks Micha Ullman's underground 'Empty Library', remembering the Nazi book burning of 10 May 1933.",
+            "zh": "夜间漫步的第一站，从 Lutter & Wegner 直接过来。地面的玻璃板下方是 Micha Ullman 的“空图书馆”，纪念 1933 年 5 月 10 日纳粹焚书。"
           },
           "mustSee": [
             {
               "text": {
-                "en": "Go Apes – the house signature, served clear from the lab",
-                "zh": "招牌 Go Apes——实验室澄清后的透明鸡尾酒"
+                "en": "Empty Library memorial (glass panel in the ground)",
+                "zh": "“空图书馆”纪念地（地面玻璃板）"
               }
             },
             {
               "text": {
-                "en": "Lab-clarified cocktails on tap (rotovap, fermentation)",
-                "zh": "实验室澄清、预调上酒头的鸡尾酒（旋转蒸发、发酵）"
+                "en": "St. Hedwig's Cathedral",
+                "zh": "圣海德薇希大教堂"
               }
             },
             {
               "text": {
-                "en": "Intimate Neukölln bar – Europe's 50 Best Bars 2026 #17, Best Bar in Germany 2026",
-                "zh": "新克尔恩区的小而亲密的酒吧——2026 欧洲 50 佳酒吧第 17、2026 德国最佳酒吧"
+                "en": "Old State Library facade (Kommode)",
+                "zh": "老国家图书馆立面"
               }
             }
           ],
-          "mustOrder": [
-            {
-              "text": {
-                "en": "Go Apes (rum, clarified banana, coffee distillate, soda) – the house signature",
-                "zh": "Go Apes（朗姆酒、澄清香蕉、咖啡蒸馏液、苏打）——招牌"
-              }
-            },
-            {
-              "text": {
-                "en": "Cherry Paloma (tequila, cherry, grapefruit, black cardamom, soda)",
-                "zh": "樱桃 Paloma（龙舌兰、樱桃、西柚、黑豆蔻、苏打）"
-              }
-            },
-            {
-              "text": {
-                "en": "Peanut butter & strawberry Old Fashioned (whisky, PX sherry) – if on the current list",
-                "zh": "花生酱草莓 Old Fashioned（威士忌、PX 雪莉）——如果当期酒单上有"
-              }
-            }
-          ],
-          "mustOrderNote": {
-            "en": "Go Apes is the drink Wax On is known for (named in the World's/Europe's 50 Best write-up; one regular has it tattooed). The menu rotates – if the Paloma or Old Fashioned twist is off the list, ask for the current classic twist. Sources: the50.com (Europe's 50 Best Bars 2026 #17), Time Out Berlin, The Hindu, Eat This.",
-            "zh": "Go Apes 是 Wax On 最出名的酒（50 Best 介绍点名；有常客把它纹在脚上）。酒单会换——Paloma 或 Old Fashioned 不在的话，问当期的经典改编款。来源：the50.com（2026 欧洲 50 佳第 17）、Time Out Berlin、The Hindu、Eat This。"
-          },
           "ticket": {
-            "en": "Walk-in only – arrive at opening (7 PM)",
-            "zh": "不接受预订——开门（19 点）就到"
+            "en": "Free – no ticket needed",
+            "zh": "免费，无需门票"
           },
           "transit": {
             "segments": [
@@ -817,14 +625,248 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "8 min",
-                "from": "Wax On (Weserstr. 208)",
-                "to": "U Hermannplatz (U7 platform)",
-                "distanceM": 490,
+                "duration": "3 min",
+                "from": "Bebelplatz",
+                "to": "Unter den Linden",
+                "distanceM": 200
+              }
+            ]
+          }
+        },
+        {
+          "type": "sight",
+          "status": "confirmed",
+          "name": {
+            "en": "Unter den Linden boulevard",
+            "zh": "菩提树下大街"
+          },
+          "lat": 52.517,
+          "lng": 13.3889,
+          "arrive": "~6:57 PM",
+          "leave": "~7:14 PM",
+          "website": "https://www.berlin.de/en/attractions-and-sights/3560249-3104052-unter-den-linden.html",
+          "nativeName": "Unter den Linden",
+          "placeId": "UNTER_DEN_LINDEN",
+          "hours": {
+            "en": "Outdoor, always open",
+            "zh": "户外，全天开放"
+          },
+          "notes": {
+            "en": "Walk west along Unter den Linden to Pariser Platz and the Brandenburg Gate (~1.2 km from Bebelplatz, ~15–17 min incl. buffer), past the State Opera, Humboldt University and the Neue Wache.",
+            "zh": "沿菩提树下大街向西走到巴黎广场和勃兰登堡门（从倍倍尔广场约 1.2 公里，含缓冲约 15–17 分钟），经过国家歌剧院、洪堡大学和新岗哨。"
+          },
+          "mustSee": [
+            {
+              "text": {
+                "en": "Unter den Linden boulevard (Christmas lights only if the 2026 sponsorship comes through)",
+                "zh": "椴树上的圣诞灯"
+              }
+            },
+            {
+              "text": {
+                "en": "Friedrichstraße corner",
+                "zh": "腓特烈大街路口"
+              }
+            }
+          ],
+          "ticket": {
+            "en": "Free – no ticket needed",
+            "zh": "免费，无需门票"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "16 min",
+                "from": "Bebelplatz / Unter den Linden",
+                "to": "Pariser Platz (Brandenburg Gate)",
+                "distanceM": 1164
+              }
+            ]
+          }
+        },
+        {
+          "type": "sight",
+          "status": "confirmed",
+          "name": {
+            "en": "Brandenburg Gate",
+            "zh": "勃兰登堡门"
+          },
+          "lat": 52.51627,
+          "lng": 13.377703,
+          "arrive": "~7:15 PM",
+          "leave": "~7:25 PM",
+          "website": "https://www.berlin.de/sehenswuerdigkeiten/3560266-3558930-brandenburger-tor.html",
+          "nativeName": "Brandenburger Tor",
+          "placeId": "BRANDENBURGER_TOR",
+          "hours": {
+            "en": "Outdoor (open 24 h)",
+            "zh": "户外，全天开放"
+          },
+          "notes": {
+            "en": "Brandenburg Gate and Pariser Platz illuminated at night, with the Christmas tree on the square (10 min).",
+            "zh": "夜晚亮灯的勃兰登堡门和巴黎广场，广场上有圣诞树（10 分钟）。"
+          },
+          "mustSee": [
+            {
+              "text": {
+                "en": "Gate from the Pariser Platz side, lit after sunset",
+                "zh": "从巴黎广场一侧看夜间亮灯的城门"
+              }
+            },
+            {
+              "text": {
+                "en": "Quadriga on top",
+                "zh": "门顶四马战车"
+              }
+            },
+            {
+              "text": {
+                "en": "Pariser Platz (Hotel Adlon, embassies)",
+                "zh": "巴黎广场（阿德隆酒店、各国使馆）"
+              }
+            }
+          ],
+          "ticket": {
+            "en": "Free – no ticket needed",
+            "zh": "免费，无需门票"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "~5 min",
+                "from": "Brandenburg Gate (north side)",
+                "to": "Reichstag west front (Platz der Republik)",
+                "distanceM": 300,
                 "note": {
-                  "en": "7 min + buffer",
-                  "zh": "7 分钟 + 缓冲"
+                  "en": "North across Platz der Republik to the Reichstag (OSRM foot routing: 297 m, ~4 min)",
+                  "zh": "向北穿过共和国广场到国会大厦（OSRM 步行路线：297 米，约 4 分钟）"
                 }
+              }
+            ]
+          }
+        },
+        {
+          "type": "sight",
+          "status": "confirmed",
+          "name": {
+            "en": "Reichstag Building (exterior)",
+            "zh": "国会大厦（外观）"
+          },
+          "lat": 52.518654,
+          "lng": 13.376102,
+          "arrive": "~7:30 PM",
+          "leave": "~7:40 PM",
+          "website": "https://www.bundestag.de/en/visittheBundestag",
+          "nativeName": "Reichstagsgebäude (Außen) · Platz der Republik",
+          "placeId": "REICHSTAG_EXT",
+          "hours": {
+            "en": "Outdoor · dome closed all day Dec 24 (dome visit stays Dec 25 2:15 PM)",
+            "zh": "户外 · 穹顶 12 月 24 日全天关闭（穹顶仍在 12 月 25 日 14:15）"
+          },
+          "notes": {
+            "en": "Illuminated Reichstag west front + 'Dem deutschen Volke' inscription at night (photo stop, ~9 min; dome closed Dec 24).",
+            "zh": "夜晚亮灯的国会大厦西立面和“Dem deutschen Volke”铭文（拍照约 9 分钟；12 月 24 日穹顶不开放）。"
+          },
+          "mustSee": [
+            {
+              "text": {
+                "en": "\"Dem Deutschen Volke\" facade",
+                "zh": "「献给德意志人民」门楣"
+              }
+            },
+            {
+              "text": {
+                "en": "Platz der Republik",
+                "zh": "共和国广场"
+              }
+            }
+          ],
+          "ticket": {
+            "en": "Free – no ticket needed",
+            "zh": "免费，无需门票"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "~8–10 min",
+                "from": "Reichstag (Platz der Republik)",
+                "to": "Holocaust Memorial",
+                "distanceM": 635,
+                "note": {
+                  "en": "South past the Brandenburg Gate area to the stelae field (OSRM foot routing: 635 m, ~8–9 min)",
+                  "zh": "向南经过勃兰登堡门一带到石碑阵（OSRM 步行路线：635 米，约 8–9 分钟）"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "sight",
+          "status": "confirmed",
+          "name": {
+            "en": "Memorial to the Murdered Jews of Europe (Holocaust Memorial)",
+            "zh": "欧洲被害犹太人纪念碑"
+          },
+          "lat": 52.5138731,
+          "lng": 13.3787346,
+          "arrive": "~7:49 PM",
+          "leave": "~8:00 PM",
+          "website": "https://www.stiftung-denkmal.de/en/",
+          "nativeName": "Denkmal für die ermordeten Juden Europas",
+          "placeId": "HOLOCAUST_MEMORIAL",
+          "hours": {
+            "en": "Stelae field outdoors, open 24 h · underground information centre closed Dec 24–26",
+            "zh": "石柱场地在户外，24 小时开放 · 地下信息中心 12 月 24–26 日关闭"
+          },
+          "notes": {
+            "en": "Walk into the 2,711-stelae field at night (10 min). The underground information centre is closed Dec 24–26.",
+            "zh": "夜晚走进 2,711 根石柱的纪念碑场地（10 分钟）。地下信息中心 12 月 24–26 日关闭。"
+          },
+          "mustSee": [
+            {
+              "text": {
+                "en": "Stelae field (walk into the middle)",
+                "zh": "石碑阵（走进中央）"
+              }
+            },
+            {
+              "text": {
+                "en": "2,711 concrete stelae seen from the Ebertstraße edge",
+                "zh": "从 Ebert 街一侧看 2711 块混凝土石碑"
+              }
+            }
+          ],
+          "ticket": {
+            "en": "Free – no ticket needed",
+            "zh": "免费，无需门票"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "~7 min",
+                "from": "Holocaust Memorial",
+                "to": "U Anton-Wilhelm-Amo-Straße (U2)",
+                "distanceM": 530
               },
               {
                 "mode": "metro",
@@ -832,13 +874,16 @@
                   "en": "Metro",
                   "zh": "地铁"
                 },
-                "duration": "24 min",
-                "line": "U7",
-                "direction": "Rathaus Spandau",
-                "from": "Hermannplatz",
-                "to": "Bismarckstr.",
-                "stops": 15,
-                "frequency": "every 10 min (21:32 planned; 21:42 / 21:52)"
+                "duration": "12 min",
+                "line": "U2",
+                "direction": "Ruhleben",
+                "from": "U Anton-Wilhelm-Amo-Straße",
+                "to": "S+U Zoologischer Garten",
+                "frequency": "every ~5–10 min",
+                "note": {
+                  "en": "VBB, Dec 24 evening: leave the memorial ~7:41 PM → Zoo ~8:02 PM; about 20 min door to door",
+                  "zh": "VBB，12 月 24 日晚：约 19:41 离开纪念碑 → 约 20:02 到动物园站；门到门约 20 分钟"
+                }
               },
               {
                 "mode": "walk",
@@ -846,12 +891,123 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "2 min",
-                "from": "U Bismarckstr. (U7, lower level)",
-                "to": "U Bismarckstr. (U2, upper level)",
+                "duration": "4 min",
+                "from": "S+U Zoologischer Garten (Hardenbergplatz)",
+                "to": "Waldorf Astoria Berlin",
+                "distanceM": 255
+              }
+            ],
+            "ticket": {
+              "en": "Berlin AB ticket (city). BVG app, DB Navigator, or a station machine.",
+              "zh": "柏林 AB 票（市区）。BVG、DB Navigator 或站内机器。"
+            },
+            "alternative": [
+              {
+                "mode": "taxi",
+                "label": {
+                  "en": "Taxi",
+                  "zh": "出租车"
+                },
+                "duration": "~10–15 min",
+                "from": "Holocaust Memorial",
+                "to": "Waldorf Astoria Berlin"
+              }
+            ]
+          }
+        },
+        {
+          "type": "hotel",
+          "status": "confirmed",
+          "name": {
+            "en": "Waldorf Astoria Berlin",
+            "zh": "Waldorf Astoria Berlin"
+          },
+          "lat": 52.505584,
+          "lng": 13.332911,
+          "arrive": "~8:25 PM",
+          "leave": "~9:00 PM",
+          "website": "https://www.hilton.com/en/hotels/berwawa-waldorf-astoria-berlin/",
+          "placeId": "WALDORF",
+          "notes": {
+            "en": "Back to the hotel for a brief stop to freshen up before the evening around Breitscheidplatz and Midnight Mass.",
+            "zh": "回酒店稍作停留、整理一下，然后去 Breitscheidplatz 一带逛逛，再去午夜弥撒。"
+          },
+          "booked": true,
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "4 min",
+                "from": "Waldorf Astoria Berlin",
+                "to": "Breitscheidplatz / Kaiser Wilhelm Memorial Church",
+                "distanceM": 280,
                 "note": {
-                  "en": "short stair change",
-                  "zh": "走楼梯换乘，很短"
+                  "en": "The square is right next to the hotel (OSRM foot routing: 281 m, ~4 min)",
+                  "zh": "广场就在酒店旁边（OSRM 步行路线：281 米，约 4 分钟）"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "sight",
+          "status": "confirmed",
+          "name": {
+            "en": "Breitscheidplatz & Kaiser Wilhelm Memorial Church",
+            "zh": "Breitscheidplatz 与威廉皇帝纪念教堂"
+          },
+          "lat": 52.504968,
+          "lng": 13.335294,
+          "arrive": "~9:05 PM",
+          "leave": "~9:35 PM",
+          "website": "https://www.visitberlin.de/en/kaiser-wilhelm-memorial-church",
+          "nativeName": "Breitscheidplatz · Kaiser-Wilhelm-Gedächtniskirche",
+          "placeId": "BREITSCHEIDPLATZ",
+          "hours": {
+            "en": "Outdoor square · Christmas market stalls closed early on Dec 24 (market open only 11 AM–2 PM)",
+            "zh": "户外广场 · 圣诞市集摊位 12 月 24 日提早收摊（市集只开 11:00–14:00）"
+          },
+          "notes": {
+            "en": "Evening stroll around the illuminated square and the Memorial Church next to the hotel. The Christmas market stalls were already closed (early closing on Christmas Eve).",
+            "zh": "在酒店旁亮灯的广场和纪念教堂周围晚上散步。圣诞市集摊位已经收摊（平安夜提早关门）。"
+          },
+          "mustSee": [
+            {
+              "text": {
+                "en": "Ruined tower of the Kaiser Wilhelm Memorial Church, lit at night",
+                "zh": "夜间亮灯的威廉皇帝纪念教堂残塔"
+              }
+            },
+            {
+              "text": {
+                "en": "Blue-glass new church",
+                "zh": "蓝色玻璃新教堂"
+              }
+            }
+          ],
+          "ticket": {
+            "en": "Free – no ticket needed",
+            "zh": "免费，无需门票"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "~25–27 min",
+                "from": "Breitscheidplatz",
+                "to": "U Deutsche Oper",
+                "distanceM": 1990,
+                "note": {
+                  "en": "West along Kantstraße, then north to Bismarckstraße and U Deutsche Oper (OSRM foot routing: 1,994 m, ~27 min)",
+                  "zh": "沿 Kantstraße 向西，再向北到 Bismarckstraße 和 U Deutsche Oper（OSRM 步行路线：1,994 米，约 27 分钟）"
                 }
               },
               {
@@ -860,16 +1016,16 @@
                   "en": "Metro",
                   "zh": "地铁"
                 },
-                "duration": "7 min",
+                "duration": "8–9 min",
                 "line": "U2",
                 "direction": "Ruhleben",
-                "from": "Bismarckstr.",
-                "to": "Neu-Westend",
-                "stops": 4,
-                "frequency": "every 10 min",
+                "from": "U Deutsche Oper",
+                "to": "U Neu-Westend",
+                "stops": 5,
+                "frequency": "every ~10 min",
                 "note": {
-                  "en": "take the train signed RUHLEBEN (not Pankow)",
-                  "zh": "坐车头显示 RUHLEBEN 的列车（不是 Pankow）"
+                  "en": "5 stops: Bismarckstr., Sophie-Charlotte-Platz, Kaiserdamm, Theodor-Heuss-Platz, Neu-Westend (VBB, Dec 24: U2 21:55 → 22:03). Take the train signed RUHLEBEN",
+                  "zh": "5 站：Bismarckstr.、Sophie-Charlotte-Platz、Kaiserdamm、Theodor-Heuss-Platz、Neu-Westend（VBB，12 月 24 日：U2 21:55 → 22:03）。坐车头显示 RUHLEBEN 的列车"
                 }
               },
               {
@@ -885,26 +1041,26 @@
               }
             ],
             "ticket": {
-              "en": "Berlin ABC ticket. The airport is zone C. BVG app, DB Navigator, or a station machine.",
-              "zh": "柏林 ABC 票，机场在 C 区。BVG、DB Navigator 或站内机器。"
-            }
-          },
-          "alternatives": [
-            {
-              "name": {
-                "en": "Lang Bar (Waldorf Astoria Berlin, 1st floor) – fallback if Wax On is closed on Christmas Eve",
-                "zh": "Lang Bar（柏林 Waldorf Astoria，一楼）——平安夜 Wax On 关门时的备选"
-              },
-              "notes": {
-                "en": "Lutter & Wegner → walk 4 min → U-Bahn Stadtmitte → U2 direction Ruhleben → Zoologischer Garten → walk 4 min → Lang Bar ~6:57–9:40 PM → U2 from Zoo to Neu-Westend → St George's ~10:08 PM. 1920s-style hotel bar named after Fritz Lang. Signature: 'Watch me Matcha'; classics such as a Dry Martini or Old Fashioned. Regular Thursday 18:00–01:00; Christmas Eve hours not published – ask the concierge at the afternoon bag drop.",
-                "zh": "Lutter & Wegner → 步行 4 分钟 → 地铁 Stadtmitte → U2 往 Ruhleben 方向 → Zoologischer Garten → 步行 4 分钟 → Lang Bar 约 18:57–21:40 → 从 Zoo 坐 U2 到 Neu-Westend → 约 22:08 到 St George's。以弗里茨·朗命名的 1920 年代风格酒店酒吧。招牌：'Watch me Matcha'；也有 Dry Martini、Old Fashioned 等经典鸡尾酒。平时周四 18:00–01:00；平安夜营业时间未公布——下午放行李时问礼宾部。"
+              "en": "Berlin AB ticket (city). BVG app, DB Navigator, or a station machine.",
+              "zh": "柏林 AB 票（市区）。BVG、DB Navigator 或站内机器。"
+            },
+            "alternative": [
+              {
+                "mode": "taxi",
+                "label": {
+                  "en": "Taxi",
+                  "zh": "出租车"
+                },
+                "duration": "~15–20 min",
+                "from": "Breitscheidplatz",
+                "to": "St George's Anglican Church"
               }
-            }
-          ]
+            ]
+          }
         },
         {
           "type": "church",
-          "status": "tentative",
+          "status": "confirmed",
           "name": {
             "en": "St George's Anglican Church Berlin (Church of England)",
             "zh": "圣乔治圣公会教堂（英语）"
@@ -912,8 +1068,8 @@
           "lat": 52.5132,
           "lng": 13.2597,
           "arrive": {
-            "en": "~10:18 PM (service 11:00 PM)",
-            "zh": "约 22:18（礼拜 23:00）"
+            "en": "~10:17 PM (service 11:00 PM)",
+            "zh": "约 22:17（礼拜 23:00）"
           },
           "leave": "~12:15 AM",
           "website": "https://www.stgeorgesberlin.de/",
@@ -992,7 +1148,7 @@
         },
         {
           "type": "hotel",
-          "status": "tentative",
+          "status": "confirmed",
           "name": {
             "en": "Waldorf Astoria Berlin",
             "zh": "Waldorf Astoria Berlin"
@@ -1015,40 +1171,48 @@
       ],
       "notes": [
         {
-          "en": "Classic highlights on Dec 24: Reichstag (exterior), Holocaust Memorial, Brandenburg Gate, Unter den Linden, Gendarmenmarkt – all outdoor and open on Christmas Eve. Reichstag dome (closed Dec 24) stays on Dec 25 · Museum Island interiors (closed Dec 24) stay on Dec 25.",
-          "zh": "12 月 24 日的经典：国会大厦外观、犹太人纪念碑、勃兰登堡门、菩提树下大街、御林广场，都在户外，平安夜开着。国会大厦穹顶 24 日关，留到 25 日。博物馆岛室内 24 日关，也留到 25 日。"
+          "en": "Classic highlights on Dec 24: East Side Gallery (Fraternal Kiss) and Oberbaumbrücke in the last daylight, then after dinner the illuminated Mitte walk – Bebelplatz, Unter den Linden, Brandenburg Gate, Reichstag (exterior), Holocaust Memorial. All outdoor and open on Christmas Eve.",
+          "zh": "12 月 24 日的经典：趁最后一点日光看东边画廊（兄弟之吻）和奥伯鲍姆桥，晚饭后走亮灯的米特区——倍倍尔广场、菩提树下大街、勃兰登堡门、国会大厦（外观）、犹太人纪念碑。都在户外，平安夜开放。"
         },
         {
           "en": "Closed Dec 24: state museums (Museum Island), Reichstag dome, Holocaust Memorial information centre, Berliner Dom for sightseeing (services only), KaDeWe and shops after 2 PM. U-Bahn runs all night Dec 23/24–27/28.",
           "zh": "12 月 24 日关闭：国立博物馆（博物馆岛）、国会大厦穹顶、纪念碑信息中心、柏林大教堂的参观（只有礼拜）、KaDeWe 和 14:00 后的商店。地铁从 23/24 日通宵到 27/28 日。"
         },
         {
-          "en": "(superseded by v4.0.9) No hotel rest stops: after the 2:39 PM bag drop (hotel first, then Curry 36) the traveler is out until he returns to sleep after Midnight Mass (~12:45 AM).",
-          "zh": "（已被 v4.0.9 取代）不回酒店休息：14:39 放完行李后（先去酒店，再去 Curry 36）一直在外面，午夜弥撒后（约 00:45）才回酒店睡觉。"
+          "en": "(superseded by v4.0.15 – there was a hotel stop to freshen up before Breitscheidplatz) (superseded by v4.0.9) No hotel rest stops: after the 2:39 PM bag drop (hotel first, then Curry 36) the traveler is out until he returns to sleep after Midnight Mass (~12:45 AM).",
+          "zh": "（已被 v4.0.15 取代——去 Breitscheidplatz 前回酒店整理过）（已被 v4.0.9 取代）不回酒店休息：14:39 放完行李后（先去酒店，再去 Curry 36）一直在外面，午夜弥撒后（约 00:45）才回酒店睡觉。"
         },
         {
           "en": "v4.0: dinner moved to 4:30 PM (the only Christmas Eve slot left). Lutter & Wegner (1811) kept after re-check: it is the historic Berlin house that is confirmed open Dec 24 with a Christmas menu · Nante-Eck and Dicke Wirtin are closed Dec 24, Augustiner is Bavarian, Dieselhaus is modern, and Zur letzten Instanz (Dec 26 lunch already) has not published Christmas Eve hours.",
           "zh": "v4.0: dinner moved to 4:30 PM (the only Christmas Eve slot left). Lutter & Wegner (1811) kept after re-check: it is the historic Berlin house that is confirmed open Dec 24 with a Christmas menu · Nante-Eck and Dicke Wirtin are closed Dec 24, Augustiner is Bavarian, Dieselhaus is modern, and Zur letzten Instanz (Dec 26 lunch already) has not published Christmas Eve hours."
         },
         {
-          "en": "(superseded by v4.0.9) v4.0.7 (traveler's request): hotel FIRST to drop the luggage, then Curry 36 – BER → Zoo → Waldorf 2:39 → Curry 36 2:49–3:00 → bus 100 from the Zoo station 3:03 → Reichstag 3:23 · everything after unchanged (L&W 4:30, Wax On 7 PM).",
-          "zh": "（已被 v4.0.9 取代）v4.0.7（按要求）：先去酒店放行李，再去 Curry 36——BER → Zoo → Waldorf 14:39 → Curry 36 14:49–15:00 → 15:03 从动物园站坐 100 路公交 → 15:23 国会大厦 · 之后不变（L&W 16:30，Wax On 19:00）。"
+          "en": "(superseded by v4.0.9) v4.0.7 (traveler's request): hotel FIRST to drop the luggage, then Curry 36 – BER → Zoo → Waldorf 2:39 → Curry 36 2:49–3:00 → bus 100 from the Zoo station 3:03 → Reichstag 3:23 · everything after unchanged (L&W 4:30).",
+          "zh": "（已被 v4.0.9 取代）v4.0.7（按要求）：先去酒店放行李，再去 Curry 36——BER → Zoo → Waldorf 14:39 → Curry 36 14:49–15:00 → 15:03 从动物园站坐 100 路公交 → 15:23 国会大厦 · 之后不变（L&W 16:30）。"
         },
         {
           "en": "v4.0.9 (review): planned around the 14:16 airport express (hotel ~2:55 PM) with ~10% buffer on every walk · no Curry 36 lunch on Dec 24 any more (eat on the flight / at MUC – early dinner at L&W 4:30 PM). Curry 36 moves to Dec 25 as the Mustafa's fallback so nothing repeats.",
           "zh": "v4.0.9（审查）：按 14:16 机场快线安排（约 14:55 到酒店），每段步行加约 10% 缓冲 · 12 月 24 日不再去 Curry 36 吃午饭（在飞机上或慕尼黑机场吃——16:30 在 L&W 提早吃晚饭）。Curry 36 移到 12 月 25 日作为 Mustafa's 的备选，避免重复。"
         },
         {
-          "en": "v4.0.9: the post-bar night walk is dropped – Wax On from 7 PM to ~9:15 PM, then U7 Hermannplatz 21:32 → Bismarckstr. → U2 direction RUHLEBEN → Neu-Westend 22:13 → St George's ~10:18 PM. Fallback if Wax On is closed: Lang Bar in the Waldorf (alternatives).",
-          "zh": "v4.0.9：取消酒吧后的夜间散步——Wax On 19:00 到约 21:15，然后 U7 Hermannplatz 21:32 → Bismarckstr. → U2 往 RUHLEBEN 方向 → Neu-Westend 22:13 → 约 22:18 到 St George's。若 Wax On 关门，备选是 Waldorf 里的 Lang Bar（见备选方案）。"
+          "en": "(superseded by v4.0.15 – there was a hotel stop to freshen up before Breitscheidplatz) No hotel rest stops: after the ~2:55 PM bag drop the traveler is out until he returns to sleep after Midnight Mass (~12:45 AM).",
+          "zh": "（已被 v4.0.15 取代——去 Breitscheidplatz 前回酒店整理过）不回酒店休息：约 14:55 放完行李后一直在外面，午夜弥撒后（约 00:45）才回酒店睡觉。"
         },
         {
-          "en": "No hotel rest stops: after the ~2:55 PM bag drop the traveler is out until he returns to sleep after Midnight Mass (~12:45 AM).",
-          "zh": "不回酒店休息：约 14:55 放完行李后一直在外面，午夜弥撒后（约 00:45）才回酒店睡觉。"
+          "en": "Pickpocket hotspots (police/visitBerlin warnings): Breitscheidplatz and every Christmas market – zip bags, phone in a front pocket.",
+          "zh": "扒手高发区（警方和 visitBerlin 提醒）：Breitscheidplatz 和各个圣诞市集——拉好包的拉链，手机放前口袋。"
         },
         {
-          "en": "Pickpocket hotspots (police/visitBerlin warnings): Breitscheidplatz, Hermannplatz and every Christmas market – zip bags, phone in a front pocket, especially on the U7/U8 at Hermannplatz tonight.",
-          "zh": "扒手高发区（警方和 visitBerlin 提醒）：Breitscheidplatz、Hermannplatz 和各个圣诞市集——拉好包的拉链，手机放前口袋，今晚在 Hermannplatz 坐 U7/U8 时尤其注意。"
+          "en": "v4.0.12 (traveler's request): after the bag drop go straight to the East Side Gallery for the Fraternal Kiss, then Oberbaumbrücke, then Lutter & Wegner 4:30 PM (unchanged). The Mitte sights move to the evening after dinner, when they are illuminated. Jewish Museum Berlin is closed Dec 24 – it is added on Dec 26.",
+          "zh": "v4.0.12（按要求）：放完行李直接去东边画廊看兄弟之吻，然后奥伯鲍姆桥，再到 Lutter & Wegner 16:30（不变）。米特区景点改到晚饭后的晚上，那时都亮灯。柏林犹太博物馆 12 月 24 日闭馆——改加在 12 月 26 日。"
+        },
+        {
+          "en": "Timing back from Oberbaumbrücke: S-Bahn + U6 gets you to Lutter & Wegner ~4:30 PM if you leave the bridge by ~4:07 PM; if photos run later, take a taxi/Uber (~12–15 min) to arrive relaxed before 4:30 PM.",
+          "zh": "从奥伯鲍姆桥返回的时间：如果约 16:07 前离开桥，坐 S-Bahn + U6 约 16:30 到 Lutter & Wegner；如果拍照晚了，打车/Uber（约 12–15 分钟），可以轻松在 16:30 前到。"
+        },
+        {
+          "en": "v4.0.15 (finalized as it happened): after dinner at Lutter & Wegner the Gendarmenmarkt Christmas market was closed, so the night walk started at Bebelplatz → Unter den Linden → Brandenburg Gate → Reichstag (exterior) → Holocaust Memorial. Then back to the Waldorf Astoria to freshen up (Lang Bar removed), then an evening stroll around Breitscheidplatz and the Kaiser Wilhelm Memorial Church next to the hotel (market stalls closed early on Dec 24). To Midnight Mass: walk west to U Deutsche Oper (~25–27 min), U2 direction Ruhleben to U Neu-Westend (5 stops, 8–9 min), walk 4 min to St George's. Evening times after dinner are approximate.",
+          "zh": "v4.0.15（已按实际行程定稿）：Lutter & Wegner 晚饭后御林广场圣诞市集已关门，所以夜间漫步从倍倍尔广场开始 → 菩提树下大街 → 勃兰登堡门 → 国会大厦（外观）→ 犹太人纪念碑。然后回 Waldorf Astoria 整理（删去 Lang Bar），再到酒店旁的 Breitscheidplatz 和威廉皇帝纪念教堂晚上散步（圣诞市集摊位 12 月 24 日提早收摊）。去午夜弥撒：向西步行到 U Deutsche Oper（约 25–27 分钟），坐往 Ruhleben 方向的 U2 到 U Neu-Westend（5 站，8–9 分钟），步行 4 分钟到 St George's。晚饭后的晚间时间为大约时间。"
         }
       ],
       "inbound": {
@@ -1068,8 +1232,8 @@
       "date": "2026-12-25",
       "weekday": "Fri",
       "title": {
-        "en": "Christmas Day · Neues Museum, Berliner Dom, Reichstag dome, Potsdamer Platz, Topography of Terror, Checkpoint Charlie, Mustafa's kebab stop, Kreuzberg dinner, Charlottenburg Palace Christmas market",
-        "zh": "Christmas Day · Neues Museum, Berliner Dom, Reichstag dome, Potsdamer Platz, Topography of Terror, Checkpoint Charlie, Mustafa's kebab stop, Kreuzberg dinner, Charlottenburg Palace Christmas market"
+        "en": "Christmas Day · Neues Museum, Berliner Dom, Reichstag dome, Potsdamer Platz, Topography of Terror, Checkpoint Charlie, Rausch Schokoladenhaus, Kreuzberg dinner, Charlottenburg Palace Christmas market",
+        "zh": "圣诞日 · 新博物馆、柏林大教堂、国会大厦穹顶、波茨坦广场、恐怖地形图、查理检查哨、Rausch 巧克力屋、克罗伊茨贝格晚餐、夏洛滕堡宫圣诞市集"
       },
       "stops": [
         {
@@ -1219,17 +1383,17 @@
           "lat": 52.519082,
           "lng": 13.401094,
           "arrive": "12:00 PM",
-          "leave": "12:35 PM",
+          "leave": "1:30 PM",
           "website": "https://www.berlinerdom.de/",
           "nativeName": "Berliner Dom",
           "placeId": "BERLINER_DOM",
           "hours": {
-            "en": "Regular Mon–Sat 9–18, Sun/holidays 12–18 (last entry 17:00); Christmas Day visiting times are set on the official daily calendar – check; services take priority",
-            "zh": "Regular Mon–Sat 9–18, Sun/holidays 12–18 (last entry 17:00); Christmas Day visiting times are set on the official daily calendar – check; services take priority"
+            "en": "Official calendar: Dec 25 sightseeing 12:00–18:00, last entry 17:00 (festival service 10:00–11:30)",
+            "zh": "官网日程：12 月 25 日 12:00–18:00 开放参观，最晚 17:00 入场（10:00–11:30 节日礼拜）"
           },
           "notes": {
-            "en": "Berliner Dom interior (nave, Hohenzollern sarcophagi) + Lustgarten / Altes Museum facade – 35 min; dome walk optional if time",
-            "zh": "Berliner Dom interior (nave, Hohenzollern sarcophagi) + Lustgarten / Altes Museum facade – 35 min; dome walk optional if time"
+            "en": "Berliner Dom interior (nave, Hohenzollern sarcophagi, dome) + Lustgarten / Altes Museum facade – 12:00–1:30 PM (no lunch afterwards)",
+            "zh": "柏林大教堂内部（中殿、霍亨索伦家族石棺、穹顶）＋游乐园／老博物馆立面——12:00–13:30（之后不吃午餐）"
           },
           "mustSee": [
             {
@@ -1263,224 +1427,31 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "9 min",
+                "duration": "26–28 min",
                 "from": "Berliner Dom",
-                "to": "Zum Nußbaum (Am Nußbaum 3)",
-                "distanceM": 700,
+                "to": "Reichstag visitor entrance (West Portal, Platz der Republik)",
+                "distanceM": 2000,
                 "note": {
-                  "en": "Lustgarten → Rathausbrücke → Nikolaiviertel",
-                  "zh": "Lustgarten → Rathausbrücke → Nikolaiviertel"
+                  "en": "Leave 1:30 PM: west along Unter den Linden, through Brandenburg Gate, then north across Platz der Republik to the West Portal welcome centre – arrive ~1:58 PM, check in by 2:00 PM for the 2:15 PM dome slot",
+                  "zh": "13:30 出发：沿菩提树下大街向西，穿过勃兰登堡门，再向北穿过共和国广场到西门访客接待中心——约 13:58 到达，14:00 前办理 14:15 穹顶时段的安检入场"
                 }
               }
-            ]
-          },
-          "bookingUrl": "https://shop.berlinerdom.de/Shop/Detail/67937/54783"
-        },
-        {
-          "type": "restaurant",
-          "status": "tentative",
-          "name": {
-            "en": "Zum Nußbaum",
-            "zh": "Zum Nußbaum"
-          },
-          "lat": 52.517154,
-          "lng": 13.4071,
-          "arrive": "12:45 PM",
-          "leave": "1:35 PM",
-          "website": "https://berlin-nikolaiviertel.com/restaurants-berlin-nikolaiviertel/zum-nussbaum/",
-          "placeId": "NUSSBAUM",
-          "hours": {
-            "en": "Daily from 12:00 (listings 12–22/23); Christmas Day hours not separately published",
-            "zh": "Daily from 12:00 (listings 12–22/23); Christmas Day hours not separately published"
-          },
-          "notes": {
-            "en": "Christmas Day lunch at Heinrich Zille's old tavern (Berlin classics) in the Nikolaiviertel",
-            "zh": "Christmas Day lunch at Heinrich Zille's old tavern (Berlin classics) in the Nikolaiviertel"
-          },
-          "mustOrder": [
-            {
-              "text": {
-                "en": "Berliner Eisbein",
-                "zh": "柏林咸猪肘"
-              }
+            ],
+            "ticket": {
+              "en": "No ticket needed for the walk. For the U5 alternative: Berlin AB ticket (city). BVG app, DB Navigator, or a station machine.",
+              "zh": "步行无需车票。若改乘 U5：柏林 AB 票（市区）。BVG、DB Navigator 或站内机器。"
             },
-            {
-              "text": {
-                "en": "Kohlroulade",
-                "zh": "卷心菜肉卷"
-              }
-            },
-            {
-              "text": {
-                "en": "Berliner Weisse",
-                "zh": "柏林白啤"
-              }
-            }
-          ],
-          "founded": "1571",
-          "cuisine": {
-            "en": "Historic local",
-            "zh": "老字号本地菜"
-          },
-          "mustOrderNote": {
-            "en": "Signature dish first; the others are the house classics",
-            "zh": "第一道是招牌，其余是店里经典"
-          },
-          "ticket": {
-            "en": "Walk in",
-            "zh": "无需订位——直接去"
-          },
-          "backups": [
-            {
-              "name": "Zur Gerichtslaube",
-              "nameEn": "Zur Gerichtslaube",
-              "area": "Mitte · Nikolaiviertel",
-              "areaZh": "Mitte · Nikolaiviertel",
-              "hoursZh": "每天 12–22 不休（官网/黄页；圣诞没另外公布）· walk-in",
-              "distanceZh": "🚶 2 分钟（Rathaus 旁）",
-              "lat": 52.517052,
-              "lng": 13.4063,
-              "website": "https://www.gerichtslaube.de/",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Zur+Gerichtslaube+Poststra%C3%9Fe+28%2C+10178+Berlin",
-              "placeId": "GERICHTSLAUBE",
-              "note": {
-                "en": "Backup for lunch 2026-12-25 · ~2 min walk",
-                "zh": "Backup for lunch 2026-12-25 · ~2 min walk"
-              },
-              "founded": "1987",
-              "cuisine": {
-                "en": "Historic local",
-                "zh": "老字号本地菜"
-              },
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Berliner Eisbein",
-                    "zh": "柏林咸猪肘"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Kohlroulade",
-                    "zh": "卷心菜肉卷"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Berliner Weisse",
-                    "zh": "柏林白啤"
-                  }
-                }
-              ],
-              "mustOrderNote": {
-                "en": "Signature dish first; the others are the house classics",
-                "zh": "第一道是招牌，其余是店里经典"
-              }
-            },
-            {
-              "name": "Nante-Eck",
-              "nameEn": "Nante-Eck (Unter den Linden)",
-              "area": "Mitte · Unter den Linden",
-              "areaZh": "Mitte · Unter den Linden",
-              "hoursZh": "官网：12/25 起 11:30–23:30，热菜到 22 点（只有 12/24 关）· walk-in 或官网订",
-              "distanceZh": "🚇 U5 Rotes Rathaus → Unter den Linden 2 站 或 🚶 18 分钟（就在去国会大厦的路上）",
-              "lat": 52.51721,
-              "lng": 13.38705,
-              "website": "https://www.nante-eck.de/",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Nante-Eck+Unter+den+Linden+37%2C+10117+Berlin",
-              "placeId": "NANTE_ECK",
-              "note": {
-                "en": "Backup for lunch 2026-12-25 · ~18 min transit/walk",
-                "zh": "Backup for lunch 2026-12-25 · ~18 min transit/walk"
-              },
-              "cuisine": {
-                "en": "Local, newer house",
-                "zh": "本地菜，开业较晚"
-              },
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Berliner Eisbein",
-                    "zh": "柏林咸猪肘"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Königsberger Klopse",
-                    "zh": "柯尼斯堡白酱肉丸"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Berliner Weisse",
-                    "zh": "柏林白啤"
-                  }
-                }
-              ],
-              "mustOrderNote": {
-                "en": "Signature dish first; the others are the house classics",
-                "zh": "第一道是招牌，其余是店里经典"
-              }
-            },
-            {
-              "name": "Das Lemke am Hackeschen Markt",
-              "nameEn": "Das Lemke (Hackescher Markt)",
-              "area": "Mitte · Hackescher Markt",
-              "areaZh": "Mitte · Hackescher Markt",
-              "hoursZh": "官网：周一至周六 12–23:30（Dec 25 周五；节日时间没另外公布）",
-              "distanceZh": "🚶 12 分钟 或 🚈 S-Bahn Alexanderplatz→Hackescher Markt 1 站",
-              "lat": 52.5232744,
-              "lng": 13.4046561,
-              "website": "https://hm.lemke.berlin/",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Das+Lemke+am+Hackeschen+Markt+Dircksenstra%C3%9Fe%2C+S-Bahnbogen+143%2C+10178+Berlin",
-              "placeId": "LEMKE",
-              "note": {
-                "en": "Backup for lunch 2026-12-25 · ~12 min transit/walk",
-                "zh": "Backup for lunch 2026-12-25 · ~12 min transit/walk"
-              },
-              "founded": "1999",
-              "cuisine": {
-                "en": "Local, newer house",
-                "zh": "本地菜，开业较晚"
-              },
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Berliner Weiße",
-                    "zh": "柏林白啤"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Eisbein / Schweinshaxe",
-                    "zh": "咸猪肘／烤猪肘"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Hausgebrautes Lemke Original",
-                    "zh": "Lemke 自酿原味啤酒"
-                  }
-                }
-              ],
-              "mustOrderNote": {
-                "en": "Signature dish first; the others are the house classics",
-                "zh": "第一道是招牌，其余是店里经典"
-              }
-            }
-          ],
-          "transit": {
-            "segments": [
+            "alternative": [
               {
                 "mode": "walk",
                 "label": {
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "4 min",
-                "from": "Zum Nußbaum",
-                "to": "U Rotes Rathaus",
-                "distanceM": 300
+                "duration": "~5 min",
+                "from": "Berliner Dom",
+                "to": "U Museumsinsel",
+                "distanceM": 410
               },
               {
                 "mode": "metro",
@@ -1488,13 +1459,13 @@
                   "en": "Metro",
                   "zh": "地铁"
                 },
-                "duration": "6 min",
+                "duration": "~4 min",
                 "line": "U5",
                 "direction": "Hauptbahnhof",
-                "from": "U Rotes Rathaus",
+                "from": "U Museumsinsel",
                 "to": "U Bundestag",
-                "stops": 4,
-                "frequency": "every 5 min (1:39 / 1:44 PM)"
+                "stops": 3,
+                "frequency": "every ~5 min"
               },
               {
                 "mode": "walk",
@@ -1505,14 +1476,15 @@
                 "duration": "6 min",
                 "from": "U Bundestag",
                 "to": "Reichstag visitor entrance (west side)",
-                "distanceM": 450
+                "distanceM": 450,
+                "note": {
+                  "en": "~15 min door to door including walks – use it if it is raining or you are running late",
+                  "zh": "含步行全程约 15 分钟——下雨或时间紧时使用"
+                }
               }
-            ],
-            "ticket": {
-              "en": "Berlin ABC ticket. The airport is zone C. BVG app, DB Navigator, or a station machine.",
-              "zh": "柏林 ABC 票，机场在 C 区。BVG、DB Navigator 或站内机器。"
-            }
-          }
+            ]
+          },
+          "bookingUrl": "https://shop.berlinerdom.de/Shop/Detail/67937/54783"
         },
         {
           "type": "sight",
@@ -1763,108 +1735,83 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "23 min",
+                "duration": "~8 min",
                 "from": "Checkpoint Charlie",
-                "to": "Mustafa's Gemüse Kebap",
-                "distanceM": 1702,
+                "to": "Rausch Schokoladenhaus (Charlottenstraße 60, at Gendarmenmarkt)",
+                "distanceM": 640,
                 "note": {
-                  "en": "foot routing (OSRM foot profile, routing.openstreetmap.de) + street names via OSM Nominatim",
-                  "zh": "步行路线（OSRM 步行模式，routing.openstreetmap.de）+ OSM Nominatim 街道名"
+                  "en": "North on Friedrichstraße, then east to Charlottenstraße and Gendarmenmarkt (OSRM foot routing: 636 m, ~8 min; via Zimmerstraße / Charlottenstraße ~640 m)",
+                  "zh": "沿 Friedrichstraße 向北，再往东到 Charlottenstraße 和御林广场（OSRM 步行路线：636 米，约 8 分钟；经 Zimmerstraße / Charlottenstraße 约 640 米）"
                 }
               }
             ]
           }
         },
         {
-          "type": "restaurant",
-          "status": "tentative",
+          "type": "cafe",
+          "status": "confirmed",
           "name": {
-            "en": "Mustafa's Gemüse Kebap (Kreuzberg)",
-            "zh": "Mustafa's 蔬菜烤肉卷"
+            "en": "Rausch Schokoladenhaus (Gendarmenmarkt)",
+            "zh": "Rausch 巧克力屋（御林广场）"
           },
-          "lat": 52.49395,
-          "lng": 13.38795,
-          "arrive": "5:30 PM",
-          "leave": "~6:00 PM",
-          "website": "https://mustafas.de/",
-          "nativeName": "Mustafa's Gemüse Kebap",
-          "placeId": "MUSTAFA",
+          "lat": 52.512084,
+          "lng": 13.391349,
+          "arrive": "~5:00 PM",
+          "leave": "~5:50 PM",
+          "website": "https://rausch.de/en/pages/chocolate-house-berlin",
+          "nativeName": "Rausch Schokoladenhaus",
+          "placeId": "RAUSCH",
           "hours": {
-            "en": "Official: Fri 13:00–01:30 (Dec 25 is a Friday; Christmas Day hours not published) · fallback Curry 36 Mehringdamm daily 9:00–05:00",
-            "zh": "官网：周五 13:00–01:30（12 月 25 日是周五；圣诞当天营业时间未公布）· 备选 Mehringdamm 的 Curry 36 每天 9:00–05:00"
+            "en": "Official holiday hours: Dec 25–26 all areas 12:00–18:00",
+            "zh": "官网节日营业时间：12 月 25–26 日所有区域 12:00–18:00"
           },
           "notes": {
-            "en": "Berlin street-food icon: one Gemüse Kebap eaten on the spot – a light pre-dinner bite. 15-MINUTE RULE: if you are not at the counter by ~5:45 PM, leave the queue and walk ~1 min to Curry 36 (Mehringdamm 36, the 1980 original) for a currywurst instead.",
-            "zh": "柏林街头小吃代表：现场吃一份蔬菜烤肉卷——晚饭前的小点。15 分钟规则：如果约 17:45 还没排到柜台，就离开队伍，走约 1 分钟到 Curry 36（Mehringdamm 36，1980 年的原店）改吃咖喱香肠。"
+            "en": "As it happened (v4.0.15): visited instead of Mustafa's Gemüse Kebap, right after Checkpoint Charlie, ~5:00–5:50 PM. The world's largest chocolate house, on Gendarmenmarkt, 3 floors over ~1,500 m².",
+            "zh": "实际行程（v4.0.15）：没去 Mustafa's 蔬菜烤肉卷，离开查理检查哨后直接来这里，约 17:00–17:50。位于御林广场的世界最大巧克力屋，3 层楼、约 1,500 平方米。"
           },
-          "mustOrder": [
+          "mustSee": [
             {
               "text": {
-                "en": "Gemüse Kebap (chicken, grilled vegetables, feta, lemon)",
-                "zh": "蔬菜烤肉卷（鸡肉、烤蔬菜、菲达奶酪、柠檬）"
+                "en": "Giant chocolate sculptures of Berlin landmarks (Berlin skyline made of chocolate)",
+                "zh": "柏林地标的巨型巧克力雕塑（巧克力做的柏林天际线）"
+              }
+            },
+            {
+              "text": {
+                "en": "Chocolate café with a view over Gendarmenmarkt",
+                "zh": "可俯瞰御林广场的巧克力咖啡馆"
               }
             }
           ],
-          "founded": "2005",
-          "cuisine": {
-            "en": "Berlin street food",
-            "zh": "柏林街头小吃"
-          },
-          "mustOrderNote": {
-            "en": "Queue 30–60+ min; cash",
-            "zh": "要排队 30–60 分钟以上；付现金"
-          },
-          "foundedNote": {
-            "en": "Opened 15 Nov 2005 per owner Tarik Kara (Tagesspiegel); some media say 2006",
-            "zh": "2005 年 11 月 15 日开业（店主 Tarik Kara 对《每日镜报》说的；也有媒体说 2006）"
-          },
-          "ticket": {
-            "en": "Walk in",
-            "zh": "无需订位——直接去"
-          },
-          "backups": [
+          "mustOrder": [
             {
-              "name": "Curry 36 – original branch",
-              "hoursZh": "官网：每天 9:00–次日 5:00",
-              "lat": 52.4934924,
-              "lng": 13.3876866,
-              "website": "https://curry36.de/standorte/",
-              "placeId": "CURRY36_MEHRINGDAMM",
-              "note": {
-                "en": "15-min-cutoff fallback, ~1 min walk (same block)",
-                "zh": "15 分钟截止后的备选，步行约 1 分钟（同一街区）"
-              },
-              "founded": "1980",
-              "cuisine": {
-                "en": "Historic local",
-                "zh": "老字号本地菜"
-              },
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Currywurst ohne Darm",
-                    "zh": "无肠衣咖喱香肠"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Pommes rot-weiß",
-                    "zh": "红白酱薯条"
-                  }
-                }
-              ],
-              "mustOrderNote": {
-                "en": "Signature dish first; the others are the house classics",
-                "zh": "第一道是招牌，其余是店里经典"
-              },
-              "hours": {
-                "en": "Official site: daily 9:00–05:00 the next day",
-                "zh": "官网：每天 9:00–次日 5:00"
-              },
-              "nameEn": "Curry 36 – original branch",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Curry+Thirty+Six+Kreuzberg"
+              "text": {
+                "en": "Single-origin hot chocolate (Trinkschokolade)",
+                "zh": "单一产地热巧克力（Trinkschokolade）"
+              }
+            },
+            {
+              "text": {
+                "en": "Hand-picked pralines",
+                "zh": "手工挑选的夹心巧克力"
+              }
+            },
+            {
+              "text": {
+                "en": "Plantation chocolate bars",
+                "zh": "单一庄园巧克力排"
+              }
             }
           ],
+          "founded": "1918",
+          "cuisine": {
+            "en": "Chocolate house & café",
+            "zh": "巧克力屋与咖啡馆"
+          },
+          "ticket": {
+            "en": "Walk in; entry to the shop is free",
+            "zh": "直接去；商店免费进入"
+          },
           "transit": {
             "segments": [
               {
@@ -1874,9 +1821,9 @@
                   "zh": "步行"
                 },
                 "duration": "2 min",
-                "from": "Mustafa's",
-                "to": "U Mehringdamm",
-                "distanceM": 120
+                "from": "Rausch Schokoladenhaus",
+                "to": "U Stadtmitte (U2 / U6)",
+                "distanceM": 180
               },
               {
                 "mode": "metro",
@@ -1884,12 +1831,12 @@
                   "en": "Metro",
                   "zh": "地铁"
                 },
-                "duration": "5 min",
-                "line": "U7",
-                "direction": "Rudow",
-                "from": "Mehringdamm",
-                "to": "Hermannplatz",
-                "stops": 3,
+                "duration": "1 min",
+                "line": "U6",
+                "direction": "Alt-Mariendorf",
+                "from": "U Stadtmitte",
+                "to": "U Kochstr. (Checkpoint Charlie)",
+                "stops": 1,
                 "frequency": "every ~5 min"
               },
               {
@@ -1899,22 +1846,20 @@
                   "zh": "步行"
                 },
                 "duration": "2 min",
-                "from": "U Hermannplatz (U7)",
-                "to": "U Hermannplatz (U8)"
+                "from": "U Kochstr. (U6)",
+                "to": "U Kochstr. bus stop (M29)"
               },
               {
-                "mode": "metro",
+                "mode": "bus",
                 "label": {
-                  "en": "Metro",
-                  "zh": "地铁"
+                  "en": "Bus",
+                  "zh": "公交"
                 },
                 "duration": "6 min",
-                "line": "U8",
-                "direction": "Wittenau",
-                "from": "Hermannplatz",
-                "to": "Moritzplatz",
-                "stops": 3,
-                "frequency": "every ~5 min"
+                "line": "M29",
+                "from": "U Kochstr. (Checkpoint Charlie)",
+                "to": "U Moritzplatz",
+                "frequency": "VBB, Dec 25: M29 18:06 → 18:12"
               },
               {
                 "mode": "walk",
@@ -1922,16 +1867,75 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "3 min",
+                "duration": "4 min",
                 "from": "U Moritzplatz",
-                "to": "Max und Moritz (Oranienstr. 162)",
-                "distanceM": 250
+                "to": "Max und Moritz",
+                "distanceM": 305,
+                "note": {
+                  "en": "~18–20 min door to door; leaves ~5:50 PM and arrives well before the 6:30 PM table (VBB: leave Rausch 17:55 → Moritzplatz 18:12)",
+                  "zh": "门到门约 18–20 分钟；约 17:50 出发，18:30 订位前充裕到达（VBB：17:55 离开 Rausch → 18:12 到 Moritzplatz）"
+                }
               }
             ],
             "ticket": {
-              "en": "Berlin ABC ticket. The airport is zone C. BVG app, DB Navigator, or a station machine.",
-              "zh": "柏林 ABC 票，机场在 C 区。BVG、DB Navigator 或站内机器。"
-            }
+              "en": "Berlin AB ticket (city). BVG app, DB Navigator, or a station machine.",
+              "zh": "柏林 AB 票（市区）。BVG、DB Navigator 或站内机器。"
+            },
+            "alternative": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "2 min",
+                "from": "Rausch Schokoladenhaus",
+                "to": "U Stadtmitte (U2 / U6)",
+                "distanceM": 180
+              },
+              {
+                "mode": "metro",
+                "label": {
+                  "en": "Metro",
+                  "zh": "地铁"
+                },
+                "duration": "7 min",
+                "line": "U2",
+                "direction": "Pankow",
+                "from": "U Stadtmitte",
+                "to": "S+U Alexanderplatz",
+                "stops": 5,
+                "frequency": "every ~5 min"
+              },
+              {
+                "mode": "metro",
+                "label": {
+                  "en": "Metro",
+                  "zh": "地铁"
+                },
+                "duration": "5 min",
+                "line": "U8",
+                "direction": "Hermannstraße",
+                "from": "S+U Alexanderplatz",
+                "to": "U Moritzplatz",
+                "stops": 4,
+                "frequency": "every ~5–10 min",
+                "note": {
+                  "en": "~20 min door to door (VBB: U2 18:01 → Alexanderplatz 18:08, U8 18:13 → Moritzplatz 18:18)",
+                  "zh": "门到门约 20 分钟（VBB：U2 18:01 → Alexanderplatz 18:08，U8 18:13 → Moritzplatz 18:18）"
+                }
+              },
+              {
+                "mode": "taxi",
+                "label": {
+                  "en": "Taxi",
+                  "zh": "出租车"
+                },
+                "duration": "~10–12 min",
+                "from": "Rausch Schokoladenhaus",
+                "to": "Max und Moritz"
+              }
+            ]
           }
         },
         {
@@ -2000,7 +2004,7 @@
               "lat": 52.504253,
               "lng": 13.417862,
               "website": "https://henne-berlin.de/",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Alt-Berliner+Wirtshaus+Henne+Leuschnerdamm+25%2C+10999+Berlin",
+              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Alt-Berliner+Wirtshaus+Henne+Berlin",
               "placeId": "HENNE",
               "note": {
                 "en": "Backup for dinner 2026-12-25 · ~15 min walk",
@@ -2034,6 +2038,10 @@
               "mustOrderNote": {
                 "en": "Signature dish first; the others are the house classics",
                 "zh": "第一道是招牌，其余是店里经典"
+              },
+              "hours": {
+                "en": "Official site/menu: Tue–Sun from 17:00 (Dec 25 is a Friday; no separate holiday hours published; bookable by phone from 16:00)",
+                "zh": "官网/菜单：周二至周日 17 点起（Dec 25 周五；节日时间没另外公布，电话 16 点起可订）"
               }
             },
             {
@@ -2046,7 +2054,7 @@
               "lat": 52.5175872,
               "lng": 13.4058989,
               "website": "https://www.mutterhoppe.de/",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mutter+Hoppe+Rathausstra%C3%9Fe+21%2C+10178+Berlin",
+              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mutter+Hoppe+Berlin",
               "placeId": "MUTTERHOPPE",
               "note": {
                 "en": "Backup for dinner 2026-12-25 · ~10 min transit/walk",
@@ -2079,6 +2087,10 @@
               "mustOrderNote": {
                 "en": "Signature dish first; the others are the house classics",
                 "zh": "第一道是招牌，其余是店里经典"
+              },
+              "hours": {
+                "en": "Official site: Dec 25 evening has two seatings, 16:30–18:30 and 19:00–21:00 (reservation required)",
+                "zh": "官网：Dec 25 晚上 16:30–18:30 / 19:00–21:00 两个时段（要订）"
               }
             }
           ],
@@ -2152,48 +2164,7 @@
             "ticket": {
               "en": "Berlin ABC ticket. The airport is zone C. BVG app, DB Navigator, or a station machine.",
               "zh": "柏林 ABC 票，机场在 C 区。BVG、DB Navigator 或站内机器。"
-            },
-            "alternative": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "3 min",
-                "from": "Max und Moritz",
-                "to": "U Moritzplatz (bus)",
-                "distanceM": 200
-              },
-              {
-                "mode": "bus",
-                "label": {
-                  "en": "Bus",
-                  "zh": "公交"
-                },
-                "duration": "40 min",
-                "line": "M29",
-                "direction": "Roseneck",
-                "from": "U Moritzplatz",
-                "to": "U Adenauerplatz",
-                "stops": 22,
-                "frequency": "every ~10 min"
-              },
-              {
-                "mode": "bus",
-                "label": {
-                  "en": "Bus",
-                  "zh": "公交"
-                },
-                "duration": "9 min",
-                "line": "109",
-                "direction": "Jakob-Kaiser-Platz",
-                "from": "U Adenauerplatz",
-                "to": "Luisenplatz/Schloss Charlottenburg",
-                "stops": 5,
-                "frequency": "every ~10–20 min"
-              }
-            ]
+            }
           }
         },
         {
@@ -2215,8 +2186,8 @@
             "zh": "Market Dec 25 12:00–22:00 (published 2026 listing); palace exterior only"
           },
           "notes": {
-            "en": "Christmas market in front of the floodlit Baroque palace (40 min; palace interiors closed at night)",
-            "zh": "Christmas market in front of the floodlit Baroque palace (40 min; palace interiors closed at night)"
+            "en": "Christmas market in front of the floodlit Baroque palace (40 min; palace interiors closed at night).",
+            "zh": "灯光下的巴洛克宫殿前的圣诞市集（40 分钟；宫殿室内晚上关闭）。"
           },
           "mustSee": [
             {
@@ -2283,7 +2254,7 @@
         },
         {
           "type": "hotel",
-          "status": "confirmed",
+          "status": "tentative",
           "name": {
             "en": "Waldorf Astoria Berlin",
             "zh": "Waldorf Astoria Berlin"
@@ -2329,6 +2300,22 @@
         {
           "en": "Pickpocket hotspots: Christmas markets (Charlottenburg tonight) and the U7/U8 at Hermannplatz.",
           "zh": "扒手高发区：圣诞市集（今晚是夏洛滕堡）以及 Hermannplatz 的 U7/U8。"
+        },
+        {
+          "en": "v4.0.12: Jewish Museum Berlin is open Dec 25 but does not fit before its 5 PM last admission without cutting the Topography of Terror outdoor visit, so it goes on Dec 26.",
+          "zh": "v4.0.12：犹太博物馆 12 月 25 日开放，但要在 17:00 最晚入场前去就会压缩恐怖地形博物馆的户外参观，所以放在 12 月 26 日。"
+        },
+        {
+          "en": "v4.0.13 (as it happened): lunch at Zum Nußbaum skipped · Berliner Dom 12:00–1:30 PM · 1:30 PM walk directly from Berliner Dom to the Reichstag dome along Unter den Linden and past Brandenburg Gate (~2.0 km, 26–28 min, arrive ~1:58 PM for the 2:00 PM security check-in and the 2:15 PM booked slot). Everything from the Reichstag onwards unchanged.",
+          "zh": "v4.0.13（实际行程）：跳过 Zum Nußbaum 午餐 · 柏林大教堂 12:00–13:30 · 13:30 从柏林大教堂直接步行去国会大厦穹顶，沿菩提树下大街、经过勃兰登堡门（约 2.0 公里，26–28 分钟，约 13:58 到达，14:00 安检入场，14:15 已订时段）。国会大厦之后的行程不变。"
+        },
+        {
+          "en": "v4.0.14: Wax On removed completely from the Berlin itinerary (closed Dec 25–26). After dinner at Max und Moritz, the Charlottenburg Palace Christmas market is the only evening stop, then back to the hotel.",
+          "zh": "v4.0.14：Wax On 已从柏林行程中完全移除（12 月 25–26 日关闭）。Max und Moritz 晚饭后，晚上只去夏洛滕堡宫圣诞市集，然后回酒店。"
+        },
+        {
+          "en": "v4.0.15 (as it happened): Mustafa's Gemüse Kebap skipped · right after Checkpoint Charlie, Rausch Schokoladenhaus at Gendarmenmarkt ~5:00–5:50 PM (official holiday hours Dec 25: all areas 12:00–18:00) · then U Stadtmitte → U6 to Kochstr. → M29 to Moritzplatz → Max und Moritz, arrived on time for the 6:30 PM booked dinner.",
+          "zh": "v4.0.15（实际行程）：没去 Mustafa's 蔬菜烤肉卷 · 离开查理检查哨后去御林广场的 Rausch 巧克力屋，约 17:00–17:50（官网节日营业时间：12 月 25 日所有区域 12:00–18:00）· 然后 U Stadtmitte → U6 到 Kochstr. → M29 到 Moritzplatz → Max und Moritz，准时赶上 18:30 已订的晚餐。"
         }
       ]
     },
@@ -2336,8 +2323,8 @@
       "date": "2026-12-26",
       "weekday": "Sat",
       "title": {
-        "en": "Boxing Day · Wall Memorial, Berlin's oldest restaurant, Oberbaumbrücke + East Side Gallery, TV Tower, Nikolaiviertel, DDR Museum, Hackesche Höfe, ballroom dinner",
-        "zh": "Boxing Day · Wall Memorial, Berlin's oldest restaurant, Oberbaumbrücke + East Side Gallery, TV Tower, Nikolaiviertel, DDR Museum, Hackesche Höfe, ballroom dinner"
+        "en": "Boxing Day · Wall Memorial, Berlin's oldest restaurant, Jewish Museum Berlin (Shalechet), TV Tower, Nikolaiviertel, DDR Museum, Hackesche Höfe, dinner at Nante-Eck",
+        "zh": "节礼日 · 柏林墙纪念地、柏林最老的餐厅、柏林犹太博物馆（落叶）、电视塔、尼古拉区、东德博物馆、哈克庭院、Nante-Eck 晚餐"
       },
       "stops": [
         {
@@ -2578,8 +2565,8 @@
           "website": "https://zurletzteninstanz.com/",
           "placeId": "LETZTE_INSTANZ",
           "hours": {
-            "en": "Official winter hours: Fri–Sat 12:00–15:00 and from 17:30 (Dec 26 is a Saturday; holiday hours not posted – call to confirm)",
-            "zh": "冬季官网：周五周六 12:00–15:00，以及 17:30 起（12 月 26 日是周六）。节日时间还没公布"
+            "en": "Official: open Dec 25 and 26 from 12:00 (closed Dec 20–23 and Dec 31)",
+            "zh": "官网：12 月 25、26 日 12:00 起营业（12 月 20–23 日和 31 日休息）"
           },
           "notes": {
             "en": "Lunch: Berlin's oldest restaurant (1621)",
@@ -2619,46 +2606,6 @@
             "zh": "建议在官网提前订位（或早点直接去）"
           },
           "backups": [
-            {
-              "name": "Konnopke's Imbiß",
-              "nameEn": "Konnopke's Imbiss",
-              "area": "Prenzlauer Berg · Eberswalder Str.",
-              "areaZh": "Prenzlauer Berg · Eberswalder Str.",
-              "hoursZh": "官网：周二至周五 11–18，周六 12–18，周日周一休息（Dec 26 周六；节日时间没另外公布）",
-              "distanceZh": "🚋 M10 Bernauer Str.→Eberswalder Str. 3 站（约 8 分钟，从 Wall Memorial 直接过去）",
-              "lat": 52.540475,
-              "lng": 13.412219,
-              "website": "https://www.konnopke-imbiss.de/de",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Konnopke%27s+Imbi%C3%9F+Sch%C3%B6nhauser+Allee+44B%2C+10435+Berlin",
-              "placeId": "KONNOPKE",
-              "note": {
-                "en": "Backup for lunch 2026-12-26 · ~8 min transit/walk",
-                "zh": "Backup for lunch 2026-12-26 · ~8 min transit/walk"
-              },
-              "founded": "1930",
-              "cuisine": {
-                "en": "Historic local",
-                "zh": "老字号本地菜"
-              },
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Currywurst ohne Darm",
-                    "zh": "无肠衣咖喱香肠"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Pommes rot-weiß",
-                    "zh": "红白酱薯条"
-                  }
-                }
-              ],
-              "mustOrderNote": {
-                "en": "Signature dish first; the others are the house classics",
-                "zh": "第一道是招牌，其余是店里经典"
-              }
-            },
             {
               "name": "Zum Paddenwirt",
               "nameEn": "Zum Paddenwirt",
@@ -2716,7 +2663,7 @@
                 },
                 "duration": "6 min",
                 "from": "Zur letzten Instanz",
-                "to": "S+U Jannowitzbrücke",
+                "to": "Bus stop Jüdenstraße (bus 248)",
                 "distanceM": 450
               },
               {
@@ -2725,29 +2672,17 @@
                   "en": "Bus",
                   "zh": "公交"
                 },
-                "duration": "11 min",
-                "line": "300",
-                "direction": "S+U Warschauer Str.",
-                "from": "S+U Jannowitzbrücke",
-                "to": "S+U Warschauer Str.",
-                "stops": 7,
-                "frequency": "every 10–20 min"
-              },
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "5 min",
-                "from": "S+U Warschauer Str.",
-                "to": "Oberbaumbrücke (north end)",
-                "distanceM": 400
+                "duration": "6 min",
+                "from": "Jüdenstraße",
+                "to": "Jüdisches Museum",
+                "line": "248",
+                "direction": "S Südkreuz",
+                "frequency": "BVG, Dec 26: 13:08 → 13:14 (about every 20 min)"
               }
             ],
             "ticket": {
-              "en": "Berlin ABC ticket. The airport is zone C. BVG app, DB Navigator, or a station machine.",
-              "zh": "柏林 ABC 票，机场在 C 区。BVG、DB Navigator 或站内机器。"
+              "en": "Berlin AB ticket (city). BVG app, DB Navigator, or a station machine.",
+              "zh": "柏林 AB 票（市区）。BVG、DB Navigator 或站内机器。"
             },
             "alternative": [
               {
@@ -2756,24 +2691,33 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "6 min",
+                "duration": "1 min",
                 "from": "Zur letzten Instanz",
-                "to": "S+U Jannowitzbrücke",
-                "distanceM": 450
+                "to": "U Klosterstraße"
               },
               {
-                "mode": "train",
+                "mode": "metro",
                 "label": {
-                  "en": "Train",
-                  "zh": "火车"
+                  "en": "Metro",
+                  "zh": "地铁"
+                },
+                "duration": "7 min",
+                "from": "U Klosterstraße",
+                "to": "U Stadtmitte",
+                "line": "U2",
+                "direction": "Ruhleben / Theodor-Heuss-Platz"
+              },
+              {
+                "mode": "metro",
+                "label": {
+                  "en": "Metro",
+                  "zh": "地铁"
                 },
                 "duration": "2 min",
-                "line": "S5 / S7 / S9",
-                "direction": "east (Strausberg Nord / Ahrensfelde / Flughafen BER)",
-                "from": "Jannowitzbrücke",
-                "to": "Ostbahnhof",
-                "stops": 1,
-                "frequency": "every 3–5 min combined"
+                "from": "U Stadtmitte",
+                "to": "U Hallesches Tor",
+                "line": "U6",
+                "direction": "Alt-Mariendorf"
               },
               {
                 "mode": "walk",
@@ -2781,147 +2725,74 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "12 min",
-                "from": "S Ostbahnhof",
-                "to": "East Side Gallery",
-                "distanceM": 900
+                "duration": "8 min",
+                "from": "U Hallesches Tor",
+                "to": "Jüdisches Museum Berlin",
+                "distanceM": 659
               }
             ]
           }
         },
         {
           "type": "sight",
-          "status": "confirmed",
+          "status": "tentative",
           "name": {
-            "en": "Oberbaumbrücke (Spree bridge, Molecule Man view)",
-            "zh": "奥伯鲍姆桥"
+            "en": "Jewish Museum Berlin (Shalechet / Fallen Leaves)",
+            "zh": "柏林犹太博物馆（落叶）"
           },
-          "lat": 52.501729,
-          "lng": 13.445731,
-          "arrive": "1:25 PM",
-          "leave": "1:35 PM",
-          "website": "https://www.visitberlin.de/en/oberbaumbrucke",
-          "nativeName": "Oberbaumbrücke",
-          "placeId": "OBERBAUM",
+          "lat": 52.5022467,
+          "lng": 13.3951467,
+          "arrive": "~1:20 PM",
+          "leave": "~2:15 PM",
+          "website": "https://www.jmberlin.de/en/planning-your-visit",
+          "nativeName": "Jüdisches Museum Berlin",
+          "placeId": "JEWISH_MUSEUM",
           "hours": {
-            "en": "Outdoor",
-            "zh": "户外"
+            "en": "Official: Tue–Sun 10:00–18:00, last admission 17:00 · closed Mondays and Dec 24, 2026 · open Dec 25, 26 and 27",
+            "zh": "官网：周二至周日 10:00–18:00，最晚 17:00 入场 · 周一和 2026 年 12 月 24 日闭馆 · 12 月 25、26、27 日开放"
           },
           "notes": {
-            "en": "Photo stop on the red-brick double-deck bridge (10 min), view down the Spree to the Molecule Man",
-            "zh": "Photo stop on the red-brick double-deck bridge (10 min), view down the Spree to the Molecule Man"
+            "en": "Added in v4.0.12 in the slot freed by moving the East Side Gallery to Dec 24 (~55 min). Daniel Libeskind's building; go straight to the Memory Void for Menashe Kadishman's Shalechet (Fallen Leaves) – thousands of open-mouthed iron faces on the floor. Allow a short queue for the free time-slot ticket at the counter if you did not book online.",
+            "zh": "v4.0.12 新增，放在东边画廊移到 12 月 24 日后空出的时段（约 55 分钟）。丹尼尔·里伯斯金设计的建筑；直接去记忆之空看梅纳谢·卡迪什曼的《落叶》——地上成千上万张张着嘴的铁面孔。如果没有网上订，免费时段票在柜台可能要稍等。"
           },
           "mustSee": [
             {
               "text": {
-                "en": "Brick Gothic towers",
-                "zh": "红砖哥特塔楼"
+                "en": "Shalechet (Fallen Leaves) by Menashe Kadishman in the Memory Void",
+                "zh": "记忆之空中梅纳谢·卡迪什曼的《落叶》"
               }
             },
             {
               "text": {
-                "en": "U1 viaduct",
-                "zh": "U1 高架桥"
+                "en": "Libeskind building: Holocaust Tower and Garden of Exile",
+                "zh": "里伯斯金建筑：大屠杀塔和流亡花园"
               }
             },
             {
               "text": {
-                "en": "Molecule Man view",
-                "zh": "分子人雕塑远景"
+                "en": "Core exhibition on Jewish history in Germany",
+                "zh": "德国犹太人历史常设展"
               }
             }
           ],
           "ticket": {
-            "en": "Free – no ticket needed",
-            "zh": "免费，无需门票"
+            "en": "Core exhibition free for everyone; a free time-slot ticket is recommended online or at the counter. Temporary exhibitions in the Old Building cost extra.",
+            "zh": "常设展对所有人免费；建议在网上或柜台领取免费时段票。老馆的特展另外收费。"
           },
           "transit": {
             "segments": [
               {
-                "mode": "walk",
+                "mode": "bus",
                 "label": {
-                  "en": "Walk",
-                  "zh": "步行"
+                  "en": "Bus",
+                  "zh": "公交"
                 },
-                "duration": "2 min",
-                "from": "Oberbaumbrücke",
-                "to": "East Side Gallery (south-east end, Mühlenstraße)",
-                "distanceM": 150
-              }
-            ]
-          }
-        },
-        {
-          "type": "sight",
-          "status": "confirmed",
-          "name": {
-            "en": "East Side Gallery",
-            "zh": "东边画廊"
-          },
-          "lat": 52.504454,
-          "lng": 13.440839,
-          "arrive": "1:37 PM",
-          "leave": "2:30 PM",
-          "website": "https://www.stiftung-berliner-mauer.de/en/east-side-gallery",
-          "placeId": "EAST_SIDE_GALLERY",
-          "hours": {
-            "en": "Open-air 24h",
-            "zh": "露天，全天"
-          },
-          "notes": {
-            "en": "East Side Gallery – walk the 1.3 km wall north-west from Oberbaumbrücke to Ostbahnhof (~55 min)",
-            "zh": "East Side Gallery – walk the 1.3 km wall north-west from Oberbaumbrücke to Ostbahnhof (~55 min)"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Longest surviving stretch of the Berlin Wall, painted murals",
-                "zh": "现存最长的柏林墙及壁画"
-              }
-            },
-            {
-              "text": {
-                "en": "Brezhnev–Honecker 'Fraternal Kiss' mural",
-                "zh": "勃列日涅夫与昂纳克「兄弟之吻」壁画"
-              }
-            },
-            {
-              "text": {
-                "en": "'Trabant breaking through the Wall' mural",
-                "zh": "「卫星牌汽车冲破柏林墙」壁画"
-              }
-            }
-          ],
-          "ticket": {
-            "en": "Free – no ticket needed",
-            "zh": "免费，无需门票"
-          },
-          "transit": {
-            "segments": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "4 min",
-                "from": "East Side Gallery north end",
-                "to": "S Ostbahnhof",
-                "distanceM": 300
-              },
-              {
-                "mode": "train",
-                "label": {
-                  "en": "Train",
-                  "zh": "火车"
-                },
-                "duration": "4 min",
-                "line": "S7 / S3 / S5",
-                "direction": "Potsdam / Spandau / Westkreuz",
-                "from": "Ostbahnhof",
-                "to": "Alexanderplatz",
-                "stops": 2,
-                "frequency": "S3/S5/S7/S9 combined every ~3–5 min (each line every 10–20 min)"
+                "duration": "8 min",
+                "from": "Jüdisches Museum",
+                "to": "S+U Alexanderplatz (Grunerstraße)",
+                "line": "248",
+                "direction": "S+U Alexanderplatz",
+                "frequency": "BVG, Dec 26: 14:30 → 14:38 (about every 20 min)"
               },
               {
                 "mode": "walk",
@@ -2936,9 +2807,46 @@
               }
             ],
             "ticket": {
-              "en": "Berlin ABC ticket. The airport is zone C. BVG app, DB Navigator, or a station machine.",
-              "zh": "柏林 ABC 票，机场在 C 区。BVG、DB Navigator 或站内机器。"
-            }
+              "en": "Berlin AB ticket (city). BVG app, DB Navigator, or a station machine.",
+              "zh": "柏林 AB 票（市区）。BVG、DB Navigator 或站内机器。"
+            },
+            "alternative": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "10 min",
+                "from": "Jüdisches Museum",
+                "to": "U Kochstraße (Checkpoint Charlie)",
+                "distanceM": 772
+              },
+              {
+                "mode": "metro",
+                "label": {
+                  "en": "Metro",
+                  "zh": "地铁"
+                },
+                "duration": "4 min",
+                "from": "U Kochstraße",
+                "to": "S+U Friedrichstraße",
+                "line": "U6",
+                "direction": "Kurt-Schumacher-Platz"
+              },
+              {
+                "mode": "train",
+                "label": {
+                  "en": "Train",
+                  "zh": "火车"
+                },
+                "duration": "2 min",
+                "from": "S+U Friedrichstraße",
+                "to": "S+U Alexanderplatz",
+                "line": "S-Bahn",
+                "direction": "eastbound"
+              }
+            ]
           }
         },
         {
@@ -3136,7 +3044,7 @@
         },
         {
           "type": "sight",
-          "status": "confirmed",
+          "status": "tentative",
           "name": {
             "en": "Hackesche Höfe (Art Nouveau courtyards)",
             "zh": "哈克庭院"
@@ -3182,14 +3090,44 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "29 min",
+                "duration": "22 min",
                 "from": "Hackesche Höfe",
-                "to": "Prater Gaststätte",
-                "distanceM": 2147,
+                "to": "Nante-Eck (Unter den Linden)",
+                "distanceM": 1633,
                 "note": {
-                  "en": "foot routing (OSRM foot profile, routing.openstreetmap.de) + street names via OSM Nominatim",
-                  "zh": "步行路线（OSRM 步行模式，routing.openstreetmap.de）+ OSM Nominatim 街道名"
+                  "en": "via the Spree and the Forum Fridericianum / Bebelplatz",
+                  "zh": "经过施普雷河和腓特烈广场／倍倍尔广场"
                 }
+              }
+            ],
+            "ticket": {
+              "en": "Berlin AB ticket (city). BVG app, DB Navigator, or a station machine.",
+              "zh": "柏林 AB 票（市区）。BVG、DB Navigator 或站内机器。"
+            },
+            "alternative": [
+              {
+                "mode": "train",
+                "label": {
+                  "en": "Train",
+                  "zh": "火车"
+                },
+                "duration": "2 min",
+                "from": "S Hackescher Markt",
+                "to": "S+U Friedrichstraße",
+                "line": "S3 / S5 / S7 / S9",
+                "direction": "westbound",
+                "frequency": "every ~3–5 min combined"
+              },
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "8 min",
+                "from": "S+U Friedrichstraße",
+                "to": "Nante-Eck",
+                "distanceM": 551
               }
             ]
           }
@@ -3198,73 +3136,113 @@
           "type": "restaurant",
           "status": "tentative",
           "name": {
-            "en": "Prater (restaurant)",
-            "zh": "Prater (restaurant)"
+            "en": "Nante-Eck (Unter den Linden)",
+            "zh": "Nante-Eck（菩提树下大街）"
           },
-          "lat": 52.540245,
-          "lng": 13.409511,
+          "lat": 52.51721,
+          "lng": 13.38705,
           "arrive": "6:30 PM",
           "leave": "~8:00 PM",
-          "website": "https://www.pratergarten.de/gaststaette",
-          "nativeName": "Prater Gaststätte",
-          "placeId": "PRATER",
+          "website": "https://www.nante-eck.de/",
+          "nativeName": "Nante-Eck",
+          "placeId": "NANTE_ECK",
           "hours": {
-            "en": "Official: Mon–Sat from 17:00, winter goose menu (Dec 26 is a Saturday; holiday hours not separately published) · cash only",
-            "zh": "Official: Mon–Sat from 17:00, winter goose menu (Dec 26 is a Saturday; holiday hours not separately published) · cash only"
+            "en": "Official: closed Dec 24, open again daily from Dec 25, 11:30–23:30, hot food until 22:00 – open Dec 26",
+            "zh": "官网：12 月 24 日休息，12 月 25 日起每天 11:30–23:30，热菜供应到 22:00——12 月 26 日营业"
           },
           "notes": {
-            "en": "Dinner in Berlin's oldest beer-garden house (1837) – winter goose menu, Berlin classics; cash only",
-            "zh": "Dinner in Berlin's oldest beer-garden house (1837) – winter goose menu, Berlin classics; cash only"
+            "en": "Dinner (v4.0.12): replaces Prater, whose official site says the restaurant is closed at Christmas. Altberliner tavern on Unter den Linden with Berlin classics; not reserved – reserve on the official site or walk in.",
+            "zh": "晚餐（v4.0.12）：替换 Prater——Prater 官网写明圣诞期间餐厅休息。菩提树下大街的老柏林酒馆，柏林经典菜；尚未订位——在官网订或直接去。"
           },
           "mustOrder": [
             {
               "text": {
-                "en": "Gänsekeule mit Rotkohl",
-                "zh": "烤鹅腿配紫甘蓝"
+                "en": "Berliner Eisbein",
+                "zh": "柏林咸猪肘"
               }
             },
             {
               "text": {
-                "en": "Kassler mit Sauerkraut",
-                "zh": "烟熏猪排配酸菜"
+                "en": "Königsberger Klopse",
+                "zh": "柯尼斯堡白酱肉丸"
               }
             },
             {
               "text": {
-                "en": "Prater Hell (house lager)",
-                "zh": "Prater Hell 自家淡啤"
+                "en": "Berliner Weisse",
+                "zh": "柏林白啤"
               }
             }
           ],
-          "founded": "1837",
           "cuisine": {
-            "en": "Historic local",
-            "zh": "老字号本地菜"
-          },
-          "mustOrderNote": {
-            "en": "Cash only; winter goose menu",
-            "zh": "只收现金；冬季烤鹅菜单"
-          },
-          "ticket": {
-            "en": "Reserve ahead on the official site (or walk in early)",
-            "zh": "建议在官网提前订位（或早点直接去）"
+            "en": "Local, newer house",
+            "zh": "本地菜，开业较晚"
           },
           "backups": [
+            {
+              "name": "Tiergarten-Quelle",
+              "nameEn": "Tiergarten-Quelle",
+              "area": "Tiergarten · S Tiergarten arches",
+              "areaZh": "蒂尔加滕 · S Tiergarten 高架桥拱下",
+              "hours": {
+                "en": "Official: public holidays from 14:00, kitchen until 22:00 (Dec 26 is a public holiday)",
+                "zh": "官网：法定假日 14:00 起，厨房 22:00 停"
+              },
+              "hoursZh": "官网：法定假日 14:00 起，厨房 22:00 停",
+              "distanceZh": "🚶 约 25 分钟，或 🚈 S Friedrichstraße → S Tiergarten（回酒店方向）",
+              "website": "https://www.tiergartenquelle.de/",
+              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tiergarten-Quelle+Berlin",
+              "placeId": "TIERGARTENQUELLE",
+              "note": {
+                "en": "Backup for dinner 2026-12-26 · reserve on the official site",
+                "zh": "12 月 26 日晚餐备选 · 在官网订位"
+              },
+              "cuisine": {
+                "en": "Berlin pub food (Berliner Hausmannskost) in the S-Bahn arches",
+                "zh": "S-Bahn 高架桥拱下的柏林家常菜"
+              },
+              "mustOrder": [
+                {
+                  "text": {
+                    "en": "Berliner Riesen-Eisbein",
+                    "zh": "柏林大份咸猪肘"
+                  }
+                },
+                {
+                  "text": {
+                    "en": "Königsberger Klopse vom Kalb",
+                    "zh": "小牛肉柯尼斯堡肉丸"
+                  }
+                },
+                {
+                  "text": {
+                    "en": "Knusprige Schweinshaxe mit Sauerkraut",
+                    "zh": "香脆烤猪肘配酸菜"
+                  }
+                }
+              ],
+              "mustOrderNote": {
+                "en": "Signature dish first; the others are the house classics",
+                "zh": "第一道是招牌，其余是店里经典"
+              }
+            },
             {
               "name": "Zum Schusterjungen",
               "nameEn": "Zum Schusterjungen",
               "area": "Prenzlauer Berg · Eberswalder Str.",
               "areaZh": "Prenzlauer Berg · Eberswalder Str.",
-              "hoursZh": "官网：每天 12–24（节日没另外公布）· 现金",
-              "distanceZh": "🚶 3 分钟（Danziger Str. 9）",
-              "lat": 52.540892,
-              "lng": 13.414042,
+              "hours": {
+                "en": "Daily 12:00–24:00 (listings); holiday hours not published – call ahead · cash",
+                "zh": "每天 12:00–24:00（黄页）；节日时间未公布——先打电话 · 现金"
+              },
+              "hoursZh": "每天 12–24（节日时间没公布——先打电话）· 现金",
+              "distanceZh": "🚇 从市中心坐 U2 往 Pankow 方向到 Eberswalder Str.（比原来的 Prater 稍远）",
               "website": "https://zumschusterjungen.eatbu.com/",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Zum+Schusterjungen+Danziger+Stra%C3%9Fe+9%2C+10435+Berlin",
+              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Zum+Schusterjungen+Berlin",
               "placeId": "SCHUSTERJUNGE",
               "note": {
-                "en": "Backup for dinner 2026-12-26 · ~3 min walk",
-                "zh": "Backup for dinner 2026-12-26 · ~3 min walk"
+                "en": "Backup for dinner 2026-12-26 · holiday hours not confirmed",
+                "zh": "12 月 26 日晚餐备选 · 节日时间未确认"
               },
               "cuisine": {
                 "en": "Historic local",
@@ -3294,54 +3272,12 @@
                 "en": "Signature dish first; the others are the house classics",
                 "zh": "第一道是招牌，其余是店里经典"
               }
-            },
-            {
-              "name": "Metzer Eck",
-              "nameEn": "Metzer Eck",
-              "area": "Prenzlauer Berg · Metzer Str.",
-              "areaZh": "Prenzlauer Berg · Metzer Str.",
-              "hoursZh": "官网：周六 18–24 点，厨房到 22 点（Dec 26 周六；节日没另外公布）",
-              "distanceZh": "🚋 M10 2 站 或 🚶 15 分钟",
-              "lat": 52.531783,
-              "lng": 13.416215,
-              "website": "https://www.metzer-eck.de/",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Metzer+Eck+Metzer+Stra%C3%9Fe+33%2C+10405+Berlin",
-              "placeId": "METZER_ECK",
-              "note": {
-                "en": "Backup for dinner 2026-12-26 · ~15 min transit/walk",
-                "zh": "Backup for dinner 2026-12-26 · ~15 min transit/walk"
-              },
-              "founded": "1913",
-              "cuisine": {
-                "en": "Historic local",
-                "zh": "老字号本地菜"
-              },
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Soljanka",
-                    "zh": "东德酸辣汤"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Bouletten mit Bratkartoffeln",
-                    "zh": "柏林肉饼配煎土豆"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Berliner Kindl vom Fass",
-                    "zh": "Berliner Kindl 生啤"
-                  }
-                }
-              ],
-              "mustOrderNote": {
-                "en": "Signature dish first; the others are the house classics",
-                "zh": "第一道是招牌，其余是店里经典"
-              }
             }
           ],
+          "ticket": {
+            "en": "Reserve on the official site or walk in",
+            "zh": "在官网订位或直接去"
+          },
           "transit": {
             "segments": [
               {
@@ -3350,24 +3286,23 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "3 min",
-                "from": "Prater",
-                "to": "U Eberswalder Str.",
-                "distanceM": 250
+                "duration": "8 min",
+                "from": "Nante-Eck",
+                "to": "S+U Friedrichstraße",
+                "distanceM": 551
               },
               {
-                "mode": "metro",
+                "mode": "train",
                 "label": {
-                  "en": "Metro",
-                  "zh": "地铁"
+                  "en": "Train",
+                  "zh": "火车"
                 },
-                "duration": "28 min",
-                "line": "U2",
-                "direction": "Ruhleben",
-                "from": "U Eberswalder Str.",
+                "duration": "9 min",
+                "from": "S+U Friedrichstraße",
                 "to": "S+U Zoologischer Garten",
-                "stops": 16,
-                "frequency": "every 5–10 min"
+                "line": "S3 / S5 / S7 / S9",
+                "direction": "Spandau / Westkreuz / Potsdam",
+                "frequency": "every ~3–5 min combined (BVG Dec 26: S5 20:02 → 20:10, S7 20:04 → 20:13)"
               },
               {
                 "mode": "walk",
@@ -3378,18 +3313,33 @@
                 "duration": "4 min",
                 "from": "S+U Zoologischer Garten",
                 "to": "Waldorf Astoria Berlin",
-                "distanceM": 300
+                "distanceM": 255
               }
             ],
             "ticket": {
-              "en": "Berlin ABC ticket. The airport is zone C. BVG app, DB Navigator, or a station machine.",
-              "zh": "柏林 ABC 票，机场在 C 区。BVG、DB Navigator 或站内机器。"
-            }
+              "en": "Berlin AB ticket (city). BVG app, DB Navigator, or a station machine.",
+              "zh": "柏林 AB 票（市区）。BVG、DB Navigator 或站内机器。"
+            },
+            "alternative": [
+              {
+                "mode": "bus",
+                "label": {
+                  "en": "Bus",
+                  "zh": "公交"
+                },
+                "duration": "21 min",
+                "from": "U Unter den Linden",
+                "to": "S+U Zoologischer Garten",
+                "line": "100",
+                "direction": "S+U Zoologischer Garten",
+                "frequency": "every ~10 min"
+              }
+            ]
           }
         },
         {
           "type": "hotel",
-          "status": "confirmed",
+          "status": "tentative",
           "name": {
             "en": "Waldorf Astoria Berlin",
             "zh": "Waldorf Astoria Berlin"
@@ -3409,16 +3359,24 @@
       ],
       "notes": [
         {
-          "en": "v4.0.1: Hackesche Höfe → Prater on foot (29 min through the Spandauer Vorstadt and Zionskirchplatz) · dinner table now 6:30 PM.",
-          "zh": "v4.0.1: Hackesche Höfe → Prater on foot (29 min through the Spandauer Vorstadt and Zionskirchplatz) · dinner table now 6:30 PM."
+          "en": "v4.0.1: Hackesche Höfe → dinner on foot · dinner table 6:30 PM.",
+          "zh": "v4.0.1：从哈克庭院步行去吃晚饭 · 晚餐 18:30。"
         },
         {
-          "en": "v4.0.9: Zur letzten Instanz (lunch) and Prater (dinner) are not reserved – both still tentative · goose is on both official menus (reduced supply this season after the bird flu).",
-          "zh": "v4.0.9：Zur letzten Instanz（午饭）和 Prater（晚饭）尚未预订——都还是暂定 · 两家官网菜单上都有鹅（本季受禽流感影响供应减少）。"
+          "en": "v4.0.9: Zur letzten Instanz (lunch) is not reserved – still tentative.",
+          "zh": "v4.0.9：Zur letzten Instanz（午饭）尚未预订——仍是暂定。"
         },
         {
           "en": "Berliner Dom (not on today's plan – visited Dec 25): the reviewer reports a 15:00 close on Dec 26 · the Dom's December calendar was not yet published on Nov 20 – unverified.",
           "zh": "柏林大教堂（不在今天的计划里——12 月 25 日参观）：审查意见说 12 月 26 日 15:00 关门 · 11 月 20 日大教堂尚未公布 12 月日程——未核实。"
+        },
+        {
+          "en": "v4.0.12: East Side Gallery and Oberbaumbrücke moved to Dec 24 afternoon. The freed 1:00–2:45 PM slot goes to the Jewish Museum Berlin (Shalechet / Fallen Leaves): bus 248 from Jüdenstraße ~13:08 → museum ~1:20–2:15 PM, bus 248 14:30 → Alexanderplatz 14:38 → TV Tower ~2:43 PM for the booked 3:00 PM slot.",
+          "zh": "v4.0.12：东边画廊和奥伯鲍姆桥移到 12 月 24 日下午。空出的 13:00–14:45 给柏林犹太博物馆（落叶）：从 Jüdenstraße 坐 248 路公交约 13:08 → 博物馆约 13:20–14:15，坐 248 路 14:30 → 14:38 到亚历山大广场 → 约 14:43 到电视塔，赶已订的 15:00 时段。"
+        },
+        {
+          "en": "v4.0.12 holiday-hours audit: Prater Gaststätte's official site says it is closed at Christmas – dinner moves to Nante-Eck (officially open daily from Dec 25). Konnopke's Imbiss is officially closed Dec 24–27 – removed as a lunch backup. Wall Memorial indoor centres are open Dec 26 (closed Dec 24 and 25).",
+          "zh": "v4.0.12 节日营业时间核查：Prater 餐厅官网写明圣诞期间休息——晚餐改为 Nante-Eck（官网：12 月 25 日起每天营业）。Konnopke's Imbiss 官网写明 12 月 24–27 日休息——从午餐备选中移除。柏林墙纪念地室内馆 12 月 26 日开放（24、25 日关闭）。"
         }
       ]
     },
@@ -4189,8 +4147,8 @@
           "zh": "v4.0.9（审查）：机场快线改为 17:22 → 17:45 到 BER（备选 17:37 → 18:00）。要保留 13:00 进宫，必须 12:11 前离开胜利柱，并路过（不停下）贝尔维尤宫——胜利柱到 S Bellevue 约 1.0 公里。备选是 13:15/13:30 入场——由本人决定（门票未买）。"
         },
         {
-          "en": "Holocaust Memorial information centre: closed Dec 24–26, OPEN Dec 27 10:00–18:00 (last entry 17:15) – not in today's plan · an option only if the IREC service is off.",
-          "zh": "欧洲被害犹太人纪念碑信息中心：12 月 24–26 日关闭，12 月 27 日 10:00–18:00 开放（最晚 17:15 入场）——不在今天计划里 · 只有 IREC 礼拜取消时才考虑。"
+          "en": "Holocaust Memorial information centre: closed Dec 24–26, listed as closed Dec 24–26 (Dec 27 not separately confirmed; special opening day Dec 28) – not in today's plan · an option only if the IREC service is off.",
+          "zh": "欧洲被害犹太人纪念碑信息中心：12 月 24–26 日关闭（12 月 27 日未单独确认；12 月 28 日特别开放）——不在今天计划里 · 只有 IREC 礼拜取消时才考虑。"
         },
         {
           "en": "Pickpocket hotspot: Breitscheidplatz market at dusk.",
