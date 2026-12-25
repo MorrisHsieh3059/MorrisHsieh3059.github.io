@@ -1,6 +1,6 @@
 {
   "id": "brussels",
-  "version": "v4.0.15",
+  "version": "v4.0.16",
   "draft": true,
   "country": {
     "en": "Belgium",
@@ -567,7 +567,7 @@
         },
         {
           "en": "Dinner backups: Le Marmiton (Galerie de la Reine, 2 min · Mon–Fri 18–22:30) · Au Vieux Saint Martin (Sablon, 12 min · kitchen to 23:00 – use if the flight is late).",
-          "zh": "Dinner backups: Le Marmiton (Galerie de la Reine, 2 min · Mon–Fri 18–22:30) · Au Vieux Saint Martin (Sablon, 12 min · kitchen to 23:00 – use if the flight is late)."
+          "zh": "晚餐备选：Le Marmiton（Galerie de la Reine，2 分钟 · 周一至周五 18:00–22:30）· Au Vieux Saint Martin（萨布隆，12 分钟 · 厨房营业到 23:00——航班晚点时用）。"
         }
       ],
       "inbound": {
@@ -2150,16 +2150,16 @@
           "zh": "跨年夜天黑后留在市中心和上城。Molenbeek、Anderlecht、Schaerbeek 别去。"
         },
         {
-          "en": "v4.0.2: NYE evening = Sainte-Catherine market to 5:55 PM → La Taverne du Passage first sitting 6:15–~8:30 PM → Grand-Place by night (no light show on Dec 31) → Mont des Arts night view → metro to the Atomium (~10 PM) → midnight fireworks → metro back ~12:35–1:00 AM, at the hotel ~1:15–1:30 AM.",
-          "zh": "v4.0.2: NYE evening = Sainte-Catherine market to 5:55 PM → La Taverne du Passage first sitting 6:15–~8:30 PM → Grand-Place by night (no light show on Dec 31) → Mont des Arts night view → metro to the Atomium (~10 PM) → midnight fireworks → metro back ~12:35–1:00 AM, at the hotel ~1:15–1:30 AM."
+          "en": "No sound-and-light show on the Grand-Place on Dec 31 (it runs on other Winter Wonders nights).",
+          "zh": "12 月 31 日大广场没有灯光秀（其他冬季奇遇夜才有）。"
         },
         {
-          "en": "v4.0.3: Magritte + Old Masters combo 1:30 PM (museums close 3 PM on Dec 31 – verified on). Lunch shortened to 12:15–1:10 · afternoon Place Royale → Sablon → Notre-Dame de la Chapelle (Bruegel's grave, before its 4 PM closing) → Marolles lift → Palace of Justice sunset → walk to Sainte-Catherine 5:17. The daytime Mont des Arts stop is now walked through on the way to the museum (night visit 9:08 PM stays).",
-          "zh": "v4.0.3: Magritte + Old Masters combo 1:30 PM (museums close 3 PM on Dec 31 – verified on). Lunch shortened to 12:15–1:10 · afternoon Place Royale → Sablon → Notre-Dame de la Chapelle (Bruegel's grave, before its 4 PM closing) → Marolles lift → Palace of Justice sunset → walk to Sainte-Catherine 5:17. The daytime Mont des Arts stop is now walked through on the way to the museum (night visit 9:08 PM stays)."
+          "en": "On Dec 31 the Royal Museums of Fine Arts (Magritte + Old Masters) close at 3 PM, and Notre-Dame de la Chapelle (Bruegel's grave) closes at 4 PM.",
+          "zh": "12 月 31 日比利时皇家美术馆（马格利特博物馆 + 古代大师博物馆）15:00 闭馆，小教堂圣母院（布鲁盖尔墓）16:00 关门。"
         },
         {
-          "en": "v4.0.11: Boulevard de Waterloo (Hermès, Gucci, Loro Piana, Brunello Cucinelli) is only a backup if a size was sold out in Vienna – Dec 31 is fully planned, so do not count on it.",
-          "zh": "v4.0.11：滑铁卢大道（Hermès、Gucci、Loro Piana、Brunello Cucinelli）只在维也纳尺码售罄时作为备选——12 月 31 日行程已排满，不要指望它。"
+          "en": "Boulevard de Waterloo (Hermès, Gucci, Loro Piana, Brunello Cucinelli) is only a backup if a size was sold out in Vienna – Dec 31 is fully planned, so do not count on it.",
+          "zh": "滑铁卢大道（Hermès、Gucci、Loro Piana、Brunello Cucinelli）只在维也纳尺码售罄时作为备选——12 月 31 日行程已排满，不要指望它。"
         }
       ]
     },
@@ -2257,8 +2257,8 @@
           "zh": "1 月 1 日上午商店、博物馆、餐厅大多不开。这天早上不安排景点。"
         },
         {
-          "en": "v4.0.11: EU VAT refund – BRU is the last EU departure, so Tax-Free forms (Global Blue / Planet) from Vienna purchases are validated at Belgian Customs at Brussels Airport on Jan 1. Bring the passport and the goods.",
-          "zh": "v4.0.11：欧盟增值税退税——BRU 是离开欧盟的最后一站，所以维也纳购物的退税单（Global Blue / Planet）于 1 月 1 日在布鲁塞尔机场的比利时海关盖章。带上护照和商品。"
+          "en": "EU VAT refund – BRU is the last EU departure, so Tax-Free forms (Global Blue / Planet) from Vienna purchases are validated at Belgian Customs at Brussels Airport on Jan 1. Bring the passport and the goods.",
+          "zh": "欧盟增值税退税——BRU 是离开欧盟的最后一站，所以维也纳购物的退税单（Global Blue / Planet）于 1 月 1 日在布鲁塞尔机场的比利时海关盖章。带上护照和商品。"
         }
       ]
     }

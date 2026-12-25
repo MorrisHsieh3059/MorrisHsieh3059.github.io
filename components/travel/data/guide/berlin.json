@@ -1,6 +1,6 @@
 {
   "id": "berlin",
-  "version": "v4.0.15",
+  "version": "v4.0.16",
   "draft": true,
   "country": {
     "en": "Germany",
@@ -229,8 +229,8 @@
             "zh": "露天，每天 24 小时可进入（柏林博物馆门户网站，2026 年 12 月）· 日落约 15:55"
           },
           "notes": {
-            "en": "Moved from Dec 26 to Dec 24 (v4.0.12, traveler's request): The Fraternal Kiss at dusk, just before sunset (~3:55 PM). About 12 min here, then walk east to the Oberbaumbrücke.",
-            "zh": "从 12 月 26 日移到 12 月 24 日（v4.0.12，按要求）：黄昏、日落（约 15:55）前看兄弟之吻。停留约 12 分钟，然后向东走到奥伯鲍姆桥。"
+            "en": "See the Fraternal Kiss at dusk, just before sunset (~3:55 PM). About 12 min here, then walk east to the Oberbaumbrücke.",
+            "zh": "黄昏、日落（约 15:55）前看兄弟之吻。停留约 12 分钟，然后向东走到奥伯鲍姆桥。"
           },
           "mustSee": [
             {
@@ -291,8 +291,8 @@
             "zh": "户外"
           },
           "notes": {
-            "en": "Moved from Dec 26 to Dec 24 (v4.0.12): 5-min photo stop on the red-brick double-deck bridge right at the east end of the gallery, view down the Spree to the Molecule Man. Leave by ~4:07 PM for the 4:30 PM dinner.",
-            "zh": "从 12 月 26 日移到 12 月 24 日（v4.0.12）：画廊东端的红砖双层桥，拍照 5 分钟，沿施普雷河看分子人雕塑。为了 16:30 的晚餐，最晚约 16:07 离开。"
+            "en": "5-min photo stop on the red-brick double-deck bridge right at the east end of the gallery, view down the Spree to the Molecule Man. Leave by ~4:07 PM for the 4:30 PM dinner.",
+            "zh": "画廊东端的红砖双层桥，拍照 5 分钟，沿施普雷河看分子人雕塑。为了 16:30 的晚餐，最晚约 16:07 离开。"
           },
           "mustSee": [
             {
@@ -1175,44 +1175,16 @@
           "zh": "12 月 24 日的经典：趁最后一点日光看东边画廊（兄弟之吻）和奥伯鲍姆桥，晚饭后走亮灯的米特区——倍倍尔广场、菩提树下大街、勃兰登堡门、国会大厦（外观）、犹太人纪念碑。都在户外，平安夜开放。"
         },
         {
-          "en": "Closed Dec 24: state museums (Museum Island), Reichstag dome, Holocaust Memorial information centre, Berliner Dom for sightseeing (services only), KaDeWe and shops after 2 PM. U-Bahn runs all night Dec 23/24–27/28.",
-          "zh": "12 月 24 日关闭：国立博物馆（博物馆岛）、国会大厦穹顶、纪念碑信息中心、柏林大教堂的参观（只有礼拜）、KaDeWe 和 14:00 后的商店。地铁从 23/24 日通宵到 27/28 日。"
-        },
-        {
-          "en": "(superseded by v4.0.15 – there was a hotel stop to freshen up before Breitscheidplatz) (superseded by v4.0.9) No hotel rest stops: after the 2:39 PM bag drop (hotel first, then Curry 36) the traveler is out until he returns to sleep after Midnight Mass (~12:45 AM).",
-          "zh": "（已被 v4.0.15 取代——去 Breitscheidplatz 前回酒店整理过）（已被 v4.0.9 取代）不回酒店休息：14:39 放完行李后（先去酒店，再去 Curry 36）一直在外面，午夜弥撒后（约 00:45）才回酒店睡觉。"
-        },
-        {
-          "en": "v4.0: dinner moved to 4:30 PM (the only Christmas Eve slot left). Lutter & Wegner (1811) kept after re-check: it is the historic Berlin house that is confirmed open Dec 24 with a Christmas menu · Nante-Eck and Dicke Wirtin are closed Dec 24, Augustiner is Bavarian, Dieselhaus is modern, and Zur letzten Instanz (Dec 26 lunch already) has not published Christmas Eve hours.",
-          "zh": "v4.0: dinner moved to 4:30 PM (the only Christmas Eve slot left). Lutter & Wegner (1811) kept after re-check: it is the historic Berlin house that is confirmed open Dec 24 with a Christmas menu · Nante-Eck and Dicke Wirtin are closed Dec 24, Augustiner is Bavarian, Dieselhaus is modern, and Zur letzten Instanz (Dec 26 lunch already) has not published Christmas Eve hours."
-        },
-        {
-          "en": "(superseded by v4.0.9) v4.0.7 (traveler's request): hotel FIRST to drop the luggage, then Curry 36 – BER → Zoo → Waldorf 2:39 → Curry 36 2:49–3:00 → bus 100 from the Zoo station 3:03 → Reichstag 3:23 · everything after unchanged (L&W 4:30).",
-          "zh": "（已被 v4.0.9 取代）v4.0.7（按要求）：先去酒店放行李，再去 Curry 36——BER → Zoo → Waldorf 14:39 → Curry 36 14:49–15:00 → 15:03 从动物园站坐 100 路公交 → 15:23 国会大厦 · 之后不变（L&W 16:30）。"
-        },
-        {
-          "en": "v4.0.9 (review): planned around the 14:16 airport express (hotel ~2:55 PM) with ~10% buffer on every walk · no Curry 36 lunch on Dec 24 any more (eat on the flight / at MUC – early dinner at L&W 4:30 PM). Curry 36 moves to Dec 25 as the Mustafa's fallback so nothing repeats.",
-          "zh": "v4.0.9（审查）：按 14:16 机场快线安排（约 14:55 到酒店），每段步行加约 10% 缓冲 · 12 月 24 日不再去 Curry 36 吃午饭（在飞机上或慕尼黑机场吃——16:30 在 L&W 提早吃晚饭）。Curry 36 移到 12 月 25 日作为 Mustafa's 的备选，避免重复。"
-        },
-        {
-          "en": "(superseded by v4.0.15 – there was a hotel stop to freshen up before Breitscheidplatz) No hotel rest stops: after the ~2:55 PM bag drop the traveler is out until he returns to sleep after Midnight Mass (~12:45 AM).",
-          "zh": "（已被 v4.0.15 取代——去 Breitscheidplatz 前回酒店整理过）不回酒店休息：约 14:55 放完行李后一直在外面，午夜弥撒后（约 00:45）才回酒店睡觉。"
+          "en": "Closed Dec 24: state museums (Museum Island), Reichstag dome, Holocaust Memorial information centre, Jewish Museum Berlin, Berliner Dom for sightseeing (services only), KaDeWe and shops after 2 PM. U-Bahn runs all night Dec 23/24–27/28.",
+          "zh": "12 月 24 日关闭：国立博物馆（博物馆岛）、国会大厦穹顶、纪念碑信息中心、柏林犹太博物馆、柏林大教堂的参观（只有礼拜）、KaDeWe 和 14:00 后的商店。地铁从 23/24 日通宵到 27/28 日。"
         },
         {
           "en": "Pickpocket hotspots (police/visitBerlin warnings): Breitscheidplatz and every Christmas market – zip bags, phone in a front pocket.",
           "zh": "扒手高发区（警方和 visitBerlin 提醒）：Breitscheidplatz 和各个圣诞市集——拉好包的拉链，手机放前口袋。"
         },
         {
-          "en": "v4.0.12 (traveler's request): after the bag drop go straight to the East Side Gallery for the Fraternal Kiss, then Oberbaumbrücke, then Lutter & Wegner 4:30 PM (unchanged). The Mitte sights move to the evening after dinner, when they are illuminated. Jewish Museum Berlin is closed Dec 24 – it is added on Dec 26.",
-          "zh": "v4.0.12（按要求）：放完行李直接去东边画廊看兄弟之吻，然后奥伯鲍姆桥，再到 Lutter & Wegner 16:30（不变）。米特区景点改到晚饭后的晚上，那时都亮灯。柏林犹太博物馆 12 月 24 日闭馆——改加在 12 月 26 日。"
-        },
-        {
           "en": "Timing back from Oberbaumbrücke: S-Bahn + U6 gets you to Lutter & Wegner ~4:30 PM if you leave the bridge by ~4:07 PM; if photos run later, take a taxi/Uber (~12–15 min) to arrive relaxed before 4:30 PM.",
           "zh": "从奥伯鲍姆桥返回的时间：如果约 16:07 前离开桥，坐 S-Bahn + U6 约 16:30 到 Lutter & Wegner；如果拍照晚了，打车/Uber（约 12–15 分钟），可以轻松在 16:30 前到。"
-        },
-        {
-          "en": "v4.0.15 (finalized as it happened): after dinner at Lutter & Wegner the Gendarmenmarkt Christmas market was closed, so the night walk started at Bebelplatz → Unter den Linden → Brandenburg Gate → Reichstag (exterior) → Holocaust Memorial. Then back to the Waldorf Astoria to freshen up (Lang Bar removed), then an evening stroll around Breitscheidplatz and the Kaiser Wilhelm Memorial Church next to the hotel (market stalls closed early on Dec 24). To Midnight Mass: walk west to U Deutsche Oper (~25–27 min), U2 direction Ruhleben to U Neu-Westend (5 stops, 8–9 min), walk 4 min to St George's. Evening times after dinner are approximate.",
-          "zh": "v4.0.15（已按实际行程定稿）：Lutter & Wegner 晚饭后御林广场圣诞市集已关门，所以夜间漫步从倍倍尔广场开始 → 菩提树下大街 → 勃兰登堡门 → 国会大厦（外观）→ 犹太人纪念碑。然后回 Waldorf Astoria 整理（删去 Lang Bar），再到酒店旁的 Breitscheidplatz 和威廉皇帝纪念教堂晚上散步（圣诞市集摊位 12 月 24 日提早收摊）。去午夜弥撒：向西步行到 U Deutsche Oper（约 25–27 分钟），坐往 Ruhleben 方向的 U2 到 U Neu-Westend（5 站，8–9 分钟），步行 4 分钟到 St George's。晚饭后的晚间时间为大约时间。"
         }
       ],
       "inbound": {
@@ -1232,8 +1204,8 @@
       "date": "2026-12-25",
       "weekday": "Fri",
       "title": {
-        "en": "Christmas Day · Neues Museum, Berliner Dom, Reichstag dome, Potsdamer Platz, Topography of Terror, Checkpoint Charlie, Rausch Schokoladenhaus, Kreuzberg dinner, Charlottenburg Palace Christmas market",
-        "zh": "圣诞日 · 新博物馆、柏林大教堂、国会大厦穹顶、波茨坦广场、恐怖地形图、查理检查哨、Rausch 巧克力屋、克罗伊茨贝格晚餐、夏洛滕堡宫圣诞市集"
+        "en": "Christmas Day (finalized as it happened) · Neues Museum → Berliner Dom → Reichstag dome → Potsdamer Platz → Topography of Terror → Checkpoint Charlie → Rausch Schokoladenhaus → Max und Moritz → Charlottenburg Palace Christmas Market → bus back 8:50 PM → Waldorf Astoria Berlin 9:10 PM",
+        "zh": "圣诞节（已按实际行程定稿）· 新博物馆 → 柏林大教堂 → 国会大厦穹顶 → 波茨坦广场 → 恐怖地形图 → 查理检查哨 → Rausch 巧克力屋 → Max und Moritz → 夏洛滕堡宫圣诞市集 → 20:50 坐公交回酒店 → 21:10 到 Waldorf Astoria Berlin"
       },
       "stops": [
         {
@@ -1311,7 +1283,7 @@
         },
         {
           "type": "sight",
-          "status": "tentative",
+          "status": "confirmed",
           "name": {
             "en": "Neues Museum (Nefertiti)",
             "zh": "新博物馆"
@@ -1766,8 +1738,8 @@
             "zh": "官网节日营业时间：12 月 25–26 日所有区域 12:00–18:00"
           },
           "notes": {
-            "en": "As it happened (v4.0.15): visited instead of Mustafa's Gemüse Kebap, right after Checkpoint Charlie, ~5:00–5:50 PM. The world's largest chocolate house, on Gendarmenmarkt, 3 floors over ~1,500 m².",
-            "zh": "实际行程（v4.0.15）：没去 Mustafa's 蔬菜烤肉卷，离开查理检查哨后直接来这里，约 17:00–17:50。位于御林广场的世界最大巧克力屋，3 层楼、约 1,500 平方米。"
+            "en": "Right after Checkpoint Charlie, ~5:00–5:50 PM. The world's largest chocolate house, on Gendarmenmarkt, 3 floors over ~1,500 m².",
+            "zh": "离开查理检查哨后直接来这里，约 17:00–17:50。位于御林广场的世界最大巧克力屋，3 层楼、约 1,500 平方米。"
           },
           "mustSee": [
             {
@@ -2169,7 +2141,7 @@
         },
         {
           "type": "sight",
-          "status": "tentative",
+          "status": "confirmed",
           "name": {
             "en": "Charlottenburg Palace Christmas market",
             "zh": "夏洛滕堡宫圣诞市集"
@@ -2177,7 +2149,7 @@
           "lat": 52.520642,
           "lng": 13.29271,
           "arrive": "8:48 PM",
-          "leave": "9:30 PM",
+          "leave": "8:50 PM",
           "website": "https://www.spsg.de/en/palaces-gardens/object/charlottenburg-palace-old-palace",
           "nativeName": "Weihnachtsmarkt vor dem Schloss Charlottenburg",
           "placeId": "CHARLOTTENBURG_XMAS",
@@ -2186,8 +2158,8 @@
             "zh": "Market Dec 25 12:00–22:00 (published 2026 listing); palace exterior only"
           },
           "notes": {
-            "en": "Christmas market in front of the floodlit Baroque palace (40 min; palace interiors closed at night).",
-            "zh": "灯光下的巴洛克宫殿前的圣诞市集（40 分钟；宫殿室内晚上关闭）。"
+            "en": "Christmas market in front of the floodlit Baroque palace (palace interiors closed at night). Left at 8:50 PM to take the bus back to the hotel.",
+            "zh": "灯光下的巴洛克宫殿前的圣诞市集（宫殿室内晚上关闭）。20:50 离开，坐公交回酒店。"
           },
           "mustSee": [
             {
@@ -2210,17 +2182,6 @@
           "transit": {
             "segments": [
               {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "9 min",
-                "from": "Charlottenburg Palace",
-                "to": "Luisenplatz/Schloss Charlottenburg",
-                "distanceM": 650
-              },
-              {
                 "mode": "bus",
                 "label": {
                   "en": "Bus",
@@ -2232,7 +2193,11 @@
                 "from": "Luisenplatz/Schloss Charlottenburg",
                 "to": "S+U Zoologischer Garten/Jebensstr.",
                 "stops": 8,
-                "frequency": "every ~10 min (9:26 / 9:36 PM)"
+                "frequency": "every ~10 min",
+                "note": {
+                  "en": "Bus at 8:50 PM (20:50) from Luisenplatz/Schloss Charlottenburg; about 20 min in total including the walk from Zoologischer Garten, arriving at Waldorf Astoria Berlin at 9:10 PM.",
+                  "zh": "20:50 从 Luisenplatz/Schloss Charlottenburg 坐公交；连同从动物园站步行共约 20 分钟，21:10 到 Waldorf Astoria Berlin。"
+                }
               },
               {
                 "mode": "walk",
@@ -2254,29 +2219,25 @@
         },
         {
           "type": "hotel",
-          "status": "tentative",
+          "status": "confirmed",
           "name": {
             "en": "Waldorf Astoria Berlin",
             "zh": "Waldorf Astoria Berlin"
           },
           "lat": 52.505584,
           "lng": 13.332911,
-          "arrive": "~9:55 PM",
+          "arrive": "9:10 PM",
           "leave": null,
           "website": "https://www.hilton.com/en/hotels/berwawa-waldorf-astoria-berlin/",
           "placeId": "WALDORF",
           "notes": {
-            "en": "Back to hotel",
-            "zh": "回酒店"
+            "en": "Back to the hotel at 9:10 PM (bus at 8:50 PM from the Charlottenburg Palace Christmas market, ~20 min).",
+            "zh": "21:10 回到酒店（20:50 从夏洛滕堡宫圣诞市集坐公交，约 20 分钟）。"
           },
           "booked": true
         }
       ],
       "notes": [
-        {
-          "en": "Order changed in v2: Reichstag dome moved from 5 PM to 2:15 PM so the day runs Museum Island → Reichstag → Topography → Checkpoint Charlie → Kreuzberg without backtracking.",
-          "zh": "顺序改了：国会大厦穹顶从下午 5 点改到 2:15。这一天是博物馆岛、国会大厦、恐怖地形图、查理检查哨，再到克罗伊茨贝格。"
-        },
         {
           "en": "Topography of Terror and Reichstag dome are open Dec 25 (dome closed only Dec 24 and from 4 PM Dec 31).",
           "zh": "恐怖地形图和国会大厦穹顶 12 月 25 日开。穹顶只在 12 月 24 日全天关，以及 12 月 31 日 16:00 起关。"
@@ -2286,36 +2247,8 @@
           "zh": "勃兰登堡门和犹太人纪念碑 12 月 24 日已经看过。今天去国会大厦穹顶只是路过。"
         },
         {
-          "en": "v4.0: Mustafa's Gemüse Kebap added (5:36–6:05 PM) – the detour costs only ~10 extra minutes of transit (U6 Kochstr.→Mehringdamm 3 min, then U7+U8 to Moritzplatz) · Max und Moritz moves to 6:30 PM, Charlottenburg market 8:48–9:30 PM (market open to 10 PM).",
-          "zh": "v4.0: Mustafa's Gemüse Kebap added (5:36–6:05 PM) – the detour costs only ~10 extra minutes of transit (U6 Kochstr.→Mehringdamm 3 min, then U7+U8 to Moritzplatz) · Max und Moritz moves to 6:30 PM, Charlottenburg market 8:48–9:30 PM (market open to 10 PM)."
-        },
-        {
-          "en": "v4.0.1: Checkpoint Charlie → Mustafa's now on foot (23 min via Friedrichstr./Wilhelmstr. and the Landwehrkanal) · Mustafa's → Max und Moritz stays on the U-Bahn to protect the 6:30 PM table after an uncertain queue (walk would be 32 min). Zum Nußbaum is walk-in · Nante-Eck (officially open Dec 25) added as backup.",
-          "zh": "v4.0.1: Checkpoint Charlie → Mustafa's now on foot (23 min via Friedrichstr./Wilhelmstr. and the Landwehrkanal) · Mustafa's → Max und Moritz stays on the U-Bahn to protect the 6:30 PM table after an uncertain queue (walk would be 32 min). Zum Nußbaum is walk-in · Nante-Eck (officially open Dec 25) added as backup."
-        },
-        {
-          "en": "v4.0.9 (review): Topography of Terror moved up to 3:32 PM with the OUTDOOR exhibition first (outdoor areas close at dusk · sunset ~3:55 PM) · Checkpoint Charlie 4:43–5:05 · Mustafa's 5:30 with a 15-minute queue cutoff → Curry 36 Mehringdamm 36 next door · Max und Moritz 6:30 PM unchanged.",
-          "zh": "v4.0.9（审查）：恐怖地形博物馆提前到 15:32，先看户外展览（户外区域黄昏关闭 · 日落约 15:55）· 查理检查站 16:43–17:05 · Mustafa's 17:30，排队最多等 15 分钟 → 旁边 Mehringdamm 36 的 Curry 36 · Max und Moritz 18:30 不变。"
-        },
-        {
           "en": "Pickpocket hotspots: Christmas markets (Charlottenburg tonight) and the U7/U8 at Hermannplatz.",
           "zh": "扒手高发区：圣诞市集（今晚是夏洛滕堡）以及 Hermannplatz 的 U7/U8。"
-        },
-        {
-          "en": "v4.0.12: Jewish Museum Berlin is open Dec 25 but does not fit before its 5 PM last admission without cutting the Topography of Terror outdoor visit, so it goes on Dec 26.",
-          "zh": "v4.0.12：犹太博物馆 12 月 25 日开放，但要在 17:00 最晚入场前去就会压缩恐怖地形博物馆的户外参观，所以放在 12 月 26 日。"
-        },
-        {
-          "en": "v4.0.13 (as it happened): lunch at Zum Nußbaum skipped · Berliner Dom 12:00–1:30 PM · 1:30 PM walk directly from Berliner Dom to the Reichstag dome along Unter den Linden and past Brandenburg Gate (~2.0 km, 26–28 min, arrive ~1:58 PM for the 2:00 PM security check-in and the 2:15 PM booked slot). Everything from the Reichstag onwards unchanged.",
-          "zh": "v4.0.13（实际行程）：跳过 Zum Nußbaum 午餐 · 柏林大教堂 12:00–13:30 · 13:30 从柏林大教堂直接步行去国会大厦穹顶，沿菩提树下大街、经过勃兰登堡门（约 2.0 公里，26–28 分钟，约 13:58 到达，14:00 安检入场，14:15 已订时段）。国会大厦之后的行程不变。"
-        },
-        {
-          "en": "v4.0.14: Wax On removed completely from the Berlin itinerary (closed Dec 25–26). After dinner at Max und Moritz, the Charlottenburg Palace Christmas market is the only evening stop, then back to the hotel.",
-          "zh": "v4.0.14：Wax On 已从柏林行程中完全移除（12 月 25–26 日关闭）。Max und Moritz 晚饭后，晚上只去夏洛滕堡宫圣诞市集，然后回酒店。"
-        },
-        {
-          "en": "v4.0.15 (as it happened): Mustafa's Gemüse Kebap skipped · right after Checkpoint Charlie, Rausch Schokoladenhaus at Gendarmenmarkt ~5:00–5:50 PM (official holiday hours Dec 25: all areas 12:00–18:00) · then U Stadtmitte → U6 to Kochstr. → M29 to Moritzplatz → Max und Moritz, arrived on time for the 6:30 PM booked dinner.",
-          "zh": "v4.0.15（实际行程）：没去 Mustafa's 蔬菜烤肉卷 · 离开查理检查哨后去御林广场的 Rausch 巧克力屋，约 17:00–17:50（官网节日营业时间：12 月 25 日所有区域 12:00–18:00）· 然后 U Stadtmitte → U6 到 Kochstr. → M29 到 Moritzplatz → Max und Moritz，准时赶上 18:30 已订的晚餐。"
         }
       ]
     },
@@ -2752,8 +2685,8 @@
             "zh": "官网：周二至周日 10:00–18:00，最晚 17:00 入场 · 周一和 2026 年 12 月 24 日闭馆 · 12 月 25、26、27 日开放"
           },
           "notes": {
-            "en": "Added in v4.0.12 in the slot freed by moving the East Side Gallery to Dec 24 (~55 min). Daniel Libeskind's building; go straight to the Memory Void for Menashe Kadishman's Shalechet (Fallen Leaves) – thousands of open-mouthed iron faces on the floor. Allow a short queue for the free time-slot ticket at the counter if you did not book online.",
-            "zh": "v4.0.12 新增，放在东边画廊移到 12 月 24 日后空出的时段（约 55 分钟）。丹尼尔·里伯斯金设计的建筑；直接去记忆之空看梅纳谢·卡迪什曼的《落叶》——地上成千上万张张着嘴的铁面孔。如果没有网上订，免费时段票在柜台可能要稍等。"
+            "en": "About 55 min. Daniel Libeskind's building; go straight to the Memory Void for Menashe Kadishman's Shalechet (Fallen Leaves) – thousands of open-mouthed iron faces on the floor. Allow a short queue for the free time-slot ticket at the counter if you did not book online.",
+            "zh": "约 55 分钟。丹尼尔·里伯斯金设计的建筑；直接去记忆之空看梅纳谢·卡迪什曼的《落叶》——地上成千上万张张着嘴的铁面孔。如果没有网上订，免费时段票在柜台可能要稍等。"
           },
           "mustSee": [
             {
@@ -3151,8 +3084,8 @@
             "zh": "官网：12 月 24 日休息，12 月 25 日起每天 11:30–23:30，热菜供应到 22:00——12 月 26 日营业"
           },
           "notes": {
-            "en": "Dinner (v4.0.12): replaces Prater, whose official site says the restaurant is closed at Christmas. Altberliner tavern on Unter den Linden with Berlin classics; not reserved – reserve on the official site or walk in.",
-            "zh": "晚餐（v4.0.12）：替换 Prater——Prater 官网写明圣诞期间餐厅休息。菩提树下大街的老柏林酒馆，柏林经典菜；尚未订位——在官网订或直接去。"
+            "en": "Dinner: Altberliner tavern on Unter den Linden with Berlin classics (Prater Gaststätte is closed at Christmas). Reserve on the official site or walk in.",
+            "zh": "晚餐：菩提树下大街的老柏林酒馆，柏林经典菜（Prater 餐厅圣诞期间休息）。在官网订位或直接去。"
           },
           "mustOrder": [
             {
@@ -3359,24 +3292,8 @@
       ],
       "notes": [
         {
-          "en": "v4.0.1: Hackesche Höfe → dinner on foot · dinner table 6:30 PM.",
-          "zh": "v4.0.1：从哈克庭院步行去吃晚饭 · 晚餐 18:30。"
-        },
-        {
-          "en": "v4.0.9: Zur letzten Instanz (lunch) is not reserved – still tentative.",
-          "zh": "v4.0.9：Zur letzten Instanz（午饭）尚未预订——仍是暂定。"
-        },
-        {
-          "en": "Berliner Dom (not on today's plan – visited Dec 25): the reviewer reports a 15:00 close on Dec 26 · the Dom's December calendar was not yet published on Nov 20 – unverified.",
-          "zh": "柏林大教堂（不在今天的计划里——12 月 25 日参观）：审查意见说 12 月 26 日 15:00 关门 · 11 月 20 日大教堂尚未公布 12 月日程——未核实。"
-        },
-        {
-          "en": "v4.0.12: East Side Gallery and Oberbaumbrücke moved to Dec 24 afternoon. The freed 1:00–2:45 PM slot goes to the Jewish Museum Berlin (Shalechet / Fallen Leaves): bus 248 from Jüdenstraße ~13:08 → museum ~1:20–2:15 PM, bus 248 14:30 → Alexanderplatz 14:38 → TV Tower ~2:43 PM for the booked 3:00 PM slot.",
-          "zh": "v4.0.12：东边画廊和奥伯鲍姆桥移到 12 月 24 日下午。空出的 13:00–14:45 给柏林犹太博物馆（落叶）：从 Jüdenstraße 坐 248 路公交约 13:08 → 博物馆约 13:20–14:15，坐 248 路 14:30 → 14:38 到亚历山大广场 → 约 14:43 到电视塔，赶已订的 15:00 时段。"
-        },
-        {
-          "en": "v4.0.12 holiday-hours audit: Prater Gaststätte's official site says it is closed at Christmas – dinner moves to Nante-Eck (officially open daily from Dec 25). Konnopke's Imbiss is officially closed Dec 24–27 – removed as a lunch backup. Wall Memorial indoor centres are open Dec 26 (closed Dec 24 and 25).",
-          "zh": "v4.0.12 节日营业时间核查：Prater 餐厅官网写明圣诞期间休息——晚餐改为 Nante-Eck（官网：12 月 25 日起每天营业）。Konnopke's Imbiss 官网写明 12 月 24–27 日休息——从午餐备选中移除。柏林墙纪念地室内馆 12 月 26 日开放（24、25 日关闭）。"
+          "en": "Holiday hours: the Wall Memorial indoor centres are open Dec 26 (closed Dec 24 and 25). Prater Gaststätte is closed at Christmas, and Konnopke's Imbiss is closed Dec 24–27.",
+          "zh": "节日营业时间：柏林墙纪念地室内馆 12 月 26 日开放（24、25 日关闭）。Prater 餐厅圣诞期间休息，Konnopke's Imbiss 12 月 24–27 日休息。"
         }
       ]
     },
@@ -4119,36 +4036,20 @@
           "nativeName": "Flughafen Berlin Brandenburg Terminal 1",
           "placeId": "BER",
           "notes": {
-            "en": "Suitcase drop / security / gate – ~1 h 55 min before (bag on the Aeroplan award added by the traveler; food for purchase on board)",
-            "zh": "托运行李 / 安检 / 登机口——起飞前约 1 小时 55 分（行李由本人后加；机上餐饮需购买）"
+            "en": "Suitcase drop / security / gate – arrive ~1 h 55 min before departure (food on board is for purchase).",
+            "zh": "托运行李 / 安检 / 登机口——起飞前约 1 小时 55 分到（机上餐饮需购买）。"
           },
           "booked": true
         }
       ],
       "notes": [
         {
-          "en": "(superseded by v4.0.9) the 7:40 PM flight is booked; the earlier flight dropped. airport express from Hbf every 15 min – plan the 5:07 PM, three later trains remain as buffer.",
-          "zh": "（已被 v4.0.9 取代）19:40 的航班已订；较早的航班已取消。火车总站的机场快线每 15 分钟一班——原计划 17:07，后面还有三班作为缓冲。"
-        },
-        {
           "en": "Wilhelm Hoeck opens 2 PM on Sundays, so lunch is late (2:45 PM) and is the main meal of the day · there is no separate dinner (Austrian sells snacks on board).",
-          "zh": "Wilhelm Hoeck opens 2 PM on Sundays, so lunch is late (2:45 PM) and is the main meal of the day · there is no separate dinner (Austrian sells snacks on board)."
+          "zh": "Wilhelm Hoeck 周日下午 2 点才开门，所以午饭较晚（14:45），也是当天的正餐 · 晚上不另外安排晚餐（奥地利航空机上有零食出售）。"
         },
         {
-          "en": "KaDeWe is closed on Sundays – replaced by the Breitscheidplatz Christmas market next to the church.",
-          "zh": "KaDeWe 周日关门，改去教堂旁边的 Breitscheidplatz 圣诞市集。"
-        },
-        {
-          "en": "v4.0.1: hotel → IREC on foot (21 min through the Tiergarten side of the Landwehrkanal) · Charlottenburg Palace visit ends 2:25 PM and you walk 20 min to Wilhelm Hoeck (Schloßstraße / Kaiser-Friedrich-Str.).",
-          "zh": "v4.0.1: hotel → IREC on foot (21 min through the Tiergarten side of the Landwehrkanal) · Charlottenburg Palace visit ends 2:25 PM and you walk 20 min to Wilhelm Hoeck (Schloßstraße / Kaiser-Friedrich-Str.)."
-        },
-        {
-          "en": "v4.0.9 (review): airport express now 5:22 PM → BER 5:45 PM (backup 5:37 → 6:00). The 1:00 PM palace entry is kept only by leaving the Victory Column by 12:11 PM and walking past (not stopping at) Bellevue – Victory Column → S Bellevue is ~1.0 km. A 1:15/1:30 PM entry is the alternative – decision for the traveler (ticket not bought).",
-          "zh": "v4.0.9（审查）：机场快线改为 17:22 → 17:45 到 BER（备选 17:37 → 18:00）。要保留 13:00 进宫，必须 12:11 前离开胜利柱，并路过（不停下）贝尔维尤宫——胜利柱到 S Bellevue 约 1.0 公里。备选是 13:15/13:30 入场——由本人决定（门票未买）。"
-        },
-        {
-          "en": "Holocaust Memorial information centre: closed Dec 24–26, listed as closed Dec 24–26 (Dec 27 not separately confirmed; special opening day Dec 28) – not in today's plan · an option only if the IREC service is off.",
-          "zh": "欧洲被害犹太人纪念碑信息中心：12 月 24–26 日关闭（12 月 27 日未单独确认；12 月 28 日特别开放）——不在今天计划里 · 只有 IREC 礼拜取消时才考虑。"
+          "en": "KaDeWe is closed on Sundays.",
+          "zh": "KaDeWe 周日关门。"
         },
         {
           "en": "Pickpocket hotspot: Breitscheidplatz market at dusk.",

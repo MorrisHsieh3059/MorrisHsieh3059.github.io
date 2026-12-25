@@ -1,6 +1,6 @@
 {
   "id": "vienna",
-  "version": "v4.0.15",
+  "version": "v4.0.16",
   "draft": true,
   "country": {
     "en": "Austria",
@@ -202,19 +202,19 @@
       "notes": [
         {
           "en": "Morning/afternoon in Berlin – see Berlin Dec 27.",
-          "zh": "Morning/afternoon in Berlin – see Berlin Dec 27."
+          "zh": "上午和下午在柏林——见柏林 12 月 27 日。"
         },
         {
-          "en": "Late food, honestly: on a Sunday after 10 PM the only historic-local places still serving in the Innere Stadt are the Würstelstände (Bitzinger, Hoher Markt) and Café Hawelka – all three are already in the plan for Dec 28 (no-repeat rule), and nothing historic is open near the Messe either. So: straight to the hotel · the 2:45 PM Wilhelm Hoeck lunch is the day's main meal.",
-          "zh": "Late food, honestly: on a Sunday after 10 PM the only historic-local places still serving in the Innere Stadt are the Würstelstände (Bitzinger, Hoher Markt) and Café Hawelka – all three are already in the plan for Dec 28 (no-repeat rule), and nothing historic is open near the Messe either. So: straight to the hotel · the 2:45 PM Wilhelm Hoeck lunch is the day's main meal."
+          "en": "Late food: on a Sunday after 10 PM, the only historic local places still serving in the Innere Stadt are the Würstelstände (Bitzinger, Hoher Markt) and Café Hawelka, and nothing historic is open near the Messe either. So go straight to the hotel · the 2:45 PM Wilhelm Hoeck lunch is the day's main meal.",
+          "zh": "深夜觅食：周日晚上 10 点以后，内城还在营业的老字号本地店只有香肠摊（Bitzinger、Hoher Markt）和 Café Hawelka，Messe 附近也没有还开着的老字号。所以直接回酒店 · 14:45 在 Wilhelm Hoeck 的午饭是当天的正餐。"
         },
         {
           "en": "Riesenrad + Prater are on Dec 29 after dinner (9:05 PM) · Dec 29 dinner is Figlmüller Wollzeile 7:30 PM, Meissl & Schadn is its backup.",
           "zh": "摩天轮和普拉特在 12月29日晚饭后（21:05）。当晚晚饭是 Wollzeile 的 Figlmüller，19:30，Meissl & Schadn 是备选。"
         },
         {
-          "en": "v3.4.5: hotel – Hampton by Hilton Vienna Messe (Leopoldstadt, U2 Messe-Prater). Taxi recommended at this hour (one ride vs. 3 changes).",
-          "zh": "v3.4.5: hotel – Hampton by Hilton Vienna Messe (Leopoldstadt, U2 Messe-Prater). Taxi recommended at this hour (one ride vs. 3 changes)."
+          "en": "Hotel: Hampton by Hilton Vienna Messe (Leopoldstadt, U2 Messe-Prater). A taxi is recommended at this hour (one ride instead of 3 changes).",
+          "zh": "酒店：维也纳会展希尔顿欢朋（Hampton by Hilton Vienna Messe，位于 Leopoldstadt，U2 Messe-Prater 站）。这个时间建议打车（一趟直达，不用换乘 3 次）。"
         }
       ],
       "inbound": {
@@ -295,8 +295,8 @@
             "zh": "户外"
           },
           "notes": {
-            "en": "Photo stop at Hundertwasser's wavy, tree-topped housing block at first light (10 min; residents' building, exterior only) – moved here from Dec 29",
-            "zh": "Photo stop at Hundertwasser's wavy, tree-topped housing block at first light (10 min; residents' building, exterior only) – moved here from Dec 29"
+            "en": "Photo stop at Hundertwasser's wavy, tree-topped housing block at first light (10 min; residents' building, exterior only).",
+            "zh": "清晨在百水先生波浪造型、屋顶种树的住宅楼拍照（10 分钟；居民住宅，只看外观）。"
           },
           "mustSee": [
             {
@@ -1050,8 +1050,8 @@
                 "to": "Kunsthistorisches Museum (KHM)",
                 "distanceM": 1315,
                 "note": {
-                  "en": "direct route after dropping the Imperial Crypt (v4.0.11)",
-                  "zh": "取消皇家墓穴后的直达路线（v4.0.11）"
+                  "en": "Direct walking route from Stephansdom to the Kunsthistorisches Museum.",
+                  "zh": "从圣斯德望大教堂直接步行到艺术史博物馆。"
                 }
               }
             ]
@@ -1080,8 +1080,8 @@
             "zh": "Dec 28 10:00–18:00 (open Mondays in December)"
           },
           "notes": {
-            "en": "Kunsthistorisches Museum (~1 h 20): Picture Gallery – Bruegel room (Tower of Babel, Hunters in the Snow), Vermeer, Raphael, Caravaggio; Kunstkammer (Saliera). Moved earlier (v4.0.11) to free 3:45–6:15 PM for the luxury shopping loop.",
-            "zh": "艺术史博物馆（约 1 小时 20 分）：绘画馆——勃鲁盖尔展厅（《巴别塔》《雪中猎人》）、维米尔、拉斐尔、卡拉瓦乔；珍宝馆（盐罐）。v4.0.11 提前，把 15:45–18:15 留给奢侈品购物环线。"
+            "en": "Kunsthistorisches Museum (~1 h 20): Picture Gallery – Bruegel room (Tower of Babel, Hunters in the Snow), Vermeer, Raphael, Caravaggio; Kunstkammer (Saliera).",
+            "zh": "艺术史博物馆（约 1 小时 20 分）：绘画馆——勃鲁盖尔展厅（《巴别塔》《雪中猎人》）、维米尔、拉斐尔、卡拉瓦乔；珍宝馆（盐罐）。"
           },
           "mustSee": [
             {
@@ -1659,20 +1659,8 @@
       ],
       "notes": [
         {
-          "en": "v3.4.3: Imperial Treasury replaces the Parliament tour (same Hofburg block, no detour) · Kapuzinergruft and Haus der Musik added · Hundertwasserhaus moved here from Dec 29 (7:30 AM, before the U3 to Stephansplatz).",
-          "zh": "v3.4.3: Imperial Treasury replaces the Parliament tour (same Hofburg block, no detour) · Kapuzinergruft and Haus der Musik added · Hundertwasserhaus moved here from Dec 29 (7:30 AM, before the U3 to Stephansplatz)."
-        },
-        {
-          "en": "v3.4.5: starts/ends at Hampton by Hilton Vienna Messe – out 6:59 AM via U2 + tram 1 · back ~11:15 PM via U2 direct from Karlsplatz.",
-          "zh": "v3.4.5: starts/ends at Hampton by Hilton Vienna Messe – out 6:59 AM via U2 + tram 1 · back ~11:15 PM via U2 direct from Karlsplatz."
-        },
-        {
-          "en": "v4.0.1: the morning is now fully on foot – hotel → Hundertwasserhaus (25 min, Prater edge + Rotundenbrücke) → Stephansplatz (28 min via Landstraßer Hauptstraße and the Stadtpark).",
-          "zh": "v4.0.1: the morning is now fully on foot – hotel → Hundertwasserhaus (25 min, Prater edge + Rotundenbrücke) → Stephansplatz (28 min via Landstraßer Hauptstraße and the Stadtpark)."
-        },
-        {
-          "en": "v4.0.11: afternoon rebuilt for the traveler's 2.5-hour luxury shopping request – Imperial Crypt, KHM Cupola Hall Café and House of Music dropped (see archive) · KHM ~2:08–3:30 PM · shopping loop 3:45–6:15 PM (7 boutiques, all open Mon 10:00–19:00) · quick bite at Zum Schwarzen Kameel 6:19–6:34 PM · walk ~12 min to the Staatsoper (~6:46 PM, doors 6:00, curtain 7:00). Standing room for Swan Lake is still bought on the day (10:00 online release).",
-          "zh": "v4.0.11：按 2.5 小时奢侈品购物的要求重排下午——取消皇家墓穴、艺术史博物馆圆顶咖啡厅和音乐之家（见存档）· 艺术史博物馆约 14:08–15:30 · 购物环线 15:45–18:15（7 家精品店，周一均 10:00–19:00 营业）· 18:19–18:34 在 Zum Schwarzen Kameel 快速吃点 · 步行约 12 分钟到国家歌剧院（约 18:46 到，18:00 开门，19:00 开演）。《天鹅湖》站票仍当天购买（10:00 网上开售）。"
+          "en": "Standing room for Swan Lake at the Staatsoper is sold on the day (online release at 10:00 AM Vienna time).",
+          "zh": "国家歌剧院《天鹅湖》站票当天开售（维也纳时间上午 10:00 网上开售）。"
         }
       ]
     },
@@ -2627,8 +2615,8 @@
             "zh": "官网：每天 7:00–23:00"
           },
           "notes": {
-            "en": "Original Sacher-Torte with whipped cream + Sacher Melange in the red-velvet coffee house of the Hotel Sacher (replaces the Rote Bar – a fine-dining room, not a dessert-only stop)",
-            "zh": "在萨赫酒店的红色丝绒咖啡馆吃一份原味萨赫蛋糕配鲜奶油，再来一杯 Sacher Melange。这一站替代 Rote Bar：那里是正餐餐厅，不是只吃甜点的地方。"
+            "en": "Original Sacher-Torte with whipped cream + Sacher Melange in the red-velvet coffee house of the Hotel Sacher.",
+            "zh": "在萨赫酒店的红色丝绒咖啡馆吃一份原味萨赫蛋糕配鲜奶油，再来一杯 Sacher Melange。"
           },
           "mustOrder": [
             {
@@ -2831,32 +2819,7 @@
           "booked": true
         }
       ],
-      "notes": [
-        {
-          "en": "v3.4.3: Hundertwasserhaus moved to Dec 28 7:30 AM · Karlskirche now visited inside by day (Mon–Sat 9–18) · Naschmarkt, Albertina and the National Library State Hall added · out moved 11:14 → 1:14 PM, back 5:50 PM.",
-          "zh": "v3.4.3: Hundertwasserhaus moved to Dec 28 7:30 AM · Karlskirche now visited inside by day (Mon–Sat 9–18) · Naschmarkt, Albertina and the National Library State Hall added · out moved 11:14 → 1:14 PM, back 5:50 PM."
-        },
-        {
-          "en": "Spanish Riding School morning exercise does run on Dec 29 but only 10:00–11:00 (doors 9:45) – it collides with the kept Belvedere 9:00 slot, so it is not scheduled (swap option: Morgenarbeit 10:00 instead of Belvedere + Musikverein/Karlskirche).",
-          "zh": "Spanish Riding School morning exercise does run on Dec 29 but only 10:00–11:00 (doors 9:45) – it collides with the kept Belvedere 9:00 slot, so it is not scheduled (swap option: Morgenarbeit 10:00 instead of Belvedere + Musikverein/Karlskirche)."
-        },
-        {
-          "en": "(superseded by v4.0.8) v4.0: Figlmüller for 7:00 PM (only slot left) – back from Bratislava on 5:16 PM (Petržalka) → Wien Hbf 6:15 PM · Riesenrad after dinner, reached on foot along the Danube Canal (open to 10:15 PM Dec 21–30), Rote Bar last (kitchen to 10:30 PM).",
-          "zh": "(superseded by v4.0.8) v4.0: Figlmüller for 7:00 PM (only slot left) – back from Bratislava on 5:16 PM (Petržalka) → Wien Hbf 6:15 PM · Riesenrad after dinner, reached on foot along the Danube Canal (open to 10:15 PM Dec 21–30), Rote Bar last (kitchen to 10:30 PM)."
-        },
-        {
-          "en": "(superseded by v4.0.8) v4.0.1: Figlmüller → Riesenrad on foot (30 min along the Danube Canal) → Riesenrad 8:45–9:10 → Rote Bar 9:33 (kitchen to 10:30) → hotel ~10:40 PM.",
-          "zh": "(superseded by v4.0.8) v4.0.1: Figlmüller → Riesenrad on foot (30 min along the Danube Canal) → Riesenrad 8:45–9:10 → Rote Bar 9:33 (kitchen to 10:30) → hotel ~10:40 PM."
-        },
-        {
-          "en": "v4.0.8 (traveler's final plan): back on 5:50 PM → Wien Hbf 6:46 → U1 → Figlmüller ~7:10, table 7:30 PM (moved from 7:00, confirmed) → dinner to 8:35 → walk 30 min along the Danube Canal → Riesenrad 9:05–9:30 (closes 10:15) → U1 Praterstern → Karlsplatz → Café Sacher ~9:50–10:25 (closes 23:00 · replaces the Rote Bar) → U2 → hotel ~10:55 PM.",
-          "zh": "v4.0.8：17:50 出发，18:46 到维也纳火车总站，乘 U1，大约 19:10 到 Figlmüller，19:30 入座（从 19:00 改过来，已确认）。晚饭到 20:35，沿多瑙运河步行 30 分钟，摩天轮 21:05–21:30（22:15 关门），U1 到 Praterstern 再转到 Karlsplatz，大约 21:50–22:25 在 Café Sacher（23:00 关门，替代 Rote Bar），U2 回酒店，大约 22:55。"
-        },
-        {
-          "en": "v4.0.11: added the Votivkirche “Infinity of Light” night photo stop (~10:40–10:50 PM) after Café Sacher – U2 Karlsplatz → Schottentor, then U2 Schottentor → Messe-Prater to the hotel (~11:05 PM). Chosen over Dec 28 because the opera night already ends ~11:15 PM, and over a stop straight after Figlmüller because the Riesenrad follows dinner.",
-          "zh": "v4.0.11：在 Café Sacher 之后加入还愿教堂“光之无限”夜间拍照（约 22:40–22:50）——U2 Karlsplatz → Schottentor，再乘 U2 Schottentor → Messe-Prater 回酒店（约 23:05）。没放在 12 月 28 日，是因为歌剧那晚已约 23:15 结束；也没放在 Figlmüller 之后，因为晚饭后接着去摩天轮。"
-        }
-      ]
+      "notes": []
     },
     {
       "date": "2026-12-30",
@@ -3626,20 +3589,8 @@
       ],
       "notes": [
         {
-          "en": "bag drop at T3 is fine with a ~3:30 PM arrival).",
-          "zh": "bag drop at T3 is fine with a ~3:30 PM arrival)."
-        },
-        {
-          "en": "Sisi Museum moved to Dec 28 · National Library State Hall is on Dec 29 (v3.4.3).",
-          "zh": "Sisi Museum moved to Dec 28 · National Library State Hall is on Dec 29 (v3.4.3)."
-        },
-        {
-          "en": "v4.0: the traveler brings a suitcase → Steirereck 2:45 PM → taxi to Hampton Messe for the bag (~7–12 min) → taxi to VIE T3 (~21–25 min, arrive ~3:30 PM). Buy a cabin or checked bag on (Economy Basic includes only a personal item) before travel.",
-          "zh": "v4.0: the traveler brings a suitcase → Steirereck 2:45 PM → taxi to Hampton Messe for the bag (~7–12 min) → taxi to VIE T3 (~21–25 min, arrive ~3:30 PM). Buy a cabin or checked bag on (Economy Basic includes only a personal item) before travel."
-        },
-        {
-          "en": "v4.0.11: no afternoon return to Hampton Messe. Check out in the morning and store the suitcase in the ÖBB lockers at Wien Mitte (6 min from Steirereck) or in Steirereck's cloakroom · tell the server at seating you must leave by 2:30 PM · collect the bag and taxi to VIE, arriving ~3:10 PM for the 5:25 PM flight. The airport rail line through Wien Mitte is closed for works until Oct 2027, so use a taxi or the CAT bus from Marxergasse.",
-          "zh": "v4.0.11：下午不再回 Hampton Messe。早上退房，把行李箱存在 Wien Mitte 的奥铁储物柜（离 Steirereck 6 分钟）或 Steirereck 的衣帽间 · 入座时告诉服务员 14:30 必须离开 · 取行李后打车去 VIE，约 15:10 到，赶 17:25 的航班。经过 Wien Mitte 的机场铁路线施工关闭至 2027 年 10 月，所以打车或坐 Marxergasse 的 CAT 巴士。"
+          "en": "Check out in the morning and store the suitcase in the ÖBB lockers at Wien Mitte (6 min from Steirereck) or in Steirereck's cloakroom · tell the server at seating you must leave by 2:30 PM · collect the bag and taxi to VIE, arriving ~3:10 PM for the 5:25 PM flight. The airport rail line through Wien Mitte is closed for works until Oct 2027, so use a taxi or the CAT bus from Marxergasse.",
+          "zh": "早上退房，把行李箱存在 Wien Mitte 的奥铁储物柜（离 Steirereck 6 分钟）或 Steirereck 的衣帽间 · 入座时告诉服务员 14:30 必须离开 · 取行李后打车去 VIE，约 15:10 到，赶 17:25 的航班。经过 Wien Mitte 的机场铁路线施工关闭至 2027 年 10 月，所以打车或坐 Marxergasse 的 CAT 巴士。"
         }
       ]
     }
