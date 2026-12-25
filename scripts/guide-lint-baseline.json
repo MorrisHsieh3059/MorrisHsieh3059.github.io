@@ -20,41 +20,34 @@
       "rule": "confirmed-tag",
       "file": "berlin.json",
       "path": "$.days[0].stops[12].status",
-      "detail": "Gendarmenmarkt by night (Konzerthaus + French & German Cathedrals lit) renders Confirmed"
+      "detail": "St George's Anglican Church Berlin (Church of England) renders Confirmed"
     },
     {
       "id": "178be558ecb54b3b",
       "rule": "confirmed-tag",
       "file": "berlin.json",
       "path": "$.days[0].stops[13].status",
-      "detail": "St George's Anglican Church Berlin (Church of England) renders Confirmed"
-    },
-    {
-      "id": "d55a07bff4ca3f66",
-      "rule": "confirmed-tag",
-      "file": "berlin.json",
-      "path": "$.days[0].stops[14].status",
       "detail": "Waldorf Astoria Berlin renders Confirmed"
     },
     {
-      "id": "df7e2c8bf590bfca",
+      "id": "65f3bce7e00b8213",
       "rule": "confirmed-tag",
       "file": "berlin.json",
-      "path": "$.days[0].stops[3].status",
+      "path": "$.days[0].stops[8].status",
       "detail": "Reichstag Building (exterior) renders Confirmed"
     },
     {
-      "id": "d4203d986a9026f8",
+      "id": "23242c732745cdaa",
       "rule": "confirmed-tag",
       "file": "berlin.json",
-      "path": "$.days[0].stops[4].status",
+      "path": "$.days[0].stops[9].status",
       "detail": "Memorial to the Murdered Jews of Europe (Holocaust Memorial) renders Confirmed"
     },
     {
-      "id": "a66265e020cd29ae",
+      "id": "6355f773b3180ea4",
       "rule": "confirmed-tag",
       "file": "berlin.json",
-      "path": "$.days[0].stops[5].status",
+      "path": "$.days[0].stops[7].status",
       "detail": "Brandenburg Gate renders Confirmed"
     },
     {
@@ -65,10 +58,10 @@
       "detail": "Unter den Linden boulevard renders Confirmed"
     },
     {
-      "id": "65f3bce7e00b8213",
+      "id": "d4203d986a9026f8",
       "rule": "confirmed-tag",
       "file": "berlin.json",
-      "path": "$.days[0].stops[8].status",
+      "path": "$.days[0].stops[4].status",
       "detail": "Lutter & Wegner renders Confirmed"
     },
     {
@@ -1813,6 +1806,48 @@
       "file": "vienna.json",
       "path": "$.days[2].stops[12].backups[0].name",
       "detail": "Café Bel Étage (Sacher Eck, Kärntner Straße 38)"
+    },
+    {
+      "id": "15d1eaf667701418",
+      "rule": "confirmed-tag",
+      "file": "berlin.json",
+      "path": "$.days[0].stops[2].status",
+      "detail": "East Side Gallery renders Confirmed"
+    },
+    {
+      "id": "df7e2c8bf590bfca",
+      "rule": "confirmed-tag",
+      "file": "berlin.json",
+      "path": "$.days[0].stops[3].status",
+      "detail": "Oberbaumbrücke (Spree bridge, Molecule Man view) renders Confirmed"
+    },
+    {
+      "id": "a66265e020cd29ae",
+      "rule": "confirmed-tag",
+      "file": "berlin.json",
+      "path": "$.days[0].stops[5].status",
+      "detail": "Bebelplatz (Empty Library memorial, St. Hedwig's Cathedral, old State Library) renders Confirmed"
+    },
+    {
+      "id": "3bbcb15e25920574",
+      "rule": "confirmed-tag",
+      "file": "berlin.json",
+      "path": "$.days[0].stops[10].status",
+      "detail": "Waldorf Astoria Berlin renders Confirmed"
+    },
+    {
+      "id": "59222bde16e7d584",
+      "rule": "confirmed-tag",
+      "file": "berlin.json",
+      "path": "$.days[0].stops[11].status",
+      "detail": "Breitscheidplatz & Kaiser Wilhelm Memorial Church renders Confirmed"
+    },
+    {
+      "id": "035a05d5bd35c062",
+      "rule": "confirmed-tag",
+      "file": "berlin.json",
+      "path": "$.days[1].stops[7].status",
+      "detail": "Rausch Schokoladenhaus (Gendarmenmarkt) renders Confirmed"
     }
   ]
 }
