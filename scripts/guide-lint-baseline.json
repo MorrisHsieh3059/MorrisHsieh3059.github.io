@@ -79,10 +79,10 @@
       "detail": "Waldorf Astoria Berlin renders Confirmed"
     },
     {
-      "id": "59bd55ebe91e32fb",
+      "id": "a2f7fbee0ac2b778",
       "rule": "confirmed-tag",
       "file": "berlin.json",
-      "path": "$.days[1].stops[11].status",
+      "path": "$.days[1].stops[9].status",
       "detail": "Waldorf Astoria Berlin renders Confirmed"
     },
     {
@@ -93,38 +93,38 @@
       "detail": "Berlin Cathedral renders Confirmed"
     },
     {
+      "id": "349ca27df94e40e6",
+      "rule": "confirmed-tag",
+      "file": "berlin.json",
+      "path": "$.days[1].stops[3].status",
+      "detail": "Reichstag Building & dome renders Confirmed"
+    },
+    {
       "id": "f3edbfa2afa99606",
       "rule": "confirmed-tag",
       "file": "berlin.json",
       "path": "$.days[1].stops[4].status",
-      "detail": "Reichstag Building & dome renders Confirmed"
+      "detail": "Potsdamer Platz (Wall segments, Sony Center, WinterWelt) renders Confirmed"
     },
     {
       "id": "bf3c72c4c28d7f9d",
       "rule": "confirmed-tag",
       "file": "berlin.json",
       "path": "$.days[1].stops[5].status",
-      "detail": "Potsdamer Platz (Wall segments, Sony Center, WinterWelt) renders Confirmed"
+      "detail": "Topography of Terror renders Confirmed"
     },
     {
       "id": "9d4fbabca8c5717d",
       "rule": "confirmed-tag",
       "file": "berlin.json",
       "path": "$.days[1].stops[6].status",
-      "detail": "Topography of Terror renders Confirmed"
-    },
-    {
-      "id": "035a05d5bd35c062",
-      "rule": "confirmed-tag",
-      "file": "berlin.json",
-      "path": "$.days[1].stops[7].status",
       "detail": "Checkpoint Charlie renders Confirmed"
     },
     {
-      "id": "a2f7fbee0ac2b778",
+      "id": "aec5dc0798fdfda8",
       "rule": "confirmed-tag",
       "file": "berlin.json",
-      "path": "$.days[1].stops[9].status",
+      "path": "$.days[1].stops[8].status",
       "detail": "Max und Moritz renders Confirmed"
     },
     {
@@ -660,38 +660,17 @@
       "detail": "address-style maps query. Zwiebelfisch Savignyplatz 7, 10623 Berlin"
     },
     {
-      "id": "05c7447420bbd23a",
+      "id": "5caa15c7c5e38e9b",
       "rule": "map-query",
       "file": "berlin.json",
-      "path": "$.days[1].stops[3].backups[0].googleMaps",
-      "detail": "address-style maps query. Zur Gerichtslaube Poststraße 28, 10178 Berlin"
-    },
-    {
-      "id": "35c872413217e7e3",
-      "rule": "map-query",
-      "file": "berlin.json",
-      "path": "$.days[1].stops[3].backups[1].googleMaps",
-      "detail": "address-style maps query. Nante-Eck Unter den Linden 37, 10117 Berlin"
-    },
-    {
-      "id": "d8fc1d277e8d3890",
-      "rule": "map-query",
-      "file": "berlin.json",
-      "path": "$.days[1].stops[3].backups[2].googleMaps",
-      "detail": "address-style maps query. Das Lemke am Hackeschen Markt Dircksenstraße, S-Bahnbogen 143, 10178 Berlin"
-    },
-    {
-      "id": "8d2d86c9bf271258",
-      "rule": "map-query",
-      "file": "berlin.json",
-      "path": "$.days[1].stops[9].backups[0].googleMaps",
+      "path": "$.days[1].stops[8].backups[0].googleMaps",
       "detail": "address-style maps query. Alt-Berliner Wirtshaus Henne Leuschnerdamm 25, 10999 Berlin"
     },
     {
-      "id": "474935fc6a7ffe10",
+      "id": "d382477adbcfc96d",
       "rule": "map-query",
       "file": "berlin.json",
-      "path": "$.days[1].stops[9].backups[1].googleMaps",
+      "path": "$.days[1].stops[8].backups[1].googleMaps",
       "detail": "address-style maps query. Mutter Hoppe Rathausstraße 21, 10178 Berlin"
     },
     {
@@ -1199,59 +1178,38 @@
       "detail": "note is one string; give it en and zh. Lustgarten → Rathausbrücke → Nikolaiviertel"
     },
     {
-      "id": "5bfd25e4bc87a032",
+      "id": "491e621cd5a71dff",
       "rule": "missing-lang",
       "file": "berlin.json",
-      "path": "$.days[1].stops[3].backups[0].hoursZh",
-      "detail": "hours are Chinese only. 每天 12–22 不休（官网/黄页；圣诞没另外公布）· walk-in"
-    },
-    {
-      "id": "596dbcd4f8f26449",
-      "rule": "missing-lang",
-      "file": "berlin.json",
-      "path": "$.days[1].stops[3].backups[1].hoursZh",
-      "detail": "hours are Chinese only. 官网：12/25 起 11:30–23:30，热菜到 22 点（只有 12/24 关）· walk-in 或官网订"
-    },
-    {
-      "id": "d26de808bd4b2008",
-      "rule": "missing-lang",
-      "file": "berlin.json",
-      "path": "$.days[1].stops[3].backups[2].hoursZh",
-      "detail": "hours are Chinese only. 官网：周一至周六 12–23:30（Dec 25 周五；节日时间没另外公布）"
+      "path": "$.days[1].stops[3].transit.segments[0].note",
+      "detail": "note is one string; give it en and zh. Ebertstraße south past the Holocaust Memorial (seen Dec 24)"
     },
     {
       "id": "c5196ec54caa5284",
       "rule": "missing-lang",
       "file": "berlin.json",
       "path": "$.days[1].stops[4].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. Ebertstraße south past the Holocaust Memorial (seen Dec 24)"
-    },
-    {
-      "id": "3dcb6d8dc9fe8aa4",
-      "rule": "missing-lang",
-      "file": "berlin.json",
-      "path": "$.days[1].stops[5].transit.segments[0].note",
       "detail": "note is one string; give it en and zh. Stresemannstraße → Niederkirchnerstraße (Wall remnant along the street)"
     },
     {
-      "id": "f1cf2a4f6ae547b7",
+      "id": "2e21a69a03c87870",
       "rule": "missing-lang",
       "file": "berlin.json",
-      "path": "$.days[1].stops[7].transit.segments[0].note",
+      "path": "$.days[1].stops[6].transit.segments[0].note",
       "detail": "note is one string; give it en and zh. foot routing (OSRM foot profile, routing.openstreetmap.de) + street names via OSM Nominatim"
     },
     {
-      "id": "9cfeda383f348cbe",
+      "id": "3d4ad26ba995ef88",
       "rule": "missing-lang",
       "file": "berlin.json",
-      "path": "$.days[1].stops[9].backups[0].hoursZh",
+      "path": "$.days[1].stops[8].backups[0].hoursZh",
       "detail": "hours are Chinese only. 官网/菜单：周二至周日 17 点起（Dec 25 周五；节日时间没另外公布，电话 16 点起可订）"
     },
     {
-      "id": "5eba3f08cd46291d",
+      "id": "cb064fe3d7ce8a33",
       "rule": "missing-lang",
       "file": "berlin.json",
-      "path": "$.days[1].stops[9].backups[1].hoursZh",
+      "path": "$.days[1].stops[8].backups[1].hoursZh",
       "detail": "hours are Chinese only. 官网：Dec 25 晚上 16:30–18:30 / 19:00–21:00 两个时段（要订）"
     },
     {

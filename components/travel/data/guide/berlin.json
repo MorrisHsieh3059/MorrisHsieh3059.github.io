@@ -1,6 +1,6 @@
 {
   "id": "berlin",
-  "version": "v4.0.12",
+  "version": "v4.0.14",
   "draft": true,
   "country": {
     "en": "Germany",
@@ -1198,8 +1198,8 @@
           "zh": "v4.0: dinner moved to 4:30 PM (the only Christmas Eve slot left). Lutter & Wegner (1811) kept after re-check: it is the historic Berlin house that is confirmed open Dec 24 with a Christmas menu · Nante-Eck and Dicke Wirtin are closed Dec 24, Augustiner is Bavarian, Dieselhaus is modern, and Zur letzten Instanz (Dec 26 lunch already) has not published Christmas Eve hours."
         },
         {
-          "en": "(superseded by v4.0.9) v4.0.7 (traveler's request): hotel FIRST to drop the luggage, then Curry 36 – BER → Zoo → Waldorf 2:39 → Curry 36 2:49–3:00 → bus 100 from the Zoo station 3:03 → Reichstag 3:23 · everything after unchanged (L&W 4:30, Wax On 7 PM).",
-          "zh": "（已被 v4.0.9 取代）v4.0.7（按要求）：先去酒店放行李，再去 Curry 36——BER → Zoo → Waldorf 14:39 → Curry 36 14:49–15:00 → 15:03 从动物园站坐 100 路公交 → 15:23 国会大厦 · 之后不变（L&W 16:30，Wax On 19:00）。"
+          "en": "(superseded by v4.0.9) v4.0.7 (traveler's request): hotel FIRST to drop the luggage, then Curry 36 – BER → Zoo → Waldorf 2:39 → Curry 36 2:49–3:00 → bus 100 from the Zoo station 3:03 → Reichstag 3:23 · everything after unchanged (L&W 4:30).",
+          "zh": "（已被 v4.0.9 取代）v4.0.7（按要求）：先去酒店放行李，再去 Curry 36——BER → Zoo → Waldorf 14:39 → Curry 36 14:49–15:00 → 15:03 从动物园站坐 100 路公交 → 15:23 国会大厦 · 之后不变（L&W 16:30）。"
         },
         {
           "en": "v4.0.9 (review): planned around the 14:16 airport express (hotel ~2:55 PM) with ~10% buffer on every walk · no Curry 36 lunch on Dec 24 any more (eat on the flight / at MUC – early dinner at L&W 4:30 PM). Curry 36 moves to Dec 25 as the Mustafa's fallback so nothing repeats.",
@@ -1214,8 +1214,8 @@
           "zh": "扒手高发区（警方和 visitBerlin 提醒）：Breitscheidplatz 和各个圣诞市集——拉好包的拉链，手机放前口袋。"
         },
         {
-          "en": "v4.0.12 (traveler's request): after the bag drop go straight to the East Side Gallery for the Fraternal Kiss, then Oberbaumbrücke, then Lutter & Wegner 4:30 PM (unchanged). Wax On moved off Dec 24 to Dec 25 (optional solo visit). The Mitte sights move to the evening after dinner, when they are illuminated. Jewish Museum Berlin is closed Dec 24 – it is added on Dec 26.",
-          "zh": "v4.0.12（按要求）：放完行李直接去东边画廊看兄弟之吻，然后奥伯鲍姆桥，再到 Lutter & Wegner 16:30（不变）。Wax On 从 12 月 24 日移到 12 月 25 日（可选，自己去）。米特区景点改到晚饭后的晚上，那时都亮灯。柏林犹太博物馆 12 月 24 日闭馆——改加在 12 月 26 日。"
+          "en": "v4.0.12 (traveler's request): after the bag drop go straight to the East Side Gallery for the Fraternal Kiss, then Oberbaumbrücke, then Lutter & Wegner 4:30 PM (unchanged). The Mitte sights move to the evening after dinner, when they are illuminated. Jewish Museum Berlin is closed Dec 24 – it is added on Dec 26.",
+          "zh": "v4.0.12（按要求）：放完行李直接去东边画廊看兄弟之吻，然后奥伯鲍姆桥，再到 Lutter & Wegner 16:30（不变）。米特区景点改到晚饭后的晚上，那时都亮灯。柏林犹太博物馆 12 月 24 日闭馆——改加在 12 月 26 日。"
         },
         {
           "en": "Timing back from Oberbaumbrücke: S-Bahn + U6 gets you to Lutter & Wegner ~4:30 PM if you leave the bridge by ~4:07 PM; if photos run later, take a taxi/Uber (~12–15 min) to arrive relaxed before 4:30 PM.",
@@ -1239,8 +1239,8 @@
       "date": "2026-12-25",
       "weekday": "Fri",
       "title": {
-        "en": "Christmas Day · Neues Museum, Berliner Dom, Reichstag dome, Potsdamer Platz, Topography of Terror, Checkpoint Charlie, Mustafa's kebab stop, Kreuzberg dinner, Charlottenburg Palace Christmas market (optional solo Wax On after dinner)",
-        "zh": "圣诞日 · 新博物馆、柏林大教堂、国会大厦穹顶、波茨坦广场、恐怖地形图、查理检查哨、Mustafa's 烤肉卷、克罗伊茨贝格晚餐、夏洛滕堡宫圣诞市集（晚饭后可选自己去 Wax On）"
+        "en": "Christmas Day · Neues Museum, Berliner Dom, Reichstag dome, Potsdamer Platz, Topography of Terror, Checkpoint Charlie, Mustafa's kebab stop, Kreuzberg dinner, Charlottenburg Palace Christmas market",
+        "zh": "圣诞日 · 新博物馆、柏林大教堂、国会大厦穹顶、波茨坦广场、恐怖地形图、查理检查哨、Mustafa's 烤肉卷、克罗伊茨贝格晚餐、夏洛滕堡宫圣诞市集"
       },
       "stops": [
         {
@@ -1390,7 +1390,7 @@
           "lat": 52.519082,
           "lng": 13.401094,
           "arrive": "12:00 PM",
-          "leave": "12:35 PM",
+          "leave": "1:30 PM",
           "website": "https://www.berlinerdom.de/",
           "nativeName": "Berliner Dom",
           "placeId": "BERLINER_DOM",
@@ -1399,8 +1399,8 @@
             "zh": "官网日程：12 月 25 日 12:00–18:00 开放参观，最晚 17:00 入场（10:00–11:30 节日礼拜）"
           },
           "notes": {
-            "en": "Berliner Dom interior (nave, Hohenzollern sarcophagi) + Lustgarten / Altes Museum facade – 35 min; dome walk optional if time",
-            "zh": "Berliner Dom interior (nave, Hohenzollern sarcophagi) + Lustgarten / Altes Museum facade – 35 min; dome walk optional if time"
+            "en": "Berliner Dom interior (nave, Hohenzollern sarcophagi, dome) + Lustgarten / Altes Museum facade – 12:00–1:30 PM (no lunch afterwards)",
+            "zh": "柏林大教堂内部（中殿、霍亨索伦家族石棺、穹顶）＋游乐园／老博物馆立面——12:00–13:30（之后不吃午餐）"
           },
           "mustSee": [
             {
@@ -1434,179 +1434,31 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "9 min",
+                "duration": "26–28 min",
                 "from": "Berliner Dom",
-                "to": "Zum Nußbaum (Am Nußbaum 3)",
-                "distanceM": 700,
+                "to": "Reichstag visitor entrance (West Portal, Platz der Republik)",
+                "distanceM": 2000,
                 "note": {
-                  "en": "Lustgarten → Rathausbrücke → Nikolaiviertel",
-                  "zh": "Lustgarten → Rathausbrücke → Nikolaiviertel"
+                  "en": "Leave 1:30 PM: west along Unter den Linden, through Brandenburg Gate, then north across Platz der Republik to the West Portal welcome centre – arrive ~1:58 PM, check in by 2:00 PM for the 2:15 PM dome slot",
+                  "zh": "13:30 出发：沿菩提树下大街向西，穿过勃兰登堡门，再向北穿过共和国广场到西门访客接待中心——约 13:58 到达，14:00 前办理 14:15 穹顶时段的安检入场"
                 }
               }
-            ]
-          },
-          "bookingUrl": "https://shop.berlinerdom.de/Shop/Detail/67937/54783"
-        },
-        {
-          "type": "restaurant",
-          "status": "tentative",
-          "name": {
-            "en": "Zum Nußbaum",
-            "zh": "Zum Nußbaum"
-          },
-          "lat": 52.517154,
-          "lng": 13.4071,
-          "arrive": "12:45 PM",
-          "leave": "1:35 PM",
-          "website": "https://berlin-nikolaiviertel.com/restaurants-berlin-nikolaiviertel/zum-nussbaum/",
-          "placeId": "NUSSBAUM",
-          "hours": {
-            "en": "Daily from 12:00 (listings 12–22/23); Christmas Day hours not separately published",
-            "zh": "Daily from 12:00 (listings 12–22/23); Christmas Day hours not separately published"
-          },
-          "notes": {
-            "en": "Christmas Day lunch at Heinrich Zille's old tavern (Berlin classics) in the Nikolaiviertel",
-            "zh": "Christmas Day lunch at Heinrich Zille's old tavern (Berlin classics) in the Nikolaiviertel"
-          },
-          "mustOrder": [
-            {
-              "text": {
-                "en": "Berliner Eisbein",
-                "zh": "柏林咸猪肘"
-              }
+            ],
+            "ticket": {
+              "en": "No ticket needed for the walk. For the U5 alternative: Berlin AB ticket (city). BVG app, DB Navigator, or a station machine.",
+              "zh": "步行无需车票。若改乘 U5：柏林 AB 票（市区）。BVG、DB Navigator 或站内机器。"
             },
-            {
-              "text": {
-                "en": "Kohlroulade",
-                "zh": "卷心菜肉卷"
-              }
-            },
-            {
-              "text": {
-                "en": "Berliner Weisse",
-                "zh": "柏林白啤"
-              }
-            }
-          ],
-          "founded": "1571",
-          "cuisine": {
-            "en": "Historic local",
-            "zh": "老字号本地菜"
-          },
-          "mustOrderNote": {
-            "en": "Signature dish first; the others are the house classics",
-            "zh": "第一道是招牌，其余是店里经典"
-          },
-          "ticket": {
-            "en": "Walk in",
-            "zh": "无需订位——直接去"
-          },
-          "backups": [
-            {
-              "name": "Zur Gerichtslaube",
-              "nameEn": "Zur Gerichtslaube",
-              "area": "Mitte · Nikolaiviertel",
-              "areaZh": "Mitte · Nikolaiviertel",
-              "hoursZh": "每天 12–22 不休（官网/黄页；圣诞没另外公布）· walk-in",
-              "distanceZh": "🚶 2 分钟（Rathaus 旁）",
-              "lat": 52.517052,
-              "lng": 13.4063,
-              "website": "https://www.gerichtslaube.de/",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Zur+Gerichtslaube+Poststra%C3%9Fe+28%2C+10178+Berlin",
-              "placeId": "GERICHTSLAUBE",
-              "note": {
-                "en": "Backup for lunch 2026-12-25 · ~2 min walk",
-                "zh": "Backup for lunch 2026-12-25 · ~2 min walk"
-              },
-              "founded": "1987",
-              "cuisine": {
-                "en": "Historic local",
-                "zh": "老字号本地菜"
-              },
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Berliner Eisbein",
-                    "zh": "柏林咸猪肘"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Kohlroulade",
-                    "zh": "卷心菜肉卷"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Berliner Weisse",
-                    "zh": "柏林白啤"
-                  }
-                }
-              ],
-              "mustOrderNote": {
-                "en": "Signature dish first; the others are the house classics",
-                "zh": "第一道是招牌，其余是店里经典"
-              }
-            },
-            {
-              "name": "Das Lemke am Hackeschen Markt",
-              "nameEn": "Das Lemke (Hackescher Markt)",
-              "area": "Mitte · Hackescher Markt",
-              "areaZh": "Mitte · Hackescher Markt",
-              "hoursZh": "官网：周一至周六 12–23:30；12/24 休息，12/25 起正常营业",
-              "distanceZh": "🚶 12 分钟 或 🚈 S-Bahn Alexanderplatz→Hackescher Markt 1 站",
-              "lat": 52.5232744,
-              "lng": 13.4046561,
-              "website": "https://hm.lemke.berlin/",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Das+Lemke+am+Hackeschen+Markt+Dircksenstra%C3%9Fe%2C+S-Bahnbogen+143%2C+10178+Berlin",
-              "placeId": "LEMKE",
-              "note": {
-                "en": "Backup for lunch 2026-12-25 · ~12 min transit/walk",
-                "zh": "Backup for lunch 2026-12-25 · ~12 min transit/walk"
-              },
-              "founded": "1999",
-              "cuisine": {
-                "en": "Local, newer house",
-                "zh": "本地菜，开业较晚"
-              },
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Berliner Weiße",
-                    "zh": "柏林白啤"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Eisbein / Schweinshaxe",
-                    "zh": "咸猪肘／烤猪肘"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Hausgebrautes Lemke Original",
-                    "zh": "Lemke 自酿原味啤酒"
-                  }
-                }
-              ],
-              "mustOrderNote": {
-                "en": "Signature dish first; the others are the house classics",
-                "zh": "第一道是招牌，其余是店里经典"
-              }
-            }
-          ],
-          "transit": {
-            "segments": [
+            "alternative": [
               {
                 "mode": "walk",
                 "label": {
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "4 min",
-                "from": "Zum Nußbaum",
-                "to": "U Rotes Rathaus",
-                "distanceM": 300
+                "duration": "~5 min",
+                "from": "Berliner Dom",
+                "to": "U Museumsinsel",
+                "distanceM": 410
               },
               {
                 "mode": "metro",
@@ -1614,13 +1466,13 @@
                   "en": "Metro",
                   "zh": "地铁"
                 },
-                "duration": "6 min",
+                "duration": "~4 min",
                 "line": "U5",
                 "direction": "Hauptbahnhof",
-                "from": "U Rotes Rathaus",
+                "from": "U Museumsinsel",
                 "to": "U Bundestag",
-                "stops": 4,
-                "frequency": "every 5 min (1:39 / 1:44 PM)"
+                "stops": 3,
+                "frequency": "every ~5 min"
               },
               {
                 "mode": "walk",
@@ -1631,14 +1483,15 @@
                 "duration": "6 min",
                 "from": "U Bundestag",
                 "to": "Reichstag visitor entrance (west side)",
-                "distanceM": 450
+                "distanceM": 450,
+                "note": {
+                  "en": "~15 min door to door including walks – use it if it is raining or you are running late",
+                  "zh": "含步行全程约 15 分钟——下雨或时间紧时使用"
+                }
               }
-            ],
-            "ticket": {
-              "en": "Berlin ABC ticket. The airport is zone C. BVG app, DB Navigator, or a station machine.",
-              "zh": "柏林 ABC 票，机场在 C 区。BVG、DB Navigator 或站内机器。"
-            }
-          }
+            ]
+          },
+          "bookingUrl": "https://shop.berlinerdom.de/Shop/Detail/67937/54783"
         },
         {
           "type": "sight",
@@ -2126,7 +1979,7 @@
               "lat": 52.504253,
               "lng": 13.417862,
               "website": "https://henne-berlin.de/",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Alt-Berliner+Wirtshaus+Henne+Leuschnerdamm+25%2C+10999+Berlin",
+              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Alt-Berliner+Wirtshaus+Henne+Berlin",
               "placeId": "HENNE",
               "note": {
                 "en": "Backup for dinner 2026-12-25 · ~15 min walk",
@@ -2160,6 +2013,10 @@
               "mustOrderNote": {
                 "en": "Signature dish first; the others are the house classics",
                 "zh": "第一道是招牌，其余是店里经典"
+              },
+              "hours": {
+                "en": "Official site/menu: Tue–Sun from 17:00 (Dec 25 is a Friday; no separate holiday hours published; bookable by phone from 16:00)",
+                "zh": "官网/菜单：周二至周日 17 点起（Dec 25 周五；节日时间没另外公布，电话 16 点起可订）"
               }
             },
             {
@@ -2172,7 +2029,7 @@
               "lat": 52.5175872,
               "lng": 13.4058989,
               "website": "https://www.mutterhoppe.de/",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mutter+Hoppe+Rathausstra%C3%9Fe+21%2C+10178+Berlin",
+              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mutter+Hoppe+Berlin",
               "placeId": "MUTTERHOPPE",
               "note": {
                 "en": "Backup for dinner 2026-12-25 · ~10 min transit/walk",
@@ -2205,6 +2062,10 @@
               "mustOrderNote": {
                 "en": "Signature dish first; the others are the house classics",
                 "zh": "第一道是招牌，其余是店里经典"
+              },
+              "hours": {
+                "en": "Official site: Dec 25 evening has two seatings, 16:30–18:30 and 19:00–21:00 (reservation required)",
+                "zh": "官网：Dec 25 晚上 16:30–18:30 / 19:00–21:00 两个时段（要订）"
               }
             }
           ],
@@ -2278,200 +2139,8 @@
             "ticket": {
               "en": "Berlin ABC ticket. The airport is zone C. BVG app, DB Navigator, or a station machine.",
               "zh": "柏林 ABC 票，机场在 C 区。BVG、DB Navigator 或站内机器。"
-            },
-            "alternative": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "3 min",
-                "from": "Max und Moritz",
-                "to": "U Moritzplatz"
-              },
-              {
-                "mode": "metro",
-                "label": {
-                  "en": "Metro",
-                  "zh": "地铁"
-                },
-                "duration": "6 min",
-                "from": "U Moritzplatz",
-                "to": "U Hermannplatz",
-                "line": "U8",
-                "direction": "Hermannstraße",
-                "stops": 3,
-                "frequency": "every ~10 min (BVG Dec 25: 20:04, 20:14, 20:24)"
-              },
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "8 min",
-                "from": "U Hermannplatz",
-                "to": "Wax On (Weserstr. 208)",
-                "distanceM": 490,
-                "note": {
-                  "en": "optional solo Wax On visit – ~8:15 PM arrival",
-                  "zh": "可选自己去 Wax On——约 20:15 到"
-                }
-              }
-            ]
+            }
           }
-        },
-        {
-          "type": "bar",
-          "status": "tentative",
-          "name": {
-            "en": "Wax On (cocktail bar, Neukölln) – optional solo visit",
-            "zh": "Wax On 鸡尾酒吧（新克尔恩）——可选，自己去"
-          },
-          "lat": 52.488176,
-          "lng": 13.429861,
-          "arrive": "~8:15 PM",
-          "leave": "~9:30 PM",
-          "website": "http://waxonwaxoff.berlin/bar/",
-          "nativeName": "Wax On",
-          "placeId": "WAXON",
-          "hours": {
-            "en": "Holiday hours for Dec 25/26 not published (official site down on Dec 24; Instagram not readable without login). Regular Friday 19:00–01:00, Saturday 19:00–01:00 (Falstaff Bar Guide). Check Instagram @waxonberlin or call ahead.",
-            "zh": "12 月 25/26 日节日营业时间未公布（12 月 24 日官网无法打开；Instagram 不登录看不了）。平时周五 19:00–01:00、周六 19:00–01:00（Falstaff 酒吧指南）。出发前看 Instagram @waxonberlin 或先打电话。"
-          },
-          "notes": {
-            "en": "Optional solo visit for Morris, moved from Dec 24 (v4.0.12). Walk-in only. Europe's 50 Best Bars 2026 No. 17, Best Bar in Germany 2026. Order the signature Go Apes (rum, clarified banana, coffee distillate, soda); later: the cherry Paloma or the peanut butter & strawberry Old Fashioned. If Wax On is closed, continue with the Charlottenburg Palace Christmas market as planned.",
-            "zh": "Morris 可选自己去，从 12 月 24 日移来（v4.0.12）。只接待直接上门。2026 欧洲 50 佳酒吧第 17 名、2026 德国最佳酒吧。点招牌 Go Apes（朗姆、澄清香蕉、咖啡蒸馏液、苏打）；之后可点樱桃 Paloma 或花生酱草莓 Old Fashioned。若 Wax On 关门，照原计划去夏洛滕堡宫圣诞市集。"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Go Apes – the house signature, served clear from the lab",
-                "zh": "招牌 Go Apes——实验室澄清后的透明鸡尾酒"
-              }
-            },
-            {
-              "text": {
-                "en": "Lab-clarified cocktails on tap (rotovap, fermentation)",
-                "zh": "实验室澄清、预调上酒头的鸡尾酒（旋转蒸发、发酵）"
-              }
-            },
-            {
-              "text": {
-                "en": "Intimate Neukölln bar – Europe's 50 Best Bars 2026 #17, Best Bar in Germany 2026",
-                "zh": "新克尔恩区的小而亲密的酒吧——2026 欧洲 50 佳酒吧第 17、2026 德国最佳酒吧"
-              }
-            }
-          ],
-          "mustOrder": [
-            {
-              "text": {
-                "en": "Go Apes (rum, clarified banana, coffee distillate, soda) – the house signature",
-                "zh": "Go Apes（朗姆酒、澄清香蕉、咖啡蒸馏液、苏打）——招牌"
-              }
-            },
-            {
-              "text": {
-                "en": "Cherry Paloma (tequila, cherry, grapefruit, black cardamom, soda)",
-                "zh": "樱桃 Paloma（龙舌兰、樱桃、西柚、黑豆蔻、苏打）"
-              }
-            },
-            {
-              "text": {
-                "en": "Peanut butter & strawberry Old Fashioned (whisky, PX sherry) – if on the current list",
-                "zh": "花生酱草莓 Old Fashioned（威士忌、PX 雪莉）——如果当期酒单上有"
-              }
-            }
-          ],
-          "mustOrderNote": {
-            "en": "Go Apes is the drink Wax On is known for (named in the World's/Europe's 50 Best write-up; one regular has it tattooed). The menu rotates – if the Paloma or Old Fashioned twist is off the list, ask for the current classic twist. Sources: the50.com (Europe's 50 Best Bars 2026 #17), Time Out Berlin, The Hindu, Eat This.",
-            "zh": "Go Apes 是 Wax On 最出名的酒（50 Best 介绍点名；有常客把它纹在脚上）。酒单会换——Paloma 或 Old Fashioned 不在的话，问当期的经典改编款。来源：the50.com（2026 欧洲 50 佳第 17）、Time Out Berlin、The Hindu、Eat This。"
-          },
-          "ticket": {
-            "en": "Walk-in only – no reservations",
-            "zh": "只接待直接上门——不接受预订"
-          },
-          "transit": {
-            "segments": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "8 min",
-                "from": "Wax On (Weserstr. 208)",
-                "to": "U Hermannplatz",
-                "distanceM": 490
-              },
-              {
-                "mode": "metro",
-                "label": {
-                  "en": "Metro",
-                  "zh": "地铁"
-                },
-                "duration": "8 min",
-                "from": "U Hermannplatz",
-                "to": "U Möckernbrücke",
-                "line": "U7",
-                "direction": "Rathaus Spandau",
-                "frequency": "every ~5–10 min"
-              },
-              {
-                "mode": "metro",
-                "label": {
-                  "en": "Metro",
-                  "zh": "地铁"
-                },
-                "duration": "8 min",
-                "from": "U Möckernbrücke",
-                "to": "U Wittenbergplatz",
-                "line": "U3",
-                "direction": "Krumme Lanke"
-              },
-              {
-                "mode": "metro",
-                "label": {
-                  "en": "Metro",
-                  "zh": "地铁"
-                },
-                "duration": "3 min",
-                "from": "U Wittenbergplatz",
-                "to": "S+U Zoologischer Garten",
-                "line": "U2",
-                "direction": "Ruhleben"
-              },
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "4 min",
-                "from": "S+U Zoologischer Garten",
-                "to": "Waldorf Astoria Berlin",
-                "distanceM": 255
-              }
-            ],
-            "ticket": {
-              "en": "Berlin AB ticket (city). BVG app, DB Navigator, or a station machine.",
-              "zh": "柏林 AB 票（市区）。BVG、DB Navigator 或站内机器。"
-            },
-            "alternative": [
-              {
-                "mode": "taxi",
-                "label": {
-                  "en": "Taxi",
-                  "zh": "出租车"
-                },
-                "duration": "~20–25 min",
-                "from": "Wax On",
-                "to": "Waldorf Astoria Berlin"
-              }
-            ]
-          },
-          "optional": true
         },
         {
           "type": "sight",
@@ -2492,8 +2161,8 @@
             "zh": "Market Dec 25 12:00–22:00 (published 2026 listing); palace exterior only"
           },
           "notes": {
-            "en": "Christmas market in front of the floodlit Baroque palace (40 min; palace interiors closed at night). If you make the optional solo Wax On visit after dinner, skip this market.",
-            "zh": "灯光下的巴洛克宫殿前的圣诞市集（40 分钟；宫殿室内晚上关闭）。如果晚饭后选择自己去 Wax On，就跳过这个市集。"
+            "en": "Christmas market in front of the floodlit Baroque palace (40 min; palace interiors closed at night).",
+            "zh": "灯光下的巴洛克宫殿前的圣诞市集（40 分钟；宫殿室内晚上关闭）。"
           },
           "mustSee": [
             {
@@ -2608,8 +2277,16 @@
           "zh": "扒手高发区：圣诞市集（今晚是夏洛滕堡）以及 Hermannplatz 的 U7/U8。"
         },
         {
-          "en": "v4.0.12: Wax On added as an optional solo stop after dinner at Max und Moritz (~8:15–9:30 PM; U8 Moritzplatz → Hermannplatz, walk 8 min). Holiday hours not published – check Instagram @waxonberlin. Jewish Museum Berlin is open Dec 25 but does not fit before its 5 PM last admission without cutting the Topography of Terror outdoor visit, so it goes on Dec 26.",
-          "zh": "v4.0.12：在 Max und Moritz 晚饭后加入可选的 Wax On（自己去，约 20:15–21:30；U8 Moritzplatz → Hermannplatz，步行 8 分钟）。节日营业时间未公布——看 Instagram @waxonberlin。犹太博物馆 12 月 25 日开放，但要在 17:00 最晚入场前去就会压缩恐怖地形博物馆的户外参观，所以放在 12 月 26 日。"
+          "en": "v4.0.12: Jewish Museum Berlin is open Dec 25 but does not fit before its 5 PM last admission without cutting the Topography of Terror outdoor visit, so it goes on Dec 26.",
+          "zh": "v4.0.12：犹太博物馆 12 月 25 日开放，但要在 17:00 最晚入场前去就会压缩恐怖地形博物馆的户外参观，所以放在 12 月 26 日。"
+        },
+        {
+          "en": "v4.0.13 (as it happened): lunch at Zum Nußbaum skipped · Berliner Dom 12:00–1:30 PM · 1:30 PM walk directly from Berliner Dom to the Reichstag dome along Unter den Linden and past Brandenburg Gate (~2.0 km, 26–28 min, arrive ~1:58 PM for the 2:00 PM security check-in and the 2:15 PM booked slot). Everything from the Reichstag onwards unchanged.",
+          "zh": "v4.0.13（实际行程）：跳过 Zum Nußbaum 午餐 · 柏林大教堂 12:00–13:30 · 13:30 从柏林大教堂直接步行去国会大厦穹顶，沿菩提树下大街、经过勃兰登堡门（约 2.0 公里，26–28 分钟，约 13:58 到达，14:00 安检入场，14:15 已订时段）。国会大厦之后的行程不变。"
+        },
+        {
+          "en": "v4.0.14: Wax On removed completely from the Berlin itinerary (closed Dec 25–26). After dinner at Max und Moritz, the Charlottenburg Palace Christmas market is the only evening stop, then back to the hotel.",
+          "zh": "v4.0.14：Wax On 已从柏林行程中完全移除（12 月 25–26 日关闭）。Max und Moritz 晚饭后，晚上只去夏洛滕堡宫圣诞市集，然后回酒店。"
         }
       ]
     },
