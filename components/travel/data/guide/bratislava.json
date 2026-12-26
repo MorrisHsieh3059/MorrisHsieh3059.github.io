@@ -1,6 +1,6 @@
 {
   "id": "bratislava",
-  "version": "v4.0.15",
+  "version": "v4.0.17",
   "draft": true,
   "country": {
     "en": "Slovakia",
@@ -567,27 +567,11 @@
       "notes": [
         {
           "en": "Bratislava Castle museum is closed Tuesdays (grounds open).",
-          "zh": "Bratislava Castle museum is closed Tuesdays (grounds open)."
+          "zh": "布拉迪斯拉发城堡博物馆周二闭馆（城堡庭院开放）。"
         },
         {
-          "en": "v3.4.3: Mirror Bar back in (4:30 PM) · Kaffee Mayer coffee stop cut (Mirror Bar is the sit-down stop) · Old Town Hall museum, Primate's Palace interior and UFO stay dropped.",
-          "zh": "v3.4.3: Mirror Bar back in (4:30 PM) · Kaffee Mayer coffee stop cut (Mirror Bar is the sit-down stop) · Old Town Hall museum, Primate's Palace interior and UFO stay dropped."
-        },
-        {
-          "en": "(superseded by v4.0.8) v4.0: return moved to Bratislava-Petržalka 5:16 PM → Wien Hbf 6:15 PM so the 7 PM Figlmüller table has a ~25 min margin. Fallback if 5:16 is missed: bus 93 (5:32) to the main station and 5:50 PM → Wien Hbf 6:46 PM → U1 → Figlmüller ~7:05 (tell the restaurant you are a few minutes late). Later at 6:50 and 7:50 PM also run · the last train 10:50 PM is never used.",
-          "zh": "(superseded by v4.0.8) v4.0: return moved to Bratislava-Petržalka 5:16 PM → Wien Hbf 6:15 PM so the 7 PM Figlmüller table has a ~25 min margin. Fallback if 5:16 is missed: bus 93 (5:32) to the main station and 5:50 PM → Wien Hbf 6:46 PM → U1 → Figlmüller ~7:05 (tell the restaurant you are a few minutes late). Later at 6:50 and 7:50 PM also run · the last train 10:50 PM is never used."
-        },
-        {
-          "en": "Order changed so the castle is seen before the grounds close at 4 PM · Mirror Bar ~45 min – see v4.0.8.",
-          "zh": "行程改成城堡在下午 4 点关门前看完。Mirror Bar 大约 45 分钟，见 v4.0.8。"
-        },
-        {
-          "en": "v4.0.1: station → Slovak Pub on foot (21 min, downhill via Námestie slobody) · lunch 2:31–3:03, castle 3:18 (grounds close 4 PM). Rest of the afternoon unchanged.",
-          "zh": "v4.0.1: station → Slovak Pub on foot (21 min, downhill via Námestie slobody) · lunch 2:31–3:03, castle 3:18 (grounds close 4 PM). Rest of the afternoon unchanged."
-        },
-        {
-          "en": "v4.0.8: Mirror Bar 4:30–about 5:14 PM, then a 4-minute walk, tram 1 at 5:18 from Jesenského to the main station at 5:35, REX 8 at 5:50 PM, Wien Hbf at 6:46 PM. Backup: REX 6 from Petržalka at 6:16, arriving 7:15 PM. Buy the ticket before boarding.",
-          "zh": "v4.0.8：Mirror Bar 16:30 到大约 17:14，步行 4 分钟，17:18 从 Jesenského 乘 1 路电车，17:35 到总站，17:50 乘 REX 8，18:46 到维也纳火车总站。备用：18:16 从 Petržalka 乘 REX 6，19:15 到。上车前买票。"
+          "en": "Back to Vienna: Mirror Bar 4:30–about 5:14 PM, then a 4-minute walk, tram 1 at 5:18 PM from Jesenského to the main station at 5:35 PM, REX 8 at 5:50 PM, Wien Hbf at 6:46 PM. Backup: REX 6 from Petržalka at 6:16 PM, arriving 7:15 PM. Buy the ticket before boarding.",
+          "zh": "回维也纳：Mirror Bar 16:30 到大约 17:14，步行 4 分钟，17:18 从 Jesenského 乘 1 路电车，17:35 到总站，17:50 乘 REX 8，18:46 到维也纳火车总站。备用：18:16 从 Petržalka 乘 REX 6，19:15 到。上车前买票。"
         }
       ],
       "returnOptions": [

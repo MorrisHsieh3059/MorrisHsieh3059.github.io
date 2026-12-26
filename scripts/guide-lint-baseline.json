@@ -76,6 +76,20 @@
       "rule": "confirmed-tag",
       "file": "berlin.json",
       "path": "$.days[1].stops[9].status",
+      "detail": "Charlottenburg Palace Christmas market renders Confirmed"
+    },
+    {
+      "id": "676e684bd79758ae",
+      "rule": "confirmed-tag",
+      "file": "berlin.json",
+      "path": "$.days[1].stops[1].status",
+      "detail": "Neues Museum (Nefertiti) renders Confirmed"
+    },
+    {
+      "id": "06c431bb7d4597d8",
+      "rule": "confirmed-tag",
+      "file": "berlin.json",
+      "path": "$.days[1].stops[10].status",
       "detail": "Waldorf Astoria Berlin renders Confirmed"
     },
     {
