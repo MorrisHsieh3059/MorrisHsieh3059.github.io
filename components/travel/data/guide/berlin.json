@@ -1,6 +1,6 @@
 {
   "id": "berlin",
-  "version": "v4.0.16",
+  "version": "v4.0.17",
   "draft": true,
   "country": {
     "en": "Germany",
@@ -2256,8 +2256,8 @@
       "date": "2026-12-26",
       "weekday": "Sat",
       "title": {
-        "en": "Boxing Day · Wall Memorial, Berlin's oldest restaurant, Jewish Museum Berlin (Shalechet), TV Tower, Nikolaiviertel, DDR Museum, Hackesche Höfe, dinner at Nante-Eck",
-        "zh": "节礼日 · 柏林墙纪念地、柏林最老的餐厅、柏林犹太博物馆（落叶）、电视塔、尼古拉区、东德博物馆、哈克庭院、Nante-Eck 晚餐"
+        "en": "Boxing Day · Waldorf Astoria Spa & breakfast → Berlin Wall Memorial → Jewish Museum Berlin (Fallen Leaves) → TV Tower → Nikolaiviertel → DDR Museum → Hackesche Höfe → dinner at Nante-Eck",
+        "zh": "节礼日 · Waldorf Astoria Spa 与早餐 → 柏林墙纪念地 → 柏林犹太博物馆（落叶） → 电视塔 → 尼古拉区 → 东德博物馆 → 哈克庭院 → Nante-Eck 晚餐"
       },
       "stops": [
         {
@@ -2270,12 +2270,12 @@
           "lat": 52.505584,
           "lng": 13.332911,
           "arrive": null,
-          "leave": "9:25 AM",
+          "leave": "11:30 AM",
           "website": "https://www.hilton.com/en/hotels/berwawa-waldorf-astoria-berlin/",
           "placeId": "WALDORF",
           "notes": {
-            "en": "Hotel breakfast 8:30 AM",
-            "zh": "酒店早餐 8:30"
+            "en": "Wake up 9:00 AM. Waldorf Astoria Spa (5th floor) 9:15–10:15 AM, then breakfast at Times Square (1st floor) 10:20–11:15 AM. Leave the hotel at 11:30 AM.",
+            "zh": "9:00 起床。9:15–10:15 在 5 楼 Waldorf Astoria Spa，然后 10:20–11:15 在 1 楼 Times Square 吃早餐。11:30 从酒店出发。"
           },
           "booked": true,
           "transit": {
@@ -2356,8 +2356,8 @@
           },
           "lat": 52.537513,
           "lng": 13.394675,
-          "arrive": "~9:55 AM",
-          "leave": "11:30 AM",
+          "arrive": "~12:00 PM",
+          "leave": "1:00 PM",
           "website": "https://www.berliner-mauer-gedenkstaette.de/en/",
           "nativeName": "Gedenkstätte Berliner Mauer",
           "placeId": "MAUER_GEDENK",
@@ -2366,8 +2366,8 @@
             "zh": "露天 8:00–22:00，文献中心 10:00–18:00"
           },
           "notes": {
-            "en": "Berlin Wall Memorial (1.5 h)",
-            "zh": "柏林墙纪念地（1.5 小时）"
+            "en": "Berlin Wall Memorial (1 h)",
+            "zh": "柏林墙纪念地（1 小时）"
           },
           "mustSee": [
             {
@@ -2406,26 +2406,12 @@
                   "en": "Tram",
                   "zh": "电车"
                 },
-                "duration": "7 min",
+                "duration": "4 min",
                 "line": "M10",
-                "direction": "S+U Warschauer Str.",
+                "direction": "U Turmstr.",
                 "from": "Gedenkstätte Berliner Mauer",
-                "to": "U Eberswalder Str.",
-                "stops": 4,
-                "frequency": "every 5–10 min"
-              },
-              {
-                "mode": "metro",
-                "label": {
-                  "en": "Metro",
-                  "zh": "地铁"
-                },
-                "duration": "8 min",
-                "line": "U2",
-                "direction": "Ruhleben",
-                "from": "Eberswalder Str.",
-                "to": "Klosterstr.",
-                "stops": 4,
+                "to": "U Naturkundemuseum (Invalidenstr.)",
+                "stops": 2,
                 "frequency": "every 5–10 min"
               },
               {
@@ -2434,10 +2420,39 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "1 min",
-                "from": "U Klosterstr.",
-                "to": "Zur letzten Instanz",
+                "duration": "3 min",
+                "from": "Tram stop U Naturkundemuseum",
+                "to": "U Naturkundemuseum (U6)",
                 "distanceM": 100
+              },
+              {
+                "mode": "metro",
+                "label": {
+                  "en": "Metro",
+                  "zh": "地铁"
+                },
+                "duration": "7 min",
+                "line": "U6",
+                "direction": "Alt-Mariendorf",
+                "from": "U Naturkundemuseum",
+                "to": "U Kochstr. (Checkpoint Charlie)",
+                "stops": 5,
+                "frequency": "every ~5 min"
+              },
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "10 min",
+                "from": "U Kochstr. (Checkpoint Charlie)",
+                "to": "Jüdisches Museum Berlin (Lindenstr. 9–14)",
+                "distanceM": 730,
+                "note": {
+                  "en": "~25–30 min door to door; leaving at 1:00 PM arrives around 1:30 PM.",
+                  "zh": "门到门约 25–30 分钟；13:00 出发，约 13:30 到达。"
+                }
               }
             ],
             "ticket": {
@@ -2452,205 +2467,23 @@
                   "zh": "步行"
                 },
                 "duration": "8 min",
-                "from": "Gedenkstätte Berliner Mauer",
-                "to": "U Bernauer Str.",
-                "distanceM": 600
+                "from": "Gedenkstätte Berliner Mauer (Documentation Center)",
+                "to": "S Nordbahnhof",
+                "distanceM": 590
               },
               {
-                "mode": "metro",
+                "mode": "train",
                 "label": {
-                  "en": "Metro",
-                  "zh": "地铁"
+                  "en": "Train",
+                  "zh": "火车"
                 },
-                "duration": "6 min",
-                "line": "U8",
-                "direction": "Hermannstraße",
-                "from": "Bernauer Str.",
-                "to": "Jannowitzbrücke",
-                "stops": 4,
-                "frequency": "every 5–10 min"
-              },
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "6 min",
-                "from": "U Jannowitzbrücke",
-                "to": "Zur letzten Instanz",
-                "distanceM": 450
-              }
-            ]
-          }
-        },
-        {
-          "type": "restaurant",
-          "status": "tentative",
-          "name": {
-            "en": "Zur letzten Instanz",
-            "zh": "Zur letzten Instanz"
-          },
-          "lat": 52.517453,
-          "lng": 13.413776,
-          "arrive": "12:00 PM",
-          "leave": "1:00 PM",
-          "website": "https://zurletzteninstanz.com/",
-          "placeId": "LETZTE_INSTANZ",
-          "hours": {
-            "en": "Official: open Dec 25 and 26 from 12:00 (closed Dec 20–23 and Dec 31)",
-            "zh": "官网：12 月 25、26 日 12:00 起营业（12 月 20–23 日和 31 日休息）"
-          },
-          "notes": {
-            "en": "Lunch: Berlin's oldest restaurant (1621)",
-            "zh": "午饭：柏林最老的餐厅（1621）"
-          },
-          "mustOrder": [
-            {
-              "text": {
-                "en": "Eisbein",
-                "zh": "咸猪肘"
-              }
-            },
-            {
-              "text": {
-                "en": "Bouletten",
-                "zh": "柏林肉饼"
-              }
-            },
-            {
-              "text": {
-                "en": "Gänsebraten",
-                "zh": "烤鹅"
-              }
-            }
-          ],
-          "founded": "1621",
-          "cuisine": {
-            "en": "Historic local",
-            "zh": "老字号本地菜"
-          },
-          "mustOrderNote": {
-            "en": "Signature dish first; the others are the house classics",
-            "zh": "第一道是招牌，其余是店里经典"
-          },
-          "ticket": {
-            "en": "Reserve ahead on the official site (or walk in early)",
-            "zh": "建议在官网提前订位（或早点直接去）"
-          },
-          "backups": [
-            {
-              "name": "Zum Paddenwirt",
-              "nameEn": "Zum Paddenwirt",
-              "area": "Mitte · Nikolaiviertel",
-              "areaZh": "Mitte · Nikolaiviertel",
-              "hoursZh": "官网：每天 12 点起，厨房约到 21 点（节日没另外公布）",
-              "distanceZh": "🚶 8 分钟（Nikolaikirche 旁）",
-              "lat": 52.516624,
-              "lng": 13.407844,
-              "website": "https://zum-paddenwirt.de/",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Zum+Paddenwirt+Nikolaikirchplatz+6%2C+10178+Berlin",
-              "placeId": "PADDENWIRT",
-              "note": {
-                "en": "Backup for lunch 2026-12-26 · ~8 min walk",
-                "zh": "12月26日午餐的备选 · 步行 8 分钟"
-              },
-              "founded": "1986",
-              "cuisine": {
-                "en": "Historic local",
-                "zh": "老字号本地菜"
-              },
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Berliner Eisbein",
-                    "zh": "柏林咸猪肘"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Bouletten mit Kartoffelsalat",
-                    "zh": "柏林肉饼配土豆沙拉"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Berliner Weisse",
-                    "zh": "柏林白啤"
-                  }
-                }
-              ],
-              "mustOrderNote": {
-                "en": "Signature dish first; the others are the house classics",
-                "zh": "第一道是招牌，其余是店里经典"
-              }
-            }
-          ],
-          "transit": {
-            "segments": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "6 min",
-                "from": "Zur letzten Instanz",
-                "to": "Bus stop Jüdenstraße (bus 248)",
-                "distanceM": 450
-              },
-              {
-                "mode": "bus",
-                "label": {
-                  "en": "Bus",
-                  "zh": "公交"
-                },
-                "duration": "6 min",
-                "from": "Jüdenstraße",
-                "to": "Jüdisches Museum",
-                "line": "248",
-                "direction": "S Südkreuz",
-                "frequency": "BVG, Dec 26: 13:08 → 13:14 (about every 20 min)"
-              }
-            ],
-            "ticket": {
-              "en": "Berlin AB ticket (city). BVG app, DB Navigator, or a station machine.",
-              "zh": "柏林 AB 票（市区）。BVG、DB Navigator 或站内机器。"
-            },
-            "alternative": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "1 min",
-                "from": "Zur letzten Instanz",
-                "to": "U Klosterstraße"
-              },
-              {
-                "mode": "metro",
-                "label": {
-                  "en": "Metro",
-                  "zh": "地铁"
-                },
-                "duration": "7 min",
-                "from": "U Klosterstraße",
-                "to": "U Stadtmitte",
-                "line": "U2",
-                "direction": "Ruhleben / Theodor-Heuss-Platz"
-              },
-              {
-                "mode": "metro",
-                "label": {
-                  "en": "Metro",
-                  "zh": "地铁"
-                },
-                "duration": "2 min",
-                "from": "U Stadtmitte",
-                "to": "U Hallesches Tor",
-                "line": "U6",
-                "direction": "Alt-Mariendorf"
+                "duration": "10 min",
+                "line": "S1 / S2 / S25",
+                "direction": "Wannsee / Blankenfelde / Teltow Stadt (southbound)",
+                "from": "S Nordbahnhof",
+                "to": "S Anhalter Bahnhof",
+                "stops": 5,
+                "frequency": "every ~5 min combined"
               },
               {
                 "mode": "walk",
@@ -2658,10 +2491,14 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "8 min",
-                "from": "U Hallesches Tor",
+                "duration": "16 min",
+                "from": "S Anhalter Bahnhof",
                 "to": "Jüdisches Museum Berlin",
-                "distanceM": 659
+                "distanceM": 1230,
+                "note": {
+                  "en": "~35 min door to door.",
+                  "zh": "门到门约 35 分钟。"
+                }
               }
             ]
           }
@@ -2675,8 +2512,8 @@
           },
           "lat": 52.5022467,
           "lng": 13.3951467,
-          "arrive": "~1:20 PM",
-          "leave": "~2:15 PM",
+          "arrive": "~1:30 PM",
+          "leave": "~2:25 PM",
           "website": "https://www.jmberlin.de/en/planning-your-visit",
           "nativeName": "Jüdisches Museum Berlin",
           "placeId": "JEWISH_MUSEUM",
@@ -2725,7 +2562,11 @@
                 "to": "S+U Alexanderplatz (Grunerstraße)",
                 "line": "248",
                 "direction": "S+U Alexanderplatz",
-                "frequency": "BVG, Dec 26: 14:30 → 14:38 (about every 20 min)"
+                "frequency": "about every 20 min; Dec 26 departures toward Alexanderplatz at 2:10, 2:30 and 2:50 PM",
+                "note": {
+                  "en": "Leave by 2:25 PM to catch the 2:30 PM bus and reach the TV Tower by ~2:45 PM. If the bus is missed, a taxi takes ~10–12 min.",
+                  "zh": "最晚 14:25 出发，赶上 14:30 的公交，约 14:45 到电视塔。如果错过这班公交，坐出租车约 10–12 分钟。"
+                }
               },
               {
                 "mode": "walk",
@@ -2778,6 +2619,16 @@
                 "to": "S+U Alexanderplatz",
                 "line": "S-Bahn",
                 "direction": "eastbound"
+              },
+              {
+                "mode": "taxi",
+                "label": {
+                  "en": "Taxi",
+                  "zh": "出租车"
+                },
+                "duration": "~10–12 min",
+                "from": "Jüdisches Museum Berlin",
+                "to": "TV Tower"
               }
             ]
           }
@@ -2866,7 +2717,7 @@
           },
           "notes": {
             "en": "Walk past the Neptune Fountain and Red Town Hall into Berlin's medieval quarter (30 min, exteriors)",
-            "zh": "Walk past the Neptune Fountain and Red Town Hall into Berlin's medieval quarter (30 min, exteriors)"
+            "zh": "经过海神喷泉和红色市政厅，走进柏林的中世纪老城区（30 分钟，外观）"
           },
           "mustSee": [
             {
@@ -2918,7 +2769,7 @@
           "lat": 52.51944,
           "lng": 13.402238,
           "arrive": "4:50 PM",
-          "leave": "5:35 PM",
+          "leave": "5:40 PM",
           "website": "https://www.ddr-museum.de/en",
           "optional": true,
           "placeId": "DDR_MUSEUM",
@@ -2927,8 +2778,8 @@
             "zh": "12 月 26 日 9:00–21:00"
           },
           "notes": {
-            "en": "DDR Museum – hands-on East German daily life (45 min)",
-            "zh": "DDR Museum – hands-on East German daily life (45 min)"
+            "en": "DDR Museum – hands-on East German daily life (50 min)",
+            "zh": "东德博物馆——互动体验东德日常生活（50 分钟）"
           },
           "mustSee": [
             {
@@ -2984,18 +2835,18 @@
           },
           "lat": 52.52435,
           "lng": 13.4022,
-          "arrive": "5:42 PM",
-          "leave": "5:55 PM",
+          "arrive": "5:50 PM",
+          "leave": "6:10 PM",
           "website": "https://www.hackesche-hoefe.com/en/",
           "nativeName": "Hackesche Höfe",
           "placeId": "HACKESCHE_HOEFE",
           "hours": {
-            "en": "Courtyards open (shops: holiday)",
-            "zh": "Courtyards open (shops: holiday)"
+            "en": "Courtyards open (shops closed for the holiday)",
+            "zh": "庭院开放（商店节日休息）"
           },
           "notes": {
-            "en": "Walk through the eight linked Art Nouveau courtyards (10–15 min; shops closed on the holiday, courtyards open)",
-            "zh": "Walk through the eight linked Art Nouveau courtyards (10–15 min; shops closed on the holiday, courtyards open)"
+            "en": "Walk through the eight linked Art Nouveau courtyards (15–20 min; shops closed on the holiday, courtyards open)",
+            "zh": "穿过八座相连的新艺术风格庭院（15–20 分钟；节日商店休息，庭院开放）"
           },
           "mustSee": [
             {
@@ -3279,7 +3130,7 @@
           },
           "lat": 52.505584,
           "lng": 13.332911,
-          "arrive": "~8:40 PM",
+          "arrive": "~8:30 PM",
           "leave": null,
           "website": "https://www.hilton.com/en/hotels/berwawa-waldorf-astoria-berlin/",
           "placeId": "WALDORF",
