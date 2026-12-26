@@ -1,6 +1,6 @@
 {
   "id": "berlin",
-  "version": "v4.0.17",
+  "version": "v4.0.18",
   "draft": true,
   "country": {
     "en": "Germany",
@@ -2256,8 +2256,8 @@
       "date": "2026-12-26",
       "weekday": "Sat",
       "title": {
-        "en": "Boxing Day · Waldorf Astoria Spa & breakfast → Berlin Wall Memorial → Jewish Museum Berlin (Fallen Leaves) → TV Tower → Nikolaiviertel → DDR Museum → Hackesche Höfe → dinner at Nante-Eck",
-        "zh": "节礼日 · Waldorf Astoria Spa 与早餐 → 柏林墙纪念地 → 柏林犹太博物馆（落叶） → 电视塔 → 尼古拉区 → 东德博物馆 → 哈克庭院 → Nante-Eck 晚餐"
+        "en": "Boxing Day (finalized as it happened) · Waldorf Astoria Spa & breakfast → Berlin Wall Memorial → Jewish Museum Berlin (Fallen Leaves) → TV Tower → Nikolaiviertel & Nikolaikirche → Hackesche Höfe & Haus Schwarzenberg → dinner at Augustiner am Gendarmenmarkt → Waldorf Astoria Berlin",
+        "zh": "节礼日（已按实际行程定稿）· Waldorf Astoria Spa 与早餐 → 柏林墙纪念地 → 柏林犹太博物馆（落叶） → 电视塔 → 尼古拉区与圣尼古拉教堂 → 哈克庭院与施瓦岑贝格大楼 → Augustiner am Gendarmenmarkt 晚餐 → Waldorf Astoria Berlin"
       },
       "stops": [
         {
@@ -2366,8 +2366,8 @@
             "zh": "露天 8:00–22:00，文献中心 10:00–18:00"
           },
           "notes": {
-            "en": "Berlin Wall Memorial (1 h)",
-            "zh": "柏林墙纪念地（1 小时）"
+            "en": "Bernauer Straße: the preserved border strip with the Wall, the death strip and the watchtower, plus the Documentation Center viewing tower over the grounds (about 1 h).",
+            "zh": "Bernauer 街：保留下来的边境带，有柏林墙、死亡地带和瞭望塔，还有文献中心的观景塔，可俯瞰整个纪念地（约 1 小时）。"
           },
           "mustSee": [
             {
@@ -2505,7 +2505,7 @@
         },
         {
           "type": "sight",
-          "status": "tentative",
+          "status": "confirmed",
           "name": {
             "en": "Jewish Museum Berlin (Shalechet / Fallen Leaves)",
             "zh": "柏林犹太博物馆（落叶）"
@@ -2522,8 +2522,8 @@
             "zh": "官网：周二至周日 10:00–18:00，最晚 17:00 入场 · 周一和 2026 年 12 月 24 日闭馆 · 12 月 25、26、27 日开放"
           },
           "notes": {
-            "en": "About 55 min. Daniel Libeskind's building; go straight to the Memory Void for Menashe Kadishman's Shalechet (Fallen Leaves) – thousands of open-mouthed iron faces on the floor. Allow a short queue for the free time-slot ticket at the counter if you did not book online.",
-            "zh": "约 55 分钟。丹尼尔·里伯斯金设计的建筑；直接去记忆之空看梅纳谢·卡迪什曼的《落叶》——地上成千上万张张着嘴的铁面孔。如果没有网上订，免费时段票在柜台可能要稍等。"
+            "en": "About 55 min. Daniel Libeskind's building; the Memory Void holds Menashe Kadishman's Shalechet (Fallen Leaves) – thousands of open-mouthed iron faces on the floor.",
+            "zh": "约 55 分钟。丹尼尔·里伯斯金设计的建筑；记忆之空里是梅纳谢·卡迪什曼的《落叶》——地上成千上万张张着嘴的铁面孔。"
           },
           "mustSee": [
             {
@@ -2673,8 +2673,8 @@
             }
           ],
           "ticket": {
-            "en": "3:00 PM slot; arrive 2:45 for security",
-            "zh": "已订 15:00 时段——14:45 到过安检"
+            "en": "3:00 PM slot; arrive 2:45 PM for security",
+            "zh": "15:00 时段——14:45 到过安检"
           },
           "booked": true,
           "transit": {
@@ -2701,47 +2701,47 @@
           "type": "sight",
           "status": "confirmed",
           "name": {
-            "en": "Nikolaiviertel (Rotes Rathaus, Neptune Fountain, St. Nicholas' Church exterior)",
-            "zh": "尼古拉区"
+            "en": "Nikolaiviertel & Nikolaikirche (Berlin Museum)",
+            "zh": "尼古拉区与圣尼古拉教堂（柏林博物馆）"
           },
           "lat": 52.516825,
           "lng": 13.407512,
           "arrive": "4:10 PM",
           "leave": "4:40 PM",
-          "website": "https://www.visitberlin.de/en/nikolai-quarter",
-          "nativeName": "Nikolaiviertel · Rotes Rathaus · Neptunbrunnen",
+          "website": "https://www.berlin.museum/en/museum/nikolaikirche",
+          "nativeName": "Nikolaiviertel · Nikolaikirche",
           "placeId": "NIKOLAIVIERTEL",
           "hours": {
-            "en": "Outdoor",
-            "zh": "户外"
+            "en": "Nikolaikirche museum: daily 10 AM–6 PM, also on public holidays",
+            "zh": "圣尼古拉教堂博物馆：每天 10:00–18:00，法定假日也开放"
           },
           "notes": {
-            "en": "Walk past the Neptune Fountain and Red Town Hall into Berlin's medieval quarter (30 min, exteriors)",
-            "zh": "经过海神喷泉和红色市政厅，走进柏林的中世纪老城区（30 分钟，外观）"
+            "en": "Past the Neptune Fountain and Red Town Hall into Berlin's oldest quarter, then inside the Nikolaikirche, Berlin's oldest surviving church (building begun around 1230, rebuilt in 1987), now a museum of the city's history.",
+            "zh": "经过海神喷泉和红色市政厅，走进柏林最古老的城区，再进入圣尼古拉教堂——柏林现存最古老的教堂建筑（约 1230 年始建，1987 年重建），现在是展示城市历史的博物馆。"
           },
           "mustSee": [
             {
               "text": {
-                "en": "Neptunbrunnen",
-                "zh": "海神喷泉"
+                "en": "Neptunbrunnen and Rotes Rathaus",
+                "zh": "海神喷泉和红色市政厅"
               }
             },
             {
               "text": {
-                "en": "Rotes Rathaus",
-                "zh": "红色市政厅"
+                "en": "Nikolaikirche: model of medieval Berlin and the Nikolai quarter",
+                "zh": "圣尼古拉教堂：中世纪柏林和尼古拉区模型"
               }
             },
             {
               "text": {
-                "en": "Nikolaikirche exterior",
-                "zh": "圣尼古拉教堂外观"
+                "en": "Epitaphs and tombs of Berlin's old families, and the Paul Gerhardt memorial",
+                "zh": "柏林古老家族的墓志铭与墓碑，以及保罗·格哈特纪念碑"
               }
             }
           ],
           "ticket": {
-            "en": "Free – no ticket needed",
-            "zh": "免费，无需门票"
+            "en": "Quarter: free · Nikolaikirche museum: ticket at the entrance",
+            "zh": "老城区：免费 · 圣尼古拉教堂博物馆：入口购票"
           },
           "transit": {
             "segments": [
@@ -2751,102 +2751,39 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "8 min",
-                "from": "Nikolaiviertel",
-                "to": "DDR Museum (Karl-Liebknecht-Str. 1, on the Spree)",
-                "distanceM": 600
+                "duration": "13 min",
+                "from": "Nikolaikirche",
+                "to": "Hackesche Höfe (Rosenthaler Str.)",
+                "distanceM": 910,
+                "note": {
+                  "en": "north across the Spree and past S Hackescher Markt",
+                  "zh": "向北跨过施普雷河，经过 S Hackescher Markt"
+                }
               }
             ]
           }
         },
         {
           "type": "sight",
-          "status": "tentative",
+          "status": "confirmed",
           "name": {
-            "en": "DDR Museum",
-            "zh": "东德博物馆"
-          },
-          "lat": 52.51944,
-          "lng": 13.402238,
-          "arrive": "4:50 PM",
-          "leave": "5:40 PM",
-          "website": "https://www.ddr-museum.de/en",
-          "optional": true,
-          "placeId": "DDR_MUSEUM",
-          "hours": {
-            "en": "Dec 26 9 AM–9 PM",
-            "zh": "12 月 26 日 9:00–21:00"
-          },
-          "notes": {
-            "en": "DDR Museum – hands-on East German daily life (50 min)",
-            "zh": "东德博物馆——互动体验东德日常生活（50 分钟）"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Trabant driving simulator",
-                "zh": "卫星牌汽车驾驶模拟"
-              }
-            },
-            {
-              "text": {
-                "en": "Reconstructed Plattenbau flat",
-                "zh": "复原的东德板楼公寓"
-              }
-            },
-            {
-              "text": {
-                "en": "Stasi surveillance room",
-                "zh": "史塔西监听室"
-              }
-            }
-          ],
-          "ticket": {
-            "en": "Online ticket for the date skips the ticket queue; the door also sells tickets",
-            "zh": "网上买当天日期的票可跳过排队；现场也卖"
-          },
-          "transit": {
-            "segments": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "7 min",
-                "from": "DDR Museum",
-                "to": "Hackesche Höfe",
-                "distanceM": 550,
-                "note": {
-                  "en": "Spandauer Str. → Hackescher Markt",
-                  "zh": "Spandauer Str. → Hackescher Markt"
-                }
-              }
-            ]
-          },
-          "bookingUrl": "https://tickets.ddr-museum.de/"
-        },
-        {
-          "type": "sight",
-          "status": "tentative",
-          "name": {
-            "en": "Hackesche Höfe (Art Nouveau courtyards)",
-            "zh": "哈克庭院"
+            "en": "Hackesche Höfe & Haus Schwarzenberg",
+            "zh": "哈克庭院与施瓦岑贝格大楼"
           },
           "lat": 52.52435,
           "lng": 13.4022,
-          "arrive": "5:50 PM",
-          "leave": "6:10 PM",
+          "arrive": "~5:00 PM",
+          "leave": "~6:15 PM",
           "website": "https://www.hackesche-hoefe.com/en/",
-          "nativeName": "Hackesche Höfe",
+          "nativeName": "Hackesche Höfe · Haus Schwarzenberg",
           "placeId": "HACKESCHE_HOEFE",
           "hours": {
             "en": "Courtyards open (shops closed for the holiday)",
             "zh": "庭院开放（商店节日休息）"
           },
           "notes": {
-            "en": "Walk through the eight linked Art Nouveau courtyards (15–20 min; shops closed on the holiday, courtyards open)",
-            "zh": "穿过八座相连的新艺术风格庭院（15–20 分钟；节日商店休息，庭院开放）"
+            "en": "Walk through the eight linked Art Nouveau courtyards of the Hackesche Höfe, then the neighbouring Haus Schwarzenberg courtyard (Rosenthaler Str. 39) with its street art, the Anne Frank Zentrum and the Otto Weidt Workshop for the Blind.",
+            "zh": "穿过哈克庭院八座相连的新艺术风格庭院，再走进隔壁施瓦岑贝格大楼的庭院（Rosenthaler Str. 39），那里有街头艺术、安妮·弗兰克中心和奥托·魏德特盲人工坊。"
           },
           "mustSee": [
             {
@@ -2857,8 +2794,14 @@
             },
             {
               "text": {
-                "en": "Ampelmann courtyard",
-                "zh": "红绿灯小人庭院"
+                "en": "Haus Schwarzenberg courtyard street art",
+                "zh": "施瓦岑贝格大楼庭院街头艺术"
+              }
+            },
+            {
+              "text": {
+                "en": "Anne Frank Zentrum and Otto Weidt's Workshop for the Blind",
+                "zh": "安妮·弗兰克中心与奥托·魏德特盲人工坊"
               }
             }
           ],
@@ -2874,21 +2817,28 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "22 min",
+                "duration": "24 min",
                 "from": "Hackesche Höfe",
-                "to": "Nante-Eck (Unter den Linden)",
-                "distanceM": 1633,
+                "to": "Augustiner am Gendarmenmarkt",
+                "distanceM": 1770,
                 "note": {
-                  "en": "via the Spree and the Forum Fridericianum / Bebelplatz",
-                  "zh": "经过施普雷河和腓特烈广场／倍倍尔广场"
+                  "en": "south across the Spree, past the Forum Fridericianum / Bebelplatz and along Charlottenstraße",
+                  "zh": "向南跨过施普雷河，经过腓特烈广场／倍倍尔广场，沿 Charlottenstraße 走"
                 }
               }
             ],
-            "ticket": {
-              "en": "Berlin AB ticket (city). BVG app, DB Navigator, or a station machine.",
-              "zh": "柏林 AB 票（市区）。BVG、DB Navigator 或站内机器。"
-            },
             "alternative": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "4 min",
+                "from": "Hackesche Höfe",
+                "to": "S Hackescher Markt",
+                "distanceM": 300
+              },
               {
                 "mode": "train",
                 "label": {
@@ -2896,10 +2846,11 @@
                   "zh": "火车"
                 },
                 "duration": "2 min",
-                "from": "S Hackescher Markt",
-                "to": "S+U Friedrichstraße",
                 "line": "S3 / S5 / S7 / S9",
                 "direction": "westbound",
+                "from": "S Hackescher Markt",
+                "to": "S+U Friedrichstraße",
+                "stops": 1,
                 "frequency": "every ~3–5 min combined"
               },
               {
@@ -2908,159 +2859,59 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "8 min",
+                "duration": "12 min",
                 "from": "S+U Friedrichstraße",
-                "to": "Nante-Eck",
-                "distanceM": 551
+                "to": "Augustiner am Gendarmenmarkt",
+                "distanceM": 900
               }
             ]
           }
         },
         {
           "type": "restaurant",
-          "status": "tentative",
+          "status": "confirmed",
           "name": {
-            "en": "Nante-Eck (Unter den Linden)",
-            "zh": "Nante-Eck（菩提树下大街）"
+            "en": "Augustiner am Gendarmenmarkt",
+            "zh": "Augustiner am Gendarmenmarkt"
           },
-          "lat": 52.51721,
-          "lng": 13.38705,
-          "arrive": "6:30 PM",
-          "leave": "~8:00 PM",
-          "website": "https://www.nante-eck.de/",
-          "nativeName": "Nante-Eck",
-          "placeId": "NANTE_ECK",
+          "lat": 52.513808,
+          "lng": 13.391068,
+          "arrive": "~6:45 PM",
+          "leave": "~8:15 PM",
+          "website": "https://augustiner-braeu-berlin.de/",
+          "nativeName": "Augustiner am Gendarmenmarkt",
+          "placeId": "AUGUSTINER_GENDAR",
           "hours": {
-            "en": "Official: closed Dec 24, open again daily from Dec 25, 11:30–23:30, hot food until 22:00 – open Dec 26",
-            "zh": "官网：12 月 24 日休息，12 月 25 日起每天 11:30–23:30，热菜供应到 22:00——12 月 26 日营业"
+            "en": "Official: daily from 11 AM, kitchen from 12 PM",
+            "zh": "官网：每天 11:00 起，厨房 12:00 起"
           },
           "notes": {
-            "en": "Dinner: Altberliner tavern on Unter den Linden with Berlin classics (Prater Gaststätte is closed at Christmas). Reserve on the official site or walk in.",
-            "zh": "晚餐：菩提树下大街的老柏林酒馆，柏林经典菜（Prater 餐厅圣诞期间休息）。在官网订位或直接去。"
+            "en": "Boxing Day dinner in the Bavarian Augustiner beer hall on Gendarmenmarkt, facing the French Cathedral.",
+            "zh": "节礼日晚餐：御林广场上的巴伐利亚 Augustiner 啤酒馆，正对法国大教堂。"
           },
           "mustOrder": [
             {
               "text": {
-                "en": "Berliner Eisbein",
-                "zh": "柏林咸猪肘"
+                "en": "Schweinshaxe (pork knuckle)",
+                "zh": "烤猪肘（Schweinshaxe）"
               }
             },
             {
               "text": {
-                "en": "Königsberger Klopse",
-                "zh": "柯尼斯堡白酱肉丸"
+                "en": "Schweinebraten (roast pork)",
+                "zh": "烤猪肉（Schweinebraten）"
               }
             },
             {
               "text": {
-                "en": "Berliner Weisse",
-                "zh": "柏林白啤"
+                "en": "Augustiner beer from Munich",
+                "zh": "慕尼黑 Augustiner 啤酒"
               }
             }
           ],
           "cuisine": {
-            "en": "Local, newer house",
-            "zh": "本地菜，开业较晚"
-          },
-          "backups": [
-            {
-              "name": "Tiergarten-Quelle",
-              "nameEn": "Tiergarten-Quelle",
-              "area": "Tiergarten · S Tiergarten arches",
-              "areaZh": "蒂尔加滕 · S Tiergarten 高架桥拱下",
-              "hours": {
-                "en": "Official: public holidays from 14:00, kitchen until 22:00 (Dec 26 is a public holiday)",
-                "zh": "官网：法定假日 14:00 起，厨房 22:00 停"
-              },
-              "hoursZh": "官网：法定假日 14:00 起，厨房 22:00 停",
-              "distanceZh": "🚶 约 25 分钟，或 🚈 S Friedrichstraße → S Tiergarten（回酒店方向）",
-              "website": "https://www.tiergartenquelle.de/",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tiergarten-Quelle+Berlin",
-              "placeId": "TIERGARTENQUELLE",
-              "note": {
-                "en": "Backup for dinner 2026-12-26 · reserve on the official site",
-                "zh": "12 月 26 日晚餐备选 · 在官网订位"
-              },
-              "cuisine": {
-                "en": "Berlin pub food (Berliner Hausmannskost) in the S-Bahn arches",
-                "zh": "S-Bahn 高架桥拱下的柏林家常菜"
-              },
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Berliner Riesen-Eisbein",
-                    "zh": "柏林大份咸猪肘"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Königsberger Klopse vom Kalb",
-                    "zh": "小牛肉柯尼斯堡肉丸"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Knusprige Schweinshaxe mit Sauerkraut",
-                    "zh": "香脆烤猪肘配酸菜"
-                  }
-                }
-              ],
-              "mustOrderNote": {
-                "en": "Signature dish first; the others are the house classics",
-                "zh": "第一道是招牌，其余是店里经典"
-              }
-            },
-            {
-              "name": "Zum Schusterjungen",
-              "nameEn": "Zum Schusterjungen",
-              "area": "Prenzlauer Berg · Eberswalder Str.",
-              "areaZh": "Prenzlauer Berg · Eberswalder Str.",
-              "hours": {
-                "en": "Daily 12:00–24:00 (listings); holiday hours not published – call ahead · cash",
-                "zh": "每天 12:00–24:00（黄页）；节日时间未公布——先打电话 · 现金"
-              },
-              "hoursZh": "每天 12–24（节日时间没公布——先打电话）· 现金",
-              "distanceZh": "🚇 从市中心坐 U2 往 Pankow 方向到 Eberswalder Str.（比原来的 Prater 稍远）",
-              "website": "https://zumschusterjungen.eatbu.com/",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Zum+Schusterjungen+Berlin",
-              "placeId": "SCHUSTERJUNGE",
-              "note": {
-                "en": "Backup for dinner 2026-12-26 · holiday hours not confirmed",
-                "zh": "12 月 26 日晚餐备选 · 节日时间未确认"
-              },
-              "cuisine": {
-                "en": "Historic local",
-                "zh": "老字号本地菜"
-              },
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Eisbein mit Sauerkraut",
-                    "zh": "咸猪肘配酸菜"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Schusterjungen-Schnitzel",
-                    "zh": "Schusterjungen 炸肉排"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Sülze mit Bratkartoffeln",
-                    "zh": "肉冻配煎土豆"
-                  }
-                }
-              ],
-              "mustOrderNote": {
-                "en": "Signature dish first; the others are the house classics",
-                "zh": "第一道是招牌，其余是店里经典"
-              }
-            }
-          ],
-          "ticket": {
-            "en": "Reserve on the official site or walk in",
-            "zh": "在官网订位或直接去"
+            "en": "Bavarian beer hall",
+            "zh": "巴伐利亚啤酒馆"
           },
           "transit": {
             "segments": [
@@ -3070,10 +2921,52 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "8 min",
-                "from": "Nante-Eck",
+                "duration": "5 min",
+                "from": "Augustiner am Gendarmenmarkt",
+                "to": "U Hausvogteiplatz",
+                "distanceM": 375
+              },
+              {
+                "mode": "metro",
+                "label": {
+                  "en": "Metro",
+                  "zh": "地铁"
+                },
+                "duration": "16 min",
+                "line": "U2",
+                "direction": "Ruhleben",
+                "from": "U Hausvogteiplatz",
+                "to": "U Zoologischer Garten",
+                "stops": 9,
+                "frequency": "every ~5 min"
+              },
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "4 min",
+                "from": "U Zoologischer Garten",
+                "to": "Waldorf Astoria Berlin",
+                "distanceM": 255
+              }
+            ],
+            "ticket": {
+              "en": "Berlin AB ticket (city). BVG app, DB Navigator, or a station machine.",
+              "zh": "柏林 AB 票（市区）。BVG、DB Navigator 或站内机器。"
+            },
+            "alternative": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "12 min",
+                "from": "Augustiner am Gendarmenmarkt",
                 "to": "S+U Friedrichstraße",
-                "distanceM": 551
+                "distanceM": 900
               },
               {
                 "mode": "train",
@@ -3082,11 +2975,12 @@
                   "zh": "火车"
                 },
                 "duration": "9 min",
-                "from": "S+U Friedrichstraße",
-                "to": "S+U Zoologischer Garten",
                 "line": "S3 / S5 / S7 / S9",
                 "direction": "Spandau / Westkreuz / Potsdam",
-                "frequency": "every ~3–5 min combined (BVG Dec 26: S5 20:02 → 20:10, S7 20:04 → 20:13)"
+                "from": "S+U Friedrichstraße",
+                "to": "S+U Zoologischer Garten",
+                "stops": 4,
+                "frequency": "every ~3–5 min combined"
               },
               {
                 "mode": "walk",
@@ -3099,52 +2993,33 @@
                 "to": "Waldorf Astoria Berlin",
                 "distanceM": 255
               }
-            ],
-            "ticket": {
-              "en": "Berlin AB ticket (city). BVG app, DB Navigator, or a station machine.",
-              "zh": "柏林 AB 票（市区）。BVG、DB Navigator 或站内机器。"
-            },
-            "alternative": [
-              {
-                "mode": "bus",
-                "label": {
-                  "en": "Bus",
-                  "zh": "公交"
-                },
-                "duration": "21 min",
-                "from": "U Unter den Linden",
-                "to": "S+U Zoologischer Garten",
-                "line": "100",
-                "direction": "S+U Zoologischer Garten",
-                "frequency": "every ~10 min"
-              }
             ]
           }
         },
         {
           "type": "hotel",
-          "status": "tentative",
+          "status": "confirmed",
           "name": {
             "en": "Waldorf Astoria Berlin",
             "zh": "Waldorf Astoria Berlin"
           },
           "lat": 52.505584,
           "lng": 13.332911,
-          "arrive": "~8:30 PM",
+          "arrive": "~8:45 PM",
           "leave": null,
           "website": "https://www.hilton.com/en/hotels/berwawa-waldorf-astoria-berlin/",
           "placeId": "WALDORF",
           "notes": {
-            "en": "Back to hotel",
-            "zh": "回酒店"
+            "en": "Back to the hotel",
+            "zh": "回到酒店"
           },
           "booked": true
         }
       ],
       "notes": [
         {
-          "en": "Holiday hours: the Wall Memorial indoor centres are open Dec 26 (closed Dec 24 and 25). Prater Gaststätte is closed at Christmas, and Konnopke's Imbiss is closed Dec 24–27.",
-          "zh": "节日营业时间：柏林墙纪念地室内馆 12 月 26 日开放（24、25 日关闭）。Prater 餐厅圣诞期间休息，Konnopke's Imbiss 12 月 24–27 日休息。"
+          "en": "Holiday hours: the Wall Memorial indoor centres are open Dec 26 (closed Dec 24 and 25). The Nikolaikirche museum is open daily, including public holidays.",
+          "zh": "节日营业时间：柏林墙纪念地室内馆 12 月 26 日开放（24、25 日关闭）。圣尼古拉教堂博物馆每天开放，法定假日也开。"
         }
       ]
     },
