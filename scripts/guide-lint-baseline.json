@@ -212,10 +212,10 @@
       "detail": "Berlin Brandenburg Airport T1 renders Confirmed"
     },
     {
-      "id": "519e441d07bfadc3",
+      "id": "828fc68a5906450a",
       "rule": "confirmed-tag",
       "file": "bratislava.json",
-      "path": "$.days[0].stops[2].status",
+      "path": "$.days[0].stops[1].status",
       "detail": "Bratislava Castle renders Confirmed"
     },
     {
@@ -223,7 +223,7 @@
       "rule": "confirmed-tag",
       "file": "bratislava.json",
       "path": "$.days[0].stops[4].status",
-      "detail": "Main Square & Christmas market renders Confirmed"
+      "detail": "Old Town Main Square & Christmas Market renders Confirmed"
     },
     {
       "id": "ef505bb8f4a44452",
@@ -231,6 +231,258 @@
       "file": "bratislava.json",
       "path": "$.days[0].stops[5].status",
       "detail": "Mirror Bar (Radisson Blu Carlton) renders Confirmed"
+    },
+    {
+      "id": "1721bfd79de61aca",
+      "rule": "confirmed-tag",
+      "file": "vienna.json",
+      "path": "$.days[0].stops[0].status",
+      "detail": "Vienna International Airport renders Confirmed"
+    },
+    {
+      "id": "31615079471eb765",
+      "rule": "confirmed-tag",
+      "file": "vienna.json",
+      "path": "$.days[0].stops[1].status",
+      "detail": "Hampton by Hilton Vienna Messe renders Confirmed"
+    },
+    {
+      "id": "4471898220ff5fd9",
+      "rule": "confirmed-tag",
+      "file": "vienna.json",
+      "path": "$.days[1].stops[0].status",
+      "detail": "Hampton by Hilton Vienna Messe renders Confirmed"
+    },
+    {
+      "id": "6593c7a57489af19",
+      "rule": "confirmed-tag",
+      "file": "vienna.json",
+      "path": "$.days[1].stops[1].status",
+      "detail": "Graben, Plague Column & St. Peter's Church renders Confirmed"
+    },
+    {
+      "id": "b2e43a9c9597f974",
+      "rule": "confirmed-tag",
+      "file": "vienna.json",
+      "path": "$.days[1].stops[7].status",
+      "detail": "Mariahilfer Straße (Shopping Part 1) renders Confirmed"
+    },
+    {
+      "id": "5bb8cc9d09fbd02f",
+      "rule": "confirmed-tag",
+      "file": "vienna.json",
+      "path": "$.days[2].stops[0].status",
+      "detail": "Hampton by Hilton Vienna Messe renders Confirmed"
+    },
+    {
+      "id": "6e9f92b5679a5145",
+      "rule": "confirmed-tag",
+      "file": "vienna.json",
+      "path": "$.days[2].stops[2].status",
+      "detail": "Musikverein (Exterior) & St. Charles Church (Karlskirche) renders Confirmed"
+    },
+    {
+      "id": "2678e8bc71ae388c",
+      "rule": "confirmed-tag",
+      "file": "vienna.json",
+      "path": "$.days[2].stops[7].status",
+      "detail": "Figlmüller Bäckerstraße renders Confirmed"
+    },
+    {
+      "id": "0d0e9c01627fb3d6",
+      "rule": "confirmed-tag",
+      "file": "vienna.json",
+      "path": "$.days[2].stops[8].status",
+      "detail": "Votivkirche Night Lights renders Confirmed"
+    },
+    {
+      "id": "30f5d41f07c1e4ad",
+      "rule": "confirmed-tag",
+      "file": "vienna.json",
+      "path": "$.days[3].stops[0].status",
+      "detail": "Hampton by Hilton Vienna Messe renders Confirmed"
+    },
+    {
+      "id": "817d783fcbcea1f3",
+      "rule": "confirmed-tag",
+      "file": "vienna.json",
+      "path": "$.days[3].stops[1].status",
+      "detail": "Wien Mitte – Luggage Drop (ÖBB Lockers) renders Confirmed"
+    },
+    {
+      "id": "2b079a1b1c0bfdcd",
+      "rule": "confirmed-tag",
+      "file": "vienna.json",
+      "path": "$.days[3].stops[3].status",
+      "detail": "Steirereck renders Confirmed"
+    },
+    {
+      "id": "f48e73bbe9b35ec9",
+      "rule": "confirmed-tag",
+      "file": "vienna.json",
+      "path": "$.days[3].stops[5].status",
+      "detail": "Vienna International Airport renders Confirmed"
+    },
+    {
+      "id": "aedc8c07d3740757",
+      "rule": "map-query",
+      "file": "bratislava.json",
+      "path": "$.days[0].stops[3].backups[0].googleMaps",
+      "detail": "address-style maps query. Bratislavský meštiansky pivovar (Drevená) Drevená 8, 811 06 Bratislava"
+    },
+    {
+      "id": "d39bd504cba3a1d9",
+      "rule": "map-query",
+      "file": "bratislava.json",
+      "path": "$.days[0].stops[3].backups[1].googleMaps",
+      "detail": "address-style maps query. Bratislava Flagship Námestie SNP 8, 811 06 Bratislava"
+    },
+    {
+      "id": "2fd207c9a25bf5c3",
+      "rule": "map-query",
+      "file": "vienna.json",
+      "path": "$.days[1].stops[4].backups[0].googleMaps",
+      "detail": "address-style maps query. Griechenbeisl Fleischmarkt 11, 1010 Wien"
+    },
+    {
+      "id": "8d5600ab563517e3",
+      "rule": "map-query",
+      "file": "vienna.json",
+      "path": "$.days[1].stops[4].backups[1].googleMaps",
+      "detail": "address-style maps query. Café Diglas Wollzeile Wollzeile 10, 1010 Wien"
+    },
+    {
+      "id": "85fababfa374f708",
+      "rule": "map-query",
+      "file": "vienna.json",
+      "path": "$.days[1].stops[7].googleMaps",
+      "detail": "address-style maps query. Mariahilfer Strasse Vienna"
+    },
+    {
+      "id": "2bbdd67ae90ab605",
+      "rule": "map-query",
+      "file": "vienna.json",
+      "path": "$.days[1].stops[9].backups[1].googleMaps",
+      "detail": "address-style maps query. Gerstner K.u.K. Hofzuckerbäcker Kärntner Straße 51, 1010 Wien"
+    },
+    {
+      "id": "812afbcb4a46a671",
+      "rule": "map-query",
+      "file": "vienna.json",
+      "path": "$.days[2].stops[7].backups[0].googleMaps",
+      "detail": "address-style maps query. Meissl & Schadn Schubertring 10–12, 1010 Wien"
+    },
+    {
+      "id": "9f1cee7e5aa6dc37",
+      "rule": "map-query",
+      "file": "vienna.json",
+      "path": "$.days[2].stops[7].backups[1].googleMaps",
+      "detail": "address-style maps query. Zum Weißen Rauchfangkehrer Weihburggasse 4, 1010 Wien"
+    },
+    {
+      "id": "74c57f8363b0a831",
+      "rule": "map-query",
+      "file": "vienna.json",
+      "path": "$.days[3].stops[1].googleMaps",
+      "detail": "address-style maps query. Wien Mitte Landstrasse Vienna"
+    },
+    {
+      "id": "e9c678feb83db5b5",
+      "rule": "map-query",
+      "file": "vienna.json",
+      "path": "$.days[3].stops[3].backups[0].googleMaps",
+      "detail": "address-style maps query. Gmoakeller Am Heumarkt 25, 1030 Wien"
+    },
+    {
+      "id": "eb4b09b6cf174013",
+      "rule": "map-query",
+      "file": "vienna.json",
+      "path": "$.days[3].stops[3].backups[1].googleMaps",
+      "detail": "address-style maps query. Restaurant Ofenloch Kurrentgasse 8, 1010 Wien"
+    },
+    {
+      "id": "f02695803cb63f37",
+      "rule": "missing-lang",
+      "file": "bratislava.json",
+      "path": "$.days[0].inbound.segments[0].note",
+      "detail": "note is one string; give it en and zh. 1:14 PM departure"
+    },
+    {
+      "id": "88eae0c51f645a86",
+      "rule": "missing-lang",
+      "file": "bratislava.json",
+      "path": "$.days[0].stops[3].backups[0].hoursZh",
+      "detail": "hours are Chinese only. 官网：周二 11–23"
+    },
+    {
+      "id": "a680c9c0265db754",
+      "rule": "missing-lang",
+      "file": "bratislava.json",
+      "path": "$.days[0].stops[3].backups[1].hoursZh",
+      "detail": "hours are Chinese only. 周一至周四 11–22"
+    },
+    {
+      "id": "f0ba4c7342239f57",
+      "rule": "missing-lang",
+      "file": "vienna.json",
+      "path": "$.days[1].stops[4].backups[0].hoursZh",
+      "detail": "hours are Chinese only. 官网：每天 12–23"
+    },
+    {
+      "id": "a298aff5d64c399c",
+      "rule": "missing-lang",
+      "file": "vienna.json",
+      "path": "$.days[1].stops[4].backups[1].hoursZh",
+      "detail": "hours are Chinese only. 官网：周一至周三 8–22"
+    },
+    {
+      "id": "b734eaa6a95baf4d",
+      "rule": "missing-lang",
+      "file": "vienna.json",
+      "path": "$.days[1].stops[9].backups[0].hoursZh",
+      "detail": "hours are Chinese only. 官网：周一 8:30–19:30"
+    },
+    {
+      "id": "fe41891c0eeb6d81",
+      "rule": "missing-lang",
+      "file": "vienna.json",
+      "path": "$.days[1].stops[9].backups[1].hoursZh",
+      "detail": "hours are Chinese only. 每天 8–22"
+    },
+    {
+      "id": "cb151556367f5be2",
+      "rule": "missing-lang",
+      "file": "vienna.json",
+      "path": "$.days[2].stops[7].backups[0].hoursZh",
+      "detail": "hours are Chinese only. 每天 12–23:30，厨房到 22:00"
+    },
+    {
+      "id": "7da0c6cde031c716",
+      "rule": "missing-lang",
+      "file": "vienna.json",
+      "path": "$.days[2].stops[7].backups[1].hoursZh",
+      "detail": "hours are Chinese only. 官网：每天 12–24，只有 Dec 24–26 休息"
+    },
+    {
+      "id": "7a8f5d893e403eaa",
+      "rule": "missing-lang",
+      "file": "vienna.json",
+      "path": "$.days[3].stops[3].backups[0].hoursZh",
+      "detail": "hours are Chinese only. 官网：周三 11–24"
+    },
+    {
+      "id": "da9d27e1da9571e8",
+      "rule": "missing-lang",
+      "file": "vienna.json",
+      "path": "$.days[3].stops[3].backups[1].hoursZh",
+      "detail": "hours are Chinese only. 官网：周三 12–23，厨房到 21:45"
+    },
+    {
+      "id": "68b856deab0d7ceb",
+      "rule": "street-address",
+      "file": "vienna.json",
+      "path": "$.days[1].stops[7].name.en",
+      "detail": "Mariahilfer Straße (Shopping Part 1)"
     },
     {
       "id": "f1f484bc304007e2",
@@ -492,153 +744,6 @@
       "detail": "Rockefeller Center Christmas Tree + Saks light show renders Confirmed"
     },
     {
-      "id": "1721bfd79de61aca",
-      "rule": "confirmed-tag",
-      "file": "vienna.json",
-      "path": "$.days[0].stops[0].status",
-      "detail": "Vienna International Airport renders Confirmed"
-    },
-    {
-      "id": "31615079471eb765",
-      "rule": "confirmed-tag",
-      "file": "vienna.json",
-      "path": "$.days[0].stops[1].status",
-      "detail": "Hampton by Hilton Vienna Messe renders Confirmed"
-    },
-    {
-      "id": "4471898220ff5fd9",
-      "rule": "confirmed-tag",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[0].status",
-      "detail": "Hampton by Hilton Vienna Messe renders Confirmed"
-    },
-    {
-      "id": "6593c7a57489af19",
-      "rule": "confirmed-tag",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[1].status",
-      "detail": "Hundertwasser House (exterior) renders Confirmed"
-    },
-    {
-      "id": "3ebb853ebe27127b",
-      "rule": "confirmed-tag",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[19].status",
-      "detail": "Hampton by Hilton Vienna Messe renders Confirmed"
-    },
-    {
-      "id": "5909a169af92c487",
-      "rule": "confirmed-tag",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[2].status",
-      "detail": "Stephansplatz (cathedral exterior + Haas-Haus reflection) renders Confirmed"
-    },
-    {
-      "id": "8949a129d8777122",
-      "rule": "confirmed-tag",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[3].status",
-      "detail": "Graben + Plague Column (Pestsäule) renders Confirmed"
-    },
-    {
-      "id": "6ef51a1ca327e89f",
-      "rule": "confirmed-tag",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[4].status",
-      "detail": "St. Peter's Church renders Confirmed"
-    },
-    {
-      "id": "5f941e6a7624c43f",
-      "rule": "confirmed-tag",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[5].status",
-      "detail": "Kohlmarkt → Michaelerplatz (Michaelerkirche, Roman ruins, Hofburg Michaelertor) renders Confirmed"
-    },
-    {
-      "id": "31cfa821421befad",
-      "rule": "confirmed-tag",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[9].status",
-      "detail": "Anker Clock (noon parade of figures) renders Confirmed"
-    },
-    {
-      "id": "5bb8cc9d09fbd02f",
-      "rule": "confirmed-tag",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[0].status",
-      "detail": "Hampton by Hilton Vienna Messe renders Confirmed"
-    },
-    {
-      "id": "3bc5bec4faca7ebf",
-      "rule": "confirmed-tag",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[10].status",
-      "detail": "Figlmüller (Wollzeile) renders Confirmed"
-    },
-    {
-      "id": "fef73cedbc97e39c",
-      "rule": "confirmed-tag",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[13].status",
-      "detail": "Hampton by Hilton Vienna Messe renders Confirmed"
-    },
-    {
-      "id": "6e9f92b5679a5145",
-      "rule": "confirmed-tag",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[2].status",
-      "detail": "Musikverein (exterior – home of the New Year's Concert) renders Confirmed"
-    },
-    {
-      "id": "5c383819278f16c7",
-      "rule": "confirmed-tag",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[3].status",
-      "detail": "St. Charles Church (Karlskirche) renders Confirmed"
-    },
-    {
-      "id": "30f5d41f07c1e4ad",
-      "rule": "confirmed-tag",
-      "file": "vienna.json",
-      "path": "$.days[3].stops[0].status",
-      "detail": "Hampton by Hilton Vienna Messe renders Confirmed"
-    },
-    {
-      "id": "0a9effde699398e4",
-      "rule": "confirmed-tag",
-      "file": "vienna.json",
-      "path": "$.days[3].stops[2].status",
-      "detail": "Votivkirche, University and City Hall (Ringstraße photo stop) renders Confirmed"
-    },
-    {
-      "id": "55f3015ca549960a",
-      "rule": "confirmed-tag",
-      "file": "vienna.json",
-      "path": "$.days[3].stops[4].status",
-      "detail": "Gloriette renders Confirmed"
-    },
-    {
-      "id": "f48e73bbe9b35ec9",
-      "rule": "confirmed-tag",
-      "file": "vienna.json",
-      "path": "$.days[3].stops[5].status",
-      "detail": "Steirereck renders Confirmed"
-    },
-    {
-      "id": "b080aa0c206d352d",
-      "rule": "confirmed-tag",
-      "file": "vienna.json",
-      "path": "$.days[3].stops[6].status",
-      "detail": "Hampton by Hilton Vienna Messe renders Confirmed"
-    },
-    {
-      "id": "8c3b3addfede171a",
-      "rule": "confirmed-tag",
-      "file": "vienna.json",
-      "path": "$.days[3].stops[7].status",
-      "detail": "Vienna International Airport renders Confirmed"
-    },
-    {
       "id": "7f5065c8f804fc75",
       "rule": "map-query",
       "file": "berlin.json",
@@ -721,20 +826,6 @@
       "file": "berlin.json",
       "path": "$.days[3].stops[5].backups[1].googleMaps",
       "detail": "address-style maps query. Schwarzes Café Kantstraße 148, 10623 Berlin"
-    },
-    {
-      "id": "bcd6aade45fd910b",
-      "rule": "map-query",
-      "file": "bratislava.json",
-      "path": "$.days[0].stops[1].backups[0].googleMaps",
-      "detail": "address-style maps query. Bratislavský meštiansky pivovar (Drevená) Drevená 8, 811 06 Bratislava"
-    },
-    {
-      "id": "8f1c214053616643",
-      "rule": "map-query",
-      "file": "bratislava.json",
-      "path": "$.days[0].stops[1].backups[1].googleMaps",
-      "detail": "address-style maps query. Bratislava Flagship Námestie SNP 8, 811 06 Bratislava"
     },
     {
       "id": "e9ef04394f83352a",
@@ -917,104 +1008,6 @@
       "file": "new-york-city.json",
       "path": "$.days[0].stops[9].googleMaps",
       "detail": "address-style maps query. Rockefeller Center Christmas Tree + Saks light show, Rockefeller Plaza / 611 Fifth, New York, NY"
-    },
-    {
-      "id": "a31ec7726d50e3f2",
-      "rule": "map-query",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[10].backups[0].googleMaps",
-      "detail": "address-style maps query. Griechenbeisl Fleischmarkt 11, 1010 Wien"
-    },
-    {
-      "id": "bc383b81a94ef85c",
-      "rule": "map-query",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[10].backups[1].googleMaps",
-      "detail": "address-style maps query. Café Diglas Wollzeile Wollzeile 10, 1010 Wien"
-    },
-    {
-      "id": "d468d1aa294b82b8",
-      "rule": "map-query",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[14].backups[0].googleMaps",
-      "detail": "address-style maps query. Demel Kohlmarkt 14, 1010 Wien"
-    },
-    {
-      "id": "e3b3aa7eaf1b7120",
-      "rule": "map-query",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[14].backups[1].googleMaps",
-      "detail": "address-style maps query. Café Bräunerhof Stallburggasse 2, 1010 Wien"
-    },
-    {
-      "id": "b3b93327f93637b5",
-      "rule": "map-query",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[15].backups[0].googleMaps",
-      "detail": "address-style maps query. Trześniewski Dorotheergasse Dorotheergasse 1, 1010 Wien"
-    },
-    {
-      "id": "d88d348cb56e9430",
-      "rule": "map-query",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[15].backups[1].googleMaps",
-      "detail": "address-style maps query. Gerstner K.u.K. Hofzuckerbäcker Kärntner Straße 51, 1010 Wien"
-    },
-    {
-      "id": "d7739e3f2f1318bc",
-      "rule": "map-query",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[18].backups[0].googleMaps",
-      "detail": "address-style maps query. Café Hawelka Dorotheergasse 6, 1010 Wien"
-    },
-    {
-      "id": "db692d0cd85d39fd",
-      "rule": "map-query",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[18].backups[1].googleMaps",
-      "detail": "address-style maps query. Würstelstand am Hohen Markt Hoher Markt, 1010 Wien"
-    },
-    {
-      "id": "20c80d2dfbcfbf2a",
-      "rule": "map-query",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[10].backups[0].googleMaps",
-      "detail": "address-style maps query. Meissl & Schadn Schubertring 10–12, 1010 Wien"
-    },
-    {
-      "id": "a66d7af85a6d5fac",
-      "rule": "map-query",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[10].backups[1].googleMaps",
-      "detail": "address-style maps query. Zum Weißen Rauchfangkehrer Weihburggasse 4, 1010 Wien"
-    },
-    {
-      "id": "47ebbd5c554b3775",
-      "rule": "map-query",
-      "file": "vienna.json",
-      "path": "$.days[3].stops[1].backups[0].googleMaps",
-      "detail": "address-style maps query. Café Sacher Wien Philharmonikerstraße 4, 1010 Wien"
-    },
-    {
-      "id": "3b8eadb57a0aa77b",
-      "rule": "map-query",
-      "file": "vienna.json",
-      "path": "$.days[3].stops[1].backups[1].googleMaps",
-      "detail": "address-style maps query. Café Sperl Gumpendorfer Straße 11, 1060 Wien"
-    },
-    {
-      "id": "81bef92b73881bff",
-      "rule": "map-query",
-      "file": "vienna.json",
-      "path": "$.days[3].stops[5].backups[0].googleMaps",
-      "detail": "address-style maps query. Gmoakeller Am Heumarkt 25, 1030 Wien"
-    },
-    {
-      "id": "8fa9988bb0995da8",
-      "rule": "map-query",
-      "file": "vienna.json",
-      "path": "$.days[3].stops[5].backups[1].googleMaps",
-      "detail": "address-style maps query. Restaurant Ofenloch Kurrentgasse 8, 1010 Wien"
     },
     {
       "id": "f02b88ef58445598",
@@ -1318,55 +1311,6 @@
       "detail": "note is one string; give it en and zh. U2 4:58 PM to Potsdamer Platz, FEX 5:11 PM → BER 5:29 PM"
     },
     {
-      "id": "f02695803cb63f37",
-      "rule": "missing-lang",
-      "file": "bratislava.json",
-      "path": "$.days[0].inbound.segments[0].note",
-      "detail": "note is one string; give it en and zh. 1:14 PM departure"
-    },
-    {
-      "id": "b5b0bdbaecd13c5d",
-      "rule": "missing-lang",
-      "file": "bratislava.json",
-      "path": "$.days[0].stops[0].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. foot routing (OSRM foot profile, routing.openstreetmap.de) + street names via OSM Nominatim"
-    },
-    {
-      "id": "0cee0d27045eefce",
-      "rule": "missing-lang",
-      "file": "bratislava.json",
-      "path": "$.days[0].stops[1].backups[0].hoursZh",
-      "detail": "hours are Chinese only. 官网：周二 11–23"
-    },
-    {
-      "id": "3d62de399adfc113",
-      "rule": "missing-lang",
-      "file": "bratislava.json",
-      "path": "$.days[0].stops[1].backups[1].hoursZh",
-      "detail": "hours are Chinese only. 周一至周四 11–22"
-    },
-    {
-      "id": "347e03014da35728",
-      "rule": "missing-lang",
-      "file": "bratislava.json",
-      "path": "$.days[0].stops[1].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. Obchodná → Kapucínska → Zámocká → castle steps"
-    },
-    {
-      "id": "2445ed08080f9c39",
-      "rule": "missing-lang",
-      "file": "bratislava.json",
-      "path": "$.days[0].stops[2].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. Zámocké schody"
-    },
-    {
-      "id": "a7cb58d52aac072b",
-      "rule": "missing-lang",
-      "file": "bratislava.json",
-      "path": "$.days[0].stops[5].transit.segments[1].note",
-      "detail": "note is one string; give it en and zh. same tram, no change needed at Nám. Ľ. Štúra"
-    },
-    {
       "id": "730f43f382e779b9",
       "rule": "missing-lang",
       "file": "brussels.json",
@@ -1514,279 +1458,6 @@
       "detail": "note is one string; give it en and zh. foot routing (OSRM foot profile, routing.openstreetmap.de) + OSM street names"
     },
     {
-      "id": "e0ce3953629a01a6",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[0].stops[0].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. the CAT train is replaced by buses until Oct 2027 (S-Bahn trunk-line closure)"
-    },
-    {
-      "id": "8e6576daea1b2d0d",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[0].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. foot routing (OSRM foot profile, routing.openstreetmap.de) + street names via OSM Nominatim"
-    },
-    {
-      "id": "c04af751fcb26f79",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[1].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. foot routing (OSRM foot profile, routing.openstreetmap.de) + street names via OSM Nominatim"
-    },
-    {
-      "id": "384c2da5b379d8d9",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[10].backups[0].hoursZh",
-      "detail": "hours are Chinese only. 官网：每天 12–23"
-    },
-    {
-      "id": "5db46684ad3b0bba",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[10].backups[1].hoursZh",
-      "detail": "hours are Chinese only. 官网：周一至周三 8–22"
-    },
-    {
-      "id": "487f2e9e7cca5832",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[10].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. Wollzeile west"
-    },
-    {
-      "id": "cca081bb9a274dda",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[11].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. Kärntner Str. → Neuer Markt"
-    },
-    {
-      "id": "10c023f84593c752",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[12].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. via Albertina → Burggarten edge → across the Ring to Maria-Theresien-Platz"
-    },
-    {
-      "id": "89936e5e618af427",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[14].backups[0].hoursZh",
-      "detail": "hours are Chinese only. 官网：每天 10–19"
-    },
-    {
-      "id": "a3edaa6606afca82",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[14].backups[1].hoursZh",
-      "detail": "hours are Chinese only. 周一 8–22:30"
-    },
-    {
-      "id": "87e6525c603a488e",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[14].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. Burgtor → Heldenplatz → Michaelerplatz → Kohlmarkt → Bognergasse"
-    },
-    {
-      "id": "c7bc254aa5133cb3",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[15].backups[0].hoursZh",
-      "detail": "hours are Chinese only. 官网：周一 8:30–19:30"
-    },
-    {
-      "id": "c8e2c8846c2e907b",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[15].backups[1].hoursZh",
-      "detail": "hours are Chinese only. 每天 8–22"
-    },
-    {
-      "id": "3a0de1970b824fc9",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[15].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. Graben → Kärntner Str. → Annagasse → Seilerstätte"
-    },
-    {
-      "id": "0d4933390fd9c94e",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[16].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. Annagasse → Kärntner Str."
-    },
-    {
-      "id": "b500834b1826e9fc",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[18].backups[0].hoursZh",
-      "detail": "hours are Chinese only. 周一 9–24（22 点后有 Buchteln）"
-    },
-    {
-      "id": "c46e8549ec4baa79",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[18].backups[1].hoursZh",
-      "detail": "hours are Chinese only. 开到凌晨 4 点"
-    },
-    {
-      "id": "ab407fb473d534f8",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[4].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. Graben → Kohlmarkt"
-    },
-    {
-      "id": "06127d7d4d5c7173",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[8].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. Michaelerplatz → Kohlmarkt → Graben → Tuchlauben → Hoher Markt"
-    },
-    {
-      "id": "113964f6c34c9ebe",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[9].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. Rotenturmstraße → Wollzeile"
-    },
-    {
-      "id": "71645b69f49af1fd",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[0].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. Perspektivstraße → Messestraße"
-    },
-    {
-      "id": "c316c41ff0c6db46",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[1].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. Prinz-Eugen-Str. → Schwarzenbergplatz → Bösendorferstr."
-    },
-    {
-      "id": "d2bd6f22ecbb3556",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[10].backups[0].hoursZh",
-      "detail": "hours are Chinese only. 每天 12–23:30，厨房到 22:00"
-    },
-    {
-      "id": "aa6b7b79d03308d0",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[10].backups[1].hoursZh",
-      "detail": "hours are Chinese only. 官网：每天 12–24，只有 Dec 24–26 休息"
-    },
-    {
-      "id": "519e6726b3ac4292",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[10].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. foot routing (OSRM foot profile, routing.openstreetmap.de) + street names via OSM Nominatim"
-    },
-    {
-      "id": "6a886edbc254ff7f",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[12].backups[0].hoursZh",
-      "detail": "hours are Chinese only. 官网：每天 8–22（厨房 12–21:30）"
-    },
-    {
-      "id": "43ee874e169cf3bc",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[12].backups[0].nameEn",
-      "detail": "backup name has no English nameEn. Café Bel Étage (Sacher Eck, Kärntner Straße 38)"
-    },
-    {
-      "id": "294c34ac3935b5a9",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[4].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. Operngasse → Staatsoper → Albertinaplatz"
-    },
-    {
-      "id": "7e06e2a069e03cb5",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[5].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. Augustinerstraße"
-    },
-    {
-      "id": "2c1018988afbdeb6",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[6].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. Augustinerstr. → Albertinaplatz → Opernpassage"
-    },
-    {
-      "id": "41da7874be30a19b",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[8].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. no seat – Bratislava-Ticket bought before boarding"
-    },
-    {
-      "id": "107a924f67862f60",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[3].stops[0].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. Perspektivstraße → Messestraße"
-    },
-    {
-      "id": "bfd849450cfc0ab0",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[3].stops[1].backups[0].hoursZh",
-      "detail": "hours are Chinese only. 官网：早餐 7–11"
-    },
-    {
-      "id": "12b100ee445471ea",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[3].stops[1].backups[1].hoursZh",
-      "detail": "hours are Chinese only. 官网：周三 7 点起"
-    },
-    {
-      "id": "674a7e2948ecafc4",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[3].stops[1].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. Universitätsring north past the University"
-    },
-    {
-      "id": "c1bc1b61a1233b6e",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[3].stops[3].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. Great Parterre → Neptune Fountain → zigzag path uphill"
-    },
-    {
-      "id": "75f574d70abe7b5d",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[3].stops[4].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. downhill west through the park to the Hietzinger Tor"
-    },
-    {
-      "id": "05886e4add65ff46",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[3].stops[5].backups[0].hoursZh",
-      "detail": "hours are Chinese only. 官网：周三 11–24"
-    },
-    {
-      "id": "cdbe1aef63724e0d",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[3].stops[5].backups[1].hoursZh",
-      "detail": "hours are Chinese only. 官网：周三 12–23，厨房到 21:45"
-    },
-    {
       "id": "c9d0bd93ed8b2fda",
       "rule": "street-address",
       "file": "berlin.json",
@@ -1813,13 +1484,6 @@
       "file": "new-york-city.json",
       "path": "$.days[0].stops[5].name.zh",
       "detail": "第六大道 1221 号树隧道"
-    },
-    {
-      "id": "c314662f8d10bea6",
-      "rule": "street-address",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[12].backups[0].name",
-      "detail": "Café Bel Étage (Sacher Eck, Kärntner Straße 38)"
     },
     {
       "id": "15d1eaf667701418",
