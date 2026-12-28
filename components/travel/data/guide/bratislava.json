@@ -1,6 +1,6 @@
 {
   "id": "bratislava",
-  "version": "v4.0.17",
+  "version": "v4.0.19",
   "draft": true,
   "country": {
     "en": "Slovakia",
@@ -13,6 +13,10 @@
     "en": "Bratislava",
     "zh": "布拉迪斯拉发"
   },
+  "subtitle": {
+    "en": "day trip from Vienna",
+    "zh": "从维也纳出发的一日游"
+  },
   "dates": {
     "start": "2026-12-29",
     "end": "2026-12-29"
@@ -22,8 +26,31 @@
       "date": "2026-12-29",
       "weekday": "Tue",
       "title": {
-        "en": "Train to Bratislava",
-        "zh": "火车去布拉迪斯拉发"
+        "en": "Tuesday · Arrive 2:10 PM (REX 8) → Bolt to Bratislava Castle → St. Martin's Cathedral → Michael's Gate & Slovak Pub → Main Square Christmas Market → Mirror Bar (4:30 PM) → 5:50 PM REX 8 to Vienna",
+        "zh": "周二 · 14:10 抵站（REX 8）→ Bolt 直冲布拉迪斯拉发城堡 → 圣马丁大教堂 → 米歇尔门与 Slovak Pub 轻食 → 主广场圣诞市集 → Mirror Bar（16:30）→ 17:50 乘 REX 8 返回维也纳"
+      },
+      "inbound": {
+        "segments": [
+          {
+            "mode": "train",
+            "label": {
+              "en": "Train",
+              "zh": "火车"
+            },
+            "duration": "56 min",
+            "line": "REX 8",
+            "direction": "Bratislava hl.st.",
+            "from": "Wien Hauptbahnhof",
+            "to": "Bratislava hlavná stanica",
+            "stops": 8,
+            "frequency": "hourly at :14 (1:14 PM; REX 6 1:45 PM to Petržalka as backup)",
+            "note": "1:14 PM departure"
+          }
+        ],
+        "ticket": {
+          "en": "ÖBB Bratislava-Ticket: the return train, plus city trams and buses that day.",
+          "zh": "ÖBB Bratislava-Ticket：当天往返火车，以及市内电车和公交。"
+        }
       },
       "stops": [
         {
@@ -35,14 +62,79 @@
           },
           "lat": 48.158799,
           "lng": 17.106022,
-          "arrive": "~2:10 PM",
-          "leave": null,
+          "arrive": "2:10 PM",
+          "leave": "2:12 PM",
           "website": null,
           "nativeName": "Bratislava hlavná stanica",
           "placeId": "BA_HLST",
           "notes": {
-            "en": "Arrive Bratislava",
-            "zh": "到布拉迪斯拉发"
+            "en": "Arrive on ÖBB REX 8 from Wien Hbf. Take a 6-minute Bolt or taxi straight uphill to Bratislava Castle to maximize bright daylight well before the 4:07 PM sunset.",
+            "zh": "搭乘奥铁 REX 8 从维也纳中央车站直达。出站直接叫 Bolt 或出租车 6 分钟直冲山顶布拉迪斯拉发城堡，省力又确保在 16:07 日落前饱览全景。"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "taxi",
+                "label": {
+                  "en": "Bolt / Taxi",
+                  "zh": "Bolt / 出租车"
+                },
+                "duration": "6 min",
+                "from": "Bratislava hlavná stanica",
+                "to": "Bratislava Castle (Hrad)",
+                "note": {
+                  "en": "Saves a 30-minute uphill walk so you reach the castle grounds in full daylight",
+                  "zh": "省去约 30 分钟上坡步行，趁明亮日光饱览城堡与多瑙河景观"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "sight",
+          "status": "confirmed",
+          "name": {
+            "en": "Bratislava Castle",
+            "zh": "布拉迪斯拉发城堡"
+          },
+          "lat": 48.142587,
+          "lng": 17.100469,
+          "arrive": "2:18 PM",
+          "leave": "2:55 PM",
+          "website": "https://visitbratislava.sk/bratislavsky-hrad-navsteva/",
+          "nativeName": "Bratislavský hrad",
+          "placeId": "BRATISLAVA_HRAD",
+          "hours": {
+            "en": "Grounds winter 9 AM–4 PM · museum closed Tuesdays",
+            "zh": "冬天院子 9:00–16:00。博物馆周二关"
+          },
+          "notes": {
+            "en": "Free access to the castle courtyard, Baroque gardens (open until 4:00 PM in winter), and panoramic Danube terrace looking across to Austria and Hungary. The interior museum is closed Tuesdays.",
+            "zh": "免费进入城堡庭院、巴洛克花园（冬季开放至 16:00）与多瑙河全景露台，可远眺奥地利与匈牙利边境。城堡内博物馆周二闭馆。"
+          },
+          "mustSee": [
+            {
+              "text": {
+                "en": "Castle grounds and views over the Danube",
+                "zh": "城堡庭院与多瑙河景"
+              }
+            },
+            {
+              "text": {
+                "en": "Baroque garden",
+                "zh": "巴洛克花园"
+              }
+            },
+            {
+              "text": {
+                "en": "View of the UFO bridge",
+                "zh": "远眺 UFO 桥"
+              }
+            }
+          ],
+          "ticket": {
+            "en": "Free – no ticket needed",
+            "zh": "免费，无需门票"
           },
           "transit": {
             "segments": [
@@ -52,14 +144,72 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "21 min",
-                "from": "Bratislava main station",
-                "to": "Slovak Pub",
-                "distanceM": 1534,
-                "note": {
-                  "en": "foot routing (OSRM foot profile, routing.openstreetmap.de) + street names via OSM Nominatim",
-                  "zh": "步行路线（OSRM 步行模式，routing.openstreetmap.de）+ OSM Nominatim 街道名"
-                }
+                "duration": "8 min",
+                "from": "Bratislava Castle",
+                "to": "St. Martin's Cathedral (downhill via Beblavého)",
+                "distanceM": 520
+              }
+            ]
+          }
+        },
+        {
+          "type": "sight",
+          "status": "tentative",
+          "name": {
+            "en": "St. Martin's Cathedral",
+            "zh": "圣马丁大教堂"
+          },
+          "lat": 48.141977,
+          "lng": 17.104885,
+          "arrive": "3:03 PM",
+          "leave": "3:18 PM",
+          "website": null,
+          "nativeName": "Dóm svätého Martina",
+          "placeId": "DOM_MARTINA",
+          "hours": {
+            "en": "Tue 9–11:30 AM & 1–6 PM",
+            "zh": "周二 9:00–11:30、13:00–18:00"
+          },
+          "notes": {
+            "en": "Historic Gothic coronation cathedral of the Kingdom of Hungary (1563–1830), topped with a gilded replica of St. Stephen's Crown. Open Tuesday 1:00–6:00 PM.",
+            "zh": "1563–1830 年间匈牙利王国历代君主的哥特式加冕大教堂，塔尖饰有镀金圣斯蒂芬皇冠复制品。周二下午 13:00–18:00 开放。"
+          },
+          "mustSee": [
+            {
+              "text": {
+                "en": "Coronation church of Hungarian kings",
+                "zh": "匈牙利国王加冕教堂"
+              }
+            },
+            {
+              "text": {
+                "en": "Gilded crown on the spire",
+                "zh": "尖塔上的镀金皇冠"
+              }
+            },
+            {
+              "text": {
+                "en": "Gothic nave",
+                "zh": "哥特中殿"
+              }
+            }
+          ],
+          "ticket": {
+            "en": "Nave free; small fee only for the crypt/treasury if open",
+            "zh": "中殿免费；地下墓室/珍宝室开放时才收少量费用"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "10 min",
+                "from": "St. Martin's Cathedral (via Michael's Gate)",
+                "to": "Slovak Pub (Obchodná 62)",
+                "distanceM": 760
               }
             ]
           }
@@ -73,8 +223,8 @@
           },
           "lat": 48.148335,
           "lng": 17.11241,
-          "arrive": "2:31 PM",
-          "leave": "3:03 PM",
+          "arrive": "3:28 PM",
+          "leave": "4:02 PM",
           "website": "https://www.slovakpub.sk/",
           "placeId": "SLOVAKPUB",
           "hours": {
@@ -82,8 +232,8 @@
             "zh": "官网：周一到周五 11:00–22:00"
           },
           "notes": {
-            "en": "Late Slovak lunch (walk-in, 35 min) – bryndzové halušky",
-            "zh": "Late Slovak lunch (walk-in, 35 min) – bryndzové halušky"
+            "en": "Pass under medieval Michael's Gate on your way to this beloved 11-room Slovak tavern. Keep it light to save room for dinner in Vienna: share bryndzové halušky (sheep-cheese potato dumplings with crispy bacon) and garlic soup in a bread bowl.",
+            "zh": "穿过中世纪米歇尔门即达这家拥有十余间主题木质包厢的国民老酒馆。建议点轻食留胃给维也纳晚餐：分享一份羊奶酪土豆面疙瘩（Bryndzové halušky）配脆培根与面包碗大蒜汤。"
           },
           "mustOrder": [
             {
@@ -132,8 +282,8 @@
               "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bratislavsk%C3%BD+me%C5%A1tiansky+pivovar+%28Dreven%C3%A1%29+Dreven%C3%A1+8%2C+811+06+Bratislava",
               "placeId": "DREVENA",
               "note": {
-                "en": "Backup for lunch 2026-12-29 · ~4 min walk",
-                "zh": "12月29日午餐的备选 · 步行 4 分钟"
+                "en": "Traditional Slovak brewery & kitchen backup · ~4 min walk",
+                "zh": "传统斯洛伐克自酿啤酒馆备选 · 步行约 4 分钟"
               },
               "founded": "2010",
               "cuisine": {
@@ -178,8 +328,8 @@
               "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bratislava+Flagship+N%C3%A1mestie+SNP+8%2C+811+06+Bratislava",
               "placeId": "FLAGSHIP",
               "note": {
-                "en": "Backup for lunch 2026-12-29 · ~5 min walk",
-                "zh": "12月29日午餐的备选 · 步行 5 分钟"
+                "en": "Grand historic theater-hall Slovak restaurant · ~5 min walk",
+                "zh": "百年老剧院改建的斯洛伐克传统餐厅备选 · 步行约 5 分钟"
               },
               "founded": "2007",
               "cuisine": {
@@ -220,153 +370,10 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "15 min",
-                "from": "Slovak Pub (Obchodná 62)",
-                "to": "Bratislava Castle (north gate)",
-                "distanceM": 1100,
-                "note": {
-                  "en": "Obchodná → Kapucínska → Zámocká → castle steps",
-                  "zh": "Obchodná → Kapucínska → Zámocká → 城堡台阶"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "type": "sight",
-          "status": "confirmed",
-          "name": {
-            "en": "Bratislava Castle",
-            "zh": "布拉迪斯拉发城堡"
-          },
-          "lat": 48.142587,
-          "lng": 17.100469,
-          "arrive": "3:18 PM",
-          "leave": "3:40 PM",
-          "website": "https://visitbratislava.sk/bratislavsky-hrad-navsteva/",
-          "nativeName": "Bratislavský hrad",
-          "placeId": "BRATISLAVA_HRAD",
-          "hours": {
-            "en": "Grounds winter 9 AM–4 PM · museum closed Tuesdays",
-            "zh": "冬天院子 9:00–16:00。博物馆周二关"
-          },
-          "notes": {
-            "en": "Castle courtyard + terraces in late-afternoon light – Danube, UFO bridge and old-town views (25 min; grounds close 4 PM in winter; museum closed Tuesdays)",
-            "zh": "Castle courtyard + terraces in late-afternoon light – Danube, UFO bridge and old-town views (25 min; grounds close 4 PM in winter; museum closed Tuesdays)"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Castle grounds and views over the Danube",
-                "zh": "城堡庭院与多瑙河景"
-              }
-            },
-            {
-              "text": {
-                "en": "Baroque garden",
-                "zh": "巴洛克花园"
-              }
-            },
-            {
-              "text": {
-                "en": "View of the UFO bridge",
-                "zh": "远眺 UFO 桥"
-              }
-            }
-          ],
-          "ticket": {
-            "en": "Free – no ticket needed",
-            "zh": "免费，无需门票"
-          },
-          "transit": {
-            "segments": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
                 "duration": "8 min",
-                "from": "Bratislava Castle",
-                "to": "St. Martin's Cathedral",
-                "distanceM": 670,
-                "note": {
-                  "en": "Zámocké schody",
-                  "zh": "Zámocké schody（城堡台阶）"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "type": "sight",
-          "status": "tentative",
-          "name": {
-            "en": "St. Martin's Cathedral",
-            "zh": "圣马丁大教堂"
-          },
-          "lat": 48.141977,
-          "lng": 17.104885,
-          "arrive": "3:48 PM",
-          "leave": "3:58 PM",
-          "website": null,
-          "nativeName": "Dóm svätého Martina",
-          "placeId": "DOM_MARTINA",
-          "hours": {
-            "en": "Tue 9–11:30 AM & 1–6 PM",
-            "zh": "周二 9:00–11:30、13:00–18:00"
-          },
-          "notes": {
-            "en": "St. Martin's Cathedral – Hungarian coronation church (10 min)",
-            "zh": "St. Martin's Cathedral – Hungarian coronation church (10 min)"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Coronation church of Hungarian kings",
-                "zh": "匈牙利国王加冕教堂"
-              }
-            },
-            {
-              "text": {
-                "en": "Gilded crown on the spire",
-                "zh": "尖塔上的镀金皇冠"
-              }
-            },
-            {
-              "text": {
-                "en": "Gothic nave",
-                "zh": "哥特中殿"
-              }
-            }
-          ],
-          "ticket": {
-            "en": "Nave free; small fee only for the crypt/treasury if open",
-            "zh": "中殿免费；地下墓室/珍宝室开放时才收少量费用"
-          },
-          "transit": {
-            "segments": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "6 min",
-                "from": "St. Martin's Cathedral",
-                "to": "Michael's Gate",
-                "distanceM": 450
-              },
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "2 min",
-                "from": "Michael's Gate",
-                "to": "Hlavné námestie",
-                "distanceM": 150
+                "from": "Slovak Pub",
+                "to": "Main Square (Hlavné námestie)",
+                "distanceM": 620
               }
             ]
           }
@@ -375,13 +382,13 @@
           "type": "sight",
           "status": "confirmed",
           "name": {
-            "en": "Main Square & Christmas market",
-            "zh": "主广场圣诞市集"
+            "en": "Old Town Main Square & Christmas Market",
+            "zh": "老城主广场与圣诞市集"
           },
           "lat": 48.143465,
           "lng": 17.108242,
-          "arrive": "4:06 PM",
-          "leave": "4:16 PM",
+          "arrive": "4:10 PM",
+          "leave": "4:24 PM",
           "website": "https://bratislavskevianoce.sk/",
           "nativeName": "Hlavné námestie (Vianočné trhy)",
           "placeId": "HLAVNE_NAM",
@@ -390,8 +397,8 @@
             "zh": "市集 11月26日到 1月3日"
           },
           "notes": {
-            "en": "Michael's Gate → Main Square Christmas market + Old Town Hall façade (10 min)",
-            "zh": "Michael's Gate → Main Square Christmas market + Old Town Hall façade (10 min)"
+            "en": "Arrive right at dusk as the Old Town Hall, Roland Fountain, and festive market stalls light up.",
+            "zh": "恰逢日落黄昏华灯初上，漫步老市政厅、罗兰喷泉与温馨的圣诞市集木屋。"
           },
           "mustSee": [
             {
@@ -419,10 +426,10 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "6 min",
-                "from": "Hlavné námestie",
-                "to": "Mirror Bar (Radisson Blu Carlton, Hviezdoslavovo nám. 3)",
-                "distanceM": 450
+                "duration": "4 min",
+                "from": "Main Square (Hlavné námestie)",
+                "to": "Mirror Bar (Radisson Blu Carlton, Hviezdoslavovo námestie 3)",
+                "distanceM": 320
               }
             ]
           }
@@ -437,10 +444,10 @@
           "lat": 48.141212,
           "lng": 17.108581,
           "arrive": {
-            "en": "4:22 PM (table 4:30 PM)",
-            "zh": "16:22（入座 16:30）"
+            "en": "4:28 PM (booked 4:30 PM)",
+            "zh": "16:28 抵达（已订 16:30）"
           },
-          "leave": "5:14 PM",
+          "leave": "5:15 PM",
           "website": "https://www.mirrorbarcarlton.com/",
           "nativeName": "Mirror Bar",
           "placeId": "MIRROR_BAR",
@@ -449,8 +456,8 @@
             "zh": "官网：周二 9:00–24:00"
           },
           "notes": {
-            "en": "🍸 Mirror Bar – World's 50 Best Bars 2026 No. 34 (No. 25 in 2025): ~45 min, one or two drinks, in the Carlton's emerald 'secret garden' room. Order the signature Lux (gin, passion fruit, rue berry liqueur, sherry, prosecco – served under a bonsai); second drink if time: Lantern of Infinity. Leave by 5:14 PM for the 5:18 PM tram 1.",
-            "zh": "Mirror Bar，2026 年世界 50 佳酒吧第 34（2025 年第 25）：大约 45 分钟，一两杯，在 Carlton 的绿色“秘密花园”房间。先点招牌 Lux（金酒、百香果、芸香莓利口酒、雪利、普罗塞克，配一棵盆景端上来）；来得及再点第二杯 Lantern of Infinity。17:14 离开，赶 17:18 的 1 路电车。"
+            "en": "World's 50 Best Bars honoree inside the historic Radisson Blu Carlton. Enjoy ~45 minutes in the emerald salon; order the signature Lux cocktail served beneath a miniature bonsai (or Lantern of Infinity as a second drink).",
+            "zh": "入选世界 50 佳酒吧的百年酒店传奇酒吧，装潢如祖母绿秘密花园。从容小酌 45 分钟，必点搭配微型盆景端上的招牌调酒 Lux（时间充裕可加点 Lantern of Infinity）。"
           },
           "mustSee": [
             {
@@ -498,50 +505,20 @@
           "transit": {
             "segments": [
               {
-                "mode": "walk",
+                "mode": "taxi",
                 "label": {
-                  "en": "Walk",
-                  "zh": "步行"
+                  "en": "Bolt / Taxi",
+                  "zh": "Bolt / 出租车"
                 },
-                "duration": "4 min",
-                "from": "Mirror Bar (Hviezdoslavovo nám.)",
-                "to": "Jesenského (tram 1)",
-                "distanceM": 300
-              },
-              {
-                "mode": "tram",
-                "label": {
-                  "en": "Tram",
-                  "zh": "电车"
-                },
-                "duration": "17 min",
-                "line": "1",
-                "direction": "Hlavná stanica",
-                "from": "Jesenského",
-                "to": "Bratislava hl.st. (tram loop)",
-                "stops": 8,
-                "frequency": "every 10 min (5:18 / 5:28 PM)",
+                "duration": "8 min",
+                "from": "Radisson Blu Carlton",
+                "to": "Bratislava hlavná stanica",
                 "note": {
-                  "en": "same tram, no change needed at Nám. Ľ. Štúra",
-                  "zh": "同一辆电车，在 Nám. Ľ. Štúra 不用换车"
+                  "en": "Fastest transfer with a 25-minute buffer before the 5:50 PM REX 8 train; tram 1 from Jesenského (~17 min) is the public transit backup",
+                  "zh": "最稳妥快捷，为 17:50 的 REX 8 火车留足 25 分钟缓冲；公共交通备选为 Jesenského 乘 1 路电车（约 17 分钟）"
                 }
-              },
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "5 min",
-                "from": "Bratislava hl.st. tram loop",
-                "to": "REX 8 platform",
-                "distanceM": 300
               }
-            ],
-            "ticket": {
-              "en": "ÖBB Bratislava-Ticket: the return train, plus city trams and buses that day.",
-              "zh": "ÖBB Bratislava-Ticket：当天往返火车，以及市内电车和公交。"
-            }
+            ]
           }
         },
         {
@@ -553,25 +530,25 @@
           },
           "lat": 48.158799,
           "lng": 17.106022,
-          "arrive": "~5:35 PM",
+          "arrive": "~5:25 PM",
           "leave": "5:50 PM",
           "website": null,
           "nativeName": "Bratislava hlavná stanica",
           "placeId": "BA_HLST",
           "notes": {
-            "en": "Train back to Vienna",
-            "zh": "坐火车回维也纳"
+            "en": "Board ÖBB REX 8 back to Wien Hauptbahnhof (arrives 6:46 PM, 56 min direct). Your ÖBB Bratislava-Ticket covers the return journey.",
+            "zh": "搭乘奥铁 REX 8 返回维也纳中央车站（56 分钟直达，18:46 抵达）。使用同一张 ÖBB Bratislava-Ticket 即可乘车。"
           }
         }
       ],
       "notes": [
         {
-          "en": "Bratislava Castle museum is closed Tuesdays (grounds open).",
-          "zh": "布拉迪斯拉发城堡博物馆周二闭馆（城堡庭院开放）。"
+          "en": "Day trip from Vienna — see the Vienna Dec 29 guide for the morning palaces and evening dinner.",
+          "zh": "维也纳出发半日游，上午宫殿行程与晚间晚餐详见维也纳 12 月 29 日指南。"
         },
         {
-          "en": "Back to Vienna: Mirror Bar 4:30–about 5:14 PM, then a 4-minute walk, tram 1 at 5:18 PM from Jesenského to the main station at 5:35 PM, REX 8 at 5:50 PM, Wien Hbf at 6:46 PM. Backup: REX 6 from Petržalka at 6:16 PM, arriving 7:15 PM. Buy the ticket before boarding.",
-          "zh": "回维也纳：Mirror Bar 16:30 到大约 17:14，步行 4 分钟，17:18 从 Jesenského 乘 1 路电车，17:35 到总站，17:50 乘 REX 8，18:46 到维也纳火车总站。备用：18:16 从 Petržalka 乘 REX 6，19:15 到。上车前买票。"
+          "en": "Taking a 6-minute Bolt uphill from the station to the castle and walking downhill through Old Town eliminates backtracking and guarantees daylight views.",
+          "zh": "出站叫 Bolt 6 分钟直上城堡、随后一路下坡穿行老城，完全零折返并确保日落前饱览全景。"
         }
       ],
       "returnOptions": [
@@ -584,12 +561,12 @@
           "depart": "5:50 PM",
           "arrive": "6:46 PM",
           "ticket": {
-            "en": "ÖBB Bratislava-Ticket: the return train, plus city trams and buses that day.",
-            "zh": "ÖBB Bratislava-Ticket：当天往返火车，以及市内电车和公交。"
+            "en": "ÖBB Bratislava-Ticket: covers the return train plus city trams and buses that day.",
+            "zh": "ÖBB Bratislava-Ticket：含当日往返火车以及布拉迪斯拉发市内电车和公交。"
           },
           "note": {
-            "en": "Planned: tram 1 Jesenského 5:18 → hl.st. 5:35 · Figlmüller ~7:10 for the 7:30 PM table",
-            "zh": "Planned: tram 1 Jesenského 5:18 → hl.st. 5:35 · Figlmüller ~7:10 for the 7:30 PM table"
+            "en": "Planned return: 8-min Bolt from Mirror Bar at 5:15 PM → arrives Wien Hbf 6:46 PM → U1 to Figlmüller by ~7:15 PM for the 7:30 PM table.",
+            "zh": "计划班次：17:15 从 Mirror Bar 叫 Bolt 8 分钟抵站 → 18:46 抵维也纳中央车站 → 乘 U1 约 19:15 抵达 Figlmüller 赶 19:30 晚餐。"
           }
         },
         {
@@ -601,12 +578,12 @@
           "depart": "6:16 PM",
           "arrive": "7:15 PM",
           "ticket": {
-            "en": "ÖBB Bratislava-Ticket: the return train, plus city trams and buses that day.",
-            "zh": "ÖBB Bratislava-Ticket：当天往返火车，以及市内电车和公交。"
+            "en": "ÖBB Bratislava-Ticket: covers the return train plus city trams and buses that day.",
+            "zh": "ÖBB Bratislava-Ticket：含当日往返火车以及布拉迪斯拉发市内电车和公交。"
           },
           "note": {
-            "en": "Backup: bus 93 hl.st. ~5:57 → Petržalka 6:07 (or bus 91 Most SNP 6:00 → 6:05) · U1 → Figlmüller ~7:38 – a few minutes late, tell the restaurant",
-            "zh": "Backup: bus 93 hl.st. ~5:57 → Petržalka 6:07 (or bus 91 Most SNP 6:00 → 6:05) · U1 → Figlmüller ~7:38 – a few minutes late, tell the restaurant"
+            "en": "Backup: 10-min Bolt or bus 91/93 to Petržalka station → arrives Wien Hbf 7:15 PM (arrive at Figlmüller ~7:38 PM; notify the restaurant if running a few minutes late).",
+            "zh": "备选班次：打车约 10 分钟或乘 91/93 路公交至 Petržalka 站 → 19:15 抵维也纳中央车站（约 19:38 抵 Figlmüller，若稍晚请提前致电告知）。"
           }
         },
         {
@@ -618,12 +595,12 @@
           "depart": "6:50 PM",
           "arrive": "7:46 PM",
           "ticket": {
-            "en": "ÖBB Bratislava-Ticket: the return train, plus city trams and buses that day.",
-            "zh": "ÖBB Bratislava-Ticket：当天往返火车，以及市内电车和公交。"
+            "en": "ÖBB Bratislava-Ticket: covers the return train plus city trams and buses that day.",
+            "zh": "ÖBB Bratislava-Ticket：含当日往返火车以及布拉迪斯拉发市内电车和公交。"
           },
           "note": {
-            "en": "Only if both are missed – Figlmüller ~8:05 (call ahead · kitchen to 21:30) and skip the Riesenrad · hourly after this, never plan on the last 11:16 PM / 11:50 PM",
-            "zh": "Only if both are missed – Figlmüller ~8:05 (call ahead · kitchen to 21:30) and skip the Riesenrad · hourly after this, never plan on the last 11:16 PM / 11:50 PM"
+            "en": "Fallback if both earlier trains are missed: arrives Wien Hbf 7:46 PM (call Figlmüller ahead; kitchen serves until 9:30 PM). Hourly trains continue later into the evening.",
+            "zh": "兜底班次（若错过前两班）：19:46 抵维也纳中央车站（需提前致电 Figlmüller 留座，厨房营业至 21:30）。之后每小时仍有车次。"
           }
         }
       ],
@@ -781,36 +758,9 @@
             "gap": false
           }
         ]
-      },
-      "inbound": {
-        "segments": [
-          {
-            "mode": "train",
-            "label": {
-              "en": "Train",
-              "zh": "火车"
-            },
-            "duration": "56 min",
-            "line": "REX 8",
-            "direction": "Bratislava hl.st.",
-            "from": "Wien Hauptbahnhof",
-            "to": "Bratislava hlavná stanica",
-            "stops": 8,
-            "frequency": "hourly at :14 (1:14 PM; REX 6 1:45 PM to Petržalka as backup)",
-            "note": "1:14 PM departure"
-          }
-        ],
-        "ticket": {
-          "en": "ÖBB Bratislava-Ticket: the return train, plus city trams and buses that day.",
-          "zh": "ÖBB Bratislava-Ticket：当天往返火车，以及市内电车和公交。"
-        }
       }
     }
   ],
-  "subtitle": {
-    "en": "day trip from Vienna",
-    "zh": "从维也纳出发的一日游"
-  },
   "gettingAround": {
     "en": "The ÖBB Bratislava-Ticket covers the return train between Wien Hbf and Bratislava and, on the first day, DPB trams and buses. Buy it at a Wien Hbf machine or in the ÖBB app. Without it, tap a contactless card on the DPB validators.",
     "zh": "ÖBB Bratislava-Ticket 含 Wien Hbf 和布拉迪斯拉发之间的往返火车，以及第一天的市内电车和公交。在 Wien Hbf 的机器或 ÖBB App 买。没有这张票，就在 DPB 的刷卡机上贴银行卡。"
