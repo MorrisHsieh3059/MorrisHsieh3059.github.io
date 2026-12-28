@@ -115,8 +115,8 @@
       "date": "2026-12-28",
       "weekday": "Mon",
       "title": {
-        "en": "Monday · Hofburg (Sisi Museum & Imperial Treasury) → Plachutta → Stephansdom → KHM → Dual-District Shopping (Mariahilfer Straße & Golden U) → Swan Lake at Staatsoper",
-        "zh": "周一 · 霍夫堡（茜茜博物馆与皇家宝库）→ Plachutta 牛肉汤 → 圣斯蒂芬大教堂 → 艺术史博物馆 → 双商圈购物（玛丽亚希尔夫大街＋黄金 U 字区）→ 国家歌剧院《天鹅湖》"
+        "en": "Monday · Imperial Treasury (Hofburg) → Graben & Stephansdom → Plachutta → KHM → Golden U Shopping → 4:00 PM Standing Room Queue → Swan Lake at Staatsoper",
+        "zh": "周一 · 霍夫堡皇家宝库 → 格拉本大街与圣斯蒂芬大教堂 → Plachutta 清炖牛肉 → 艺术史博物馆 → 黄金 U 字精品区购物 → 16:00 歌剧院站票排队 → 国家歌剧院《天鹅湖》"
       },
       "stops": [
         {
@@ -184,10 +184,10 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "3 min",
-                "from": "Stephansplatz",
-                "to": "Graben & Plague Column",
-                "distanceM": 220
+                "duration": "12 min",
+                "from": "Stephansplatz (U1)",
+                "to": "Hofburg · Imperial Treasury (Schweizerhof)",
+                "distanceM": 900
               }
             ],
             "ticket": {
@@ -198,119 +198,6 @@
         },
         {
           "type": "sight",
-          "status": "confirmed",
-          "name": {
-            "en": "Graben, Plague Column & St. Peter's Church",
-            "zh": "格拉本大街、黑死病纪念柱与圣彼得教堂"
-          },
-          "lat": 48.208716,
-          "lng": 16.369788,
-          "arrive": "8:35 AM",
-          "leave": "8:55 AM",
-          "website": "https://www.wien.info/en/sightseeing/sights/plague-column-graben-344764",
-          "nativeName": "Graben · Pestsäule",
-          "placeId": "PESTSAEULE",
-          "hours": {
-            "en": "Outdoor",
-            "zh": "户外"
-          },
-          "notes": {
-            "en": "Morning stroll along Graben past the Baroque Plague Column (Pestsäule), a quick peek inside St. Peter's Church (Peterskirche, free entry), then down Kohlmarkt to Hofburg.",
-            "zh": "清晨漫步格拉本大街，欣赏巴洛克风格的黑死病纪念柱，顺路进圣彼得教堂（免费）参观金碧辉煌的穹顶，再沿 Kohlmarkt 步行至霍夫堡。"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Pestsäule (1693)",
-                "zh": "黑死病纪念柱（1693）"
-              }
-            },
-            {
-              "text": {
-                "en": "Graben Christmas lights",
-                "zh": "格拉本大街圣诞灯"
-              }
-            }
-          ],
-          "ticket": {
-            "en": "Free – no ticket needed",
-            "zh": "免费，无需门票"
-          },
-          "transit": {
-            "segments": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "5 min",
-                "from": "Peterskirche via Kohlmarkt & Michaelerplatz",
-                "to": "Hofburg (Sisi Museum entrance)",
-                "distanceM": 420
-              }
-            ]
-          }
-        },
-        {
-          "type": "sight",
-          "status": "tentative",
-          "name": {
-            "en": "Sisi Museum / Imperial Apartments",
-            "zh": "茜茜公主博物馆"
-          },
-          "lat": 48.2076988,
-          "lng": 16.3656104,
-          "arrive": "9:00 AM",
-          "leave": "10:05 AM",
-          "website": "https://www.sisimuseum-hofburg.at/en/",
-          "nativeName": "Sisi Museum / Kaiserappartements (Hofburg)",
-          "placeId": "SISI",
-          "hours": {
-            "en": "Open daily 9:00 AM–5:30 PM (incl. holidays); last admission 1 hr before closing",
-            "zh": "每日开放 09:00–17:30（含节假日）；闭馆前 1 小时停止入场"
-          },
-          "notes": {
-            "en": "Enter right at 9:00 AM opening to beat crowds through the Imperial Apartments and Sisi Museum. At 10:00 AM sharp, log in on your phone to buy evening standing-room tickets for Swan Lake at the State Opera.",
-            "zh": "9:00 开门首批入场，避开人潮参观皇帝公寓与茜茜公主博物馆。上午 10:00 准点用手机登录维也纳国家歌剧院官网抢购当晚《天鹅湖》站票。"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Sisi Museum",
-                "zh": "茜茜博物馆"
-              }
-            },
-            {
-              "text": {
-                "en": "Imperial Apartments",
-                "zh": "皇家寓所"
-              }
-            }
-          ],
-          "ticket": {
-            "en": "Single ticket from imperialtickets.com – no entry-time booking needed; be at Michaelerkuppel for 9:00 opening",
-            "zh": "在 imperialtickets.com 买单票，不需预约入场时间；9 点开门时到米歇尔圆顶入口"
-          },
-          "transit": {
-            "segments": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "5 min",
-                "from": "Sisi Museum (Michaelerkuppel)",
-                "to": "Imperial Treasury (Schweizerhof)",
-                "distanceM": 280
-              }
-            ]
-          },
-          "bookingUrl": "https://www.imperialtickets.com/en/sisi-museum-hofburg-vienna"
-        },
-        {
-          "type": "sight",
           "status": "tentative",
           "name": {
             "en": "Imperial Treasury (Hofburg)",
@@ -318,8 +205,8 @@
           },
           "lat": 48.20674,
           "lng": 16.3658462,
-          "arrive": "10:10 AM",
-          "leave": "11:25 AM",
+          "arrive": "10:25 AM",
+          "leave": "11:30 AM",
           "website": "https://www.kaiserliche-schatzkammer.at/",
           "nativeName": "Kaiserliche Schatzkammer",
           "placeId": "SCHATZKAMMER",
@@ -358,8 +245,8 @@
             }
           ],
           "ticket": {
-            "en": "Buy the 'Treasures of the Habsburgs' combined ticket (also covers the KHM) and book the 10:15 AM Treasury time slot – slots are mandatory",
-            "zh": "买「哈布斯堡珍宝」联票（同时包含艺术史博物馆），并预约珍宝馆 10:15 时段——必须有时段"
+            "en": "Buy the 'Treasures of the Habsburgs' combined ticket (also covers the KHM) and book a Treasury time slot around 10:25 AM – slots are mandatory",
+            "zh": "买「哈布斯堡珍宝」联票（同时包含艺术史博物馆），并预约珍宝馆 10:25 左右的时段——必须有时段"
           },
           "transit": {
             "segments": [
@@ -369,14 +256,133 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "10 min",
+                "duration": "6 min",
                 "from": "Imperial Treasury (Schweizerhof)",
-                "to": "Plachutta Wollzeile",
-                "distanceM": 780
+                "to": "Graben & Plague Column",
+                "distanceM": 480
               }
             ]
           },
           "bookingUrl": "https://www.kaiserliche-schatzkammer.at/en/explore/angebote/combined-tickets/"
+        },
+        {
+          "type": "sight",
+          "status": "confirmed",
+          "name": {
+            "en": "Graben, Plague Column & St. Peter's Church",
+            "zh": "格拉本大街、黑死病纪念柱与圣彼得教堂"
+          },
+          "lat": 48.208716,
+          "lng": 16.369788,
+          "arrive": "11:35 AM",
+          "leave": "11:48 AM",
+          "website": "https://www.wien.info/en/sightseeing/sights/plague-column-graben-344764",
+          "nativeName": "Graben · Pestsäule",
+          "placeId": "PESTSAEULE",
+          "hours": {
+            "en": "Outdoor",
+            "zh": "户外"
+          },
+          "notes": {
+            "en": "Short stroll along Graben past the Baroque Plague Column (Pestsäule), with a quick peek inside St. Peter's Church (Peterskirche, free entry, open Mondays 8:00 AM–7:00 PM), then on to St. Stephen's Cathedral.",
+            "zh": "沿格拉本大街漫步，欣赏巴洛克风格的黑死病纪念柱，顺路进圣彼得教堂（免费，周一 08:00–19:00 开放）参观金碧辉煌的穹顶，随后前往圣斯蒂芬大教堂。"
+          },
+          "mustSee": [
+            {
+              "text": {
+                "en": "Pestsäule (1693)",
+                "zh": "黑死病纪念柱（1693）"
+              }
+            },
+            {
+              "text": {
+                "en": "Graben Christmas lights",
+                "zh": "格拉本大街圣诞灯"
+              }
+            }
+          ],
+          "ticket": {
+            "en": "Free – no ticket needed",
+            "zh": "免费，无需门票"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "3 min",
+                "from": "Graben",
+                "to": "St. Stephen's Cathedral (Stephansplatz)",
+                "distanceM": 250
+              }
+            ]
+          }
+        },
+        {
+          "type": "sight",
+          "status": "tentative",
+          "name": {
+            "en": "St. Stephen's Cathedral",
+            "zh": "圣斯德望大教堂"
+          },
+          "lat": 48.208492,
+          "lng": 16.373127,
+          "arrive": "11:50 AM",
+          "leave": "12:02 PM",
+          "website": "https://www.stephanskirche.at/",
+          "nativeName": "Stephansdom",
+          "placeId": "STEPHANSDOM",
+          "hours": {
+            "en": "Mon–Sat 9:00–11:30 AM and 1:00–4:30 PM; North Tower lift from 9:00 AM; South Tower until ~5:30 PM",
+            "zh": "周一至周六 09:00–11:30、13:00–16:30；北塔电梯 09:00 起开放；南塔约至 17:30"
+          },
+          "notes": {
+            "en": "Admire the colorful tiled roof and Gothic exterior on Stephansplatz. Sightseeing in the front of the nave pauses Mondays 11:30 AM–1:00 PM around the 12:00 noon Mass, so this is mainly an exterior stop; the back of the church stays open for prayer.",
+            "zh": "在圣斯蒂芬广场欣赏标志性的彩色琉璃瓦屋顶与哥特式外观。周一 11:30–13:00 中殿前部因 12:00 午间弥撒暂停参观，因此这一站以观赏外观为主；教堂后部仍开放供祈祷。"
+          },
+          "mustSee": [
+            {
+              "text": {
+                "en": "Nave and Gothic pulpit",
+                "zh": "中殿与哥特讲坛"
+              }
+            },
+            {
+              "text": {
+                "en": "North Tower lift to the Pummerin bell (optional)",
+                "zh": "北塔电梯看普默林大钟（可选）"
+              }
+            },
+            {
+              "text": {
+                "en": "South Tower 343 steps (optional, ~30 min extra)",
+                "zh": "南塔 343 级台阶（可选，多约 30 分钟）"
+              }
+            }
+          ],
+          "ticket": {
+            "en": "Exterior and tiled roof are free to view; nave sightseeing resumes at 1:00 PM",
+            "zh": "外观与琉璃瓦屋顶免费观赏；中殿参观 13:00 恢复"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "5 min",
+                "from": "St. Stephen's Cathedral (Stephansplatz)",
+                "to": "Plachutta Wollzeile",
+                "distanceM": 380
+              }
+            ]
+          },
+          "bookingUrl": "https://stephansdom-wien.at/"
         },
         {
           "type": "restaurant",
@@ -387,8 +393,8 @@
           },
           "lat": 48.2075481,
           "lng": 16.378755,
-          "arrive": "11:35 AM",
-          "leave": "12:50 PM",
+          "arrive": "12:05 PM",
+          "leave": "1:10 PM",
           "website": "https://www.plachutta.at/",
           "placeId": "PLACHUTTA_W",
           "hours": {
@@ -396,8 +402,8 @@
             "zh": "每日 11:30–23:30"
           },
           "notes": {
-            "en": "Arrive right after 11:30 AM opening for a relaxed, unhurried classic Viennese Tafelspitz lunch with bone marrow on toasted rye bread.",
-            "zh": "11:30 开门即入座免排队，从容享用维也纳最经典的清炖牛肉汤（Tafelspitz）配烤黑麦面包抹骨髓。"
+            "en": "Relaxed classic Viennese Tafelspitz lunch with bone marrow on toasted rye bread, a short walk from the cathedral.",
+            "zh": "从大教堂步行片刻即达，从容享用维也纳最经典的清炖牛肉（Tafelspitz）配烤黑麦面包抹骨髓。"
           },
           "mustOrder": [
             {
@@ -536,60 +542,9 @@
                 },
                 "duration": "5 min",
                 "from": "Plachutta Wollzeile",
-                "to": "St. Stephen's Cathedral (Stephansplatz)",
+                "to": "Stephansplatz (U3)",
                 "distanceM": 380
-              }
-            ]
-          }
-        },
-        {
-          "type": "sight",
-          "status": "tentative",
-          "name": {
-            "en": "St. Stephen's Cathedral",
-            "zh": "圣斯德望大教堂"
-          },
-          "lat": 48.208492,
-          "lng": 16.373127,
-          "arrive": "12:55 PM",
-          "leave": "1:25 PM",
-          "website": "https://www.stephanskirche.at/",
-          "nativeName": "Stephansdom",
-          "placeId": "STEPHANSDOM",
-          "hours": {
-            "en": "Mon–Sat 9:00–11:30 AM and 1:00–4:30 PM; North Tower lift from 9:00 AM; South Tower until ~5:30 PM",
-            "zh": "周一至周六 09:00–11:30、13:00–16:30；北塔电梯 09:00 起开放；南塔约至 17:30"
-          },
-          "notes": {
-            "en": "Explore the Gothic nave, Pilgram's Pulpit, and the Wiener Neustadt Altar; admire the colorful tiled roof outside on Stephansplatz.",
-            "zh": "参观哥特式主殿、皮尔格拉姆布道坛与维也纳新城祭坛，并在广场欣赏标志性的彩色琉璃瓦屋顶。"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Nave and Gothic pulpit",
-                "zh": "中殿与哥特讲坛"
-              }
-            },
-            {
-              "text": {
-                "en": "North Tower lift to the Pummerin bell (optional)",
-                "zh": "北塔电梯看普默林大钟（可选）"
-              }
-            },
-            {
-              "text": {
-                "en": "South Tower 343 steps (optional, ~30 min extra)",
-                "zh": "南塔 343 级台阶（可选，多约 30 分钟）"
-              }
-            }
-          ],
-          "ticket": {
-            "en": "Nave ticket at the cathedral desk; North Tower lift is a separate ticket; the All-Inclusive pass is not worth it in 40 min",
-            "zh": "中殿门票现场买；北塔电梯另买；40 分钟内全包票不值"
-          },
-          "transit": {
-            "segments": [
+              },
               {
                 "mode": "metro",
                 "label": {
@@ -620,8 +575,7 @@
               "en": "Vienna core-zone ticket: single ride (80 min) or 24 Stunden WIEN, in the WienMobil app.",
               "zh": "维也纳市区票：单程 80 分钟或 24 小时票，在 WienMobil App 购买。"
             }
-          },
-          "bookingUrl": "https://stephansdom-wien.at/"
+          }
         },
         {
           "type": "sight",
@@ -632,8 +586,8 @@
           },
           "lat": 48.203739,
           "lng": 16.361782,
-          "arrive": "1:35 PM",
-          "leave": "2:55 PM",
+          "arrive": "1:25 PM",
+          "leave": "2:40 PM",
           "website": "https://www.khm.at/en/",
           "nativeName": "Kunsthistorisches Museum Wien",
           "placeId": "KHM",
@@ -679,51 +633,9 @@
                 },
                 "duration": "5 min",
                 "from": "Kunsthistorisches Museum",
-                "to": "Mariahilfer Straße (via MuseumsQuartier)",
-                "distanceM": 400
-              }
-            ]
-          }
-        },
-        {
-          "type": "shopping",
-          "status": "confirmed",
-          "name": {
-            "en": "Mariahilfer Straße (Shopping Part 1)",
-            "zh": "玛丽亚希尔夫大街（逛街第一站）"
-          },
-          "lat": 48.1993,
-          "lng": 16.3532,
-          "arrive": "3:00 PM",
-          "leave": "4:30 PM",
-          "website": "https://www.wien.info/en/shopping-wining-dining/shopping/mariahilfer-strasse",
-          "nativeName": "Mariahilfer Straße",
-          "placeId": "MARIAHILFER_STRASSE",
-          "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mariahilfer+Strasse+Vienna",
-          "hours": {
-            "en": "Mon–Fri generally 9:30 AM–7:00 PM (most stores close 6:30–7:00 PM)",
-            "zh": "周一至周五通常 09:30–19:00（多数店铺 18:30–19:00 打烊）"
-          },
-          "notes": {
-            "en": "Vienna's lively pedestrian shopping boulevard just 5 minutes from KHM, lined with European high-street flagships, lifestyle boutiques, and department stores (Peek & Cloppenburg, Gerngross). Bring your physical passport for EU VAT Tax-Free forms.",
-            "zh": "距艺术史博物馆仅 5 分钟步行的维也纳人气步行商业街，汇集欧洲高街旗舰店、潮流买手店与大型百货（Peek & Cloppenburg、Gerngross）。记得随身携带实体护照以办理欧盟退税单。"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Pedestrian promenade from MuseumsQuartier to Neubaugasse",
-                "zh": "从博物馆区至 Neubaugasse 的核心步行购物段"
-              }
-            },
-            {
-              "text": {
-                "en": "European high-street brands, outerwear & Gerngross department store",
-                "zh": "欧洲高街品牌、冬装外套与 Gerngross 百货"
-              }
-            }
-          ],
-          "transit": {
-            "segments": [
+                "to": "Volkstheater (U3)",
+                "distanceM": 360
+              },
               {
                 "mode": "metro",
                 "label": {
@@ -733,9 +645,9 @@
                 "duration": "3 min",
                 "line": "U3",
                 "direction": "Simmering",
-                "from": "Neubaugasse",
+                "from": "Volkstheater",
                 "to": "Herrengasse",
-                "stops": 2,
+                "stops": 1,
                 "frequency": "every 3–4 min"
               },
               {
@@ -744,10 +656,10 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "2 min",
+                "duration": "3 min",
                 "from": "Herrengasse (U3)",
                 "to": "Kohlmarkt & Goldenes Quartier",
-                "distanceM": 180
+                "distanceM": 220
               }
             ],
             "ticket": {
@@ -760,13 +672,13 @@
           "type": "shopping",
           "status": "tentative",
           "name": {
-            "en": "Golden U Luxury District (Shopping Part 2)",
-            "zh": "老城黄金 U 字精品区（逛街第二站）"
+            "en": "Golden U Luxury District",
+            "zh": "老城黄金 U 字精品区"
           },
           "lat": 48.2086236,
           "lng": 16.3695207,
-          "arrive": "4:35 PM",
-          "leave": "6:00 PM",
+          "arrive": "2:45 PM",
+          "leave": "3:50 PM",
           "website": "https://goldenesquartier.com/en/",
           "nativeName": "Goldenes Quartier · Kohlmarkt · Graben",
           "placeId": "LUXURY_SHOPPING_LOOP",
@@ -775,8 +687,8 @@
             "zh": "7 家精品店 12 月 28 日周一均为 10:00–19:00（官方门店页面：Gucci、Hermès——含 2026 年 12 月特别营业时间、LOEWE；wien.info / Shopping Guide Austria / 门店列表：Max Mara、Bottega Veneta、Brunello Cucinelli、Loro Piana）。周日关门。"
           },
           "notes": {
-            "en": "Compact luxury shopping loop across Kohlmarkt, Goldenes Quartier, Graben, and Kärntner Straße (most boutiques open until 6:30–7:00 PM): LOEWE (Kohlmarkt 8–10), Loro Piana (Kohlmarkt 6), Gucci (Kohlmarkt 5), Brunello Cucinelli (Bognergasse 4), Bottega Veneta (Tuchlauben 5), Hermès (Graben 22), and Max Mara (Graben 14), plus historic confectioners Demel and Julius Meinl. Bring your physical passport for Global Blue / Planet VAT Tax-Free forms; ask boutiques to hold bulky bags or use the opera cloakroom.",
-            "zh": "串联 Kohlmarkt、金色街区（Goldenes Quartier）、Graben 与 Kärntner Straße 的经典精品购物圈（多数营业至 18:30–19:00）：涵盖 LOEWE、Loro Piana、Gucci、Brunello Cucinelli、Bottega Veneta、Hermès 与 Max Mara，以及百年甜点店 Demel 与 Julius Meinl。记得带实体护照索取退税单；大件购物袋可请店铺暂存或寄放于歌剧院衣帽间。"
+            "en": "Compressed 65-minute luxury shopping loop across Kohlmarkt, Goldenes Quartier, Graben, and Kärntner Straße: LOEWE, Loro Piana, Gucci, Brunello Cucinelli, Bottega Veneta, Hermès, and Max Mara, plus historic confectioners Demel and Julius Meinl. Bring your physical passport for Global Blue / Planet VAT Tax-Free forms. Prefer high-street brands? Mariahilfer Straße is 5 minutes from KHM instead. Leave by 3:50 PM to reach the Opera by 4:00 PM.",
+            "zh": "精简为 65 分钟的精品购物圈，串联 Kohlmarkt、金色街区（Goldenes Quartier）、Graben 与 Kärntner Straße：涵盖 LOEWE、Loro Piana、Gucci、Brunello Cucinelli、Bottega Veneta、Hermès 与 Max Mara，以及百年甜点店 Demel 与 Julius Meinl。记得带实体护照索取退税单。若偏好高街品牌，可改为距艺术史博物馆 5 分钟的玛丽亚希尔夫大街。请于 15:50 前离开，确保 16:00 前抵达歌剧院。"
           },
           "mustSee": [
             {
@@ -834,14 +746,70 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "4 min",
-                "from": "Graben / Goldenes Quartier",
-                "to": "Zum Schwarzen Kameel (Bognergasse 5)",
-                "distanceM": 280
+                "duration": "6 min",
+                "from": "Kärntner Straße",
+                "to": "Vienna State Opera · Operngasse Standing Room Box Office",
+                "distanceM": 500
               }
             ]
           },
           "googleMaps": "https://www.google.com/maps/search/?api=1&query=Goldenes+Quartier+Vienna"
+        },
+        {
+          "type": "sight",
+          "status": "tentative",
+          "name": {
+            "en": "Vienna State Opera – Standing Room Queue",
+            "zh": "维也纳国家歌剧院——站票排队"
+          },
+          "lat": 48.203286,
+          "lng": 16.369194,
+          "arrive": "4:00 PM",
+          "leave": "5:40 PM",
+          "website": "https://www.wiener-staatsoper.at/en/ticket-info/",
+          "nativeName": "Operngasse Standing Room Box Office",
+          "placeId": "STAATSOPER_STANDING_QUEUE",
+          "hours": {
+            "en": "Be in line by 4:00 PM · standing-room box office opens 5:40 PM (80 min before curtain)",
+            "zh": "16:00 前到场排队 · 站票售票窗口 17:40 开放（开演前 80 分钟）"
+          },
+          "notes": {
+            "en": "Queue at the Standing Room Box Office under the Operngasse arcades on the side of the opera house. Be there by 4:00 PM sharp for the 5:40 PM standing-room sale, which has its own fixed allocation. Limit 1 ticket per person, so each person queues. Ask for Stehparterre first, then Galerie Mitte. Standing places are numbered.",
+            "zh": "在歌剧院侧面 Operngasse 拱廊下的站票售票窗口前排队。请于 16:00 整到场，等候 17:40 开售的现场站票，现场另有固定配额。每人限购 1 张，同行者请各自排队。优先购买正厅后排站票（Stehparterre），其次顶层正中站票（Galerie Mitte）。站位均有编号。"
+          },
+          "mustSee": [
+            {
+              "text": {
+                "en": "Stehparterre – rear of the stalls, facing the stage",
+                "zh": "Stehparterre——正厅后排站票，正对舞台"
+              }
+            },
+            {
+              "text": {
+                "en": "Galerie Mitte – top tier, center",
+                "zh": "Galerie Mitte——顶层正中站票"
+              }
+            }
+          ],
+          "ticket": {
+            "en": "Standing-room tickets are sold on the day only; 1 ticket per person at the standing-room box office",
+            "zh": "站票仅于演出当天出售；站票售票窗口每人限购 1 张"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "8 min",
+                "from": "Vienna State Opera (Operngasse)",
+                "to": "Zum Schwarzen Kameel (Bognergasse 5)",
+                "distanceM": 650
+              }
+            ]
+          }
         },
         {
           "type": "restaurant",
@@ -852,7 +820,7 @@
           },
           "lat": 48.209995,
           "lng": 16.368317,
-          "arrive": "6:05 PM",
+          "arrive": "5:50 PM",
           "leave": "6:35 PM",
           "website": "https://schwarzeskameel.at/",
           "placeId": "KAMEEL",
@@ -861,8 +829,8 @@
             "zh": "每天 8:00–24:00（12月24日到 14:00，12月25日关；12月28日不受影响）"
           },
           "notes": {
-            "en": "Comfortable 30-minute pre-opera stop at Vienna's iconic 1618 delicatessen and standing bar: open-faced Beinschinken sandwiches and a glass of Austrian white wine before curtain.",
-            "zh": "在始于 1618 年的维也纳传奇熟食立饮吧留出 30 分钟从容垫肚子：招牌火腿开放式三明治配一杯奥地利白葡萄酒，完美衔接歌剧夜。"
+            "en": "Pre-opera stop at Vienna's iconic 1618 delicatessen and standing bar, an 8-minute walk from the Opera: open-faced Beinschinken sandwiches and a glass of Austrian white wine before curtain.",
+            "zh": "演前在始于 1618 年的维也纳传奇熟食立饮吧稍作补给，距歌剧院步行约 8 分钟：招牌火腿开放式三明治配一杯奥地利白葡萄酒。"
           },
           "mustOrder": [
             {
@@ -1025,12 +993,12 @@
           "nativeName": "Wiener Staatsoper",
           "placeId": "STAATSOPER",
           "hours": {
-            "en": "Performance 7:00–10:15 PM · doors open 1 hr prior · standing-room box office opens 80 min prior (5:40 PM)",
-            "zh": "演出 19:00–22:15 · 开演前 1 小时开门 · 现场站票窗口提前 80 分钟（17:40）开放"
+            "en": "Performance 7:00–10:15 PM · doors open 1 hr prior",
+            "zh": "演出 19:00–22:15 · 开演前 1 小时开门"
           },
           "notes": {
-            "en": "Swan Lake (Schwanensee) at the Vienna State Opera. Standing-room tickets release online at 10:00 AM CET (backup box office opens 80 min before curtain at Operngasse). Bring a scarf to tie onto your standing rail spot right after entering, then check coats comfortably. Individual subtitle screens are mounted on every rail.",
-            "zh": "维也纳国家歌剧院芭蕾舞剧《天鹅湖》。站票于当日 10:00 官网放票（现场保底票于开演前 80 分钟在 Operngasse 侧门发售）。建议带一条围巾，入场后先绑在心仪栏杆位置占位，再从容寄存外套；每个站位均配有专属英文字幕屏。"
+            "en": "Rudolf Nureyev's Swan Lake (Schwanensee) at the Vienna State Opera. Enter around 6:45 PM, check coats, and go straight to the numbered standing place on your ticket. Every numbered standing rail spot has its own subtitle screen.",
+            "zh": "维也纳国家歌剧院上演鲁道夫·纽瑞耶夫版芭蕾《天鹅湖》。约 18:45 入场，寄存外套后直接前往票面所示的编号站位。每个编号站位均配有专属字幕屏。"
           },
           "mustSee": [
             {
@@ -1047,8 +1015,8 @@
             }
           ],
           "ticket": {
-            "en": "Doors open 6:00 PM; arrive ~6:30 PM; free cloakroom; no late entry. If online sells out, the standing-room box office (Operngasse arcades) opens 5:40 PM with a fixed contingent – queue from ~4:45 PM",
-            "zh": "6 点开门，约 6:30 到；免费寄存衣物；迟到不能进。网上卖完的话，站票窗口（Operngasse 拱廊下）5:40 开，有固定配额——约 4:45 开始排队"
+            "en": "Doors open 6:00 PM; free cloakroom; no late entry. Standing places are numbered.",
+            "zh": "18:00 开门；免费寄存衣物；迟到不能进场。站位均有编号。"
           },
           "transit": {
             "segments": [
@@ -1296,12 +1264,12 @@
       ],
       "notes": [
         {
-          "en": "Kunsthistorisches Museum (KHM) and the Imperial Treasury are both open on Mondays.",
-          "zh": "艺术史博物馆（KHM）与霍夫堡皇家宝库周一均正常开放。"
+          "en": "The Imperial Treasury and the Kunsthistorisches Museum (KHM) are both open on Mondays.",
+          "zh": "霍夫堡皇家宝库与艺术史博物馆（KHM）周一均正常开放。"
         },
         {
-          "en": "Swan Lake standing-room tickets release online at 10:00 AM CET on the day of performance; bring a physical passport for afternoon VAT Tax-Free shopping and a scarf for marking your opera rail spot.",
-          "zh": "《天鹅湖》站票于演出当天上午 10:00 官网放票；下午逛街记得随身带实体护照办理退税，并带一条围巾用于歌剧院栏杆占位。"
+          "en": "Be at the Operngasse Standing Room Box Office by 4:00 PM sharp for the 5:40 PM standing-room sale for Swan Lake; standing places are numbered, and each has its own subtitle screen. Bring your physical passport for afternoon VAT Tax-Free shopping.",
+          "zh": "请于 16:00 整到达 Operngasse 侧门的站票售票窗口，等候 17:40 开售《天鹅湖》现场站票；站位均有编号，每个站位配有专属字幕屏。下午逛街记得随身携带实体护照办理退税。"
         }
       ]
     },
@@ -2077,8 +2045,8 @@
       "date": "2026-12-30",
       "weekday": "Wed",
       "title": {
-        "en": "Wednesday · Wien Mitte Luggage Drop → Direct U4 to Schönbrunn Palace → Direct U4 to Steirereck (11:30 AM) → Fly VIE 5:25 PM → Brussels",
-        "zh": "周三 · Wien Mitte 寄存行李 → U4 直达美泉宫 → U4 直达 Steirereck 米其林三星午餐 → 17:25 飞往布鲁塞尔"
+        "en": "Wednesday · Store Luggage at Hotel → Schönbrunn Palace → Direct U4 to Steirereck (11:30 AM) → Collect Luggage at Hotel → Fly VIE 5:25 PM → Brussels",
+        "zh": "周三 · 酒店寄存行李 → 美泉宫 → U4 直达 Steirereck 米其林三星午餐 → 回酒店取行李 → 17:25 飞往布鲁塞尔"
       },
       "stops": [
         {
@@ -2091,66 +2059,67 @@
           "lat": 48.215855,
           "lng": 16.403732,
           "arrive": null,
-          "leave": "7:15 AM",
+          "leave": "~7:30 AM",
           "website": "https://www.hilton.com/en/hotels/vienahx-hampton-vienna-messe/",
           "placeId": "VIENNA_HOTEL",
           "notes": {
-            "en": "Check out with luggage and keep breakfast light to save appetite for the 11:30 AM 3-Michelin-star lunch at Steirereck.",
-            "zh": "携带行李退房；早餐浅尝即可，留足胃口迎接 11:30 的 Steirereck 米其林三星七道菜午餐。"
+            "en": "Check out around 7:30 AM and leave your luggage at the hotel reception, then head to Schönbrunn hands-free. Keep breakfast light to save appetite for the 11:30 AM 3-Michelin-star lunch at Steirereck.",
+            "zh": "约 07:30 退房，将行李寄存在酒店前台，轻装前往美泉宫。早餐浅尝即可，留足胃口迎接 11:30 的 Steirereck 米其林三星午餐。"
           },
           "booked": true,
           "transit": {
             "segments": [
               {
-                "mode": "taxi",
+                "mode": "walk",
                 "label": {
-                  "en": "Taxi / Bolt",
-                  "zh": "出租车 / Bolt"
+                  "en": "Walk",
+                  "zh": "步行"
                 },
-                "duration": "10 min",
+                "duration": "5 min",
                 "from": "Hampton by Hilton Vienna Messe",
-                "to": "Wien Mitte – Landstraße (ÖBB lockers)",
-                "note": {
-                  "en": "Easiest with suitcases; transit alternative is U2 to Praterstern + S-Bahn 1 stop to Wien Mitte (~18 min)",
-                  "zh": "带大件行李最省力；公共交通备选为 U2 至 Praterstern 转 S-Bahn 一站到 Wien Mitte（约 18 分钟）"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "type": "station",
-          "status": "confirmed",
-          "name": {
-            "en": "Wien Mitte – Luggage Drop (ÖBB Lockers)",
-            "zh": "维也纳中站（Wien Mitte）奥铁行李寄存"
-          },
-          "lat": 48.2063,
-          "lng": 16.3847,
-          "arrive": "7:30 AM",
-          "leave": "8:00 AM",
-          "website": "https://www.oebb.at/en/",
-          "nativeName": "Bahnhof Wien Mitte",
-          "placeId": "WIEN_MITTE_DROP",
-          "googleMaps": "https://www.google.com/maps/search/?api=1&query=Wien+Mitte+Landstrasse+Vienna",
-          "notes": {
-            "en": "Store suitcases in the ÖBB lockers (Level 0, opposite the U3 entrance) so you can explore Schönbrunn hands-free, then hop straight onto the direct U4 line.",
-            "zh": "将行李箱存入奥铁 ÖBB 自动储物柜（0 层，U3 入口对面），轻装游览美泉宫后可直接同站换乘地铁 U4 线。"
-          },
-          "transit": {
-            "segments": [
+                "to": "Messe-Prater (U2)",
+                "distanceM": 350
+              },
               {
                 "mode": "metro",
                 "label": {
                   "en": "Metro",
                   "zh": "地铁"
                 },
-                "duration": "16 min",
+                "duration": "2 min",
+                "line": "U2",
+                "direction": "Karlsplatz",
+                "from": "Messe-Prater",
+                "to": "Praterstern",
+                "stops": 1,
+                "frequency": "every 4–5 min"
+              },
+              {
+                "mode": "metro",
+                "label": {
+                  "en": "Metro",
+                  "zh": "地铁"
+                },
+                "duration": "7 min",
+                "line": "U1",
+                "direction": "Oberlaa",
+                "from": "Praterstern",
+                "to": "Karlsplatz",
+                "stops": 4,
+                "frequency": "every 3–4 min"
+              },
+              {
+                "mode": "metro",
+                "label": {
+                  "en": "Metro",
+                  "zh": "地铁"
+                },
+                "duration": "8 min",
                 "line": "U4",
                 "direction": "Hütteldorf",
-                "from": "Landstraße",
+                "from": "Karlsplatz",
                 "to": "Schönbrunn",
-                "stops": 7,
+                "stops": 5,
                 "frequency": "every 4–5 min"
               },
               {
@@ -2430,53 +2399,87 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "6 min",
+                "duration": "5 min",
                 "from": "Steirereck im Stadtpark",
-                "to": "Wien Mitte (ÖBB lockers)",
-                "distanceM": 480
+                "to": "Stadtpark (U4)",
+                "distanceM": 380
+              },
+              {
+                "mode": "metro",
+                "label": {
+                  "en": "Metro",
+                  "zh": "地铁"
+                },
+                "duration": "2 min",
+                "line": "U4",
+                "direction": "Hütteldorf",
+                "from": "Stadtpark",
+                "to": "Karlsplatz",
+                "stops": 1,
+                "frequency": "every 4–5 min"
+              },
+              {
+                "mode": "metro",
+                "label": {
+                  "en": "Metro",
+                  "zh": "地铁"
+                },
+                "duration": "4 min",
+                "line": "U1",
+                "direction": "Leopoldau",
+                "from": "Karlsplatz",
+                "to": "Praterstern",
+                "stops": 4,
+                "frequency": "every 3–5 min"
+              },
+              {
+                "mode": "metro",
+                "label": {
+                  "en": "Metro",
+                  "zh": "地铁"
+                },
+                "duration": "2 min",
+                "line": "U2",
+                "direction": "Seestadt",
+                "from": "Praterstern",
+                "to": "Messe-Prater",
+                "stops": 1,
+                "frequency": "every 5–7 min"
+              },
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "5 min",
+                "from": "Messe-Prater (U2)",
+                "to": "Hampton by Hilton Vienna Messe",
+                "distanceM": 350
               }
-            ]
+            ],
+            "ticket": {
+              "en": "Vienna core-zone ticket: single ride (80 min) or 24 Stunden WIEN, in the WienMobil app.",
+              "zh": "维也纳市区票：单程 80 分钟或 24 小时票，在 WienMobil App 购买。"
+            }
           }
         },
         {
-          "type": "sight",
+          "type": "hotel",
           "status": "tentative",
           "name": {
-            "en": "Wien Mitte – collect bags from the ÖBB lockers",
-            "zh": "维也纳中站——从奥铁储物柜取行李"
+            "en": "Hampton by Hilton Vienna Messe – collect luggage",
+            "zh": "维也纳会展希尔顿欢朋——取回行李"
           },
-          "lat": 48.2056315,
-          "lng": 16.3842468,
-          "arrive": "2:35 PM",
-          "leave": "2:45 PM",
-          "website": "https://wienmitte-themall.at/en/services-en/",
-          "nativeName": "Wien Mitte – ÖBB Schließfächer",
-          "placeId": "WIEN_MITTE_LOCKERS",
-          "hours": {
-            "en": "Lockers in the external area on Level 0 (WIEN MITTE The Mall services page)",
-            "zh": "0 层外部区域的储物柜（WIEN MITTE The Mall 服务页面）"
-          },
+          "lat": 48.215855,
+          "lng": 16.403732,
+          "arrive": "~2:45 PM",
+          "leave": "~3:00 PM",
+          "website": "https://www.hilton.com/en/hotels/vienahx-hampton-vienna-messe/",
+          "placeId": "VIENNA_HOTEL",
           "notes": {
-            "en": "Collect suitcases from the ÖBB lockers (Level 0, opposite the U3 entrance), then take a taxi or Bolt directly to Terminal 3.",
-            "zh": "在 0 层奥铁储物柜取回行李箱，随后直接打车或叫 Bolt 前往机场 3 号航站楼。"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "ÖBB lockers on Level 0 opposite the U3 entrance",
-                "zh": "0 层 U3 入口对面的奥铁储物柜"
-              }
-            },
-            {
-              "text": {
-                "en": "Short walk from Steirereck (~420 m)",
-                "zh": "离 Steirereck 很近（约 420 米）"
-              }
-            }
-          ],
-          "ticket": {
-            "en": "Keep the locker code private; check the locker size fits the suitcase",
-            "zh": "储物柜密码不要外传；确认柜子大小放得下行李箱"
+            "en": "Collect your luggage from the hotel reception, then take a taxi or Bolt straight to Terminal 3.",
+            "zh": "在酒店前台取回行李，随后打车或叫 Bolt 直达机场 3 号航站楼。"
           },
           "transit": {
             "segments": [
@@ -2487,11 +2490,11 @@
                   "zh": "出租车 / Bolt"
                 },
                 "duration": "20–25 min",
-                "from": "Wien Mitte – Landstraße",
+                "from": "Hampton by Hilton Vienna Messe",
                 "to": "Vienna International Airport (Terminal 3)",
                 "note": {
-                  "en": "Fastest direct transfer to Terminal 3; backup is CAT bus from Marxergasse 1B (23 min)",
-                  "zh": "最快直达 3 号航站楼；备选为 Marxergasse 1B 乘 CAT 机场大巴（23 分钟）"
+                  "en": "Direct transfer to Terminal 3 with the suitcases",
+                  "zh": "带行李直达 3 号航站楼"
                 }
               }
             ]
@@ -2506,7 +2509,7 @@
           },
           "lat": 48.104997,
           "lng": 16.584899,
-          "arrive": "~3:10 PM",
+          "arrive": "~3:25 PM",
           "leave": "5:25 PM",
           "website": "https://www.viennaairport.com/",
           "nativeName": "Flughafen Wien-Schwechat",
@@ -2520,8 +2523,12 @@
       ],
       "notes": [
         {
-          "en": "The entire morning runs on one direct metro line (U4: Landstraße ↔ Schönbrunn ↔ Stadtpark) with zero transfers.",
-          "zh": "整个上午全程搭乘地铁 U4 一条线零换乘（Landstraße ↔ 美泉宫 ↔ 城市公园），动线极为顺畅。"
+          "en": "Leave your luggage at the hotel reception when you check out, then travel light to Schönbrunn and Steirereck; after lunch, return to the hotel to collect the bags and take a taxi or Bolt straight to Terminal 3.",
+          "zh": "退房时将行李寄存在酒店前台，轻装前往美泉宫与 Steirereck；午餐后回酒店取行李，再打车或叫 Bolt 直达机场 3 号航站楼。"
+        },
+        {
+          "en": "Schönbrunn to Steirereck is one direct metro line (U4: Schönbrunn → Stadtpark) with zero transfers.",
+          "zh": "美泉宫到 Steirereck 搭乘地铁 U4 一条线直达（美泉宫 → 城市公园），无需换乘。"
         },
         {
           "en": "Evening arrival in Brussels — see the Brussels Dec 30 guide.",

@@ -254,18 +254,11 @@
       "detail": "Hampton by Hilton Vienna Messe renders Confirmed"
     },
     {
-      "id": "6593c7a57489af19",
+      "id": "5909a169af92c487",
       "rule": "confirmed-tag",
       "file": "vienna.json",
-      "path": "$.days[1].stops[1].status",
+      "path": "$.days[1].stops[2].status",
       "detail": "Graben, Plague Column & St. Peter's Church renders Confirmed"
-    },
-    {
-      "id": "b2e43a9c9597f974",
-      "rule": "confirmed-tag",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[7].status",
-      "detail": "Mariahilfer Straße (Shopping Part 1) renders Confirmed"
     },
     {
       "id": "5bb8cc9d09fbd02f",
@@ -303,39 +296,18 @@
       "detail": "Hampton by Hilton Vienna Messe renders Confirmed"
     },
     {
-      "id": "817d783fcbcea1f3",
+      "id": "0a9effde699398e4",
       "rule": "confirmed-tag",
       "file": "vienna.json",
-      "path": "$.days[3].stops[1].status",
-      "detail": "Wien Mitte – Luggage Drop (ÖBB Lockers) renders Confirmed"
-    },
-    {
-      "id": "2b079a1b1c0bfdcd",
-      "rule": "confirmed-tag",
-      "file": "vienna.json",
-      "path": "$.days[3].stops[3].status",
+      "path": "$.days[3].stops[2].status",
       "detail": "Steirereck renders Confirmed"
     },
     {
-      "id": "f48e73bbe9b35ec9",
+      "id": "55f3015ca549960a",
       "rule": "confirmed-tag",
       "file": "vienna.json",
-      "path": "$.days[3].stops[5].status",
+      "path": "$.days[3].stops[4].status",
       "detail": "Vienna International Airport renders Confirmed"
-    },
-    {
-      "id": "aedc8c07d3740757",
-      "rule": "map-query",
-      "file": "bratislava.json",
-      "path": "$.days[0].stops[3].backups[0].googleMaps",
-      "detail": "address-style maps query. Bratislavský meštiansky pivovar (Drevená) Drevená 8, 811 06 Bratislava"
-    },
-    {
-      "id": "d39bd504cba3a1d9",
-      "rule": "map-query",
-      "file": "bratislava.json",
-      "path": "$.days[0].stops[3].backups[1].googleMaps",
-      "detail": "address-style maps query. Bratislava Flagship Námestie SNP 8, 811 06 Bratislava"
     },
     {
       "id": "2fd207c9a25bf5c3",
@@ -352,17 +324,10 @@
       "detail": "address-style maps query. Café Diglas Wollzeile Wollzeile 10, 1010 Wien"
     },
     {
-      "id": "85fababfa374f708",
+      "id": "248b760d66280fd5",
       "rule": "map-query",
       "file": "vienna.json",
-      "path": "$.days[1].stops[7].googleMaps",
-      "detail": "address-style maps query. Mariahilfer Strasse Vienna"
-    },
-    {
-      "id": "2bbdd67ae90ab605",
-      "rule": "map-query",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[9].backups[1].googleMaps",
+      "path": "$.days[1].stops[8].backups[1].googleMaps",
       "detail": "address-style maps query. Gerstner K.u.K. Hofzuckerbäcker Kärntner Straße 51, 1010 Wien"
     },
     {
@@ -380,25 +345,88 @@
       "detail": "address-style maps query. Zum Weißen Rauchfangkehrer Weihburggasse 4, 1010 Wien"
     },
     {
-      "id": "74c57f8363b0a831",
+      "id": "bd8546eb5af35c9c",
       "rule": "map-query",
       "file": "vienna.json",
-      "path": "$.days[3].stops[1].googleMaps",
-      "detail": "address-style maps query. Wien Mitte Landstrasse Vienna"
-    },
-    {
-      "id": "e9c678feb83db5b5",
-      "rule": "map-query",
-      "file": "vienna.json",
-      "path": "$.days[3].stops[3].backups[0].googleMaps",
+      "path": "$.days[3].stops[2].backups[0].googleMaps",
       "detail": "address-style maps query. Gmoakeller Am Heumarkt 25, 1030 Wien"
     },
     {
-      "id": "eb4b09b6cf174013",
+      "id": "3d5a2ce720656f89",
       "rule": "map-query",
       "file": "vienna.json",
-      "path": "$.days[3].stops[3].backups[1].googleMaps",
+      "path": "$.days[3].stops[2].backups[1].googleMaps",
       "detail": "address-style maps query. Restaurant Ofenloch Kurrentgasse 8, 1010 Wien"
+    },
+    {
+      "id": "f0ba4c7342239f57",
+      "rule": "missing-lang",
+      "file": "vienna.json",
+      "path": "$.days[1].stops[4].backups[0].hoursZh",
+      "detail": "hours are Chinese only. 官网：每天 12–23"
+    },
+    {
+      "id": "a298aff5d64c399c",
+      "rule": "missing-lang",
+      "file": "vienna.json",
+      "path": "$.days[1].stops[4].backups[1].hoursZh",
+      "detail": "hours are Chinese only. 官网：周一至周三 8–22"
+    },
+    {
+      "id": "e22912a043e62730",
+      "rule": "missing-lang",
+      "file": "vienna.json",
+      "path": "$.days[1].stops[8].backups[0].hoursZh",
+      "detail": "hours are Chinese only. 官网：周一 8:30–19:30"
+    },
+    {
+      "id": "34f682ceac8cb15d",
+      "rule": "missing-lang",
+      "file": "vienna.json",
+      "path": "$.days[1].stops[8].backups[1].hoursZh",
+      "detail": "hours are Chinese only. 每天 8–22"
+    },
+    {
+      "id": "cb151556367f5be2",
+      "rule": "missing-lang",
+      "file": "vienna.json",
+      "path": "$.days[2].stops[7].backups[0].hoursZh",
+      "detail": "hours are Chinese only. 每天 12–23:30，厨房到 22:00"
+    },
+    {
+      "id": "7da0c6cde031c716",
+      "rule": "missing-lang",
+      "file": "vienna.json",
+      "path": "$.days[2].stops[7].backups[1].hoursZh",
+      "detail": "hours are Chinese only. 官网：每天 12–24，只有 Dec 24–26 休息"
+    },
+    {
+      "id": "1bf80e27067cf890",
+      "rule": "missing-lang",
+      "file": "vienna.json",
+      "path": "$.days[3].stops[2].backups[0].hoursZh",
+      "detail": "hours are Chinese only. 官网：周三 11–24"
+    },
+    {
+      "id": "baa0b823734a7aee",
+      "rule": "missing-lang",
+      "file": "vienna.json",
+      "path": "$.days[3].stops[2].backups[1].hoursZh",
+      "detail": "hours are Chinese only. 官网：周三 12–23，厨房到 21:45"
+    },
+    {
+      "id": "aedc8c07d3740757",
+      "rule": "map-query",
+      "file": "bratislava.json",
+      "path": "$.days[0].stops[3].backups[0].googleMaps",
+      "detail": "address-style maps query. Bratislavský meštiansky pivovar (Drevená) Drevená 8, 811 06 Bratislava"
+    },
+    {
+      "id": "d39bd504cba3a1d9",
+      "rule": "map-query",
+      "file": "bratislava.json",
+      "path": "$.days[0].stops[3].backups[1].googleMaps",
+      "detail": "address-style maps query. Bratislava Flagship Námestie SNP 8, 811 06 Bratislava"
     },
     {
       "id": "f02695803cb63f37",
@@ -420,69 +448,6 @@
       "file": "bratislava.json",
       "path": "$.days[0].stops[3].backups[1].hoursZh",
       "detail": "hours are Chinese only. 周一至周四 11–22"
-    },
-    {
-      "id": "f0ba4c7342239f57",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[4].backups[0].hoursZh",
-      "detail": "hours are Chinese only. 官网：每天 12–23"
-    },
-    {
-      "id": "a298aff5d64c399c",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[4].backups[1].hoursZh",
-      "detail": "hours are Chinese only. 官网：周一至周三 8–22"
-    },
-    {
-      "id": "b734eaa6a95baf4d",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[9].backups[0].hoursZh",
-      "detail": "hours are Chinese only. 官网：周一 8:30–19:30"
-    },
-    {
-      "id": "fe41891c0eeb6d81",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[9].backups[1].hoursZh",
-      "detail": "hours are Chinese only. 每天 8–22"
-    },
-    {
-      "id": "cb151556367f5be2",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[7].backups[0].hoursZh",
-      "detail": "hours are Chinese only. 每天 12–23:30，厨房到 22:00"
-    },
-    {
-      "id": "7da0c6cde031c716",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[7].backups[1].hoursZh",
-      "detail": "hours are Chinese only. 官网：每天 12–24，只有 Dec 24–26 休息"
-    },
-    {
-      "id": "7a8f5d893e403eaa",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[3].stops[3].backups[0].hoursZh",
-      "detail": "hours are Chinese only. 官网：周三 11–24"
-    },
-    {
-      "id": "da9d27e1da9571e8",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[3].stops[3].backups[1].hoursZh",
-      "detail": "hours are Chinese only. 官网：周三 12–23，厨房到 21:45"
-    },
-    {
-      "id": "68b856deab0d7ceb",
-      "rule": "street-address",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[7].name.en",
-      "detail": "Mariahilfer Straße (Shopping Part 1)"
     },
     {
       "id": "f1f484bc304007e2",
