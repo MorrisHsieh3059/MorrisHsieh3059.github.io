@@ -268,10 +268,10 @@
       "detail": "Hampton by Hilton Vienna Messe renders Confirmed"
     },
     {
-      "id": "6e9f92b5679a5145",
+      "id": "5c383819278f16c7",
       "rule": "confirmed-tag",
       "file": "vienna.json",
-      "path": "$.days[2].stops[2].status",
+      "path": "$.days[2].stops[3].status",
       "detail": "Musikverein (Exterior) & St. Charles Church (Karlskirche) renders Confirmed"
     },
     {
@@ -310,25 +310,18 @@
       "detail": "Vienna International Airport renders Confirmed"
     },
     {
-      "id": "2fd207c9a25bf5c3",
+      "id": "52c1cc6e7790e307",
       "rule": "map-query",
       "file": "vienna.json",
-      "path": "$.days[1].stops[4].backups[0].googleMaps",
+      "path": "$.days[1].stops[3].backups[0].googleMaps",
       "detail": "address-style maps query. Griechenbeisl Fleischmarkt 11, 1010 Wien"
     },
     {
-      "id": "8d5600ab563517e3",
+      "id": "d7cb1a422b7a39f2",
       "rule": "map-query",
       "file": "vienna.json",
-      "path": "$.days[1].stops[4].backups[1].googleMaps",
+      "path": "$.days[1].stops[3].backups[1].googleMaps",
       "detail": "address-style maps query. Café Diglas Wollzeile Wollzeile 10, 1010 Wien"
-    },
-    {
-      "id": "248b760d66280fd5",
-      "rule": "map-query",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[8].backups[1].googleMaps",
-      "detail": "address-style maps query. Gerstner K.u.K. Hofzuckerbäcker Kärntner Straße 51, 1010 Wien"
     },
     {
       "id": "812afbcb4a46a671",
@@ -359,32 +352,18 @@
       "detail": "address-style maps query. Restaurant Ofenloch Kurrentgasse 8, 1010 Wien"
     },
     {
-      "id": "f0ba4c7342239f57",
+      "id": "7869e48cba33ca9d",
       "rule": "missing-lang",
       "file": "vienna.json",
-      "path": "$.days[1].stops[4].backups[0].hoursZh",
+      "path": "$.days[1].stops[3].backups[0].hoursZh",
       "detail": "hours are Chinese only. 官网：每天 12–23"
     },
     {
-      "id": "a298aff5d64c399c",
+      "id": "1e1317c6c2795d44",
       "rule": "missing-lang",
       "file": "vienna.json",
-      "path": "$.days[1].stops[4].backups[1].hoursZh",
+      "path": "$.days[1].stops[3].backups[1].hoursZh",
       "detail": "hours are Chinese only. 官网：周一至周三 8–22"
-    },
-    {
-      "id": "e22912a043e62730",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[8].backups[0].hoursZh",
-      "detail": "hours are Chinese only. 官网：周一 8:30–19:30"
-    },
-    {
-      "id": "34f682ceac8cb15d",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[1].stops[8].backups[1].hoursZh",
-      "detail": "hours are Chinese only. 每天 8–22"
     },
     {
       "id": "cb151556367f5be2",
