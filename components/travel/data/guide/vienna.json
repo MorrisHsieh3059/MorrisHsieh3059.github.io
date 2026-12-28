@@ -997,8 +997,8 @@
       "date": "2026-12-29",
       "weekday": "Tue",
       "title": {
-        "en": "Tuesday · Stephansdom South Tower, Nave & Catacombs → National Library (Prunksaal) → Musikverein & Karlskirche → Bratislava Day Trip (1:14 PM REX 8) → Figlmüller 7:30 PM → Votivkirche Night Lights",
-        "zh": "周二 · 圣斯德望大教堂南塔、中殿与地下墓穴 → 国家图书馆大厅 → 金色大厅与卡尔教堂 → 布拉迪斯拉发半日游（13:14 REX 8）→ 19:30 Figlmüller 炸猪排 → 感恩教堂双塔夜景"
+        "en": "Tuesday · St. Stephen's Cathedral → Imperial Crypt → National Library → Bratislava → Figlmüller",
+        "zh": "周二 · 圣斯德望大教堂 → 皇家墓穴 → 国家图书馆 → 布拉迪斯拉发 → Figlmüller"
       },
       "stops": [
         {
@@ -1011,12 +1011,12 @@
           "lat": 48.215855,
           "lng": 16.403732,
           "arrive": null,
-          "leave": "8:40 AM",
+          "leave": "9:00 AM",
           "website": "https://www.hilton.com/en/hotels/vienahx-hampton-vienna-messe/",
           "placeId": "VIENNA_HOTEL",
           "notes": {
-            "en": "Have breakfast at the hotel, then leave at 8:40 AM for St. Stephen's Cathedral (about 15–18 minutes).",
-            "zh": "在酒店享用早餐后，于 08:40 出发前往圣斯德望大教堂（约 15–18 分钟）。"
+            "en": "Have breakfast at the hotel, then leave at 9:00 AM. Take U2 from Messe-Prater to Praterstern and change to U1 for Stephansplatz (about 18 minutes).",
+            "zh": "在酒店享用早餐后，于 09:00 出发。从 Messe-Prater 乘 U2 至 Praterstern，换乘 U1 至 Stephansplatz（约 18 分钟）。"
           },
           "booked": true,
           "transit": {
@@ -1087,8 +1087,8 @@
           },
           "lat": 48.208492,
           "lng": 16.373127,
-          "arrive": "9:00 AM",
-          "leave": "10:35 AM",
+          "arrive": "9:20 AM",
+          "leave": "10:30 AM",
           "website": "https://www.stephanskirche.at/",
           "nativeName": "Stephansdom",
           "placeId": "STEPHANSDOM",
@@ -1097,8 +1097,8 @@
             "zh": "南塔 09:00–19:00（18:15 最后登塔）；中殿前部 09:00–11:30、13:00–16:30；地下墓穴导览 10:00 起"
           },
           "notes": {
-            "en": "Start at 9:00 AM by climbing the 343 spiral steps of the 136.4 m South Tower, whose entrance is outside on the cathedral's south side. Then see the front nave and join the 10:00 AM public Catacombs tour; meet a few minutes early at the stairs in the left aisle.",
-            "zh": "09:00 先登 136.4 米高的南塔，攀登 343 级旋转台阶；入口在教堂南侧室外。随后参观中殿前部，并参加 10:00 的公共地下墓穴导览，请提前几分钟到左侧廊的下楼楼梯处集合。"
+            "en": "Buy the South Tower and Catacombs tickets together on arrival. From about 9:20 to 9:50 AM, climb the 343 spiral steps of the 136.4 m South Tower (entrance outside on the cathedral's south side). Take a quick look inside the nave, then be at the stairs in the left aisle a few minutes before the 10:00 AM public Catacombs tour (about 30 minutes), which includes the Habsburg viscera urns.",
+            "zh": "抵达后一并购买南塔和地下墓穴门票。约 09:20–09:50 攀登 136.4 米高南塔的 343 级旋转台阶（入口在教堂南侧室外）。随后快速参观中殿，并在 10:00 公共地下墓穴导览开始前几分钟到左侧廊的下楼楼梯处集合。导览约 30 分钟，可看到哈布斯堡皇室内脏瓮。"
           },
           "mustSee": [
             {
@@ -1115,8 +1115,8 @@
             },
             {
               "text": {
-                "en": "Catacombs – Habsburg viscera urns and historic crypts",
-                "zh": "地下墓穴——哈布斯堡皇室内脏瓮与历史墓室"
+                "en": "Catacombs – urns holding the remains of 72 Habsburgs, mostly their viscera",
+                "zh": "地下墓穴——存放 72 位哈布斯堡家族成员遗骸（主要为内脏）的瓮"
               }
             }
           ],
@@ -1132,10 +1132,10 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "8–10 min",
+                "duration": "8 min",
                 "from": "Stephansplatz",
-                "to": "Austrian National Library (Josefsplatz)",
-                "distanceM": 650
+                "to": "Imperial Crypt (Tegetthoffstraße 2, Neuer Markt)",
+                "distanceM": 600
               }
             ]
           },
@@ -1143,27 +1143,95 @@
         },
         {
           "type": "sight",
+          "status": "confirmed",
+          "name": {
+            "en": "Imperial Crypt (Kaisergruft)",
+            "zh": "皇家墓穴（卡普钦纳地下墓穴）"
+          },
+          "lat": 48.2056,
+          "lng": 16.3697,
+          "arrive": "10:40 AM",
+          "leave": "11:15 AM",
+          "website": "https://www.kaisergruft.com/en/visit",
+          "nativeName": "Kapuzinergruft / Kaisergruft",
+          "placeId": "KAISERGRUFT",
+          "hours": {
+            "en": "Daily 10:00 AM–6:00 PM (last entry 5:30 PM)",
+            "zh": "每日 10:00–18:00（17:30 停止入场）"
+          },
+          "notes": {
+            "en": "Beneath the Capuchin Church near Neuer Markt, this is the main burial place of the Habsburg dynasty, holding the bodies of 150 members of the imperial family.",
+            "zh": "这座墓穴位于新市场广场旁的嘉布遣会教堂地下，是哈布斯堡王朝的主要安葬地，安葬着 150 位皇室成员的遗体。"
+          },
+          "mustSee": [
+            {
+              "text": {
+                "en": "Double sarcophagus of Empress Maria Theresa and Emperor Franz Stephan",
+                "zh": "玛丽亚·特蕾莎女皇与弗朗茨·斯特凡皇帝的双人石棺"
+              }
+            },
+            {
+              "text": {
+                "en": "Tomb of Emperor Franz Joseph",
+                "zh": "弗朗茨·约瑟夫皇帝之墓"
+              }
+            },
+            {
+              "text": {
+                "en": "Tombs of Empress Elisabeth (Sisi) and Crown Prince Rudolf",
+                "zh": "伊丽莎白皇后（茜茜公主）与鲁道夫皇太子之墓"
+              }
+            }
+          ],
+          "ticket": {
+            "en": "€15 adult at the door; walk-in",
+            "zh": "现场购票 €15，无需预约"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "5 min",
+                "from": "Imperial Crypt (Neuer Markt)",
+                "to": "Augustinerkirche & Josefsplatz",
+                "distanceM": 370
+              }
+            ]
+          }
+        },
+        {
+          "type": "sight",
           "status": "tentative",
           "name": {
-            "en": "State Hall of the National Library",
-            "zh": "国家图书馆大厅"
+            "en": "Augustinerkirche & State Hall of the National Library",
+            "zh": "奥古斯丁教堂与国家图书馆大厅"
           },
           "lat": 48.20637,
           "lng": 16.36706,
-          "arrive": "10:45 AM",
-          "leave": "11:30 AM",
+          "arrive": "11:20 AM",
+          "leave": "12:00 PM",
           "website": "https://www.onb.ac.at/museen/prunksaal",
-          "nativeName": "Prunksaal der Österreichischen Nationalbibliothek",
+          "nativeName": "Augustinerkirche / Prunksaal",
           "placeId": "PRUNKSAAL",
           "hours": {
-            "en": "Daily 9:00 AM–6:00 PM in December (incl. Mondays)",
-            "zh": "12 月每日 09:00–18:00（含周一）"
+            "en": "Augustinerkirche: Tue 8:00 AM–7:30 PM; State Hall: daily 9:00 AM–6:00 PM in December",
+            "zh": "奥古斯丁教堂：周二 08:00–19:30；国家图书馆大厅：12 月每日 09:00–18:00"
           },
           "notes": {
-            "en": "One of the world's most beautiful Baroque libraries: 200,000 historic volumes beneath Daniel Gran's frescoed dome, with historic Venetian globes.",
-            "zh": "全球最美的巴洛克图书馆大厅之一：丹尼尔·格兰湿壁画穹顶下珍藏二十万册古籍，并陈列着威尼斯古地球仪。"
+            "en": "Spend a quick 5 minutes inside Augustinerkirche (free entry), the Habsburgs' imperial wedding church; its Heart Crypt, which holds the Habsburg hearts, is normally closed to the public. Then visit the Baroque State Hall of the National Library next door, with 200,000 historic volumes beneath Daniel Gran's frescoed dome and historic Venetian globes.",
+            "zh": "先免费进入哈布斯堡皇室举行婚礼的奥古斯丁教堂，快速参观 5 分钟；存放哈布斯堡皇族心脏的心脏墓室通常不对公众开放。随后参观隔壁国家图书馆的巴洛克大厅，丹尼尔·格兰湿壁画穹顶下珍藏二十万册古籍，并陈列着威尼斯古地球仪。"
           },
           "mustSee": [
+            {
+              "text": {
+                "en": "Augustinerkirche – Gothic interior of the imperial wedding church",
+                "zh": "奥古斯丁教堂——皇室婚礼教堂的哥特式内景"
+              }
+            },
             {
               "text": {
                 "en": "Main oval under the dome",
@@ -1178,8 +1246,8 @@
             }
           ],
           "ticket": {
-            "en": "At the door or online – no slot",
-            "zh": "现场或网上买，无时段"
+            "en": "Augustinerkirche free; State Hall tickets at the door or online – no time slot",
+            "zh": "奥古斯丁教堂免费；国家图书馆大厅可现场或网上购票，无需选择时段"
           },
           "transit": {
             "segments": [
@@ -1189,7 +1257,7 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "12–15 min",
+                "duration": "13–15 min",
                 "from": "Josefsplatz",
                 "to": "Musikverein & Karlskirche (Karlsplatz)",
                 "distanceM": 1000
@@ -1207,8 +1275,8 @@
           },
           "lat": 48.198279,
           "lng": 16.371895,
-          "arrive": "11:45 AM",
-          "leave": "12:25 PM",
+          "arrive": "12:15 PM",
+          "leave": "12:35 PM",
           "website": "https://www.karlskirche.at/",
           "nativeName": "Karlskirche",
           "placeId": "KARLSKIRCHE",
@@ -1217,14 +1285,14 @@
             "zh": "周一至周六 09:00–18:00"
           },
           "notes": {
-            "en": "Stop by the exterior of the Musikverein (home of the Vienna New Year's Concert), then cross Karlsplatz to admire St. Charles Church (Karlskirche), Vienna's grandest Baroque domed church with its twin Trajan-inspired columns and reflecting pool.",
-            "zh": "顺路打卡维也纳新年音乐会举办地金色大厅外观，随后步行至卡尔广场欣赏维也纳最宏伟的巴洛克圆顶教堂——卡尔教堂，看双螺旋纪念柱与水池倒影。"
+            "en": "A quick exterior stop: see the Musikverein (home of the Vienna New Year's Concert), then cross Karlsplatz to admire St. Charles Church (Karlskirche), with its Baroque dome, twin columns and reflecting pool. Leave by 12:35 PM for Vienna Central Station by U1 from Karlsplatz or by Tram D from Oper, Karlsplatz.",
+            "zh": "短暂参观外观：先看维也纳新年音乐会举办地金色大厅，再穿过卡尔广场，欣赏卡尔教堂的巴洛克圆顶、双柱与水池倒影。12:35 前出发，从 Karlsplatz 乘 U1，或从 Oper, Karlsplatz 乘 D 线电车前往维也纳中央车站。"
           },
           "mustSee": [
             {
               "text": {
-                "en": "Rottmayr dome fresco (from the panoramic terrace)",
-                "zh": "罗特迈尔穹顶壁画（从观景平台看）"
+                "en": "Musikverein facade",
+                "zh": "金色大厅外观"
               }
             },
             {
@@ -1241,8 +1309,8 @@
             }
           ],
           "ticket": {
-            "en": "Pay at the door; the ticket covers the panoramic terrace by the dome fresco (lift, when running)",
-            "zh": "现场买票；含穹顶壁画旁的观景平台（电梯运行时）"
+            "en": "Free – exterior viewing only",
+            "zh": "免费——仅参观外观"
           },
           "transit": {
             "segments": [
@@ -1269,7 +1337,11 @@
                 "from": "Karlsplatz",
                 "to": "Südtiroler Platz – Hauptbahnhof",
                 "stops": 2,
-                "frequency": "every 3–4 min"
+                "frequency": "every 3–4 min",
+                "note": {
+                  "en": "Alternative: Tram D from Oper, Karlsplatz to Wien Hauptbahnhof",
+                  "zh": "备选：从 Oper, Karlsplatz 乘 D 线电车至维也纳中央车站"
+                }
               },
               {
                 "mode": "walk",
@@ -1287,8 +1359,7 @@
               "en": "Vienna core-zone ticket: single ride (80 min) or 24 Stunden WIEN, in the WienMobil app.",
               "zh": "维也纳市区票：单程 80 分钟或 24 小时票，在 WienMobil App 购买。"
             }
-          },
-          "bookingUrl": "https://www.karlskirche.at/"
+          }
         },
         {
           "type": "station",
@@ -1299,7 +1370,7 @@
           },
           "lat": 48.184988,
           "lng": 16.377939,
-          "arrive": "12:45 PM",
+          "arrive": "~12:50 PM",
           "leave": "1:14 PM",
           "website": null,
           "nativeName": "Wien Hauptbahnhof",
@@ -1749,8 +1820,8 @@
       ],
       "notes": [
         {
-          "en": "Leave the hotel at 8:40 AM to climb the South Tower when it opens at 9:00 AM, ahead of the 10:00 AM Catacombs tour.",
-          "zh": "08:40 从酒店出发，赶在 09:00 南塔开放时登塔，随后参加 10:00 的地下墓穴导览。"
+          "en": "Leave the hotel at 9:00 AM to climb the South Tower before the 10:00 AM Catacombs tour, then follow the Habsburg burial sites to the Imperial Crypt and Augustinerkirche.",
+          "zh": "09:00 从酒店出发，先登南塔，再参加 10:00 的地下墓穴导览；随后沿着哈布斯堡皇族的安葬地，参观皇家墓穴和奥古斯丁教堂。"
         },
         {
           "en": "The 1:14 PM REX 8 arrives in Bratislava at 2:10 PM, well ahead of the 4:07 PM sunset.",

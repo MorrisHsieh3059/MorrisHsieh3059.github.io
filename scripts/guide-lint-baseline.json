@@ -268,24 +268,31 @@
       "detail": "Hampton by Hilton Vienna Messe renders Confirmed"
     },
     {
-      "id": "5c383819278f16c7",
+      "id": "6e9f92b5679a5145",
       "rule": "confirmed-tag",
       "file": "vienna.json",
-      "path": "$.days[2].stops[3].status",
-      "detail": "Musikverein (Exterior) & St. Charles Church (Karlskirche) renders Confirmed"
+      "path": "$.days[2].stops[2].status",
+      "detail": "Imperial Crypt (Kaisergruft) renders Confirmed"
     },
     {
-      "id": "2678e8bc71ae388c",
+      "id": "0936a682de6a6217",
       "rule": "confirmed-tag",
       "file": "vienna.json",
-      "path": "$.days[2].stops[7].status",
-      "detail": "Figlmüller Bäckerstraße renders Confirmed"
+      "path": "$.days[2].stops[4].status",
+      "detail": "Musikverein (Exterior) & St. Charles Church (Karlskirche) renders Confirmed"
     },
     {
       "id": "0d0e9c01627fb3d6",
       "rule": "confirmed-tag",
       "file": "vienna.json",
       "path": "$.days[2].stops[8].status",
+      "detail": "Figlmüller Bäckerstraße renders Confirmed"
+    },
+    {
+      "id": "e2c803bfc72ee2db",
+      "rule": "confirmed-tag",
+      "file": "vienna.json",
+      "path": "$.days[2].stops[9].status",
       "detail": "Votivkirche Night Lights renders Confirmed"
     },
     {
@@ -324,17 +331,17 @@
       "detail": "address-style maps query. Café Diglas Wollzeile Wollzeile 10, 1010 Wien"
     },
     {
-      "id": "812afbcb4a46a671",
+      "id": "5748a2931f241d2d",
       "rule": "map-query",
       "file": "vienna.json",
-      "path": "$.days[2].stops[7].backups[0].googleMaps",
+      "path": "$.days[2].stops[8].backups[0].googleMaps",
       "detail": "address-style maps query. Meissl & Schadn Schubertring 10–12, 1010 Wien"
     },
     {
-      "id": "9f1cee7e5aa6dc37",
+      "id": "541af92bf278180a",
       "rule": "map-query",
       "file": "vienna.json",
-      "path": "$.days[2].stops[7].backups[1].googleMaps",
+      "path": "$.days[2].stops[8].backups[1].googleMaps",
       "detail": "address-style maps query. Zum Weißen Rauchfangkehrer Weihburggasse 4, 1010 Wien"
     },
     {
@@ -366,17 +373,17 @@
       "detail": "hours are Chinese only. 官网：周一至周三 8–22"
     },
     {
-      "id": "cb151556367f5be2",
+      "id": "c11804f60f91b113",
       "rule": "missing-lang",
       "file": "vienna.json",
-      "path": "$.days[2].stops[7].backups[0].hoursZh",
+      "path": "$.days[2].stops[8].backups[0].hoursZh",
       "detail": "hours are Chinese only. 每天 12–23:30，厨房到 22:00"
     },
     {
-      "id": "7da0c6cde031c716",
+      "id": "8811b9b55b5755f6",
       "rule": "missing-lang",
       "file": "vienna.json",
-      "path": "$.days[2].stops[7].backups[1].hoursZh",
+      "path": "$.days[2].stops[8].backups[1].hoursZh",
       "detail": "hours are Chinese only. 官网：每天 12–24，只有 Dec 24–26 休息"
     },
     {
