@@ -997,8 +997,8 @@
       "date": "2026-12-29",
       "weekday": "Tue",
       "title": {
-        "en": "Tuesday · St. Stephen's Cathedral → Imperial Crypt → Augustinian Church → Karlskirche → TU Wien → Bratislava → Votivkirche",
-        "zh": "周二 · 圣斯德望大教堂 → 皇家墓穴 → 奥古斯丁教堂 → 卡尔教堂 → 维也纳工业大学 → 布拉迪斯拉发 → 感恩教堂"
+        "en": "Tuesday · St. Stephen's Cathedral → Imperial Crypt → Augustinian Church → Karlskirche → TU Wien → Bratislava → Votivkirche → Café Landtmann",
+        "zh": "周二 · 圣斯德望大教堂 → 皇家墓穴 → 奥古斯丁教堂 → 卡尔教堂 → 维也纳工业大学 → 布拉迪斯拉发 → 感恩教堂 → 兰德曼咖啡馆"
       },
       "stops": [
         {
@@ -1507,7 +1507,7 @@
           "lat": 48.148598,
           "lng": 17.107748,
           "arrive": "2:10 PM",
-          "leave": "7:50 PM",
+          "leave": "5:50 PM",
           "website": "https://www.visitbratislava.com/",
           "nativeName": "Bratislava",
           "daytripCity": "bratislava",
@@ -1554,16 +1554,12 @@
                   "en": "Train",
                   "zh": "火车"
                 },
-                "duration": "56 min",
-                "line": "REX 8",
-                "direction": "Wien Hbf",
+                "duration": "2 h 56 min",
                 "from": "Bratislava hlavná stanica",
                 "to": "Wien Hbf (platforms 3–12)",
-                "stops": 8,
-                "frequency": "hourly (:50; no 21:50)",
                 "note": {
-                  "en": "no seat – Bratislava-Ticket bought before boarding",
-                  "zh": "不对号入座——上车前买好 Bratislava-Ticket"
+                  "en": "Boarded at 5:50 PM at Bratislava hlavná stanica; arrived at Wien Hbf around 8:46 PM.",
+                  "zh": "17:50 在布拉迪斯拉发总站上车，约 20:46 抵达维也纳中央车站。"
                 }
               }
             ],
@@ -1583,77 +1579,34 @@
           },
           "lat": 48.184988,
           "lng": 16.377939,
-          "arrive": "8:46 PM",
-          "leave": "8:49 PM",
+          "arrive": "~8:46 PM",
+          "leave": "~8:55 PM",
           "website": null,
           "nativeName": "Wien Hauptbahnhof",
           "placeId": "WIEN_HBF",
           "notes": {
-            "en": "Arrive back in Vienna. Take U1 to Karlsplatz and change to U2 for Schottentor, about 20–25 minutes to Votivkirche.",
-            "zh": "返回维也纳。乘 U1 至 Karlsplatz，换乘 U2 至 Schottentor，约 20–25 分钟抵达感恩教堂。"
+            "en": "Arrive back in Vienna around 8:46 PM. Take a taxi to Votivkirche, arriving around 9:20 PM.",
+            "zh": "约 20:46 返回维也纳。乘出租车前往感恩教堂，约 21:20 抵达。"
           },
           "transit": {
             "segments": [
               {
-                "mode": "walk",
+                "mode": "taxi",
                 "label": {
-                  "en": "Walk",
-                  "zh": "步行"
+                  "en": "Taxi",
+                  "zh": "出租车"
                 },
-                "duration": "8 min",
-                "from": "Wien Hbf platforms",
-                "to": "Hauptbahnhof (U1)",
-                "distanceM": 500
-              },
-              {
-                "mode": "metro",
-                "label": {
-                  "en": "Metro",
-                  "zh": "地铁"
-                },
-                "duration": "4 min",
-                "line": "U1",
-                "direction": "Leopoldau",
-                "from": "Hauptbahnhof",
-                "to": "Karlsplatz",
-                "stops": 2,
-                "frequency": "every 3–4 min",
-                "note": {
-                  "en": "Alternative: tram D runs direct from Wien Hauptbahnhof to Schottentor with no transfer, about 5–10 minutes slower.",
-                  "zh": "备选：从维也纳中央车站乘 D 线电车直达 Schottentor，无需换乘，约慢 5–10 分钟。"
-                }
-              },
-              {
-                "mode": "metro",
-                "label": {
-                  "en": "Metro",
-                  "zh": "地铁"
-                },
-                "duration": "6 min",
-                "line": "U2",
-                "direction": "Seestadt",
-                "from": "Karlsplatz",
-                "to": "Schottentor",
-                "stops": 4,
-                "frequency": "every 5 min"
-              },
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "3 min",
-                "from": "Schottentor (U2)",
-                "to": "Votivkirche (Rooseveltplatz)",
-                "distanceM": 220
+                "duration": "20–25 min",
+                "from": "Wien Hauptbahnhof",
+                "to": "Votivkirche (Sigmund-Freud-Park)"
               }
-            ],
-            "ticket": {
-              "en": "Vienna core-zone ticket: single ride (80 min) or 24 Stunden WIEN, in the WienMobil app.",
-              "zh": "维也纳市区票：单程 80 分钟，或 24 小时票。用 WienMobil。"
-            }
-          }
+            ]
+          },
+          "intro": {
+            "en": "Boarded the wrong train at 5:50 PM, towards Trnava, and got off at Trnava. A train back ended at Bratislava-Nové Mesto, then a Bolt went to Bratislava hlavná stanica. The 7:50 PM REX 8 then ran to Wien Hbf, arriving at 8:46 PM.",
+            "zh": "17:50 上错了火车，那班车开往特尔纳瓦方向，在特尔纳瓦下车。回程火车终点是布拉迪斯拉发新城区站（Bratislava-Nové Mesto），再乘 Bolt 到布拉迪斯拉发总站，然后乘 19:50 的 REX 8 前往维也纳中央车站，20:46 抵达。"
+          },
+          "about": "stop"
         },
         {
           "type": "sight",
@@ -1664,8 +1617,8 @@
           },
           "lat": 48.2154147,
           "lng": 16.3591401,
-          "arrive": "~9:10 PM",
-          "leave": "~9:30 PM",
+          "arrive": "~9:20 PM",
+          "leave": "~9:40 PM",
           "website": "https://www.votivkirche.at/",
           "nativeName": "Votivkirche",
           "placeId": "VOTIVKIRCHE_NIGHT",
@@ -1674,8 +1627,8 @@
             "zh": "外观——灯光装置夜间点亮（黄昏起）"
           },
           "notes": {
-            "en": "Exterior only: see the floodlit twin 99 m Neo-Gothic spires from Rooseveltplatz. Heinrich von Ferstel built the church in 1856–1879 as thanks for Emperor Franz Joseph surviving the 1853 assassination attempt. Billi Thanner's glowing “Infinity of Light” LED loop hangs between the towers.",
-            "zh": "仅欣赏外观：在 Rooseveltplatz 观看灯光照亮的两座 99 米高新哥特式尖塔。海因里希·冯·费斯特尔于 1856–1879 年建造了这座教堂，以感谢弗朗茨·约瑟夫皇帝在 1853 年暗杀事件中幸存。双塔之间悬挂着比莉·坦纳创作的“光之无限”LED 灯光装置。"
+            "en": "Exterior only, viewed from Sigmund-Freud-Park: the floodlit twin 99 m Neo-Gothic spires and Billi Thanner's glowing “Infinity of Light” installation between the towers. Heinrich von Ferstel built the church in 1856–1879 as thanks for Emperor Franz Joseph surviving the 1853 assassination attempt.",
+            "zh": "仅欣赏外观，从弗洛伊德公园（Sigmund-Freud-Park）观看灯光照亮的两座 99 米高新哥特式尖塔，以及双塔之间比莉·坦纳创作的“光之无限”灯光装置。海因里希·冯·费斯特尔于 1856–1879 年建造了这座教堂，以感谢弗朗茨·约瑟夫皇帝在 1853 年暗杀事件中幸存。"
           },
           "mustSee": [
             {
@@ -1692,8 +1645,8 @@
             },
             {
               "text": {
-                "en": "View from Rooseveltplatz / Sigmund-Freud-Park side",
-                "zh": "从 Rooseveltplatz / 弗洛伊德公园一侧观看"
+                "en": "View from Sigmund-Freud-Park",
+                "zh": "从弗洛伊德公园（Sigmund-Freud-Park）观看"
               }
             }
           ],
@@ -1709,10 +1662,66 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "3 min",
-                "from": "Votivkirche (Rooseveltplatz)",
+                "duration": "8 min",
+                "from": "Votivkirche (Sigmund-Freud-Park)",
+                "to": "Café Landtmann (Universitätsring 4)",
+                "distanceM": 620
+              }
+            ]
+          }
+        },
+        {
+          "type": "restaurant",
+          "status": "tentative",
+          "name": {
+            "en": "Café Landtmann",
+            "zh": "兰德曼咖啡馆"
+          },
+          "lat": 48.2115624,
+          "lng": 16.3614497,
+          "arrive": "~9:50 PM",
+          "leave": "~10:40 PM",
+          "website": "https://www.landtmann.at/en/cafe-landtmann.html",
+          "nativeName": "Café Landtmann",
+          "placeId": "LANDTMANN",
+          "hours": {
+            "en": "Mon–Sat 7:30 AM–12:00 AM",
+            "zh": "周一至周六 07:30–24:00"
+          },
+          "notes": {
+            "en": "Classic Viennese coffeehouse at Universitätsring 4, open since 1873 and a regular café of Sigmund Freud. Ordered a Schokoccino and Buchteln with apricot jam.",
+            "zh": "位于 Universitätsring 4 的经典维也纳咖啡馆，1873 年开业，是弗洛伊德常去的咖啡馆。点了 Schokoccino，以及配杏酱的 Buchteln。"
+          },
+          "mustOrder": [
+            {
+              "text": {
+                "en": "Schokoccino",
+                "zh": "Schokoccino（巧克力卡布奇诺）"
+              }
+            },
+            {
+              "text": {
+                "en": "Buchteln with apricot jam",
+                "zh": "杏酱果酱面包（Buchteln）"
+              }
+            }
+          ],
+          "ticket": {
+            "en": "Walk in",
+            "zh": "无需订位——直接去"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "7 min",
+                "from": "Café Landtmann",
                 "to": "Schottentor (U2)",
-                "distanceM": 220
+                "distanceM": 485
               },
               {
                 "mode": "metro",
@@ -1755,13 +1764,13 @@
           },
           "lat": 48.215855,
           "lng": 16.403732,
-          "arrive": "~9:50 PM",
+          "arrive": "~11:00 PM",
           "leave": null,
           "website": "https://www.hilton.com/en/hotels/vienahx-hampton-vienna-messe/",
           "placeId": "VIENNA_HOTEL",
           "notes": {
-            "en": "Direct U2 back to the hotel with zero backtracking — early night before tomorrow's 7:15 AM checkout.",
-            "zh": "乘 U2 直达回酒店零绕路，早点休息准备明早 07:15 退房。"
+            "en": "U2 from Schottentor to Messe-Prater, then a short walk back to the hotel.",
+            "zh": "从 Schottentor 乘 U2 到 Messe-Prater，再步行片刻回到酒店。"
           },
           "booked": true
         }
@@ -1776,8 +1785,8 @@
           "zh": "13:14 的 REX 8 火车于 14:10 抵达布拉迪斯拉发，能在 16:07 日落前从容游览。"
         },
         {
-          "en": "Back in Vienna, see Votivkirche lit up at night; it sits right next to U2 Schottentor for a direct 8-minute ride to Messe-Prater for the hotel.",
-          "zh": "回到维也纳后欣赏感恩教堂夜景；教堂紧邻地铁 U2 Schottentor 站，乘 U2 直达 Messe-Prater 约 8 分钟即可回酒店。"
+          "en": "Back in Vienna, a taxi from Wien Hbf goes to Votivkirche for the night view, then Café Landtmann. U2 from Schottentor runs directly to Messe-Prater for the hotel.",
+          "zh": "回到维也纳后，从中央车站乘出租车去看感恩教堂夜景，再到兰德曼咖啡馆。从 Schottentor 乘 U2 可直达 Messe-Prater 回酒店。"
         }
       ]
     },

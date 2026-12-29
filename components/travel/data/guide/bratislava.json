@@ -26,8 +26,8 @@
       "date": "2026-12-29",
       "weekday": "Tue",
       "title": {
-        "en": "Tuesday · Arrive 2:10 PM (REX 8) → Bolt to Bratislava Castle → St. Martin's Cathedral → Michael's Gate & Slovak Pub → Main Square Christmas Market → Mirror Bar (4:50 PM) → 7:50 PM REX 8 to Vienna",
-        "zh": "周二 · 14:10 抵站（REX 8）→ Bolt 直冲布拉迪斯拉发城堡 → 圣马丁大教堂 → 米歇尔门与 Slovak Pub 轻食 → 主广场圣诞市集 → Mirror Bar（16:50）→ 19:50 乘 REX 8 返回维也纳"
+        "en": "Tuesday · Arrive 2:10 PM (REX 8) → Bolt to Bratislava Castle → St. Martin's Cathedral → Michael's Gate & Slovak Pub → Main Square Christmas Market → Mirror Bar (4:50 PM) → 5:50 PM train to Vienna (arrive ~8:46 PM)",
+        "zh": "周二 · 14:10 抵站（REX 8）→ Bolt 直冲布拉迪斯拉发城堡 → 圣马丁大教堂 → 米歇尔门与 Slovak Pub 轻食 → 主广场圣诞市集 → Mirror Bar（16:50）→ 17:50 乘火车返回维也纳（约 20:46 抵达）"
       },
       "inbound": {
         "segments": [
@@ -499,8 +499,8 @@
             "zh": "Lux 是招牌——金酒版的 Pornstar Martini，盆景加光环灯上桌；无限之灯装在发光灯笼里、放在镜面四维立方体中。两款都在 50 Best 介绍里点名（The Essence of Design 酒单）。先点 Lux，时间够再来一杯无限之灯。来源：the50.com（2026 全球 50 佳第 34、欧洲第 8）、Drinks International「本月酒单」。"
           },
           "ticket": {
-            "en": "Return train: 7:50 PM REX 8 to Vienna",
-            "zh": "返程：19:50 的 REX 8 回维也纳"
+            "en": "Leave by 5:35 PM for the 5:50 PM train",
+            "zh": "17:35 前离开，赶 17:50 的火车"
           },
           "booked": true,
           "transit": {
@@ -515,8 +515,8 @@
                 "from": "Radisson Blu Carlton",
                 "to": "Bratislava hlavná stanica",
                 "note": {
-                  "en": "Fastest transfer to the station for the 7:50 PM REX 8.",
-                  "zh": "去车站最快的方式，赶 19:50 的 REX 8。"
+                  "en": "Fastest transfer to the station for the 5:50 PM train.",
+                  "zh": "去车站最快的方式，赶 17:50 的火车。"
                 }
               }
             ]
@@ -531,15 +531,20 @@
           },
           "lat": 48.158799,
           "lng": 17.106022,
-          "arrive": "~7:40 PM",
-          "leave": "7:50 PM",
+          "arrive": "~5:43 PM",
+          "leave": "5:50 PM",
           "website": null,
           "nativeName": "Bratislava hlavná stanica",
           "placeId": "BA_HLST",
           "notes": {
-            "en": "Board ÖBB REX 8 back to Wien Hauptbahnhof (arrives 8:46 PM, 56 min direct). Your ÖBB Bratislava-Ticket covers the return journey.",
-            "zh": "搭乘奥铁 REX 8 返回维也纳中央车站（56 分钟直达，20:46 抵达）。使用同一张 ÖBB Bratislava-Ticket 即可乘车。"
-          }
+            "en": "Board a train at 5:50 PM from Bratislava hlavná stanica, arriving at Wien Hauptbahnhof around 8:46 PM.",
+            "zh": "17:50 在布拉迪斯拉发总站上车，约 20:46 抵达维也纳中央车站。"
+          },
+          "intro": {
+            "en": "Boarded the wrong train at 5:50 PM, towards Trnava, and got off at Trnava. A train back ended at Bratislava-Nové Mesto, then a Bolt went to Bratislava hlavná stanica. The 7:50 PM REX 8 then ran to Wien Hbf, arriving at 8:46 PM.",
+            "zh": "17:50 上错了火车，那班车开往特尔纳瓦方向，在特尔纳瓦下车。回程火车终点是布拉迪斯拉发新城区站（Bratislava-Nové Mesto），再乘 Bolt 到布拉迪斯拉发总站，然后乘 19:50 的 REX 8 前往维也纳中央车站，20:46 抵达。"
+          },
+          "about": "stop"
         }
       ],
       "notes": [
@@ -556,18 +561,18 @@
         {
           "rank": 1,
           "mode": "train",
-          "line": "REX 8",
+          "line": "Train",
           "from": "Bratislava hlavná stanica",
           "to": "Wien Hauptbahnhof",
-          "depart": "7:50 PM",
-          "arrive": "8:46 PM",
+          "depart": "5:50 PM",
+          "arrive": "~8:46 PM",
           "ticket": {
             "en": "ÖBB Bratislava-Ticket: covers the return train plus city trams and buses that day.",
             "zh": "ÖBB Bratislava-Ticket：含当日往返火车以及布拉迪斯拉发市内电车和公交。"
           },
           "note": {
-            "en": "Return train: REX 8 at 7:50 PM → arrives Wien Hbf 8:46 PM → U1 to Karlsplatz, then U2 to Schottentor → Votivkirche ~9:10 PM.",
-            "zh": "返程班次：19:50 乘 REX 8 → 20:46 抵维也纳中央车站 → 乘 U1 至 Karlsplatz，换乘 U2 至 Schottentor → 约 21:10 抵达感恩教堂。"
+            "en": "Board at 5:50 PM at Bratislava hlavná stanica and arrive at Wien Hbf around 8:46 PM. From there, a taxi goes to Votivkirche.",
+            "zh": "17:50 在布拉迪斯拉发总站上车，约 20:46 抵达维也纳中央车站。随后乘出租车前往感恩教堂。"
           }
         },
         {
@@ -583,8 +588,8 @@
             "zh": "ÖBB Bratislava-Ticket：含当日往返火车以及布拉迪斯拉发市内电车和公交。"
           },
           "note": {
-            "en": "Later train: 10-min Bolt or bus 91/93 to Petržalka station → arrives Wien Hbf 9:15 PM.",
-            "zh": "较晚班次：打车约 10 分钟或乘 91/93 路公交至 Petržalka 站 → 21:15 抵维也纳中央车站。"
+            "en": "Later train from Petržalka: 10-min Bolt or bus 91/93 to Petržalka station.",
+            "zh": "从 Petržalka 出发的较晚班次：打车约 10 分钟或乘 91/93 路公交至 Petržalka 站。"
           }
         },
         {
@@ -600,8 +605,8 @@
             "zh": "ÖBB Bratislava-Ticket：含当日往返火车以及布拉迪斯拉发市内电车和公交。"
           },
           "note": {
-            "en": "Later direct train: arrives Wien Hbf 9:46 PM. Further trains run later into the evening.",
-            "zh": "较晚的直达班次：21:46 抵维也纳中央车站。之后晚上还有火车。"
+            "en": "Later direct train from Bratislava hlavná stanica. Further trains run later into the evening.",
+            "zh": "从布拉迪斯拉发总站出发的较晚直达班次。之后晚上还有火车。"
           }
         }
       ],
@@ -657,7 +662,7 @@
             "line": "REX 8",
             "depart": "19:50",
             "arrive": "20:46",
-            "mark": "planned",
+            "mark": "",
             "gap": false
           },
           {
