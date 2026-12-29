@@ -232,8 +232,8 @@
             "zh": "12 月 29 日周二：12:00–22:00（厨房营业至 21:30）"
           },
           "notes": {
-            "en": "Pass under medieval Michael's Gate on the way to this popular Slovak tavern, spread across 11 rooms themed on Slovak history, including a 200-year-old wooden shepherd's hut from Liptov. This is the day's only meal in Bratislava, so share a fuller spread: bryndzové halušky, bryndzové pirohy, and kapustnica, with a draught Kofola. Dinner at Figlmüller is at 7:30 PM, so leave room for the schnitzel.",
-            "zh": "穿过中世纪米歇尔门，来到这家广受欢迎的斯洛伐克酒馆。店内 11 个房间分别呈现斯洛伐克不同历史时期，其中一间是从利普托夫搬来的 200 年历史木造牧人小屋。这是当天在布拉迪斯拉发唯一的一餐，可以多点几样分享：羊奶酪土豆面疙瘩、羊奶酪饺子和酸菜汤，再配一杯桶装 Kofola。晚上 19:30 还有 Figlmüller 炸猪排，记得留点胃口。"
+            "en": "Pass under medieval Michael's Gate on the way to this popular Slovak tavern, spread across 11 rooms themed on Slovak history. Order the national dish, bryndzové halušky (potato dumplings with bryndza sheep's cheese and crispy bacon), with a side of čerstvý kravský syr, a fresh cow's-milk farm cheese (the pub sources its dairy from its own farm), and a small draught of the house lager, Kláštorný ležiak 11°. Dinner at Figlmüller is at 7:30 PM, so leave room for the schnitzel.",
+            "zh": "穿过中世纪的米歇尔门，就到了这家人气斯洛伐克老酒馆，11 个包厢各以一段斯洛伐克历史为主题。点国菜羊奶酪土豆面疙瘩（Bryndzové halušky，配脆培根），配一份新鲜牛奶农家奶酪（Čerstvý kravský syr，酒馆的乳制品来自自家农场），再来一小杯自酿生啤 Kláštorný ležiak 11°。晚上 7:30 在 Figlmüller 吃晚餐，记得留点胃给炸肉排。"
           },
           "mustOrder": [
             {
@@ -244,14 +244,14 @@
             },
             {
               "text": {
-                "en": "Domáce bryndzové pirohy – homemade dumplings filled with sheep cheese, bacon and dill",
-                "zh": "自制羊奶酪饺子（Bryndzové pirohy）——配酸奶油、培根与莳萝"
+                "en": "Čerstvý kravský syr – fresh cow's-milk farm cheese",
+                "zh": "新鲜牛奶农家奶酪（Čerstvý kravský syr）"
               }
             },
             {
               "text": {
-                "en": "Tradičná domáca kapustnica – sauerkraut soup with sausage and sour cream",
-                "zh": "传统自制酸菜汤（Kapustnica）——配香肠与酸奶油"
+                "en": "Kláštorný ležiak 11° – house draught lager (small, 0.3 L)",
+                "zh": "自酿生啤 Kláštorný ležiak 11°（小杯 0.3 L）"
               }
             }
           ],
@@ -261,8 +261,8 @@
             "zh": "本地菜，开业较晚"
           },
           "mustOrderNote": {
-            "en": "Start with the national dish, bryndzové halušky. For a drink, order draught Kofola, the Slovak herbal cola.",
-            "zh": "先点国菜羊奶酪土豆面疙瘩。饮料可点桶装 Kofola，斯洛伐克的草本可乐。"
+            "en": "Medovina (honey wine) isn't on the menu. For a Slovak spirit, try Tatratea 52%; for something warm, hriate víno (mulled wine). For dessert, the Bratislavský rožok, a poppy-seed or walnut crescent, is the city's own pastry.",
+            "zh": "菜单上没有蜂蜜酒（Medovina）。想喝斯洛伐克烈酒可以点 Tatratea 52%，想喝热的就点热红酒（Hriate víno）。甜点推荐 Bratislavský rožok（罂粟籽或核桃馅的新月形酥饼），这是布拉迪斯拉发自己的点心。"
           },
           "ticket": {
             "en": "Walk in",
