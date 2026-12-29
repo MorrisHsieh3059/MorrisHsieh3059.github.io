@@ -212,31 +212,38 @@
       "detail": "Berlin Brandenburg Airport T1 renders Confirmed"
     },
     {
-      "id": "519e441d07bfadc3",
+      "id": "828fc68a5906450a",
       "rule": "confirmed-tag",
       "file": "bratislava.json",
-      "path": "$.days[0].stops[2].status",
-      "detail": "Old Town Main Square & Christmas Market renders Confirmed"
+      "path": "$.days[0].stops[1].status",
+      "detail": "Bratislava Castle renders Confirmed"
     },
     {
       "id": "4272e49c327fcccc",
       "rule": "confirmed-tag",
       "file": "bratislava.json",
       "path": "$.days[0].stops[4].status",
+      "detail": "Old Town Main Square & Christmas Market renders Confirmed"
+    },
+    {
+      "id": "ef505bb8f4a44452",
+      "rule": "confirmed-tag",
+      "file": "bratislava.json",
+      "path": "$.days[0].stops[5].status",
       "detail": "Mirror Bar (Radisson Blu Carlton) renders Confirmed"
     },
     {
-      "id": "bcd6aade45fd910b",
+      "id": "aedc8c07d3740757",
       "rule": "map-query",
       "file": "bratislava.json",
-      "path": "$.days[0].stops[1].backups[0].googleMaps",
+      "path": "$.days[0].stops[3].backups[0].googleMaps",
       "detail": "address-style maps query. Bratislavský meštiansky pivovar (Drevená) Drevená 8, 811 06 Bratislava"
     },
     {
-      "id": "8f1c214053616643",
+      "id": "d39bd504cba3a1d9",
       "rule": "map-query",
       "file": "bratislava.json",
-      "path": "$.days[0].stops[1].backups[1].googleMaps",
+      "path": "$.days[0].stops[3].backups[1].googleMaps",
       "detail": "address-style maps query. Bratislava Flagship Námestie SNP 8, 811 06 Bratislava"
     },
     {
@@ -247,17 +254,17 @@
       "detail": "note is one string; give it en and zh. 1:14 PM departure"
     },
     {
-      "id": "0cee0d27045eefce",
+      "id": "88eae0c51f645a86",
       "rule": "missing-lang",
       "file": "bratislava.json",
-      "path": "$.days[0].stops[1].backups[0].hoursZh",
+      "path": "$.days[0].stops[3].backups[0].hoursZh",
       "detail": "hours are Chinese only. 周二 11:00–23:00"
     },
     {
-      "id": "3d62de399adfc113",
+      "id": "a680c9c0265db754",
       "rule": "missing-lang",
       "file": "bratislava.json",
-      "path": "$.days[0].stops[1].backups[1].hoursZh",
+      "path": "$.days[0].stops[3].backups[1].hoursZh",
       "detail": "hours are Chinese only. 12 月 29 日周二 12:00–22:00"
     },
     {

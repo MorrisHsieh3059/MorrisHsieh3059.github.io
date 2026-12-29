@@ -26,8 +26,8 @@
       "date": "2026-12-29",
       "weekday": "Tue",
       "title": {
-        "en": "Tuesday · Arrive 2:10 PM (REX 8) → Lunch at Slovak Pub → Michael's Gate & Main Square Christmas Market → St. Martin's Cathedral → Mirror Bar (4:30 PM) → 5:50 PM REX 8 to Vienna",
-        "zh": "周二 · 14:10 抵站（REX 8）→ Slovak Pub 午餐 → 米歇尔门与主广场圣诞市集 → 圣马丁大教堂 → Mirror Bar（16:30）→ 17:50 乘 REX 8 返回维也纳"
+        "en": "Tuesday · Arrive 2:10 PM (REX 8) → Bolt to Bratislava Castle → St. Martin's Cathedral → Michael's Gate & Slovak Pub → Main Square Christmas Market → Mirror Bar (4:30 PM) → 5:50 PM REX 8 to Vienna",
+        "zh": "周二 · 14:10 抵站（REX 8）→ Bolt 直冲布拉迪斯拉发城堡 → 圣马丁大教堂 → 米歇尔门与 Slovak Pub 轻食 → 主广场圣诞市集 → Mirror Bar（16:30）→ 17:50 乘 REX 8 返回维也纳"
       },
       "inbound": {
         "segments": [
@@ -63,49 +63,155 @@
           "lat": 48.158799,
           "lng": 17.106022,
           "arrive": "2:10 PM",
-          "leave": "2:13 PM",
+          "leave": "2:12 PM",
           "website": null,
           "nativeName": "Bratislava hlavná stanica",
           "placeId": "BA_HLST",
           "notes": {
-            "en": "Arrive on ÖBB REX 8 from Wien Hbf. Take bus 93 from outside the station to Hodžovo nám., then walk about 7 minutes along Obchodná to Slovak Pub for lunch. Walking the whole way takes about 20–25 minutes.",
-            "zh": "搭乘奥铁 REX 8 从维也纳中央车站抵达。从车站外乘坐 93 路公交车至 Hodžovo nám.，再沿 Obchodná 步行约 7 分钟到 Slovak Pub 吃午餐。全程步行约需 20–25 分钟。"
+            "en": "Arrive on ÖBB REX 8 from Wien Hbf. Take a 6-minute Bolt or taxi straight uphill to Bratislava Castle to maximize bright daylight well before the 4:07 PM sunset.",
+            "zh": "搭乘奥铁 REX 8 从维也纳中央车站直达。出站直接叫 Bolt 或出租车 6 分钟直冲山顶布拉迪斯拉发城堡，省力又确保在 16:07 日落前饱览全景。"
           },
           "transit": {
             "segments": [
               {
-                "mode": "bus",
+                "mode": "taxi",
                 "label": {
-                  "en": "Bus",
-                  "zh": "公交车"
+                  "en": "Bolt / Taxi",
+                  "zh": "Bolt / 出租车"
                 },
-                "duration": "4 min",
-                "line": "93",
-                "direction": "Petržalka, Vyšehradská",
-                "from": "Hlavná stanica",
-                "to": "Hodžovo nám.",
-                "stops": 2,
+                "duration": "6 min",
+                "from": "Bratislava hlavná stanica",
+                "to": "Bratislava Castle (Hrad)",
                 "note": {
-                  "en": "On foot, the whole trip is about 1.5 km; a Bolt or taxi takes about 5 minutes.",
-                  "zh": "全程步行约 1.5 公里；叫 Bolt 或出租车约 5 分钟。"
+                  "en": "Saves a 30-minute uphill walk so you reach the castle grounds in full daylight",
+                  "zh": "省去约 30 分钟上坡步行，趁明亮日光饱览城堡与多瑙河景观"
                 }
-              },
+              }
+            ]
+          }
+        },
+        {
+          "type": "sight",
+          "status": "confirmed",
+          "name": {
+            "en": "Bratislava Castle",
+            "zh": "布拉迪斯拉发城堡"
+          },
+          "lat": 48.142587,
+          "lng": 17.100469,
+          "arrive": "2:18 PM",
+          "leave": "2:55 PM",
+          "website": "https://visitbratislava.sk/bratislavsky-hrad-navsteva/",
+          "nativeName": "Bratislavský hrad",
+          "placeId": "BRATISLAVA_HRAD",
+          "hours": {
+            "en": "Grounds winter 9 AM–4 PM · museum closed Tuesdays",
+            "zh": "冬天院子 9:00–16:00。博物馆周二关"
+          },
+          "notes": {
+            "en": "Free access to the castle courtyard, Baroque gardens (open until 4:00 PM in winter), and panoramic Danube terrace looking across to Austria and Hungary. The interior museum is closed Tuesdays.",
+            "zh": "免费进入城堡庭院、巴洛克花园（冬季开放至 16:00）与多瑙河全景露台，可远眺奥地利与匈牙利边境。城堡内博物馆周二闭馆。"
+          },
+          "mustSee": [
+            {
+              "text": {
+                "en": "Castle grounds and views over the Danube",
+                "zh": "城堡庭院与多瑙河景"
+              }
+            },
+            {
+              "text": {
+                "en": "Baroque garden",
+                "zh": "巴洛克花园"
+              }
+            },
+            {
+              "text": {
+                "en": "View of the UFO bridge",
+                "zh": "远眺 UFO 桥"
+              }
+            }
+          ],
+          "ticket": {
+            "en": "Free – no ticket needed",
+            "zh": "免费，无需门票"
+          },
+          "transit": {
+            "segments": [
               {
                 "mode": "walk",
                 "label": {
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "7 min",
-                "from": "Hodžovo nám.",
-                "to": "Slovak Pub (Obchodná 62)",
-                "distanceM": 540
+                "duration": "8 min",
+                "from": "Bratislava Castle",
+                "to": "St. Martin's Cathedral (downhill via Beblavého)",
+                "distanceM": 520
               }
-            ],
-            "ticket": {
-              "en": "Covered by the ÖBB Bratislava-Ticket.",
-              "zh": "ÖBB Bratislava-Ticket 已包含这段市内交通。"
+            ]
+          }
+        },
+        {
+          "type": "sight",
+          "status": "tentative",
+          "name": {
+            "en": "St. Martin's Cathedral",
+            "zh": "圣马丁大教堂"
+          },
+          "lat": 48.141977,
+          "lng": 17.104885,
+          "arrive": "3:03 PM",
+          "leave": "3:18 PM",
+          "website": null,
+          "nativeName": "Dóm svätého Martina",
+          "placeId": "DOM_MARTINA",
+          "hours": {
+            "en": "Tue 9–11:30 AM & 1–6 PM",
+            "zh": "周二 9:00–11:30、13:00–18:00"
+          },
+          "notes": {
+            "en": "Historic Gothic coronation cathedral of the Kingdom of Hungary (1563–1830), topped with a gilded replica of St. Stephen's Crown. Open Tuesday 1:00–6:00 PM.",
+            "zh": "1563–1830 年间匈牙利王国历代君主的哥特式加冕大教堂，塔尖饰有镀金圣斯蒂芬皇冠复制品。周二下午 13:00–18:00 开放。"
+          },
+          "mustSee": [
+            {
+              "text": {
+                "en": "Coronation church of Hungarian kings",
+                "zh": "匈牙利国王加冕教堂"
+              }
+            },
+            {
+              "text": {
+                "en": "Gilded crown on the spire",
+                "zh": "尖塔上的镀金皇冠"
+              }
+            },
+            {
+              "text": {
+                "en": "Gothic nave",
+                "zh": "哥特中殿"
+              }
             }
+          ],
+          "ticket": {
+            "en": "Nave free; small fee only for the crypt/treasury if open",
+            "zh": "中殿免费；地下墓室/珍宝室开放时才收少量费用"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "10 min",
+                "from": "St. Martin's Cathedral (via Michael's Gate)",
+                "to": "Slovak Pub (Obchodná 62)",
+                "distanceM": 760
+              }
+            ]
           }
         },
         {
@@ -117,8 +223,8 @@
           },
           "lat": 48.148335,
           "lng": 17.11241,
-          "arrive": "2:30 PM",
-          "leave": "3:15 PM",
+          "arrive": "3:28 PM",
+          "leave": "4:02 PM",
           "website": "https://www.slovakpub.sk/",
           "placeId": "SLOVAKPUB",
           "hours": {
@@ -126,8 +232,8 @@
             "zh": "12 月 29 日周二：12:00–22:00（厨房营业至 21:30）"
           },
           "notes": {
-            "en": "Lunch right after arrival at this popular Slovak tavern, spread across 11 rooms themed on Slovak history, including a 200-year-old wooden shepherd's hut from Liptov. This is the day's only meal in Bratislava, so share a fuller spread: bryndzové halušky, bryndzové pirohy, and kapustnica, with a draught Kofola. Dinner at Figlmüller is at 7:30 PM, so leave room for the schnitzel.",
-            "zh": "抵达后直接来这家广受欢迎的斯洛伐克酒馆吃午餐。店内 11 个房间分别呈现斯洛伐克不同历史时期，其中一间是从利普托夫搬来的 200 年历史木造牧人小屋。这是当天在布拉迪斯拉发唯一的一餐，可以多点几样分享：羊奶酪土豆面疙瘩、羊奶酪饺子和酸菜汤，再配一杯桶装 Kofola。晚上 19:30 还有 Figlmüller 炸猪排，记得留点胃口。"
+            "en": "Pass under medieval Michael's Gate on the way to this popular Slovak tavern, spread across 11 rooms themed on Slovak history, including a 200-year-old wooden shepherd's hut from Liptov. This is the day's only meal in Bratislava, so share a fuller spread: bryndzové halušky, bryndzové pirohy, and kapustnica, with a draught Kofola. Dinner at Figlmüller is at 7:30 PM, so leave room for the schnitzel.",
+            "zh": "穿过中世纪米歇尔门，来到这家广受欢迎的斯洛伐克酒馆。店内 11 个房间分别呈现斯洛伐克不同历史时期，其中一间是从利普托夫搬来的 200 年历史木造牧人小屋。这是当天在布拉迪斯拉发唯一的一餐，可以多点几样分享：羊奶酪土豆面疙瘩、羊奶酪饺子和酸菜汤，再配一杯桶装 Kofola。晚上 19:30 还有 Figlmüller 炸猪排，记得留点胃口。"
           },
           "mustOrder": [
             {
@@ -264,14 +370,10 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "11 min",
-                "from": "Slovak Pub (via Michael's Gate)",
+                "duration": "8 min",
+                "from": "Slovak Pub",
                 "to": "Main Square (Hlavné námestie)",
-                "distanceM": 830,
-                "note": {
-                  "en": "Pass under medieval Michael's Gate and continue down Michalská into the Old Town.",
-                  "zh": "穿过中世纪米歇尔门，沿米歇尔街走进老城。"
-                }
+                "distanceM": 620
               }
             ]
           }
@@ -285,36 +387,30 @@
           },
           "lat": 48.143465,
           "lng": 17.108242,
-          "arrive": "3:26 PM",
-          "leave": "3:50 PM",
+          "arrive": "4:10 PM",
+          "leave": "4:24 PM",
           "website": "https://bratislavskevianoce.sk/",
           "nativeName": "Hlavné námestie (Vianočné trhy)",
           "placeId": "HLAVNE_NAM",
           "hours": {
-            "en": "Market daily 10:00 AM–10:00 PM, Nov 26 – Jan 3 (closed Dec 24–25)",
-            "zh": "市集 11 月 26 日至 1 月 3 日每日 10:00–22:00（12 月 24–25 日休息）"
+            "en": "Market Nov 26 – Jan 3",
+            "zh": "市集 11月26日到 1月3日"
           },
           "notes": {
-            "en": "Stroll past the Old Town Hall and Roland Fountain and browse the Christmas market stalls while it is still light; sunset is at 4:07 PM.",
-            "zh": "趁天色尚亮，漫步老市政厅和罗兰喷泉，逛逛圣诞市集；日落时间为 16:07。"
+            "en": "Arrive right at dusk as the Old Town Hall, Roland Fountain, and festive market stalls light up.",
+            "zh": "恰逢日落黄昏华灯初上，漫步老市政厅、罗兰喷泉与温馨的圣诞市集木屋。"
           },
           "mustSee": [
             {
               "text": {
-                "en": "Michael's Gate (on the walk from Slovak Pub)",
-                "zh": "米哈尔门（从 Slovak Pub 步行途中经过）"
+                "en": "Michalská brána",
+                "zh": "米哈尔门"
               }
             },
             {
               "text": {
                 "en": "Hlavné námestie Christmas market",
                 "zh": "主广场圣诞市集"
-              }
-            },
-            {
-              "text": {
-                "en": "Old Town Hall and Roland Fountain",
-                "zh": "老市政厅与罗兰喷泉"
               }
             }
           ],
@@ -330,72 +426,10 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "6 min",
+                "duration": "4 min",
                 "from": "Main Square (Hlavné námestie)",
-                "to": "St. Martin's Cathedral",
-                "distanceM": 450
-              }
-            ]
-          }
-        },
-        {
-          "type": "sight",
-          "status": "tentative",
-          "name": {
-            "en": "St. Martin's Cathedral",
-            "zh": "圣马丁大教堂"
-          },
-          "lat": 48.141977,
-          "lng": 17.104885,
-          "arrive": "3:56 PM",
-          "leave": "4:20 PM",
-          "website": null,
-          "nativeName": "Dóm svätého Martina",
-          "placeId": "DOM_MARTINA",
-          "hours": {
-            "en": "Tue 9–11:30 AM & 1–6 PM",
-            "zh": "周二 9:00–11:30、13:00–18:00"
-          },
-          "notes": {
-            "en": "Historic Gothic coronation cathedral of the Kingdom of Hungary (1563–1830), topped with a gilded replica of St. Stephen's Crown. Open Tuesday 1:00–6:00 PM.",
-            "zh": "1563–1830 年间匈牙利王国历代君主的哥特式加冕大教堂，塔尖饰有镀金圣斯蒂芬皇冠复制品。周二下午 13:00–18:00 开放。"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Coronation church of Hungarian kings",
-                "zh": "匈牙利国王加冕教堂"
-              }
-            },
-            {
-              "text": {
-                "en": "Gilded crown on the spire",
-                "zh": "尖塔上的镀金皇冠"
-              }
-            },
-            {
-              "text": {
-                "en": "Gothic nave",
-                "zh": "哥特中殿"
-              }
-            }
-          ],
-          "ticket": {
-            "en": "Nave free; small fee only for the crypt/treasury if open",
-            "zh": "中殿免费；地下墓室/珍宝室开放时才收少量费用"
-          },
-          "transit": {
-            "segments": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "6 min",
-                "from": "St. Martin's Cathedral",
                 "to": "Mirror Bar (Radisson Blu Carlton, Hviezdoslavovo námestie 3)",
-                "distanceM": 430
+                "distanceM": 320
               }
             ]
           }
@@ -513,8 +547,8 @@
           "zh": "维也纳出发半日游，上午行程与晚间晚餐详见维也纳 12 月 29 日指南。"
         },
         {
-          "en": "After lunch, walk through the Old Town from Michael's Gate and the Main Square to St. Martin's Cathedral. Mirror Bar is a 6-minute walk from the cathedral.",
-          "zh": "午餐后步行游览老城，从米歇尔门经主广场到圣马丁大教堂。从大教堂步行 6 分钟即到 Mirror Bar。"
+          "en": "Taking a 6-minute Bolt uphill from the station to the castle and walking downhill through Old Town eliminates backtracking and guarantees daylight views.",
+          "zh": "出站叫 Bolt 6 分钟直上城堡、随后一路下坡穿行老城，完全零折返并确保日落前饱览全景。"
         }
       ],
       "returnOptions": [

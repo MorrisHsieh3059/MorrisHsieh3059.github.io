@@ -1505,16 +1505,10 @@
           "daytripCity": "bratislava",
           "placeId": "DAYTRIP_BRATISLAVA",
           "notes": {
-            "en": "Afternoon in Bratislava: lunch at Slovak Pub, Michael's Gate, Old Town & Christmas market, St. Martin's Cathedral, and Mirror Bar — see the Bratislava guide for stop-by-stop details.",
-            "zh": "布拉迪斯拉发半日游：Slovak Pub 午餐、米歇尔门、老城与圣诞市集、圣马丁大教堂，以及 Mirror Bar 调酒——详见布拉迪斯拉发分城指南。"
+            "en": "Afternoon in Bratislava: Castle panorama in full daylight, St. Martin's Cathedral, Slovak lunch at Slovak Pub, Old Town & Christmas market, and Mirror Bar — see the Bratislava guide for stop-by-stop details.",
+            "zh": "布拉迪斯拉发半日游：趁日光打卡城堡俯瞰多瑙河、圣马丁大教堂、在 Slovak Pub 吃斯洛伐克午餐、老城与圣诞市集，以及 Mirror Bar 调酒——详见布拉迪斯拉发分城指南。"
           },
           "mustSee": [
-            {
-              "text": {
-                "en": "Michael's Gate",
-                "zh": "米哈尔门"
-              }
-            },
             {
               "text": {
                 "en": "Old Town & Hlavné námestie Christmas market",
@@ -1523,14 +1517,26 @@
             },
             {
               "text": {
+                "en": "Bratislava Castle grounds view",
+                "zh": "布拉迪斯拉发城堡庭院景观"
+              }
+            },
+            {
+              "text": {
                 "en": "St. Martin's Cathedral",
                 "zh": "圣马丁大教堂"
+              }
+            },
+            {
+              "text": {
+                "en": "Michael's Gate",
+                "zh": "米哈尔门"
               }
             }
           ],
           "ticket": {
-            "en": "ÖBB Bratislava-Ticket on the day (app or machine); St. Martin's nave is free",
-            "zh": "当天买 ÖBB 布拉迪斯拉发票（App 或售票机）；圣马丁教堂中殿免费"
+            "en": "ÖBB Bratislava-Ticket on the day (app or machine); castle grounds and St. Martin's nave are free",
+            "zh": "当天买 ÖBB 布拉迪斯拉发票（App 或售票机）；城堡庭院和圣马丁教堂中殿免费"
           },
           "transit": {
             "segments": [
