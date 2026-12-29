@@ -149,46 +149,46 @@
       "detail": "Berlin Wall Memorial renders Confirmed"
     },
     {
-      "id": "306219dbc3daa10b",
+      "id": "1b1a155f1dff00e0",
       "rule": "confirmed-tag",
       "file": "berlin.json",
-      "path": "$.days[2].stops[10].status",
-      "detail": "Waldorf Astoria Berlin renders Confirmed"
+      "path": "$.days[2].stops[2].status",
+      "detail": "Jewish Museum Berlin (Shalechet / Fallen Leaves) renders Confirmed"
     },
     {
       "id": "7adb3bba95f3ae4e",
       "rule": "confirmed-tag",
       "file": "berlin.json",
       "path": "$.days[2].stops[3].status",
-      "detail": "Oberbaumbrücke (Spree bridge, Molecule Man view) renders Confirmed"
+      "detail": "Berlin TV Tower renders Confirmed"
     },
     {
       "id": "5e288b7cb712212b",
       "rule": "confirmed-tag",
       "file": "berlin.json",
       "path": "$.days[2].stops[4].status",
-      "detail": "East Side Gallery renders Confirmed"
+      "detail": "Nikolaiviertel & Nikolaikirche (Berlin Museum) renders Confirmed"
     },
     {
       "id": "9b0562d44783882e",
       "rule": "confirmed-tag",
       "file": "berlin.json",
       "path": "$.days[2].stops[5].status",
-      "detail": "Berlin TV Tower renders Confirmed"
+      "detail": "Hackesche Höfe & Haus Schwarzenberg renders Confirmed"
     },
     {
       "id": "f6cdddde925f7255",
       "rule": "confirmed-tag",
       "file": "berlin.json",
       "path": "$.days[2].stops[6].status",
-      "detail": "Nikolaiviertel (Rotes Rathaus, Neptune Fountain, St. Nicholas' Church exterior) renders Confirmed"
+      "detail": "Augustiner am Gendarmenmarkt renders Confirmed"
     },
     {
-      "id": "eaab7ead5f164cf5",
+      "id": "5ed5334c64ddb562",
       "rule": "confirmed-tag",
       "file": "berlin.json",
-      "path": "$.days[2].stops[8].status",
-      "detail": "Hackesche Höfe (Art Nouveau courtyards) renders Confirmed"
+      "path": "$.days[2].stops[7].status",
+      "detail": "Waldorf Astoria Berlin renders Confirmed"
     },
     {
       "id": "189fa626e1c0fa76",
@@ -730,34 +730,6 @@
       "detail": "address-style maps query. Mutter Hoppe Rathausstraße 21, 10178 Berlin"
     },
     {
-      "id": "b030d905f6124f9a",
-      "rule": "map-query",
-      "file": "berlin.json",
-      "path": "$.days[2].stops[2].backups[0].googleMaps",
-      "detail": "address-style maps query. Konnopke's Imbiß Schönhauser Allee 44B, 10435 Berlin"
-    },
-    {
-      "id": "61ea9b9f2edc6b61",
-      "rule": "map-query",
-      "file": "berlin.json",
-      "path": "$.days[2].stops[2].backups[1].googleMaps",
-      "detail": "address-style maps query. Zum Paddenwirt Nikolaikirchplatz 6, 10178 Berlin"
-    },
-    {
-      "id": "9d5c2e4336758bfb",
-      "rule": "map-query",
-      "file": "berlin.json",
-      "path": "$.days[2].stops[9].backups[0].googleMaps",
-      "detail": "address-style maps query. Zum Schusterjungen Danziger Straße 9, 10435 Berlin"
-    },
-    {
-      "id": "fbb48782e797c56a",
-      "rule": "map-query",
-      "file": "berlin.json",
-      "path": "$.days[2].stops[9].backups[1].googleMaps",
-      "detail": "address-style maps query. Metzer Eck Metzer Straße 33, 10405 Berlin"
-    },
-    {
       "id": "562db31a8e96dec3",
       "rule": "map-query",
       "file": "berlin.json",
@@ -1155,55 +1127,6 @@
       "file": "berlin.json",
       "path": "$.days[1].stops[8].backups[1].hoursZh",
       "detail": "hours are Chinese only. 官网：Dec 25 晚上 16:30–18:30 / 19:00–21:00 两个时段（要订）"
-    },
-    {
-      "id": "768bc8c9b822269f",
-      "rule": "missing-lang",
-      "file": "berlin.json",
-      "path": "$.days[2].stops[2].backups[0].hoursZh",
-      "detail": "hours are Chinese only. 周六 12–19（Dec 26 周六；节日时间没另外公布）"
-    },
-    {
-      "id": "e12dab55395ce45b",
-      "rule": "missing-lang",
-      "file": "berlin.json",
-      "path": "$.days[2].stops[2].backups[1].hoursZh",
-      "detail": "hours are Chinese only. 官网：每天 12 点起，厨房约到 21 点（节日没另外公布）"
-    },
-    {
-      "id": "cbf055a28096784a",
-      "rule": "missing-lang",
-      "file": "berlin.json",
-      "path": "$.days[2].stops[5].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. past the Neptune Fountain and Rotes Rathaus"
-    },
-    {
-      "id": "42636e9427057a6e",
-      "rule": "missing-lang",
-      "file": "berlin.json",
-      "path": "$.days[2].stops[7].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. Spandauer Str. → Hackescher Markt"
-    },
-    {
-      "id": "9f182ca7f9e739a0",
-      "rule": "missing-lang",
-      "file": "berlin.json",
-      "path": "$.days[2].stops[8].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. foot routing (OSRM foot profile, routing.openstreetmap.de) + street names via OSM Nominatim"
-    },
-    {
-      "id": "3114c5b0422743b4",
-      "rule": "missing-lang",
-      "file": "berlin.json",
-      "path": "$.days[2].stops[9].backups[0].hoursZh",
-      "detail": "hours are Chinese only. 官网：每天 12–24（节日没另外公布）· 现金"
-    },
-    {
-      "id": "0c6512e52df37bd6",
-      "rule": "missing-lang",
-      "file": "berlin.json",
-      "path": "$.days[2].stops[9].backups[1].hoursZh",
-      "detail": "hours are Chinese only. 官网：周六 18–24 点，厨房到 22 点（Dec 26 周六；节日没另外公布）"
     },
     {
       "id": "60f39f997d409039",
