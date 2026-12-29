@@ -212,25 +212,53 @@
       "detail": "Berlin Brandenburg Airport T1 renders Confirmed"
     },
     {
-      "id": "828fc68a5906450a",
+      "id": "519e441d07bfadc3",
       "rule": "confirmed-tag",
       "file": "bratislava.json",
-      "path": "$.days[0].stops[1].status",
-      "detail": "Bratislava Castle renders Confirmed"
+      "path": "$.days[0].stops[2].status",
+      "detail": "Old Town Main Square & Christmas Market renders Confirmed"
     },
     {
       "id": "4272e49c327fcccc",
       "rule": "confirmed-tag",
       "file": "bratislava.json",
       "path": "$.days[0].stops[4].status",
-      "detail": "Old Town Main Square & Christmas Market renders Confirmed"
+      "detail": "Mirror Bar (Radisson Blu Carlton) renders Confirmed"
     },
     {
-      "id": "ef505bb8f4a44452",
-      "rule": "confirmed-tag",
+      "id": "bcd6aade45fd910b",
+      "rule": "map-query",
       "file": "bratislava.json",
-      "path": "$.days[0].stops[5].status",
-      "detail": "Mirror Bar (Radisson Blu Carlton) renders Confirmed"
+      "path": "$.days[0].stops[1].backups[0].googleMaps",
+      "detail": "address-style maps query. Bratislavský meštiansky pivovar (Drevená) Drevená 8, 811 06 Bratislava"
+    },
+    {
+      "id": "8f1c214053616643",
+      "rule": "map-query",
+      "file": "bratislava.json",
+      "path": "$.days[0].stops[1].backups[1].googleMaps",
+      "detail": "address-style maps query. Bratislava Flagship Námestie SNP 8, 811 06 Bratislava"
+    },
+    {
+      "id": "f02695803cb63f37",
+      "rule": "missing-lang",
+      "file": "bratislava.json",
+      "path": "$.days[0].inbound.segments[0].note",
+      "detail": "note is one string; give it en and zh. 1:14 PM departure"
+    },
+    {
+      "id": "0cee0d27045eefce",
+      "rule": "missing-lang",
+      "file": "bratislava.json",
+      "path": "$.days[0].stops[1].backups[0].hoursZh",
+      "detail": "hours are Chinese only. 周二 11:00–23:00"
+    },
+    {
+      "id": "3d62de399adfc113",
+      "rule": "missing-lang",
+      "file": "bratislava.json",
+      "path": "$.days[0].stops[1].backups[1].hoursZh",
+      "detail": "hours are Chinese only. 12 月 29 日周二 12:00–22:00"
     },
     {
       "id": "1721bfd79de61aca",
@@ -268,6 +296,13 @@
       "detail": "Hampton by Hilton Vienna Messe renders Confirmed"
     },
     {
+      "id": "3bc5bec4faca7ebf",
+      "rule": "confirmed-tag",
+      "file": "vienna.json",
+      "path": "$.days[2].stops[10].status",
+      "detail": "Votivkirche Night Lights renders Confirmed"
+    },
+    {
       "id": "6e9f92b5679a5145",
       "rule": "confirmed-tag",
       "file": "vienna.json",
@@ -275,25 +310,18 @@
       "detail": "Imperial Crypt (Kaisergruft) renders Confirmed"
     },
     {
-      "id": "0936a682de6a6217",
+      "id": "8dcdbb0eb13c7afe",
       "rule": "confirmed-tag",
       "file": "vienna.json",
-      "path": "$.days[2].stops[4].status",
-      "detail": "Musikverein (Exterior) & St. Charles Church (Karlskirche) renders Confirmed"
-    },
-    {
-      "id": "0d0e9c01627fb3d6",
-      "rule": "confirmed-tag",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[8].status",
-      "detail": "Figlmüller Bäckerstraße renders Confirmed"
+      "path": "$.days[2].stops[5].status",
+      "detail": "St. Charles Church (Karlskirche) – Exterior renders Confirmed"
     },
     {
       "id": "e2c803bfc72ee2db",
       "rule": "confirmed-tag",
       "file": "vienna.json",
       "path": "$.days[2].stops[9].status",
-      "detail": "Votivkirche Night Lights renders Confirmed"
+      "detail": "Figlmüller Bäckerstraße renders Confirmed"
     },
     {
       "id": "30f5d41f07c1e4ad",
@@ -331,17 +359,17 @@
       "detail": "address-style maps query. Café Diglas Wollzeile Wollzeile 10, 1010 Wien"
     },
     {
-      "id": "5748a2931f241d2d",
+      "id": "443a5cb929aaf8eb",
       "rule": "map-query",
       "file": "vienna.json",
-      "path": "$.days[2].stops[8].backups[0].googleMaps",
+      "path": "$.days[2].stops[9].backups[0].googleMaps",
       "detail": "address-style maps query. Meissl & Schadn Schubertring 10–12, 1010 Wien"
     },
     {
-      "id": "541af92bf278180a",
+      "id": "7f193916d416c5e2",
       "rule": "map-query",
       "file": "vienna.json",
-      "path": "$.days[2].stops[8].backups[1].googleMaps",
+      "path": "$.days[2].stops[9].backups[1].googleMaps",
       "detail": "address-style maps query. Zum Weißen Rauchfangkehrer Weihburggasse 4, 1010 Wien"
     },
     {
@@ -373,17 +401,17 @@
       "detail": "hours are Chinese only. 官网：周一至周三 8–22"
     },
     {
-      "id": "c11804f60f91b113",
+      "id": "127565bf3dd90d07",
       "rule": "missing-lang",
       "file": "vienna.json",
-      "path": "$.days[2].stops[8].backups[0].hoursZh",
+      "path": "$.days[2].stops[9].backups[0].hoursZh",
       "detail": "hours are Chinese only. 每天 12–23:30，厨房到 22:00"
     },
     {
-      "id": "8811b9b55b5755f6",
+      "id": "fdc716d5be06e951",
       "rule": "missing-lang",
       "file": "vienna.json",
-      "path": "$.days[2].stops[8].backups[1].hoursZh",
+      "path": "$.days[2].stops[9].backups[1].hoursZh",
       "detail": "hours are Chinese only. 官网：每天 12–24，只有 Dec 24–26 休息"
     },
     {
@@ -399,41 +427,6 @@
       "file": "vienna.json",
       "path": "$.days[3].stops[2].backups[1].hoursZh",
       "detail": "hours are Chinese only. 官网：周三 12–23，厨房到 21:45"
-    },
-    {
-      "id": "aedc8c07d3740757",
-      "rule": "map-query",
-      "file": "bratislava.json",
-      "path": "$.days[0].stops[3].backups[0].googleMaps",
-      "detail": "address-style maps query. Bratislavský meštiansky pivovar (Drevená) Drevená 8, 811 06 Bratislava"
-    },
-    {
-      "id": "d39bd504cba3a1d9",
-      "rule": "map-query",
-      "file": "bratislava.json",
-      "path": "$.days[0].stops[3].backups[1].googleMaps",
-      "detail": "address-style maps query. Bratislava Flagship Námestie SNP 8, 811 06 Bratislava"
-    },
-    {
-      "id": "f02695803cb63f37",
-      "rule": "missing-lang",
-      "file": "bratislava.json",
-      "path": "$.days[0].inbound.segments[0].note",
-      "detail": "note is one string; give it en and zh. 1:14 PM departure"
-    },
-    {
-      "id": "88eae0c51f645a86",
-      "rule": "missing-lang",
-      "file": "bratislava.json",
-      "path": "$.days[0].stops[3].backups[0].hoursZh",
-      "detail": "hours are Chinese only. 官网：周二 11–23"
-    },
-    {
-      "id": "a680c9c0265db754",
-      "rule": "missing-lang",
-      "file": "bratislava.json",
-      "path": "$.days[0].stops[3].backups[1].hoursZh",
-      "detail": "hours are Chinese only. 周一至周四 11–22"
     },
     {
       "id": "f1f484bc304007e2",

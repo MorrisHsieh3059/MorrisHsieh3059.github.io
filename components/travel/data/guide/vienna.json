@@ -997,8 +997,8 @@
       "date": "2026-12-29",
       "weekday": "Tue",
       "title": {
-        "en": "Tuesday · St. Stephen's Cathedral → Imperial Crypt → National Library → Bratislava → Figlmüller",
-        "zh": "周二 · 圣斯德望大教堂 → 皇家墓穴 → 国家图书馆 → 布拉迪斯拉发 → Figlmüller"
+        "en": "Tuesday · St. Stephen's Cathedral → Imperial Crypt → Apple Store → Augustinian Church → Karlskirche → Bratislava → Figlmüller",
+        "zh": "周二 · 圣斯德望大教堂 → 皇家墓穴 → Apple Store → 奥古斯丁教堂 → 卡尔教堂 → 布拉迪斯拉发 → Figlmüller"
       },
       "stops": [
         {
@@ -1097,26 +1097,26 @@
             "zh": "南塔 09:00–19:00（18:15 最后登塔）；中殿前部 09:00–11:30、13:00–16:30；地下墓穴导览 10:00 起"
           },
           "notes": {
-            "en": "Buy the South Tower and Catacombs tickets together on arrival. From about 9:20 to 9:50 AM, climb the 343 spiral steps of the 136.4 m South Tower (entrance outside on the cathedral's south side). Take a quick look inside the nave, then be at the stairs in the left aisle a few minutes before the 10:00 AM public Catacombs tour (about 30 minutes), which includes the Habsburg viscera urns.",
-            "zh": "抵达后一并购买南塔和地下墓穴门票。约 09:20–09:50 攀登 136.4 米高南塔的 343 级旋转台阶（入口在教堂南侧室外）。随后快速参观中殿，并在 10:00 公共地下墓穴导览开始前几分钟到左侧廊的下楼楼梯处集合。导览约 30 分钟，可看到哈布斯堡皇室内脏瓮。"
+            "en": "Buy the South Tower and Catacombs tickets together on arrival. From about 9:20 to 9:50 AM, climb the 343 spiral steps of the South Tower (entrance outside on the cathedral's south side) to the Türmerstube, the enclosed watchmen's room about 72 m up, with windows over the old town. Take a look inside the nave, then be at the stairs in the left aisle a few minutes before the 10:00 AM public Catacombs tour (about 30 minutes), which includes the Habsburg viscera urns. Photography and filming are not allowed in the Catacombs.",
+            "zh": "抵达后一并购买南塔和地下墓穴门票。约 09:20–09:50 攀登南塔的 343 级旋转台阶（入口在教堂南侧室外），到达约 72 米高的守塔人室（Türmerstube），从室内窗口俯瞰老城。随后参观中殿，并在 10:00 公共地下墓穴导览开始前几分钟到左侧廊的下楼楼梯处集合。导览约 30 分钟，可看到哈布斯堡皇室内脏瓮。地下墓穴内禁止拍照和录像。"
           },
           "mustSee": [
             {
               "text": {
-                "en": "South Tower – panoramic views over Vienna's rooftops",
-                "zh": "南塔——俯瞰维也纳屋顶全景"
+                "en": "South Tower – 343 steps to the Türmerstube (~72 m), views over Vienna's rooftops",
+                "zh": "南塔——343 级台阶登上约 72 米高的守塔人室，俯瞰维也纳屋顶"
               }
             },
             {
               "text": {
-                "en": "Front nave – Baroque high altar and Gothic pulpit",
-                "zh": "中殿前部——巴洛克主祭坛与哥特讲坛"
+                "en": "Nave – Baroque high altar and Gothic pulpit",
+                "zh": "中殿——巴洛克主祭坛与哥特讲坛"
               }
             },
             {
               "text": {
-                "en": "Catacombs – urns holding the remains of 72 Habsburgs, mostly their viscera",
-                "zh": "地下墓穴——存放 72 位哈布斯堡家族成员遗骸（主要为内脏）的瓮"
+                "en": "Catacombs – urns holding the remains of 72 Habsburgs, mostly their viscera (no photos)",
+                "zh": "地下墓穴——存放 72 位哈布斯堡家族成员遗骸（主要为内脏）的瓮（禁止拍照）"
               }
             }
           ],
@@ -1160,26 +1160,44 @@
             "zh": "每日 10:00–18:00（17:30 停止入场）"
           },
           "notes": {
-            "en": "Beneath the Capuchin Church near Neuer Markt, this is the main burial place of the Habsburg dynasty, holding the bodies of 150 members of the imperial family.",
-            "zh": "这座墓穴位于新市场广场旁的嘉布遣会教堂地下，是哈布斯堡王朝的主要安葬地，安葬着 150 位皇室成员的遗体。"
+            "en": "Beneath the Capuchin Church on Neuer Markt (Tegetthoffstraße 2), this is the main burial place of the Habsburg dynasty, holding the bodies of 150 members of the imperial family. Restrooms are available inside.",
+            "zh": "这座墓穴位于新市场广场旁的嘉布遣会教堂地下（Tegetthoffstraße 2），是哈布斯堡王朝的主要安葬地，安葬着 150 位皇室成员的遗体。馆内设有洗手间。"
           },
           "mustSee": [
             {
               "text": {
-                "en": "Double sarcophagus of Empress Maria Theresa and Emperor Franz Stephan",
-                "zh": "玛丽亚·特蕾莎女皇与弗朗茨·斯特凡皇帝的双人石棺"
+                "en": "Maria Theresa Crypt – double sarcophagus of Empress Maria Theresa and Emperor Francis Stephen, by Balthasar Moll",
+                "zh": "玛丽亚·特蕾莎墓室——玛丽亚·特蕾莎女皇与弗朗茨·斯特凡皇帝的双人石棺，巴尔塔扎·莫尔作品"
               }
             },
             {
               "text": {
-                "en": "Tomb of Emperor Franz Joseph",
-                "zh": "弗朗茨·约瑟夫皇帝之墓"
+                "en": "Tomb of Emperor Charles VI",
+                "zh": "卡尔六世皇帝之墓"
               }
             },
             {
               "text": {
-                "en": "Tombs of Empress Elisabeth (Sisi) and Crown Prince Rudolf",
-                "zh": "伊丽莎白皇后（茜茜公主）与鲁道夫皇太子之墓"
+                "en": "Tomb of Franz II/I, the last Holy Roman Emperor",
+                "zh": "弗朗茨二世／一世之墓——最后一位神圣罗马帝国皇帝"
+              }
+            },
+            {
+              "text": {
+                "en": "Tomb of Maximilian, Emperor of Mexico",
+                "zh": "墨西哥皇帝马克西米利安之墓"
+              }
+            },
+            {
+              "text": {
+                "en": "Franz Joseph Crypt – Emperor Franz Joseph, Empress Elisabeth (Sisi) and Crown Prince Rudolf",
+                "zh": "弗朗茨·约瑟夫墓室——弗朗茨·约瑟夫皇帝、伊丽莎白皇后（茜茜）与鲁道夫皇太子"
+              }
+            },
+            {
+              "text": {
+                "en": "Crypt Chapel – Empress Zita and Otto von Habsburg",
+                "zh": "墓穴礼拜堂——皇后齐塔与奥托·冯·哈布斯堡"
               }
             }
           ],
@@ -1195,59 +1213,35 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "5 min",
+                "duration": "3 min",
                 "from": "Imperial Crypt (Neuer Markt)",
-                "to": "Augustinerkirche & Josefsplatz",
-                "distanceM": 370
+                "to": "Apple Store (Kärntner Straße 11)",
+                "distanceM": 200
               }
             ]
           }
         },
         {
-          "type": "sight",
+          "type": "shopping",
           "status": "tentative",
           "name": {
-            "en": "Augustinerkirche & State Hall of the National Library",
-            "zh": "奥古斯丁教堂与国家图书馆大厅"
+            "en": "Apple Store Kärntner Straße",
+            "zh": "Apple Store 肯特纳大街店"
           },
-          "lat": 48.20637,
-          "lng": 16.36706,
-          "arrive": "11:20 AM",
-          "leave": "12:00 PM",
-          "website": "https://www.onb.ac.at/museen/prunksaal",
-          "nativeName": "Augustinerkirche / Prunksaal",
-          "placeId": "PRUNKSAAL",
+          "lat": 48.2069882,
+          "lng": 16.3717651,
+          "arrive": "~11:20 AM",
+          "leave": "~11:35 AM",
+          "website": "https://www.apple.com/at/retail/kaerntnerstrasse/",
+          "nativeName": "Apple Kärntner Straße",
+          "placeId": "APPLE_KAERNTNER",
           "hours": {
-            "en": "Augustinerkirche: Tue 8:00 AM–7:30 PM; State Hall: daily 9:00 AM–6:00 PM in December",
-            "zh": "奥古斯丁教堂：周二 08:00–19:30；国家图书馆大厅：12 月每日 09:00–18:00"
+            "en": "Tue Dec 29 10:00 AM–8:00 PM",
+            "zh": "12 月 29 日周二 10:00–20:00"
           },
           "notes": {
-            "en": "Spend a quick 5 minutes inside Augustinerkirche (free entry), the Habsburgs' imperial wedding church; its Heart Crypt, which holds the Habsburg hearts, is normally closed to the public. Then visit the Baroque State Hall of the National Library next door, with 200,000 historic volumes beneath Daniel Gran's frescoed dome and historic Venetian globes.",
-            "zh": "先免费进入哈布斯堡皇室举行婚礼的奥古斯丁教堂，快速参观 5 分钟；存放哈布斯堡皇族心脏的心脏墓室通常不对公众开放。随后参观隔壁国家图书馆的巴洛克大厅，丹尼尔·格兰湿壁画穹顶下珍藏二十万册古籍，并陈列着威尼斯古地球仪。"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Augustinerkirche – Gothic interior of the imperial wedding church",
-                "zh": "奥古斯丁教堂——皇室婚礼教堂的哥特式内景"
-              }
-            },
-            {
-              "text": {
-                "en": "Main oval under the dome",
-                "zh": "穹顶下的椭圆主厅"
-              }
-            },
-            {
-              "text": {
-                "en": "Prince Eugene's library",
-                "zh": "欧根亲王藏书"
-              }
-            }
-          ],
-          "ticket": {
-            "en": "Augustinerkirche free; State Hall tickets at the door or online – no time slot",
-            "zh": "奥古斯丁教堂免费；国家图书馆大厅可现场或网上购票，无需选择时段"
+            "en": "A brief stop at Apple's flagship store on Kärntner Straße, a short walk from the Imperial Crypt.",
+            "zh": "在肯特纳大街的 Apple 旗舰店短暂停留，从皇家墓穴步行即到。"
           },
           "transit": {
             "segments": [
@@ -1257,26 +1251,115 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "13–15 min",
-                "from": "Josefsplatz",
-                "to": "Musikverein & Karlskirche (Karlsplatz)",
-                "distanceM": 1000
+                "duration": "5 min",
+                "from": "Apple Store (Kärntner Straße)",
+                "to": "Augustinian Church (Josefsplatz)",
+                "distanceM": 350
               }
             ]
+          }
+        },
+        {
+          "type": "sight",
+          "status": "tentative",
+          "name": {
+            "en": "Augustinian Church",
+            "zh": "奥古斯丁教堂"
           },
-          "bookingUrl": "https://www.onb.ac.at/en/museums/state-hall"
+          "lat": 48.2058783,
+          "lng": 16.3676053,
+          "arrive": "~11:40 AM",
+          "leave": "~12:05 PM",
+          "website": "https://augustinerkirche.at/",
+          "nativeName": "Augustinerkirche",
+          "placeId": "AUGUSTINERKIRCHE",
+          "hours": {
+            "en": "Tue 8:00 AM–7:30 PM",
+            "zh": "周二 08:00–19:30"
+          },
+          "notes": {
+            "en": "Free entry. From 1634 to 1918 this was the Habsburgs' court parish church, and the setting of the dynasty's great weddings. The Heart Crypt in the Loreto Chapel, with the hearts of 54 Habsburgs, can only be seen on guided visits.",
+            "zh": "免费参观。1634 至 1918 年间这里是哈布斯堡皇室的宫廷教区教堂，王朝多场盛大婚礼在此举行。洛雷托礼拜堂内的心脏墓室存放着 54 位哈布斯堡成员的心脏，仅限导览参观。"
+          },
+          "mustSee": [
+            {
+              "text": {
+                "en": "Habsburg court wedding church – Maria Theresa (1736), Marie Antoinette's proxy wedding (1770), Napoleon and Marie Louise's proxy wedding (1810), Franz Joseph and Sisi (1854)",
+                "zh": "哈布斯堡宫廷婚礼教堂——玛丽亚·特蕾莎（1736）、玛丽·安托瓦内特的代理婚礼（1770）、拿破仑与玛丽·路易丝的代理婚礼（1810）、弗朗茨·约瑟夫与茜茜（1854）"
+              }
+            },
+            {
+              "text": {
+                "en": "Right aisle – Canova's pyramid cenotaph for Archduchess Maria Christina (1798–1805), inscribed \"Uxori optimae Albertus\"",
+                "zh": "右侧廊——卡诺瓦为玛丽·克里斯蒂娜女大公所作的金字塔形纪念碑（1798–1805），铭文“Uxori optimae Albertus”"
+              }
+            },
+            {
+              "text": {
+                "en": "Loreto Chapel – Heart Crypt with 54 Habsburg hearts (guided visits only)",
+                "zh": "洛雷托礼拜堂——存放 54 颗哈布斯堡心脏的心脏墓室（仅限导览参观）"
+              }
+            },
+            {
+              "text": {
+                "en": "Sanctuary – white Carrara marble triangular altar by Johannes Höfinger (2003), inspired by Augustine's De trinitate",
+                "zh": "圣坛区——约翰内斯·赫芬格 2003 年设计的白色卡拉拉大理石三角形祭坛，灵感来自奥古斯丁的《论三位一体》"
+              }
+            },
+            {
+              "text": {
+                "en": "High altar – neo-Gothic altar by Andreas Halbig (1857–70)",
+                "zh": "主祭坛——安德烈亚斯·哈尔比希的新哥特式祭坛（1857–70）"
+              }
+            },
+            {
+              "text": {
+                "en": "Side altar of Blessed Emperor Karl I (2004)",
+                "zh": "真福卡尔一世皇帝侧祭坛（2004）"
+              }
+            },
+            {
+              "text": {
+                "en": "Exterior facade, Augustinerstraße – memorial plaque to King Jan III Sobieski, whose victory hymn was sung here after the 1683 relief of Vienna",
+                "zh": "奥古斯丁街一侧外墙——波兰国王扬三世·索别斯基纪念牌，1683 年维也纳解围后曾在此唱感恩赞"
+              }
+            }
+          ],
+          "ticket": {
+            "en": "Free – no ticket needed",
+            "zh": "免费，无需门票"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "12–15 min",
+                "from": "Augustinerkirche (Josefsplatz)",
+                "to": "Karlskirche (Karlsplatz)",
+                "distanceM": 1000,
+                "note": {
+                  "en": "Walk past the Vienna State Opera on the way to Karlsplatz.",
+                  "zh": "沿途经过维也纳国家歌剧院，前往卡尔广场。"
+                }
+              }
+            ]
+          }
         },
         {
           "type": "sight",
           "status": "confirmed",
           "name": {
-            "en": "Musikverein (Exterior) & St. Charles Church (Karlskirche)",
-            "zh": "金色大厅（外观）与卡尔教堂"
+            "en": "St. Charles Church (Karlskirche) – Exterior",
+            "zh": "卡尔教堂（外观）"
           },
           "lat": 48.198279,
           "lng": 16.371895,
-          "arrive": "12:15 PM",
-          "leave": "12:35 PM",
+          "arrive": "~12:15 PM",
+          "leave": "~12:40 PM",
           "website": "https://www.karlskirche.at/",
           "nativeName": "Karlskirche",
           "placeId": "KARLSKIRCHE",
@@ -1285,32 +1368,32 @@
             "zh": "周一至周六 09:00–18:00"
           },
           "notes": {
-            "en": "A quick exterior stop: see the Musikverein (home of the Vienna New Year's Concert), then cross Karlsplatz to admire St. Charles Church (Karlskirche), with its Baroque dome, twin columns and reflecting pool. Leave by 12:35 PM for Vienna Central Station by U1 from Karlsplatz or by Tram D from Oper, Karlsplatz.",
-            "zh": "短暂参观外观：先看维也纳新年音乐会举办地金色大厅，再穿过卡尔广场，欣赏卡尔教堂的巴洛克圆顶、双柱与水池倒影。12:35 前出发，从 Karlsplatz 乘 U1，或从 Oper, Karlsplatz 乘 D 线电车前往维也纳中央车站。"
+            "en": "Exterior only, photographed from the reflecting pool in front of the church. Emperor Charles VI vowed the church in 1713 during a plague epidemic; Johann Bernhard Fischer von Erlach designed it, and it was built in 1716–37. Its two columns, modelled on Trajan's Column, also stand for the Pillars of Hercules, and the church is crowned by an oval dome. The interior (€9.50) is not part of this stop.",
+            "zh": "仅参观外观，从教堂前的倒影池拍摄。卡尔六世皇帝在 1713 年瘟疫期间许愿建堂，由约翰·伯恩哈德·菲舍尔·冯·埃拉赫设计，1716–37 年建成。两根仿图拉真柱的立柱同时象征赫拉克勒斯之柱，教堂顶部是椭圆形圆顶。此站不含内部参观（门票 9.50 欧元）。"
           },
           "mustSee": [
             {
               "text": {
-                "en": "Musikverein facade",
-                "zh": "金色大厅外观"
+                "en": "Facade and oval dome seen across the reflecting pool",
+                "zh": "倒影池对岸的立面与椭圆圆顶"
               }
             },
             {
               "text": {
-                "en": "Twin triumphal columns",
-                "zh": "双凯旋柱"
+                "en": "Twin columns – Trajan-style relief columns that also stand for the Pillars of Hercules",
+                "zh": "双柱——仿图拉真记功柱的浮雕立柱，同时象征赫拉克勒斯之柱"
               }
             },
             {
               "text": {
-                "en": "Facade over the reflecting pond",
-                "zh": "倒影池前的立面"
+                "en": "Nearby – Vivaldi died in Vienna in 1741 and was buried in the former hospital cemetery where TU Wien now stands (memorial plaque)",
+                "zh": "附近——维瓦尔第 1741 年在维也纳去世，葬于昔日市民医院墓园，即今维也纳工业大学所在地（有纪念牌）"
               }
             }
           ],
           "ticket": {
-            "en": "Free – exterior viewing only",
-            "zh": "免费——仅参观外观"
+            "en": "Free – exterior viewing only (interior €9.50)",
+            "zh": "免费——仅参观外观（内部门票 9.50 欧元）"
           },
           "transit": {
             "segments": [
@@ -1376,8 +1459,8 @@
           "nativeName": "Wien Hauptbahnhof",
           "placeId": "WIEN_HBF",
           "notes": {
-            "en": "Board ÖBB REX 8 to Bratislava hlavná stanica (56 min direct). Buy the ÖBB Bratislava-Ticket in the ÖBB app or at a station machine before boarding — it covers the round-trip train plus Bratislava city transit.",
-            "zh": "搭乘奥铁 ÖBB REX 8 直达布拉迪斯拉发总站（车程 56 分钟）。上车前在 ÖBB App 或车站售票机购买 Bratislava-Ticket，含当日往返火车及布拉迪斯拉发市内公交电车。"
+            "en": "Board ÖBB REX 8 to Bratislava hlavná stanica (56 min direct). No seat reservation is needed. Buy the ÖBB Bratislava-Ticket in the ÖBB app or at a station machine before boarding; the return ticket is 2nd class, so sit in a 2nd-class car. It covers the round-trip train plus Bratislava city transit.",
+            "zh": "搭乘奥铁 ÖBB REX 8 直达布拉迪斯拉发总站（车程 56 分钟）。无需划位。上车前在 ÖBB App 或车站售票机购买 Bratislava-Ticket；往返票为二等车厢，请坐二等车厢。票含当日往返火车及布拉迪斯拉发市内公交电车。"
           },
           "transit": {
             "segments": [
@@ -1422,10 +1505,16 @@
           "daytripCity": "bratislava",
           "placeId": "DAYTRIP_BRATISLAVA",
           "notes": {
-            "en": "Afternoon in Bratislava: Castle panorama in full daylight, St. Martin's Cathedral, Old Town & Christmas market, light Slovak meal, and Mirror Bar — see the Bratislava guide for stop-by-stop details.",
-            "zh": "布拉迪斯拉发半日游：趁日光打卡城堡俯瞰多瑙河、圣马丁大教堂、老城与圣诞市集、地道斯洛伐克轻食与 Mirror Bar 调酒——详见布拉迪斯拉发分城指南。"
+            "en": "Afternoon in Bratislava: lunch at Slovak Pub, Michael's Gate, Old Town & Christmas market, St. Martin's Cathedral, and Mirror Bar — see the Bratislava guide for stop-by-stop details.",
+            "zh": "布拉迪斯拉发半日游：Slovak Pub 午餐、米歇尔门、老城与圣诞市集、圣马丁大教堂，以及 Mirror Bar 调酒——详见布拉迪斯拉发分城指南。"
           },
           "mustSee": [
+            {
+              "text": {
+                "en": "Michael's Gate",
+                "zh": "米哈尔门"
+              }
+            },
             {
               "text": {
                 "en": "Old Town & Hlavné námestie Christmas market",
@@ -1434,26 +1523,14 @@
             },
             {
               "text": {
-                "en": "Bratislava Castle grounds view",
-                "zh": "布拉迪斯拉发城堡庭院景观"
-              }
-            },
-            {
-              "text": {
                 "en": "St. Martin's Cathedral",
                 "zh": "圣马丁大教堂"
-              }
-            },
-            {
-              "text": {
-                "en": "Michael's Gate",
-                "zh": "米哈尔门"
               }
             }
           ],
           "ticket": {
-            "en": "ÖBB Bratislava-Ticket on the day (app or machine); castle grounds and St. Martin's nave are free",
-            "zh": "当天买 ÖBB 布拉迪斯拉发票（App 或售票机）；城堡庭院和圣马丁教堂中殿免费"
+            "en": "ÖBB Bratislava-Ticket on the day (app or machine); St. Martin's nave is free",
+            "zh": "当天买 ÖBB 布拉迪斯拉发票（App 或售票机）；圣马丁教堂中殿免费"
           },
           "transit": {
             "segments": [
@@ -1820,7 +1897,7 @@
       ],
       "notes": [
         {
-          "en": "Leave the hotel at 9:00 AM to climb the South Tower before the 10:00 AM Catacombs tour, then follow the Habsburg burial sites to the Imperial Crypt and Augustinerkirche.",
+          "en": "Leave the hotel at 9:00 AM to climb the South Tower before the 10:00 AM Catacombs tour, then follow the Habsburg burial sites to the Imperial Crypt and the Augustinian Church.",
           "zh": "09:00 从酒店出发，先登南塔，再参加 10:00 的地下墓穴导览；随后沿着哈布斯堡皇族的安葬地，参观皇家墓穴和奥古斯丁教堂。"
         },
         {

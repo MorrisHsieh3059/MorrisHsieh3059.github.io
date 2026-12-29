@@ -26,8 +26,8 @@
       "date": "2026-12-29",
       "weekday": "Tue",
       "title": {
-        "en": "Tuesday · Arrive 2:10 PM (REX 8) → Bolt to Bratislava Castle → St. Martin's Cathedral → Michael's Gate & Slovak Pub → Main Square Christmas Market → Mirror Bar (4:30 PM) → 5:50 PM REX 8 to Vienna",
-        "zh": "周二 · 14:10 抵站（REX 8）→ Bolt 直冲布拉迪斯拉发城堡 → 圣马丁大教堂 → 米歇尔门与 Slovak Pub 轻食 → 主广场圣诞市集 → Mirror Bar（16:30）→ 17:50 乘 REX 8 返回维也纳"
+        "en": "Tuesday · Arrive 2:10 PM (REX 8) → Lunch at Slovak Pub → Michael's Gate & Main Square Christmas Market → St. Martin's Cathedral → Mirror Bar (4:30 PM) → 5:50 PM REX 8 to Vienna",
+        "zh": "周二 · 14:10 抵站（REX 8）→ Slovak Pub 午餐 → 米歇尔门与主广场圣诞市集 → 圣马丁大教堂 → Mirror Bar（16:30）→ 17:50 乘 REX 8 返回维也纳"
       },
       "inbound": {
         "segments": [
@@ -63,28 +63,214 @@
           "lat": 48.158799,
           "lng": 17.106022,
           "arrive": "2:10 PM",
-          "leave": "2:12 PM",
+          "leave": "2:13 PM",
           "website": null,
           "nativeName": "Bratislava hlavná stanica",
           "placeId": "BA_HLST",
           "notes": {
-            "en": "Arrive on ÖBB REX 8 from Wien Hbf. Take a 6-minute Bolt or taxi straight uphill to Bratislava Castle to maximize bright daylight well before the 4:07 PM sunset.",
-            "zh": "搭乘奥铁 REX 8 从维也纳中央车站直达。出站直接叫 Bolt 或出租车 6 分钟直冲山顶布拉迪斯拉发城堡，省力又确保在 16:07 日落前饱览全景。"
+            "en": "Arrive on ÖBB REX 8 from Wien Hbf. Take bus 93 from outside the station to Hodžovo nám., then walk about 7 minutes along Obchodná to Slovak Pub for lunch. Walking the whole way takes about 20–25 minutes.",
+            "zh": "搭乘奥铁 REX 8 从维也纳中央车站抵达。从车站外乘坐 93 路公交车至 Hodžovo nám.，再沿 Obchodná 步行约 7 分钟到 Slovak Pub 吃午餐。全程步行约需 20–25 分钟。"
           },
           "transit": {
             "segments": [
               {
-                "mode": "taxi",
+                "mode": "bus",
                 "label": {
-                  "en": "Bolt / Taxi",
-                  "zh": "Bolt / 出租车"
+                  "en": "Bus",
+                  "zh": "公交车"
                 },
-                "duration": "6 min",
-                "from": "Bratislava hlavná stanica",
-                "to": "Bratislava Castle (Hrad)",
+                "duration": "4 min",
+                "line": "93",
+                "direction": "Petržalka, Vyšehradská",
+                "from": "Hlavná stanica",
+                "to": "Hodžovo nám.",
+                "stops": 2,
                 "note": {
-                  "en": "Saves a 30-minute uphill walk so you reach the castle grounds in full daylight",
-                  "zh": "省去约 30 分钟上坡步行，趁明亮日光饱览城堡与多瑙河景观"
+                  "en": "On foot, the whole trip is about 1.5 km; a Bolt or taxi takes about 5 minutes.",
+                  "zh": "全程步行约 1.5 公里；叫 Bolt 或出租车约 5 分钟。"
+                }
+              },
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "7 min",
+                "from": "Hodžovo nám.",
+                "to": "Slovak Pub (Obchodná 62)",
+                "distanceM": 540
+              }
+            ],
+            "ticket": {
+              "en": "Covered by the ÖBB Bratislava-Ticket.",
+              "zh": "ÖBB Bratislava-Ticket 已包含这段市内交通。"
+            }
+          }
+        },
+        {
+          "type": "restaurant",
+          "status": "tentative",
+          "name": {
+            "en": "Slovak Pub",
+            "zh": "Slovak Pub"
+          },
+          "lat": 48.148335,
+          "lng": 17.11241,
+          "arrive": "2:30 PM",
+          "leave": "3:15 PM",
+          "website": "https://www.slovakpub.sk/",
+          "placeId": "SLOVAKPUB",
+          "hours": {
+            "en": "Tue Dec 29: 12:00–10:00 PM (kitchen until 9:30 PM)",
+            "zh": "12 月 29 日周二：12:00–22:00（厨房营业至 21:30）"
+          },
+          "notes": {
+            "en": "Lunch right after arrival at this popular Slovak tavern, spread across 11 rooms themed on Slovak history, including a 200-year-old wooden shepherd's hut from Liptov. This is the day's only meal in Bratislava, so share a fuller spread: bryndzové halušky, bryndzové pirohy, and kapustnica, with a draught Kofola. Dinner at Figlmüller is at 7:30 PM, so leave room for the schnitzel.",
+            "zh": "抵达后直接来这家广受欢迎的斯洛伐克酒馆吃午餐。店内 11 个房间分别呈现斯洛伐克不同历史时期，其中一间是从利普托夫搬来的 200 年历史木造牧人小屋。这是当天在布拉迪斯拉发唯一的一餐，可以多点几样分享：羊奶酪土豆面疙瘩、羊奶酪饺子和酸菜汤，再配一杯桶装 Kofola。晚上 19:30 还有 Figlmüller 炸猪排，记得留点胃口。"
+          },
+          "mustOrder": [
+            {
+              "text": {
+                "en": "Bryndzové halušky so slaninou – potato dumplings with sheep cheese and bacon",
+                "zh": "羊奶酪土豆面疙瘩（Bryndzové halušky）——配培根"
+              }
+            },
+            {
+              "text": {
+                "en": "Domáce bryndzové pirohy – homemade dumplings filled with sheep cheese, bacon and dill",
+                "zh": "自制羊奶酪饺子（Bryndzové pirohy）——配酸奶油、培根与莳萝"
+              }
+            },
+            {
+              "text": {
+                "en": "Tradičná domáca kapustnica – sauerkraut soup with sausage and sour cream",
+                "zh": "传统自制酸菜汤（Kapustnica）——配香肠与酸奶油"
+              }
+            }
+          ],
+          "founded": "1998",
+          "cuisine": {
+            "en": "Local, newer house",
+            "zh": "本地菜，开业较晚"
+          },
+          "mustOrderNote": {
+            "en": "Start with the national dish, bryndzové halušky. For a drink, order draught Kofola, the Slovak herbal cola.",
+            "zh": "先点国菜羊奶酪土豆面疙瘩。饮料可点桶装 Kofola，斯洛伐克的草本可乐。"
+          },
+          "ticket": {
+            "en": "Walk in",
+            "zh": "无需订位——直接去"
+          },
+          "backups": [
+            {
+              "name": "Bratislavský meštiansky pivovar (Drevená)",
+              "nameEn": "Bratislava Burghers’ Brewery (Drevená)",
+              "area": "Old Town · Drevená, off Obchodná",
+              "areaZh": "老城 · Obchodná 旁的 Drevená 街",
+              "hoursZh": "周二 11:00–23:00",
+              "distanceZh": "🚶 4 分钟",
+              "lat": 48.146919,
+              "lng": 17.108179,
+              "website": "https://drevena.mestianskypivovar.sk/",
+              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bratislavsk%C3%BD+me%C5%A1tiansky+pivovar+%28Dreven%C3%A1%29+Dreven%C3%A1+8%2C+811+06+Bratislava",
+              "placeId": "DREVENA",
+              "note": {
+                "en": "Brewery restaurant carrying on the old Pressburg burghers' brewery tradition, with its own unfiltered lager · ~4 min walk",
+                "zh": "延续老普雷斯堡市民啤酒厂传统的自酿啤酒餐厅，供应自家未过滤拉格 · 步行约 4 分钟"
+              },
+              "founded": "2010",
+              "cuisine": {
+                "en": "Local, newer house",
+                "zh": "本地菜，开业较晚"
+              },
+              "mustOrder": [
+                {
+                  "text": {
+                    "en": "Bryndzové halušky",
+                    "zh": "羊奶酪土豆面疙瘩"
+                  }
+                },
+                {
+                  "text": {
+                    "en": "Bryndzové pirohy so slaninou, cibuľkou a kyslou smotanou",
+                    "zh": "羊奶酪饺子——配培根、洋葱与酸奶油"
+                  }
+                },
+                {
+                  "text": {
+                    "en": "Domáca kapustnica so smotanou",
+                    "zh": "自制酸菜汤配酸奶油"
+                  }
+                }
+              ],
+              "mustOrderNote": {
+                "en": "Signature dish first; the others are the house classics",
+                "zh": "第一道是招牌，其余是店里经典"
+              }
+            },
+            {
+              "name": "Bratislava Flagship",
+              "nameEn": "Bratislava Flagship",
+              "area": "Old Town · Námestie SNP",
+              "areaZh": "老城 · 斯洛伐克民族起义广场",
+              "hoursZh": "12 月 29 日周二 12:00–22:00",
+              "distanceZh": "🚶 5 分钟",
+              "lat": 48.14605,
+              "lng": 17.110263,
+              "website": "https://www.bratislavskarestauracia.sk/",
+              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bratislava+Flagship+N%C3%A1mestie+SNP+8%2C+811+06+Bratislava",
+              "placeId": "FLAGSHIP",
+              "note": {
+                "en": "Slovak restaurant in a former monastery on SNP Square, entered through a lane of replica old Bratislava facades · ~5 min walk",
+                "zh": "斯洛伐克民族起义广场上由旧修道院改建的斯洛伐克餐厅，入口是一条仿老布拉迪斯拉发建筑立面的小巷 · 步行约 5 分钟"
+              },
+              "founded": "2007",
+              "cuisine": {
+                "en": "Local, newer house",
+                "zh": "本地菜，开业较晚"
+              },
+              "mustOrder": [
+                {
+                  "text": {
+                    "en": "Bryndzové halušky so slaninkou",
+                    "zh": "羊奶酪土豆面疙瘩配培根"
+                  }
+                },
+                {
+                  "text": {
+                    "en": "Domáca kapustnica – sauerkraut soup with smoked meat and sausage",
+                    "zh": "自制酸菜汤——配烟熏肉与香肠"
+                  }
+                },
+                {
+                  "text": {
+                    "en": "Slovenská misa pre 2 osoby – halušky, pirohy and cabbage strapačky",
+                    "zh": "双人斯洛伐克拼盘——羊奶酪疙瘩、饺子与酸菜疙瘩"
+                  }
+                }
+              ],
+              "mustOrderNote": {
+                "en": "Signature dish first; the others are the house classics",
+                "zh": "第一道是招牌，其余是店里经典"
+              }
+            }
+          ],
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "11 min",
+                "from": "Slovak Pub (via Michael's Gate)",
+                "to": "Main Square (Hlavné námestie)",
+                "distanceM": 830,
+                "note": {
+                  "en": "Pass under medieval Michael's Gate and continue down Michalská into the Old Town.",
+                  "zh": "穿过中世纪米歇尔门，沿米歇尔街走进老城。"
                 }
               }
             ]
@@ -94,41 +280,41 @@
           "type": "sight",
           "status": "confirmed",
           "name": {
-            "en": "Bratislava Castle",
-            "zh": "布拉迪斯拉发城堡"
+            "en": "Old Town Main Square & Christmas Market",
+            "zh": "老城主广场与圣诞市集"
           },
-          "lat": 48.142587,
-          "lng": 17.100469,
-          "arrive": "2:18 PM",
-          "leave": "2:55 PM",
-          "website": "https://visitbratislava.sk/bratislavsky-hrad-navsteva/",
-          "nativeName": "Bratislavský hrad",
-          "placeId": "BRATISLAVA_HRAD",
+          "lat": 48.143465,
+          "lng": 17.108242,
+          "arrive": "3:26 PM",
+          "leave": "3:50 PM",
+          "website": "https://bratislavskevianoce.sk/",
+          "nativeName": "Hlavné námestie (Vianočné trhy)",
+          "placeId": "HLAVNE_NAM",
           "hours": {
-            "en": "Grounds winter 9 AM–4 PM · museum closed Tuesdays",
-            "zh": "冬天院子 9:00–16:00。博物馆周二关"
+            "en": "Market daily 10:00 AM–10:00 PM, Nov 26 – Jan 3 (closed Dec 24–25)",
+            "zh": "市集 11 月 26 日至 1 月 3 日每日 10:00–22:00（12 月 24–25 日休息）"
           },
           "notes": {
-            "en": "Free access to the castle courtyard, Baroque gardens (open until 4:00 PM in winter), and panoramic Danube terrace looking across to Austria and Hungary. The interior museum is closed Tuesdays.",
-            "zh": "免费进入城堡庭院、巴洛克花园（冬季开放至 16:00）与多瑙河全景露台，可远眺奥地利与匈牙利边境。城堡内博物馆周二闭馆。"
+            "en": "Stroll past the Old Town Hall and Roland Fountain and browse the Christmas market stalls while it is still light; sunset is at 4:07 PM.",
+            "zh": "趁天色尚亮，漫步老市政厅和罗兰喷泉，逛逛圣诞市集；日落时间为 16:07。"
           },
           "mustSee": [
             {
               "text": {
-                "en": "Castle grounds and views over the Danube",
-                "zh": "城堡庭院与多瑙河景"
+                "en": "Michael's Gate (on the walk from Slovak Pub)",
+                "zh": "米哈尔门（从 Slovak Pub 步行途中经过）"
               }
             },
             {
               "text": {
-                "en": "Baroque garden",
-                "zh": "巴洛克花园"
+                "en": "Hlavné námestie Christmas market",
+                "zh": "主广场圣诞市集"
               }
             },
             {
               "text": {
-                "en": "View of the UFO bridge",
-                "zh": "远眺 UFO 桥"
+                "en": "Old Town Hall and Roland Fountain",
+                "zh": "老市政厅与罗兰喷泉"
               }
             }
           ],
@@ -144,10 +330,10 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "8 min",
-                "from": "Bratislava Castle",
-                "to": "St. Martin's Cathedral (downhill via Beblavého)",
-                "distanceM": 520
+                "duration": "6 min",
+                "from": "Main Square (Hlavné námestie)",
+                "to": "St. Martin's Cathedral",
+                "distanceM": 450
               }
             ]
           }
@@ -161,8 +347,8 @@
           },
           "lat": 48.141977,
           "lng": 17.104885,
-          "arrive": "3:03 PM",
-          "leave": "3:18 PM",
+          "arrive": "3:56 PM",
+          "leave": "4:20 PM",
           "website": null,
           "nativeName": "Dóm svätého Martina",
           "placeId": "DOM_MARTINA",
@@ -206,230 +392,10 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "10 min",
-                "from": "St. Martin's Cathedral (via Michael's Gate)",
-                "to": "Slovak Pub (Obchodná 62)",
-                "distanceM": 760
-              }
-            ]
-          }
-        },
-        {
-          "type": "restaurant",
-          "status": "tentative",
-          "name": {
-            "en": "Slovak Pub",
-            "zh": "Slovak Pub"
-          },
-          "lat": 48.148335,
-          "lng": 17.11241,
-          "arrive": "3:28 PM",
-          "leave": "4:02 PM",
-          "website": "https://www.slovakpub.sk/",
-          "placeId": "SLOVAKPUB",
-          "hours": {
-            "en": "Official site Mon–Fri 11:00–22:00",
-            "zh": "官网：周一到周五 11:00–22:00"
-          },
-          "notes": {
-            "en": "Pass under medieval Michael's Gate on your way to this beloved 11-room Slovak tavern. Keep it light to save room for dinner in Vienna: share bryndzové halušky (sheep-cheese potato dumplings with crispy bacon) and garlic soup in a bread bowl.",
-            "zh": "穿过中世纪米歇尔门即达这家拥有十余间主题木质包厢的国民老酒馆。建议点轻食留胃给维也纳晚餐：分享一份羊奶酪土豆面疙瘩（Bryndzové halušky）配脆培根与面包碗大蒜汤。"
-          },
-          "mustOrder": [
-            {
-              "text": {
-                "en": "Bryndzové halušky",
-                "zh": "羊奶酪土豆面疙瘩"
-              }
-            },
-            {
-              "text": {
-                "en": "Bryndzové pirohy",
-                "zh": "羊奶酪饺子"
-              }
-            },
-            {
-              "text": {
-                "en": "Strapačky",
-                "zh": "酸菜土豆面疙瘩"
-              }
-            }
-          ],
-          "founded": "1998",
-          "cuisine": {
-            "en": "Local, newer house",
-            "zh": "本地菜，开业较晚"
-          },
-          "mustOrderNote": {
-            "en": "Signature dish first; the others are the house classics",
-            "zh": "第一道是招牌，其余是店里经典"
-          },
-          "ticket": {
-            "en": "Walk in",
-            "zh": "无需订位——直接去"
-          },
-          "backups": [
-            {
-              "name": "Bratislavský meštiansky pivovar (Drevená)",
-              "nameEn": "Bratislava Burghers’ Brewery (Drevená)",
-              "area": "Old Town · Obchodná",
-              "areaZh": "Staré Mesto · Obchodná",
-              "hoursZh": "官网：周二 11–23",
-              "distanceZh": "🚶 4 分钟",
-              "lat": 48.146919,
-              "lng": 17.108179,
-              "website": "https://drevena.mestianskypivovar.sk/",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bratislavsk%C3%BD+me%C5%A1tiansky+pivovar+%28Dreven%C3%A1%29+Dreven%C3%A1+8%2C+811+06+Bratislava",
-              "placeId": "DREVENA",
-              "note": {
-                "en": "Traditional Slovak brewery & kitchen backup · ~4 min walk",
-                "zh": "传统斯洛伐克自酿啤酒馆备选 · 步行约 4 分钟"
-              },
-              "founded": "2010",
-              "cuisine": {
-                "en": "Local, newer house",
-                "zh": "本地菜，开业较晚"
-              },
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Svetlý ležiak",
-                    "zh": "斯洛伐克淡色拉格"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Pečené bravčové koleno",
-                    "zh": "烤猪肘"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Bryndzové halušky",
-                    "zh": "羊奶酪土豆面疙瘩"
-                  }
-                }
-              ],
-              "mustOrderNote": {
-                "en": "Signature dish first; the others are the house classics",
-                "zh": "第一道是招牌，其余是店里经典"
-              }
-            },
-            {
-              "name": "Bratislava Flagship",
-              "nameEn": "Bratislava Flagship",
-              "area": "Old Town · Námestie SNP",
-              "areaZh": "Staré Mesto · Námestie SNP",
-              "hoursZh": "周一至周四 11–22",
-              "distanceZh": "🚶 5 分钟",
-              "lat": 48.14605,
-              "lng": 17.110263,
-              "website": "https://www.bratislavskarestauracia.sk/",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bratislava+Flagship+N%C3%A1mestie+SNP+8%2C+811+06+Bratislava",
-              "placeId": "FLAGSHIP",
-              "note": {
-                "en": "Grand historic theater-hall Slovak restaurant · ~5 min walk",
-                "zh": "百年老剧院改建的斯洛伐克传统餐厅备选 · 步行约 5 分钟"
-              },
-              "founded": "2007",
-              "cuisine": {
-                "en": "Local, newer house",
-                "zh": "本地菜，开业较晚"
-              },
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Bryndzové halušky",
-                    "zh": "羊奶酪土豆面疙瘩"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Slovenská misa",
-                    "zh": "斯洛伐克拼盘"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Pivo",
-                    "zh": "斯洛伐克啤酒"
-                  }
-                }
-              ],
-              "mustOrderNote": {
-                "en": "Signature dish first; the others are the house classics",
-                "zh": "第一道是招牌，其余是店里经典"
-              }
-            }
-          ],
-          "transit": {
-            "segments": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "8 min",
-                "from": "Slovak Pub",
-                "to": "Main Square (Hlavné námestie)",
-                "distanceM": 620
-              }
-            ]
-          }
-        },
-        {
-          "type": "sight",
-          "status": "confirmed",
-          "name": {
-            "en": "Old Town Main Square & Christmas Market",
-            "zh": "老城主广场与圣诞市集"
-          },
-          "lat": 48.143465,
-          "lng": 17.108242,
-          "arrive": "4:10 PM",
-          "leave": "4:24 PM",
-          "website": "https://bratislavskevianoce.sk/",
-          "nativeName": "Hlavné námestie (Vianočné trhy)",
-          "placeId": "HLAVNE_NAM",
-          "hours": {
-            "en": "Market Nov 26 – Jan 3",
-            "zh": "市集 11月26日到 1月3日"
-          },
-          "notes": {
-            "en": "Arrive right at dusk as the Old Town Hall, Roland Fountain, and festive market stalls light up.",
-            "zh": "恰逢日落黄昏华灯初上，漫步老市政厅、罗兰喷泉与温馨的圣诞市集木屋。"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Michalská brána",
-                "zh": "米哈尔门"
-              }
-            },
-            {
-              "text": {
-                "en": "Hlavné námestie Christmas market",
-                "zh": "主广场圣诞市集"
-              }
-            }
-          ],
-          "ticket": {
-            "en": "Free – no ticket needed",
-            "zh": "免费，无需门票"
-          },
-          "transit": {
-            "segments": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "4 min",
-                "from": "Main Square (Hlavné námestie)",
+                "duration": "6 min",
+                "from": "St. Martin's Cathedral",
                 "to": "Mirror Bar (Radisson Blu Carlton, Hviezdoslavovo námestie 3)",
-                "distanceM": 320
+                "distanceM": 430
               }
             ]
           }
@@ -543,12 +509,12 @@
       ],
       "notes": [
         {
-          "en": "Day trip from Vienna — see the Vienna Dec 29 guide for the morning palaces and evening dinner.",
-          "zh": "维也纳出发半日游，上午宫殿行程与晚间晚餐详见维也纳 12 月 29 日指南。"
+          "en": "Day trip from Vienna — see the Vienna Dec 29 guide for the morning sights and the evening dinner.",
+          "zh": "维也纳出发半日游，上午行程与晚间晚餐详见维也纳 12 月 29 日指南。"
         },
         {
-          "en": "Taking a 6-minute Bolt uphill from the station to the castle and walking downhill through Old Town eliminates backtracking and guarantees daylight views.",
-          "zh": "出站叫 Bolt 6 分钟直上城堡、随后一路下坡穿行老城，完全零折返并确保日落前饱览全景。"
+          "en": "After lunch, walk through the Old Town from Michael's Gate and the Main Square to St. Martin's Cathedral. Mirror Bar is a 6-minute walk from the cathedral.",
+          "zh": "午餐后步行游览老城，从米歇尔门经主广场到圣马丁大教堂。从大教堂步行 6 分钟即到 Mirror Bar。"
         }
       ],
       "returnOptions": [
