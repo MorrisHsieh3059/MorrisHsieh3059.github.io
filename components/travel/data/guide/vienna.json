@@ -997,8 +997,8 @@
       "date": "2026-12-29",
       "weekday": "Tue",
       "title": {
-        "en": "Tuesday · St. Stephen's Cathedral → Imperial Crypt → Apple Store → Augustinian Church → Karlskirche → Bratislava → Figlmüller",
-        "zh": "周二 · 圣斯德望大教堂 → 皇家墓穴 → Apple Store → 奥古斯丁教堂 → 卡尔教堂 → 布拉迪斯拉发 → Figlmüller"
+        "en": "Tuesday · St. Stephen's Cathedral → Imperial Crypt → Augustinian Church → Karlskirche → TU Wien → Bratislava → Votivkirche",
+        "zh": "周二 · 圣斯德望大教堂 → 皇家墓穴 → 奥古斯丁教堂 → 卡尔教堂 → 维也纳工业大学 → 布拉迪斯拉发 → 感恩教堂"
       },
       "stops": [
         {
@@ -1213,48 +1213,10 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "3 min",
+                "duration": "4 min",
                 "from": "Imperial Crypt (Neuer Markt)",
-                "to": "Apple Store (Kärntner Straße 11)",
-                "distanceM": 200
-              }
-            ]
-          }
-        },
-        {
-          "type": "shopping",
-          "status": "tentative",
-          "name": {
-            "en": "Apple Store Kärntner Straße",
-            "zh": "Apple Store 肯特纳大街店"
-          },
-          "lat": 48.2069882,
-          "lng": 16.3717651,
-          "arrive": "~11:20 AM",
-          "leave": "~11:35 AM",
-          "website": "https://www.apple.com/at/retail/kaerntnerstrasse/",
-          "nativeName": "Apple Kärntner Straße",
-          "placeId": "APPLE_KAERNTNER",
-          "hours": {
-            "en": "Tue Dec 29 10:00 AM–8:00 PM",
-            "zh": "12 月 29 日周二 10:00–20:00"
-          },
-          "notes": {
-            "en": "A brief stop at Apple's flagship store on Kärntner Straße, a short walk from the Imperial Crypt.",
-            "zh": "在肯特纳大街的 Apple 旗舰店短暂停留，从皇家墓穴步行即到。"
-          },
-          "transit": {
-            "segments": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "5 min",
-                "from": "Apple Store (Kärntner Straße)",
                 "to": "Augustinian Church (Josefsplatz)",
-                "distanceM": 350
+                "distanceM": 260
               }
             ]
           }
@@ -1268,8 +1230,8 @@
           },
           "lat": 48.2058783,
           "lng": 16.3676053,
-          "arrive": "~11:40 AM",
-          "leave": "~12:05 PM",
+          "arrive": "~11:20 AM",
+          "leave": "~11:45 AM",
           "website": "https://augustinerkirche.at/",
           "nativeName": "Augustinerkirche",
           "placeId": "AUGUSTINERKIRCHE",
@@ -1358,8 +1320,8 @@
           },
           "lat": 48.198279,
           "lng": 16.371895,
-          "arrive": "~12:15 PM",
-          "leave": "~12:40 PM",
+          "arrive": "~12:00 PM",
+          "leave": "~12:25 PM",
           "website": "https://www.karlskirche.at/",
           "nativeName": "Karlskirche",
           "placeId": "KARLSKIRCHE",
@@ -1403,10 +1365,56 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "4 min",
+                "duration": "3 min",
                 "from": "Karlskirche",
+                "to": "TU Wien Main Building (via Resselpark)",
+                "distanceM": 200
+              }
+            ]
+          }
+        },
+        {
+          "type": "sight",
+          "status": "tentative",
+          "name": {
+            "en": "TU Wien Main Building",
+            "zh": "维也纳工业大学主楼"
+          },
+          "lat": 48.1985397,
+          "lng": 16.3698617,
+          "arrive": "~12:28 PM",
+          "leave": "~12:33 PM",
+          "website": "https://www.tuwien.at/en/",
+          "nativeName": "Technische Universität Wien, Hauptgebäude",
+          "placeId": "TU_WIEN",
+          "notes": {
+            "en": "Exterior only. TU Wien was founded in 1815 as the k.k. Polytechnisches Institut; its neoclassical main building faces Karlsplatz, a few steps from Karlskirche across Resselpark.",
+            "zh": "仅参观外观。维也纳工业大学创建于 1815 年，初名为 k.k. Polytechnisches Institut（帝国皇家理工学院）；其新古典主义主楼面向卡尔广场，穿过雷塞尔公园，离卡尔教堂仅几步路。"
+          },
+          "mustSee": [
+            {
+              "text": {
+                "en": "Neoclassical facade facing Karlsplatz and Resselpark",
+                "zh": "面向卡尔广场和雷塞尔公园的新古典主义立面"
+              }
+            }
+          ],
+          "ticket": {
+            "en": "Free – exterior viewing only",
+            "zh": "免费——仅参观外观"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "4 min",
+                "from": "TU Wien Main Building (Karlsplatz 13)",
                 "to": "Karlsplatz (U1)",
-                "distanceM": 300
+                "distanceM": 270
               },
               {
                 "mode": "metro",
@@ -1499,7 +1507,7 @@
           "lat": 48.148598,
           "lng": 17.107748,
           "arrive": "2:10 PM",
-          "leave": "5:50 PM",
+          "leave": "7:50 PM",
           "website": "https://www.visitbratislava.com/",
           "nativeName": "Bratislava",
           "daytripCity": "bratislava",
@@ -1575,14 +1583,14 @@
           },
           "lat": 48.184988,
           "lng": 16.377939,
-          "arrive": "6:46 PM",
-          "leave": "6:50 PM",
+          "arrive": "8:46 PM",
+          "leave": "8:49 PM",
           "website": null,
           "nativeName": "Wien Hauptbahnhof",
           "placeId": "WIEN_HBF",
           "notes": {
-            "en": "Arrive back in Vienna with plenty of buffer for the 7:30 PM dinner table.",
-            "zh": "准点返回维也纳中央车站，留有充裕时间前往 19:30 的晚餐。"
+            "en": "Arrive back in Vienna. Take U1 to Karlsplatz and change to U2 for Schottentor, about 20–25 minutes to Votivkirche.",
+            "zh": "返回维也纳。乘 U1 至 Karlsplatz，换乘 U2 至 Schottentor，约 20–25 分钟抵达感恩教堂。"
           },
           "transit": {
             "segments": [
@@ -1603,13 +1611,31 @@
                   "en": "Metro",
                   "zh": "地铁"
                 },
-                "duration": "6 min",
+                "duration": "4 min",
                 "line": "U1",
                 "direction": "Leopoldau",
                 "from": "Hauptbahnhof",
-                "to": "Stephansplatz",
-                "stops": 3,
-                "frequency": "every 3–4 min (~7:00 PM)"
+                "to": "Karlsplatz",
+                "stops": 2,
+                "frequency": "every 3–4 min",
+                "note": {
+                  "en": "Alternative: tram D runs direct from Wien Hauptbahnhof to Schottentor with no transfer, about 5–10 minutes slower.",
+                  "zh": "备选：从维也纳中央车站乘 D 线电车直达 Schottentor，无需换乘，约慢 5–10 分钟。"
+                }
+              },
+              {
+                "mode": "metro",
+                "label": {
+                  "en": "Metro",
+                  "zh": "地铁"
+                },
+                "duration": "6 min",
+                "line": "U2",
+                "direction": "Seestadt",
+                "from": "Karlsplatz",
+                "to": "Schottentor",
+                "stops": 4,
+                "frequency": "every 5 min"
               },
               {
                 "mode": "walk",
@@ -1617,177 +1643,16 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "7 min",
-                "from": "Stephansplatz",
-                "to": "Figlmüller Bäckerstraße (Bäckerstraße 6)",
-                "distanceM": 530
+                "duration": "3 min",
+                "from": "Schottentor (U2)",
+                "to": "Votivkirche (Rooseveltplatz)",
+                "distanceM": 220
               }
             ],
             "ticket": {
               "en": "Vienna core-zone ticket: single ride (80 min) or 24 Stunden WIEN, in the WienMobil app.",
               "zh": "维也纳市区票：单程 80 分钟，或 24 小时票。用 WienMobil。"
             }
-          }
-        },
-        {
-          "type": "restaurant",
-          "status": "confirmed",
-          "name": {
-            "en": "Figlmüller Bäckerstraße",
-            "zh": "Figlmüller Bäckerstraße（维也纳炸猪排）"
-          },
-          "lat": 48.2092948,
-          "lng": 16.3755253,
-          "arrive": {
-            "en": "~7:15 PM (table 7:30 PM)",
-            "zh": "约 19:15 抵达（19:30 入座）"
-          },
-          "leave": "8:50 PM",
-          "website": "https://www.figlmueller.at/en/baeckerstrasse/",
-          "placeId": "FIGLMUELLER",
-          "hours": {
-            "en": "Daily 11:00 AM–10:30 PM (kitchen until 9:30 PM)",
-            "zh": "每日 11:00–22:30（厨房营业至 21:30）"
-          },
-          "notes": {
-            "en": "Iconic Viennese schnitzel dinner at Figlmüller Bäckerstraße (sister house of the 1905 flagship, steps from Stephansplatz). Must-order: plate-sized Figlmüller Schnitzel with warm Viennese potato-lamb's lettuce salad.",
-            "zh": "在始于 1905 年的维也纳炸猪排传奇姐妹店 Figlmüller Bäckerstraße 享用晚餐，距斯蒂芬广场仅几步路。必点比盘子还大的招牌炸猪排配温热维也纳土豆沙拉。"
-          },
-          "mustOrder": [
-            {
-              "text": {
-                "en": "Figlmüller-Schnitzel (Schwein)",
-                "zh": "Figlmüller 猪排"
-              }
-            },
-            {
-              "text": {
-                "en": "Erdäpfelsalat",
-                "zh": "维也纳土豆沙拉"
-              }
-            }
-          ],
-          "founded": "1905",
-          "cuisine": {
-            "en": "Historic local",
-            "zh": "老字号本地菜"
-          },
-          "mustOrderNote": {
-            "en": "Pork schnitzel the size of the plate; potato-and-lamb's-lettuce salad on the side",
-            "zh": "盘子大的猪排；配土豆野苣沙拉"
-          },
-          "ticket": {
-            "en": "7:30 PM table",
-            "zh": "已订好——19:30 的位子"
-          },
-          "booked": true,
-          "backups": [
-            {
-              "name": "Meissl & Schadn",
-              "nameEn": "Meissl & Schadn",
-              "area": "Innere Stadt · Ring",
-              "areaZh": "Innere Stadt · Ring",
-              "hoursZh": "每天 12–23:30，厨房到 22:00",
-              "distanceZh": "🚶 10 分钟（Schubertring）",
-              "lat": 48.20226,
-              "lng": 16.374937,
-              "website": "https://meisslundschadn.at/",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Meissl+%26+Schadn+Schubertring+10%E2%80%9312%2C+1010+Wien",
-              "placeId": "MEISSL",
-              "note": {
-                "en": "Classic veal Wiener Schnitzel specialist · ~10 min walk",
-                "zh": "经典小牛肉维也纳炸猪排专门店备选 · 步行约 10 分钟"
-              },
-              "founded": "2017",
-              "cuisine": {
-                "en": "Local, newer house",
-                "zh": "本地菜，开业较晚"
-              },
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Wiener Schnitzel vom Kalb (in Butterschmalz)",
-                    "zh": "黄油炸小牛肉排"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Erdäpfel-Vogerlsalat",
-                    "zh": "土豆野苣沙拉"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Preiselbeeren",
-                    "zh": "越橘酱"
-                  }
-                }
-              ],
-              "mustOrderNote": {
-                "en": "Signature dish first; the others are the house classics",
-                "zh": "第一道是招牌，其余是店里经典"
-              }
-            },
-            {
-              "name": "Zum Weißen Rauchfangkehrer",
-              "nameEn": "Zum Weissen Rauchfangkehrer",
-              "area": "Innere Stadt · south of Stephansplatz",
-              "areaZh": "Innere Stadt · Stephansplatz 南边",
-              "hoursZh": "官网：每天 12–24，只有 Dec 24–26 休息",
-              "distanceZh": "🚶 5 分钟（Weihburggasse）",
-              "lat": 48.206907,
-              "lng": 16.372688,
-              "website": "https://www.weisser-rauchfangkehrer.at/de",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Zum+Wei%C3%9Fen+Rauchfangkehrer+Weihburggasse+4%2C+1010+Wien",
-              "placeId": "RAUCHFANG",
-              "note": {
-                "en": "Historic 1848 Viennese dining room · ~5 min walk",
-                "zh": "始于 1848 年的维也纳老牌传统餐厅备选 · 步行约 5 分钟"
-              },
-              "cuisine": {
-                "en": "Historic local",
-                "zh": "老字号本地菜"
-              },
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Tafelspitz",
-                    "zh": "维也纳清炖牛肉"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Wiener Schnitzel",
-                    "zh": "维也纳炸肉排"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Kaiserschmarrn",
-                    "zh": "皇帝煎饼"
-                  }
-                }
-              ],
-              "mustOrderNote": {
-                "en": "Signature dish first; the others are the house classics",
-                "zh": "第一道是招牌，其余是店里经典"
-              }
-            }
-          ],
-          "transit": {
-            "segments": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "14 min",
-                "from": "Figlmüller Bäckerstraße",
-                "to": "Votivkirche (Rooseveltplatz, via Freyung & Schottentor)",
-                "distanceM": 1100
-              }
-            ]
           }
         },
         {
@@ -1799,8 +1664,8 @@
           },
           "lat": 48.2154147,
           "lng": 16.3591401,
-          "arrive": "9:05 PM",
-          "leave": "9:25 PM",
+          "arrive": "~9:10 PM",
+          "leave": "~9:30 PM",
           "website": "https://www.votivkirche.at/",
           "nativeName": "Votivkirche",
           "placeId": "VOTIVKIRCHE_NIGHT",
@@ -1809,8 +1674,8 @@
             "zh": "外观——灯光装置夜间点亮（黄昏起）"
           },
           "notes": {
-            "en": "Evening photo stop at Rooseveltplatz: admire the twin Neo-Gothic white spires and Billi Thanner's glowing “Infinity of Light” LED loop suspended between the towers (lit from dusk; exterior view, church interior closed at night).",
-            "zh": "在 Rooseveltplatz 夜间打卡：欣赏纯白新哥特式双尖塔与悬挂在双塔之间的暖白色 LED“光之无限”灯光装置（黄昏起亮灯；夜间仅外观欣赏，教堂内部已闭馆）。"
+            "en": "Exterior only: see the floodlit twin 99 m Neo-Gothic spires from Rooseveltplatz. Heinrich von Ferstel built the church in 1856–1879 as thanks for Emperor Franz Joseph surviving the 1853 assassination attempt. Billi Thanner's glowing “Infinity of Light” LED loop hangs between the towers.",
+            "zh": "仅欣赏外观：在 Rooseveltplatz 观看灯光照亮的两座 99 米高新哥特式尖塔。海因里希·冯·费斯特尔于 1856–1879 年建造了这座教堂，以感谢弗朗茨·约瑟夫皇帝在 1853 年暗杀事件中幸存。双塔之间悬挂着比莉·坦纳创作的“光之无限”LED 灯光装置。"
           },
           "mustSee": [
             {
@@ -1821,8 +1686,8 @@
             },
             {
               "text": {
-                "en": "Neo-Gothic twin spires lit at night",
-                "zh": "夜里亮灯的新哥特式双尖塔"
+                "en": "Floodlit 99 m Neo-Gothic twin spires",
+                "zh": "灯光照亮的 99 米新哥特式双尖塔"
               }
             },
             {
@@ -1890,7 +1755,7 @@
           },
           "lat": 48.215855,
           "lng": 16.403732,
-          "arrive": "~9:45 PM",
+          "arrive": "~9:50 PM",
           "leave": null,
           "website": "https://www.hilton.com/en/hotels/vienahx-hampton-vienna-messe/",
           "placeId": "VIENNA_HOTEL",
@@ -1911,8 +1776,8 @@
           "zh": "13:14 的 REX 8 火车于 14:10 抵达布拉迪斯拉发，能在 16:07 日落前从容游览。"
         },
         {
-          "en": "After dinner, Votivkirche sits right next to U2 Schottentor for a direct 8-minute ride back to the hotel.",
-          "zh": "晚餐后感恩教堂紧邻地铁 U2 Schottentor 站，可一站直达酒店零折返。"
+          "en": "Back in Vienna, see Votivkirche lit up at night; it sits right next to U2 Schottentor for a direct 8-minute ride to Messe-Prater for the hotel.",
+          "zh": "回到维也纳后欣赏感恩教堂夜景；教堂紧邻地铁 U2 Schottentor 站，乘 U2 直达 Messe-Prater 约 8 分钟即可回酒店。"
         }
       ]
     },

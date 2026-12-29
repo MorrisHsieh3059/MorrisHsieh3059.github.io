@@ -26,8 +26,8 @@
       "date": "2026-12-29",
       "weekday": "Tue",
       "title": {
-        "en": "Tuesday · Arrive 2:10 PM (REX 8) → Bolt to Bratislava Castle → St. Martin's Cathedral → Michael's Gate & Slovak Pub → Main Square Christmas Market → Mirror Bar (4:50 PM) → 5:50 PM REX 8 to Vienna",
-        "zh": "周二 · 14:10 抵站（REX 8）→ Bolt 直冲布拉迪斯拉发城堡 → 圣马丁大教堂 → 米歇尔门与 Slovak Pub 轻食 → 主广场圣诞市集 → Mirror Bar（16:50）→ 17:50 乘 REX 8 返回维也纳"
+        "en": "Tuesday · Arrive 2:10 PM (REX 8) → Bolt to Bratislava Castle → St. Martin's Cathedral → Michael's Gate & Slovak Pub → Main Square Christmas Market → Mirror Bar (4:50 PM) → 7:50 PM REX 8 to Vienna",
+        "zh": "周二 · 14:10 抵站（REX 8）→ Bolt 直冲布拉迪斯拉发城堡 → 圣马丁大教堂 → 米歇尔门与 Slovak Pub 轻食 → 主广场圣诞市集 → Mirror Bar（16:50）→ 19:50 乘 REX 8 返回维也纳"
       },
       "inbound": {
         "segments": [
@@ -236,8 +236,8 @@
             "zh": "12 月 29 日周二：12:00–22:00（厨房营业至 21:30）"
           },
           "notes": {
-            "en": "Pass under medieval Michael's Gate on the way to this popular Slovak tavern, spread across 11 rooms themed on Slovak history. Order the national dish, bryndzové halušky (potato dumplings with bryndza sheep's cheese and crispy bacon), with a side of čerstvý kravský syr, a fresh cow's-milk farm cheese (the pub sources its dairy from its own farm), and a small draught of the house lager, Kláštorný ležiak 11°. Dinner at Figlmüller is at 7:30 PM, so leave room for the schnitzel.",
-            "zh": "穿过中世纪的米歇尔门，就到了这家人气斯洛伐克老酒馆，11 个包厢各以一段斯洛伐克历史为主题。点国菜羊奶酪土豆面疙瘩（Bryndzové halušky，配脆培根），配一份新鲜牛奶农家奶酪（Čerstvý kravský syr，酒馆的乳制品来自自家农场），再来一小杯自酿生啤 Kláštorný ležiak 11°。晚上 7:30 在 Figlmüller 吃晚餐，记得留点胃给炸肉排。"
+            "en": "Pass under medieval Michael's Gate on the way to this popular Slovak tavern, spread across 11 rooms themed on Slovak history. Order the national dish, bryndzové halušky (potato dumplings with bryndza sheep's cheese and crispy bacon), with a side of čerstvý kravský syr, a fresh cow's-milk farm cheese (the pub sources its dairy from its own farm), and a small draught of the house lager, Kláštorný ležiak 11°.",
+            "zh": "穿过中世纪的米歇尔门，就到了这家人气斯洛伐克老酒馆，11 个包厢各以一段斯洛伐克历史为主题。点国菜羊奶酪土豆面疙瘩（Bryndzové halušky，配脆培根），配一份新鲜牛奶农家奶酪（Čerstvý kravský syr，酒馆的乳制品来自自家农场），再来一小杯自酿生啤 Kláštorný ležiak 11°。"
           },
           "mustOrder": [
             {
@@ -457,8 +457,8 @@
             "zh": "官网：周二 9:00–24:00"
           },
           "notes": {
-            "en": "World's 50 Best Bars honoree inside the historic Radisson Blu Carlton. Enjoy ~45 minutes in the emerald salon; order the signature Lux cocktail served beneath a miniature bonsai (or Lantern of Infinity as a second drink).",
-            "zh": "入选世界 50 佳酒吧的百年酒店传奇酒吧，装潢如祖母绿秘密花园。从容小酌 45 分钟，必点搭配微型盆景端上的招牌调酒 Lux（时间充裕可加点 Lantern of Infinity）。"
+            "en": "World's 50 Best Bars honoree inside the historic Radisson Blu Carlton. Relax in the emerald salon; order the signature Lux cocktail served beneath a miniature bonsai (or Lantern of Infinity as a second drink).",
+            "zh": "入选世界 50 佳酒吧的百年酒店传奇酒吧，装潢如祖母绿秘密花园。从容小酌，必点搭配微型盆景端上的招牌调酒 Lux（时间充裕可加点 Lantern of Infinity）。"
           },
           "mustSee": [
             {
@@ -495,12 +495,12 @@
             }
           ],
           "mustOrderNote": {
-            "en": "Lux is the bar's signature – a gin take on the Pornstar Martini served under a bonsai and halo lamp; Lantern of Infinity arrives in a glowing lantern inside a mirrored tesseract. Both are named in the 50 Best write-up (The Essence of Design menu). ~45 min: Lux first; Lantern of Infinity as a second drink if time. Sources: the50.com (World's 50 Best Bars 2026 #34, Europe #8), Drinks International 'Menu of the month'.",
-            "zh": "Lux 是招牌——金酒版的 Pornstar Martini，盆景加光环灯上桌；无限之灯装在发光灯笼里、放在镜面四维立方体中。两款都在 50 Best 介绍里点名（The Essence of Design 酒单）。约 45 分钟：先点 Lux，时间够再来一杯无限之灯。来源：the50.com（2026 全球 50 佳第 34、欧洲第 8）、Drinks International「本月酒单」。"
+            "en": "Lux is the bar's signature – a gin take on the Pornstar Martini served under a bonsai and halo lamp; Lantern of Infinity arrives in a glowing lantern inside a mirrored tesseract. Both are named in the 50 Best write-up (The Essence of Design menu). Lux first; Lantern of Infinity as a second drink if time. Sources: the50.com (World's 50 Best Bars 2026 #34, Europe #8), Drinks International 'Menu of the month'.",
+            "zh": "Lux 是招牌——金酒版的 Pornstar Martini，盆景加光环灯上桌；无限之灯装在发光灯笼里、放在镜面四维立方体中。两款都在 50 Best 介绍里点名（The Essence of Design 酒单）。先点 Lux，时间够再来一杯无限之灯。来源：the50.com（2026 全球 50 佳第 34、欧洲第 8）、Drinks International「本月酒单」。"
           },
           "ticket": {
-            "en": "Leave by 5:35 PM for the 5:50 PM train",
-            "zh": "17:35 前离开，赶 17:50 的火车"
+            "en": "Return train: 7:50 PM REX 8 to Vienna",
+            "zh": "返程：19:50 的 REX 8 回维也纳"
           },
           "booked": true,
           "transit": {
@@ -515,8 +515,8 @@
                 "from": "Radisson Blu Carlton",
                 "to": "Bratislava hlavná stanica",
                 "note": {
-                  "en": "Fastest transfer to the station for the 5:50 PM REX 8; go straight to the platform.",
-                  "zh": "去车站最快的方式，赶 17:50 的 REX 8；到站后直接去月台。"
+                  "en": "Fastest transfer to the station for the 7:50 PM REX 8.",
+                  "zh": "去车站最快的方式，赶 19:50 的 REX 8。"
                 }
               }
             ]
@@ -531,21 +531,21 @@
           },
           "lat": 48.158799,
           "lng": 17.106022,
-          "arrive": "~5:43 PM",
-          "leave": "5:50 PM",
+          "arrive": "~7:40 PM",
+          "leave": "7:50 PM",
           "website": null,
           "nativeName": "Bratislava hlavná stanica",
           "placeId": "BA_HLST",
           "notes": {
-            "en": "Board ÖBB REX 8 back to Wien Hauptbahnhof (arrives 6:46 PM, 56 min direct). Your ÖBB Bratislava-Ticket covers the return journey.",
-            "zh": "搭乘奥铁 REX 8 返回维也纳中央车站（56 分钟直达，18:46 抵达）。使用同一张 ÖBB Bratislava-Ticket 即可乘车。"
+            "en": "Board ÖBB REX 8 back to Wien Hauptbahnhof (arrives 8:46 PM, 56 min direct). Your ÖBB Bratislava-Ticket covers the return journey.",
+            "zh": "搭乘奥铁 REX 8 返回维也纳中央车站（56 分钟直达，20:46 抵达）。使用同一张 ÖBB Bratislava-Ticket 即可乘车。"
           }
         }
       ],
       "notes": [
         {
-          "en": "Day trip from Vienna — see the Vienna Dec 29 guide for the morning sights and the evening dinner.",
-          "zh": "维也纳出发半日游，上午行程与晚间晚餐详见维也纳 12 月 29 日指南。"
+          "en": "Day trip from Vienna — see the Vienna Dec 29 guide for the morning sights and Votivkirche at night.",
+          "zh": "维也纳出发半日游，上午行程与感恩教堂夜景详见维也纳 12 月 29 日指南。"
         },
         {
           "en": "Taking a 6-minute Bolt uphill from the station to the castle and walking downhill through Old Town eliminates backtracking and guarantees daylight views.",
@@ -559,15 +559,15 @@
           "line": "REX 8",
           "from": "Bratislava hlavná stanica",
           "to": "Wien Hauptbahnhof",
-          "depart": "5:50 PM",
-          "arrive": "6:46 PM",
+          "depart": "7:50 PM",
+          "arrive": "8:46 PM",
           "ticket": {
             "en": "ÖBB Bratislava-Ticket: covers the return train plus city trams and buses that day.",
             "zh": "ÖBB Bratislava-Ticket：含当日往返火车以及布拉迪斯拉发市内电车和公交。"
           },
           "note": {
-            "en": "Return train: 8-min Bolt from Mirror Bar at 5:35 PM → arrives Wien Hbf 6:46 PM → U1 to Figlmüller by ~7:15 PM for the 7:30 PM table.",
-            "zh": "返程班次：17:35 从 Mirror Bar 叫 Bolt 8 分钟抵站 → 18:46 抵维也纳中央车站 → 乘 U1 约 19:15 抵达 Figlmüller 赶 19:30 晚餐。"
+            "en": "Return train: REX 8 at 7:50 PM → arrives Wien Hbf 8:46 PM → U1 to Karlsplatz, then U2 to Schottentor → Votivkirche ~9:10 PM.",
+            "zh": "返程班次：19:50 乘 REX 8 → 20:46 抵维也纳中央车站 → 乘 U1 至 Karlsplatz，换乘 U2 至 Schottentor → 约 21:10 抵达感恩教堂。"
           }
         },
         {
@@ -576,15 +576,15 @@
           "line": "REX 6",
           "from": "Bratislava-Petržalka",
           "to": "Wien Hauptbahnhof",
-          "depart": "6:16 PM",
-          "arrive": "7:15 PM",
+          "depart": "8:16 PM",
+          "arrive": "9:15 PM",
           "ticket": {
             "en": "ÖBB Bratislava-Ticket: covers the return train plus city trams and buses that day.",
             "zh": "ÖBB Bratislava-Ticket：含当日往返火车以及布拉迪斯拉发市内电车和公交。"
           },
           "note": {
-            "en": "Backup: 10-min Bolt or bus 91/93 to Petržalka station → arrives Wien Hbf 7:15 PM (arrive at Figlmüller ~7:38 PM; notify the restaurant if running a few minutes late).",
-            "zh": "备选班次：打车约 10 分钟或乘 91/93 路公交至 Petržalka 站 → 19:15 抵维也纳中央车站（约 19:38 抵 Figlmüller，若稍晚请提前致电告知）。"
+            "en": "Later train: 10-min Bolt or bus 91/93 to Petržalka station → arrives Wien Hbf 9:15 PM.",
+            "zh": "较晚班次：打车约 10 分钟或乘 91/93 路公交至 Petržalka 站 → 21:15 抵维也纳中央车站。"
           }
         },
         {
@@ -593,15 +593,15 @@
           "line": "REX 8",
           "from": "Bratislava hlavná stanica",
           "to": "Wien Hauptbahnhof",
-          "depart": "6:50 PM",
-          "arrive": "7:46 PM",
+          "depart": "8:50 PM",
+          "arrive": "9:46 PM",
           "ticket": {
             "en": "ÖBB Bratislava-Ticket: covers the return train plus city trams and buses that day.",
             "zh": "ÖBB Bratislava-Ticket：含当日往返火车以及布拉迪斯拉发市内电车和公交。"
           },
           "note": {
-            "en": "Fallback if both earlier trains are missed: arrives Wien Hbf 7:46 PM (call Figlmüller ahead; kitchen serves until 9:30 PM). Hourly trains continue later into the evening.",
-            "zh": "兜底班次（若错过前两班）：19:46 抵维也纳中央车站（需提前致电 Figlmüller 留座，厨房营业至 21:30）。之后每小时仍有车次。"
+            "en": "Later direct train: arrives Wien Hbf 9:46 PM. Further trains run later into the evening.",
+            "zh": "较晚的直达班次：21:46 抵维也纳中央车站。之后晚上还有火车。"
           }
         }
       ],
@@ -643,7 +643,7 @@
             "line": "REX 8",
             "depart": "17:50",
             "arrive": "18:46",
-            "mark": "planned",
+            "mark": "",
             "gap": false
           },
           {
@@ -657,7 +657,7 @@
             "line": "REX 8",
             "depart": "19:50",
             "arrive": "20:46",
-            "mark": "",
+            "mark": "planned",
             "gap": false
           },
           {
@@ -720,7 +720,7 @@
             "line": "REX 6",
             "depart": "18:16",
             "arrive": "19:15",
-            "mark": "backup",
+            "mark": "",
             "gap": false
           },
           {
@@ -734,7 +734,7 @@
             "line": "REX 6",
             "depart": "20:16",
             "arrive": "21:15",
-            "mark": "",
+            "mark": "backup",
             "gap": false
           },
           {

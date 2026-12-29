@@ -303,10 +303,10 @@
       "detail": "Hampton by Hilton Vienna Messe renders Confirmed"
     },
     {
-      "id": "3bc5bec4faca7ebf",
+      "id": "e2c803bfc72ee2db",
       "rule": "confirmed-tag",
       "file": "vienna.json",
-      "path": "$.days[2].stops[10].status",
+      "path": "$.days[2].stops[9].status",
       "detail": "Votivkirche Night Lights renders Confirmed"
     },
     {
@@ -317,18 +317,11 @@
       "detail": "Imperial Crypt (Kaisergruft) renders Confirmed"
     },
     {
-      "id": "8dcdbb0eb13c7afe",
+      "id": "0936a682de6a6217",
       "rule": "confirmed-tag",
       "file": "vienna.json",
-      "path": "$.days[2].stops[5].status",
+      "path": "$.days[2].stops[4].status",
       "detail": "St. Charles Church (Karlskirche) – Exterior renders Confirmed"
-    },
-    {
-      "id": "e2c803bfc72ee2db",
-      "rule": "confirmed-tag",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[9].status",
-      "detail": "Figlmüller Bäckerstraße renders Confirmed"
     },
     {
       "id": "30f5d41f07c1e4ad",
@@ -366,20 +359,6 @@
       "detail": "address-style maps query. Café Diglas Wollzeile Wollzeile 10, 1010 Wien"
     },
     {
-      "id": "443a5cb929aaf8eb",
-      "rule": "map-query",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[9].backups[0].googleMaps",
-      "detail": "address-style maps query. Meissl & Schadn Schubertring 10–12, 1010 Wien"
-    },
-    {
-      "id": "7f193916d416c5e2",
-      "rule": "map-query",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[9].backups[1].googleMaps",
-      "detail": "address-style maps query. Zum Weißen Rauchfangkehrer Weihburggasse 4, 1010 Wien"
-    },
-    {
       "id": "bd8546eb5af35c9c",
       "rule": "map-query",
       "file": "vienna.json",
@@ -406,20 +385,6 @@
       "file": "vienna.json",
       "path": "$.days[1].stops[3].backups[1].hoursZh",
       "detail": "hours are Chinese only. 官网：周一至周三 8–22"
-    },
-    {
-      "id": "127565bf3dd90d07",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[9].backups[0].hoursZh",
-      "detail": "hours are Chinese only. 每天 12–23:30，厨房到 22:00"
-    },
-    {
-      "id": "fdc716d5be06e951",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[9].backups[1].hoursZh",
-      "detail": "hours are Chinese only. 官网：每天 12–24，只有 Dec 24–26 休息"
     },
     {
       "id": "1bf80e27067cf890",
