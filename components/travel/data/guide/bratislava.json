@@ -26,8 +26,8 @@
       "date": "2026-12-29",
       "weekday": "Tue",
       "title": {
-        "en": "Tuesday · Arrive 2:10 PM (REX 8) → Bolt to Bratislava Castle → St. Martin's Cathedral → Michael's Gate & Slovak Pub → Main Square Christmas Market → Mirror Bar (4:30 PM) → 5:50 PM REX 8 to Vienna",
-        "zh": "周二 · 14:10 抵站（REX 8）→ Bolt 直冲布拉迪斯拉发城堡 → 圣马丁大教堂 → 米歇尔门与 Slovak Pub 轻食 → 主广场圣诞市集 → Mirror Bar（16:30）→ 17:50 乘 REX 8 返回维也纳"
+        "en": "Tuesday · Arrive 2:10 PM (REX 8) → Bolt to Bratislava Castle → St. Martin's Cathedral → Michael's Gate & Slovak Pub → Main Square Christmas Market → Mirror Bar (4:50 PM) → 5:50 PM REX 8 to Vienna",
+        "zh": "周二 · 14:10 抵站（REX 8）→ Bolt 直冲布拉迪斯拉发城堡 → 圣马丁大教堂 → 米歇尔门与 Slovak Pub 轻食 → 主广场圣诞市集 → Mirror Bar（16:50）→ 17:50 乘 REX 8 返回维也纳"
       },
       "inbound": {
         "segments": [
@@ -100,7 +100,7 @@
           "lat": 48.142587,
           "lng": 17.100469,
           "arrive": "2:18 PM",
-          "leave": "2:55 PM",
+          "leave": "~2:52 PM",
           "website": "https://visitbratislava.sk/bratislavsky-hrad-navsteva/",
           "nativeName": "Bratislavský hrad",
           "placeId": "BRATISLAVA_HRAD",
@@ -161,8 +161,8 @@
           },
           "lat": 48.141977,
           "lng": 17.104885,
-          "arrive": "3:03 PM",
-          "leave": "3:18 PM",
+          "arrive": "~3:00 PM",
+          "leave": "~3:28 PM",
           "website": null,
           "nativeName": "Dóm svätého Martina",
           "placeId": "DOM_MARTINA",
@@ -206,10 +206,14 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "10 min",
+                "duration": "16 min",
                 "from": "St. Martin's Cathedral (via Michael's Gate)",
                 "to": "Slovak Pub (Obchodná 62)",
-                "distanceM": 760
+                "distanceM": 760,
+                "note": {
+                  "en": "A leisurely walk through the Old Town, passing under Michael's Gate.",
+                  "zh": "悠闲步行穿过老城，途经米歇尔门。"
+                }
               }
             ]
           }
@@ -223,8 +227,8 @@
           },
           "lat": 48.148335,
           "lng": 17.11241,
-          "arrive": "3:28 PM",
-          "leave": "4:02 PM",
+          "arrive": "~3:44 PM",
+          "leave": "~4:22 PM",
           "website": "https://www.slovakpub.sk/",
           "placeId": "SLOVAKPUB",
           "hours": {
@@ -387,8 +391,8 @@
           },
           "lat": 48.143465,
           "lng": 17.108242,
-          "arrive": "4:10 PM",
-          "leave": "4:24 PM",
+          "arrive": "~4:30 PM",
+          "leave": "~4:46 PM",
           "website": "https://bratislavskevianoce.sk/",
           "nativeName": "Hlavné námestie (Vianočné trhy)",
           "placeId": "HLAVNE_NAM",
@@ -443,11 +447,8 @@
           },
           "lat": 48.141212,
           "lng": 17.108581,
-          "arrive": {
-            "en": "4:28 PM (booked 4:30 PM)",
-            "zh": "16:28 抵达（已订 16:30）"
-          },
-          "leave": "5:15 PM",
+          "arrive": "4:50 PM",
+          "leave": "~5:35 PM",
           "website": "https://www.mirrorbarcarlton.com/",
           "nativeName": "Mirror Bar",
           "placeId": "MIRROR_BAR",
@@ -498,8 +499,8 @@
             "zh": "Lux 是招牌——金酒版的 Pornstar Martini，盆景加光环灯上桌；无限之灯装在发光灯笼里、放在镜面四维立方体中。两款都在 50 Best 介绍里点名（The Essence of Design 酒单）。约 45 分钟：先点 Lux，时间够再来一杯无限之灯。来源：the50.com（2026 全球 50 佳第 34、欧洲第 8）、Drinks International「本月酒单」。"
           },
           "ticket": {
-            "en": "4:30 PM table (leave ~5:14 PM)",
-            "zh": "已订好——4:30 的位子（约 5:14 离开）"
+            "en": "Leave by 5:35 PM for the 5:50 PM train",
+            "zh": "17:35 前离开，赶 17:50 的火车"
           },
           "booked": true,
           "transit": {
@@ -514,8 +515,8 @@
                 "from": "Radisson Blu Carlton",
                 "to": "Bratislava hlavná stanica",
                 "note": {
-                  "en": "Fastest transfer with a 25-minute buffer before the 5:50 PM REX 8 train; tram 1 from Jesenského (~17 min) is the public transit backup",
-                  "zh": "最稳妥快捷，为 17:50 的 REX 8 火车留足 25 分钟缓冲；公共交通备选为 Jesenského 乘 1 路电车（约 17 分钟）"
+                  "en": "Fastest transfer to the station for the 5:50 PM REX 8; go straight to the platform.",
+                  "zh": "去车站最快的方式，赶 17:50 的 REX 8；到站后直接去月台。"
                 }
               }
             ]
@@ -530,7 +531,7 @@
           },
           "lat": 48.158799,
           "lng": 17.106022,
-          "arrive": "~5:25 PM",
+          "arrive": "~5:43 PM",
           "leave": "5:50 PM",
           "website": null,
           "nativeName": "Bratislava hlavná stanica",
@@ -565,8 +566,8 @@
             "zh": "ÖBB Bratislava-Ticket：含当日往返火车以及布拉迪斯拉发市内电车和公交。"
           },
           "note": {
-            "en": "Planned return: 8-min Bolt from Mirror Bar at 5:15 PM → arrives Wien Hbf 6:46 PM → U1 to Figlmüller by ~7:15 PM for the 7:30 PM table.",
-            "zh": "计划班次：17:15 从 Mirror Bar 叫 Bolt 8 分钟抵站 → 18:46 抵维也纳中央车站 → 乘 U1 约 19:15 抵达 Figlmüller 赶 19:30 晚餐。"
+            "en": "Return train: 8-min Bolt from Mirror Bar at 5:35 PM → arrives Wien Hbf 6:46 PM → U1 to Figlmüller by ~7:15 PM for the 7:30 PM table.",
+            "zh": "返程班次：17:35 从 Mirror Bar 叫 Bolt 8 分钟抵站 → 18:46 抵维也纳中央车站 → 乘 U1 约 19:15 抵达 Figlmüller 赶 19:30 晚餐。"
           }
         },
         {
