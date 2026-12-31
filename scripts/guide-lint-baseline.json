@@ -450,45 +450,45 @@
       "detail": "Grand-Place renders Confirmed"
     },
     {
-      "id": "0d21ce906672ee2d",
+      "id": "4cab871a6f0b5590",
       "rule": "confirmed-tag",
       "file": "brussels.json",
-      "path": "$.days[1].stops[12].status",
+      "path": "$.days[1].stops[11].status",
       "detail": "Palace of Justice & Marolles lift renders Confirmed"
     },
     {
-      "id": "c35efe003038be57",
+      "id": "8bc42ad859111c69",
       "rule": "confirmed-tag",
       "file": "brussels.json",
-      "path": "$.days[1].stops[14].status",
+      "path": "$.days[1].stops[13].status",
       "detail": "La Taverne du Passage renders Confirmed"
+    },
+    {
+      "id": "53f96062ec1e795d",
+      "rule": "confirmed-tag",
+      "file": "brussels.json",
+      "path": "$.days[1].stops[15].status",
+      "detail": "Grand-Place by night (NYE) renders Confirmed"
     },
     {
       "id": "b5d27dfffe7960e8",
       "rule": "confirmed-tag",
       "file": "brussels.json",
       "path": "$.days[1].stops[16].status",
-      "detail": "Grand-Place by night (NYE) renders Confirmed"
+      "detail": "Mont des Arts terrace by night renders Confirmed"
     },
     {
       "id": "de9db65952d02de1",
       "rule": "confirmed-tag",
       "file": "brussels.json",
       "path": "$.days[1].stops[17].status",
-      "detail": "Mont des Arts terrace by night renders Confirmed"
+      "detail": "Atomium (NYE fireworks) renders Confirmed"
     },
     {
       "id": "c89a780e7bc021dc",
       "rule": "confirmed-tag",
       "file": "brussels.json",
       "path": "$.days[1].stops[18].status",
-      "detail": "Atomium (NYE fireworks) renders Confirmed"
-    },
-    {
-      "id": "f0eb04124f4dd93e",
-      "rule": "confirmed-tag",
-      "file": "brussels.json",
-      "path": "$.days[1].stops[19].status",
       "detail": "Hilton Brussels Grand Place renders Confirmed"
     },
     {
@@ -737,17 +737,17 @@
       "detail": "address-style maps query. À la Mort Subite Rue Montagne-aux-Herbes-Potagères 7, 1000 Bruxelles"
     },
     {
-      "id": "59e902cc61780975",
+      "id": "3e94d0095f7e5e78",
       "rule": "map-query",
       "file": "brussels.json",
-      "path": "$.days[1].stops[14].backups[0].googleMaps",
+      "path": "$.days[1].stops[13].backups[0].googleMaps",
       "detail": "address-style maps query. 't Kelderke Grand-Place 15, 1000 Bruxelles"
     },
     {
-      "id": "98ec854e6ab56456",
+      "id": "c094f5dd8be56547",
       "rule": "map-query",
       "file": "brussels.json",
-      "path": "$.days[1].stops[14].backups[1].googleMaps",
+      "path": "$.days[1].stops[13].backups[1].googleMaps",
       "detail": "address-style maps query. In 't Spinnekopke Place du Jardin aux Fleurs 1, 1000 Bruxelles"
     },
     {
@@ -1199,59 +1199,52 @@
       "detail": "note is one string; give it en and zh. Rue de l'Étuve → Rue du Lombard → Rue de la Madeleine"
     },
     {
-      "id": "359f423ab22009f3",
+      "id": "1d6d935525a55428",
       "rule": "missing-lang",
       "file": "brussels.json",
-      "path": "$.days[1].stops[11].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. foot routing (OSRM foot profile, routing.openstreetmap.de) + OSM street names – Rue des Brigittines → Rue des Visitandines → Rue du Miroi..."
-    },
-    {
-      "id": "712595ff4755ab1f",
-      "rule": "missing-lang",
-      "file": "brussels.json",
-      "path": "$.days[1].stops[12].transit.alternative[0].note",
+      "path": "$.days[1].stops[11].transit.alternative[0].note",
       "detail": "note is one string; give it en and zh. only if it's raining hard"
     },
     {
-      "id": "4d49455576579984",
+      "id": "2523620bdf0b4419",
       "rule": "missing-lang",
       "file": "brussels.json",
-      "path": "$.days[1].stops[12].transit.segments[1].note",
+      "path": "$.days[1].stops[11].transit.segments[1].note",
       "detail": "note is one string; give it en and zh. foot routing (OSRM foot profile, routing.openstreetmap.de) + OSM street names – Rue Haute → Place de la Chapelle → Rue de l'Étuve (Mannek..."
     },
     {
-      "id": "ba9e195456127af1",
+      "id": "7066f6875382186b",
       "rule": "missing-lang",
       "file": "brussels.json",
-      "path": "$.days[1].stops[13].transit.segments[0].note",
+      "path": "$.days[1].stops[12].transit.segments[0].note",
       "detail": "note is one string; give it en and zh. foot routing (OSRM foot profile) + OSM street names"
     },
     {
-      "id": "b7214eb3010cdc95",
+      "id": "d0439689e7e370d6",
       "rule": "missing-lang",
       "file": "brussels.json",
-      "path": "$.days[1].stops[14].backups[0].hoursZh",
+      "path": "$.days[1].stops[13].backups[0].hoursZh",
       "detail": "hours are Chinese only. 官网：每天 12–22（周五至周日到 22:15），跨年夜没另外公布"
     },
     {
-      "id": "71f990bef56e1cb6",
+      "id": "d081cfc17ef738a8",
       "rule": "missing-lang",
       "file": "brussels.json",
-      "path": "$.days[1].stops[14].backups[1].hoursZh",
+      "path": "$.days[1].stops[13].backups[1].hoursZh",
       "detail": "hours are Chinese only. 官网：周四 12–14:30 + 18–21:30（跨年夜没另外公布）"
     },
     {
-      "id": "335dc3a0cd3782e7",
+      "id": "27e81d879838b8ee",
       "rule": "missing-lang",
       "file": "brussels.json",
-      "path": "$.days[1].stops[15].mustSee[2].gloss",
+      "path": "$.days[1].stops[14].mustSee[2].gloss",
       "detail": "missing zh: Manneken Pis"
     },
     {
-      "id": "a84e3c87af6d76a5",
+      "id": "e181c54ee474ca7e",
       "rule": "missing-lang",
       "file": "brussels.json",
-      "path": "$.days[1].stops[15].mustSee[3].gloss",
+      "path": "$.days[1].stops[14].mustSee[3].gloss",
       "detail": "missing zh: Jeanneke Pis"
     },
     {

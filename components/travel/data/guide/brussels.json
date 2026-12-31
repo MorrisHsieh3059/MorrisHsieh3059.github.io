@@ -1263,89 +1263,16 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "4 min",
+                "duration": "12 min",
                 "from": "Pierre Marcolini (Rue des Minimes 1)",
-                "to": "Notre-Dame de la Chapelle",
-                "distanceM": 254
+                "to": "Palace of Justice & Marolles lift",
+                "distanceM": 731
               }
             ]
           },
           "hours": {
             "en": "Dec 31: 9:00–17:00",
             "zh": "12月31日：9:00–17:00"
-          }
-        },
-        {
-          "type": "sight",
-          "status": "tentative",
-          "name": {
-            "en": "Notre-Dame de la Chapelle (Bruegel's grave)",
-            "zh": "小教堂圣母院（布鲁盖尔墓）"
-          },
-          "lat": 50.84106,
-          "lng": 4.35098,
-          "arrive": "3:45 PM",
-          "leave": "3:55 PM",
-          "website": "https://www.visit.brussels/fr/visiteurs/venue-details.Eglise-Notre-Dame-de-la-Chapelle.479",
-          "nativeName": "Église Notre-Dame de la Chapelle",
-          "placeId": "CHAPELLE",
-          "hours": {
-            "en": "Tue–Sat 10:00–16:00 (Flemish Masters in Situ / Google); Dec 31 hours not published – if closed, see the Bruegel statue on the square outside",
-            "zh": "周二至周六 10:00–16:00（来源：Flemish Masters in Situ／谷歌）；12月31日开放时间未公布——如果关门，可看外面广场上的布鲁盖尔雕像"
-          },
-          "notes": {
-            "en": "Pieter Bruegel the Elder's memorial (4th side chapel on the right; Rubens copy above it) – closes the Bruegel theme from the museum; Bruegel married and was buried here",
-            "zh": "老彼得·布鲁盖尔纪念碑（右侧第四个侧礼拜堂，上方挂有鲁本斯画作的复制品），为博物馆中的布鲁盖尔主题画上句点；布鲁盖尔在这里结婚并安葬于此"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Bruegel memorial",
-                "zh": "布鲁盖尔纪念碑"
-              }
-            },
-            {
-              "text": {
-                "en": "Baroque pulpit (1721)",
-                "zh": "巴洛克讲坛（1721）"
-              }
-            }
-          ],
-          "ticket": {
-            "en": "Free – no ticket needed",
-            "zh": "免费，无需门票"
-          },
-          "transit": {
-            "segments": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "10 min",
-                "from": "Notre-Dame de la Chapelle",
-                "to": "Place Breughel (Marolles lift, bottom)",
-                "distanceM": 626,
-                "note": {
-                  "en": "Rue des Brigittines → Rue des Visitandines → Rue du Miroir → Rue Haute",
-                  "zh": "路线：Rue des Brigittines → Rue des Visitandines → Rue du Miroir → Rue Haute"
-                }
-              },
-              {
-                "mode": "lift",
-                "label": {
-                  "en": "Lift",
-                  "zh": "电梯"
-                },
-                "duration": "1 min",
-                "line": "Ascenseur des Marolles (free)",
-                "direction": "up",
-                "from": "Place Breughel (Marolles)",
-                "to": "Place Poelaert",
-                "frequency": "continuous"
-              }
-            ]
           }
         },
         {
@@ -2013,8 +1940,8 @@
           "zh": "12 月 31 日大广场没有灯光秀（其他冬季奇遇夜才有）。"
         },
         {
-          "en": "On Dec 31 the Royal Museums of Fine Arts (Magritte + Old Masters) close at 3 PM, and Notre-Dame de la Chapelle (Bruegel's grave) closes at 4 PM.",
-          "zh": "12 月 31 日比利时皇家美术馆（马格利特博物馆 + 古代大师博物馆）15:00 闭馆，小教堂圣母院（布鲁盖尔墓）16:00 关门。"
+          "en": "On Dec 31 the Royal Museums of Fine Arts (Magritte + Old Masters) close at 3 PM.",
+          "zh": "12 月 31 日比利时皇家美术馆（马格利特博物馆 + 古代大师博物馆）15:00 闭馆。"
         },
         {
           "en": "Boulevard de Waterloo (Hermès, Gucci, Loro Piana, Brunello Cucinelli) is only a backup if a size was sold out in Vienna – Dec 31 is fully planned, so do not count on it.",
