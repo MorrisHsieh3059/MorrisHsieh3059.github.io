@@ -464,31 +464,31 @@
       "detail": "La Taverne du Passage renders Confirmed"
     },
     {
-      "id": "53f96062ec1e795d",
-      "rule": "confirmed-tag",
-      "file": "brussels.json",
-      "path": "$.days[1].stops[15].status",
-      "detail": "Grand-Place by night (NYE) renders Confirmed"
-    },
-    {
       "id": "b5d27dfffe7960e8",
       "rule": "confirmed-tag",
       "file": "brussels.json",
       "path": "$.days[1].stops[16].status",
-      "detail": "Mont des Arts terrace by night renders Confirmed"
+      "detail": "Grand-Place by night (NYE) renders Confirmed"
     },
     {
       "id": "de9db65952d02de1",
       "rule": "confirmed-tag",
       "file": "brussels.json",
       "path": "$.days[1].stops[17].status",
-      "detail": "Atomium (NYE fireworks) renders Confirmed"
+      "detail": "Mont des Arts terrace by night renders Confirmed"
     },
     {
       "id": "c89a780e7bc021dc",
       "rule": "confirmed-tag",
       "file": "brussels.json",
       "path": "$.days[1].stops[18].status",
+      "detail": "Atomium (NYE fireworks) renders Confirmed"
+    },
+    {
+      "id": "f0eb04124f4dd93e",
+      "rule": "confirmed-tag",
+      "file": "brussels.json",
+      "path": "$.days[1].stops[19].status",
       "detail": "Hilton Brussels Grand Place renders Confirmed"
     },
     {

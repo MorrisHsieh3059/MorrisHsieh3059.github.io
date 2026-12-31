@@ -883,14 +883,20 @@
           "website": "https://lapizzaebella.be/en",
           "placeId": "LAPIZZAEBELLA",
           "notes": {
-            "en": "Lunch at Rue Lebeau 75, Sablon. Ranked #29 in 50 Top Pizza Europa 2026.",
-            "zh": "午餐，地址：萨布隆勒博街75号（Rue Lebeau 75）。在2026年“50 Top Pizza Europa”欧洲比萨榜上位列第29名。"
+            "en": "Lunch in Sablon. Ranked #29 in 50 Top Pizza Europa 2026. Ordered the Tartufata pizza and tiramisu.",
+            "zh": "在萨布隆吃午餐。在2026年“50 Top Pizza Europa”欧洲比萨榜上位列第29名。点了Tartufata松露比萨和提拉米苏。"
           },
           "mustOrder": [
             {
               "text": {
-                "en": "Five-cheese pizza",
-                "zh": "五种奶酪比萨"
+                "en": "Tartufata truffle pizza",
+                "zh": "Tartufata 松露比萨"
+              }
+            },
+            {
+              "text": {
+                "en": "Tiramisu",
+                "zh": "提拉米苏"
               }
             }
           ],
@@ -922,7 +928,7 @@
           "type": "sight",
           "status": "confirmed",
           "name": {
-            "en": "Magritte Museum + Old Masters Museum (Royal Museums of Fine Arts)",
+            "en": "Old Masters Museum + Magritte Museum (Royal Museums of Fine Arts)",
             "zh": "比利时皇家美术馆"
           },
           "lat": 50.84238,
@@ -933,39 +939,69 @@
           },
           "leave": "3:00 PM",
           "website": "https://fine-arts-museum.be/en",
-          "nativeName": "Musée Magritte Museum + Musée Old Masters Museum",
+          "nativeName": "Musée Old Masters Museum + Musée Magritte Museum",
           "placeId": "FINE_ARTS",
           "hours": {
             "en": "Dec 31: closes at 3 PM. Regular hours: Tuesday–Friday 10:00–17:00",
             "zh": "12月31日：15:00闭馆。平时开放时间：周二至周五 10:00–17:00"
           },
           "notes": {
-            "en": "Combo ticket, 1:30–3:00 PM: Magritte Museum first (~50 min, 1:30–2:20: The Empire of Light, The Treachery of Images series, Le Retour, the bowler-hat rooms), then the internal passage to the Old Masters Museum for highlights (~40 min, 2:20–3:00): Bruegel's Landscape with the Fall of Icarus and The Census at Bethlehem, Bosch's Temptation of St Anthony triptych, Rogier van der Weyden portraits, the Rubens room, David's Death of Marat.",
-            "zh": "联票，13:30–15:00：先看马格利特博物馆（约50分钟，13:30–14:20：《光之帝国》、《图像的背叛》系列、《回归》、礼帽主题展厅），再走馆内通道到古代大师博物馆看重点作品（约40分钟，14:20–15:00）：布鲁盖尔《伊卡洛斯坠落的风景》和《伯利恒户口调查》、博斯《圣安东尼的诱惑》三联画、罗吉尔·范德魏登肖像画、鲁本斯展厅、大卫《马拉之死》。"
+            "en": "A combined visit to the Old Masters Museum and the Magritte Museum.",
+            "zh": "参观古代大师博物馆和马格利特博物馆。"
           },
           "mustSee": [
             {
               "text": {
-                "en": "Magritte: The Empire of Light",
-                "zh": "马格利特《光之帝国》"
+                "en": "Old Masters, Room 68 — Pieter Bruegel the Elder: The Fall of the Rebel Angels",
+                "zh": "古代大师博物馆68号厅 — 老彼得·布鲁盖尔《叛逆天使的堕落》"
               }
             },
             {
               "text": {
-                "en": "Bruegel: Landscape with the Fall of Icarus",
-                "zh": "布鲁盖尔《伊卡洛斯坠落的风景》"
+                "en": "Old Masters, Room 68 — Pieter Bruegel the Elder: The Census at Bethlehem",
+                "zh": "古代大师博物馆68号厅 — 老彼得·布鲁盖尔《伯利恒户口调查》"
               }
             },
             {
               "text": {
-                "en": "Bruegel: The Census at Bethlehem",
-                "zh": "布鲁盖尔《伯利恒户口调查》"
+                "en": "Old Masters, Room 69 — Hieronymus Bosch: Calvary with a Donor",
+                "zh": "古代大师博物馆69号厅 — 耶罗尼米斯·博斯《各各他与捐赠者》"
               }
             },
             {
               "text": {
-                "en": "David: The Death of Marat",
-                "zh": "大卫《马拉之死》"
+                "en": "Old Masters, Room 70 — Rogier van der Weyden: Pietà",
+                "zh": "古代大师博物馆70号厅 — 罗吉尔·范德魏登《圣母哀悼基督》"
+              }
+            },
+            {
+              "text": {
+                "en": "Old Masters, Room 55 — Jacques-Louis David: The Death of Marat",
+                "zh": "古代大师博物馆55号厅 — 雅克-路易·大卫《马拉之死》"
+              }
+            },
+            {
+              "text": {
+                "en": "Old Masters, Rooms 53 and 60 — Peter Paul Rubens",
+                "zh": "古代大师博物馆53号厅和60号厅 — 彼得·保罗·鲁本斯"
+              }
+            },
+            {
+              "text": {
+                "en": "Magritte Museum — The Empire of Light",
+                "zh": "马格利特博物馆 — 《光之帝国》"
+              }
+            },
+            {
+              "text": {
+                "en": "Magritte Museum — The Domain of Arnheim",
+                "zh": "马格利特博物馆 — 《阿恩海姆领地》"
+              }
+            },
+            {
+              "text": {
+                "en": "Magritte Museum — Black Magic",
+                "zh": "马格利特博物馆 — 《黑魔法》"
               }
             }
           ],
@@ -994,35 +1030,35 @@
           "type": "sight",
           "status": "confirmed",
           "name": {
-            "en": "Place Royale, Royal Palace and Parc de Bruxelles (exterior)",
-            "zh": "王宫广场 + 王宫（外观）"
+            "en": "Royal Palace and Place Royale (exterior)",
+            "zh": "王宫 + 王宫广场（外观）"
           },
           "lat": 50.841928,
           "lng": 4.362272,
           "arrive": "3:00 PM",
           "leave": "3:07 PM",
           "website": "https://www.monarchie.be/en/heritage/royal-palace-brussels",
-          "nativeName": "Place Royale · Palais Royal · Parc de Bruxelles",
+          "nativeName": "Palais Royal · Place Royale",
           "placeId": "PLACE_ROYALE",
           "hours": {
             "en": "Outdoor (palace interior summer only)",
             "zh": "户外（王宫内部仅夏季开放）"
           },
           "notes": {
-            "en": "Out of the Magritte entrance straight onto Place Royale: Godfrey of Bouillon statue, Saint-Jacques-sur-Coudenberg, Royal Palace front across Rue Royale",
-            "zh": "从马格利特博物馆入口出来就是王宫广场：布永的戈弗雷雕像、库登贝格圣雅各教堂，以及皇家街对面的王宫正面"
+            "en": "Royal Palace exterior and the neoclassical Place Royale.",
+            "zh": "王宫外观和新古典主义风格的王宫广场。"
           },
           "mustSee": [
             {
               "text": {
-                "en": "Place Royale",
-                "zh": "王宫广场"
+                "en": "Royal Palace facade",
+                "zh": "王宫立面"
               }
             },
             {
               "text": {
-                "en": "Royal Palace facade",
-                "zh": "王宫立面"
+                "en": "Place Royale — bronze equestrian statue of Godfrey of Bouillon (Eugène Simonis, 1848)",
+                "zh": "王宫广场 — 布永的戈弗雷青铜骑马像（欧仁·西莫尼斯，1848年）"
               }
             }
           ],
@@ -1040,51 +1076,134 @@
                 },
                 "duration": "8 min",
                 "from": "Place Royale",
-                "to": "Petit Sablon / Notre-Dame du Sablon",
-                "distanceM": 582
+                "to": "Petit Sablon",
+                "distanceM": 655
               }
             ]
           }
         },
         {
           "type": "sight",
-          "status": "tentative",
           "name": {
-            "en": "Notre-Dame du Sablon & Grand Sablon",
-            "zh": "萨布隆圣母教堂"
+            "en": "Petit Sablon",
+            "zh": "小萨布隆花园"
           },
-          "lat": 50.840333,
-          "lng": 4.356199,
-          "arrive": "3:15 PM",
-          "leave": "3:28 PM",
-          "website": null,
-          "nativeName": "Église Notre-Dame du Sablon & Place du Grand Sablon",
-          "placeId": "SABLON",
+          "lat": 50.8396501,
+          "lng": 4.3568225,
+          "arrive": "Afternoon",
+          "leave": null,
+          "website": "https://gardens.brussels/fr/espaces-verts/square-du-petit-sablon",
+          "nativeName": "Square du Petit Sablon / Kleine Zavelsquare",
           "hours": {
-            "en": "Church hours; squares outdoor",
-            "zh": "教堂按开放时间，广场是露天的"
+            "en": "Oct 1–Mar 31: 9:30 AM–4:45 PM; last entry 15 min before closing",
+            "zh": "10月1日至3月31日：9:30–16:45；闭园前15分钟停止入园"
           },
           "notes": {
-            "en": "Petit Sablon garden (48 bronze guild statuettes) → Notre-Dame du Sablon (late-Gothic stained glass) → Grand Sablon chocolate windows, then Maison Dandoy and Pierre Marcolini nearby",
-            "zh": "小萨布隆花园（48尊青铜行会小雕像）→ 萨布隆圣母教堂（晚期哥特式彩绘玻璃）→ 大萨布隆巧克力店橱窗，然后去附近的 Maison Dandoy 和 Pierre Marcolini"
+            "en": "Neo-Renaissance garden designed by Henri Beyaert, opened in 1890, facing Notre-Dame du Sablon.",
+            "zh": "亨利·贝雅尔设计的新文艺复兴风格花园，1890年开放，正对萨布隆圣母教堂。"
           },
           "mustSee": [
             {
               "text": {
-                "en": "Petit Sablon garden",
-                "zh": "小萨布隆花园"
+                "en": "Fountain statue of the Counts of Egmont and Hoorn (Charles-Auguste Fraikin, 1864)",
+                "zh": "埃格蒙特伯爵与霍恩伯爵喷泉雕像（夏尔-奥古斯特·弗雷金，1864年）"
               }
             },
             {
               "text": {
-                "en": "Notre-Dame du Sablon",
-                "zh": "萨布隆圣母教堂"
+                "en": "48 statuettes of historic Brussels trades on the garden railing",
+                "zh": "花园围栏上的48尊布鲁塞尔旧时行业小雕像"
+              }
+            }
+          ],
+          "ticket": {
+            "en": "Free – no ticket needed",
+            "zh": "免费，无需门票"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "1–2 min",
+                "from": "Petit Sablon",
+                "to": "Notre-Dame du Sablon",
+                "distanceM": 107
+              }
+            ]
+          }
+        },
+        {
+          "type": "sight",
+          "name": {
+            "en": "Notre-Dame du Sablon",
+            "zh": "萨布隆圣母教堂"
+          },
+          "lat": 50.840333,
+          "lng": 4.356199,
+          "arrive": "Afternoon",
+          "leave": null,
+          "website": "https://en.fondsamiseglisesablon.be/",
+          "nativeName": "Église Notre-Dame du Sablon",
+          "placeId": "SABLON",
+          "hours": {
+            "en": "Daily 10:00–18:00; Saturday and Sunday 9:00–18:00",
+            "zh": "每天 10:00–18:00；周六和周日 9:00–18:00"
+          },
+          "notes": {
+            "en": "Late-Gothic church founded by the Brussels crossbowmen's guild.",
+            "zh": "由布鲁塞尔弩手行会创建的晚期哥特式教堂。"
+          },
+          "mustSee": [
+            {
+              "text": {
+                "en": "Choir stained-glass windows",
+                "zh": "唱诗区彩绘玻璃"
               }
             },
             {
               "text": {
-                "en": "Grand Sablon chocolatiers",
-                "zh": "大萨布隆巧克力店"
+                "en": "Choir murals of saints, with an inscription dated 1435",
+                "zh": "唱诗区圣人壁画，其中一幅题铭为1435年"
+              }
+            },
+            {
+              "text": {
+                "en": "Thurn und Taxis chapel of St Ursula — black marble interior and the marble St Ursula by Jérôme Duquesnoy the Younger",
+                "zh": "图恩和塔克西斯家族的圣乌苏拉礼拜堂 — 黑大理石内部与小耶罗姆·杜克斯诺伊的圣乌苏拉大理石像"
+              }
+            },
+            {
+              "text": {
+                "en": "St Ursula chapel — Gabriel de Grupello's angels of Life and Death",
+                "zh": "圣乌苏拉礼拜堂 — 加布里埃尔·德·格鲁佩洛的生命天使与死亡天使"
+              }
+            },
+            {
+              "text": {
+                "en": "St Ursula chapel — Jan van Delen's Charity, returned in 2023",
+                "zh": "圣乌苏拉礼拜堂 — 扬·范·德伦《慈爱》，2023年回归原处"
+              }
+            },
+            {
+              "text": {
+                "en": "Small museum in the former sacristy, next to the St Ursula chapel",
+                "zh": "圣乌苏拉礼拜堂旁，旧圣器室改建的小博物馆"
+              }
+            },
+            {
+              "text": {
+                "en": "South transept — twelve-lobed rose window and the 17th-century wooden boat with Beatrijs Soetkens",
+                "zh": "南耳堂 — 十二瓣玫瑰窗，以及载有贝蒂丝·索特肯斯的17世纪木船"
+              }
+            },
+            {
+              "text": {
+                "en": "South transept — robed Virgin and Child given by Archduchess Isabella",
+                "zh": "南耳堂 — 伊莎贝拉女大公赠送的身着锦袍的圣母抱圣子像"
               }
             }
           ],
@@ -1102,69 +1221,8 @@
                 },
                 "duration": "4 min",
                 "from": "Notre-Dame du Sablon",
-                "to": "Maison Dandoy (Rue de Rollebeek 50)",
-                "distanceM": 324
-              }
-            ]
-          }
-        },
-        {
-          "type": "restaurant",
-          "name": {
-            "en": "Maison Dandoy (Sablon)",
-            "zh": "Maison Dandoy（萨布隆店）"
-          },
-          "lat": 50.8416497,
-          "lng": 4.3536517,
-          "arrive": "3:32 PM",
-          "leave": "3:36 PM",
-          "website": "https://maisondandoy.com/boutiques/sablon",
-          "placeId": "DANDOY_SABLON",
-          "hours": {
-            "en": "Regular Thursday hours: 11:00–13:30 and 14:00–19:00",
-            "zh": "平时周四营业时间：11:00–13:30、14:00–19:00"
-          },
-          "notes": {
-            "en": "Rue de Rollebeek 50. Waffles and speculoos.",
-            "zh": "Rollebeek 街50号（Rue de Rollebeek 50）。华夫饼和焦糖饼干。"
-          },
-          "mustOrder": [
-            {
-              "text": {
-                "en": "Gaufre de Bruxelles",
-                "zh": "布鲁塞尔华夫饼"
-              }
-            },
-            {
-              "text": {
-                "en": "Gaufre de Liège",
-                "zh": "列日华夫饼"
-              }
-            },
-            {
-              "text": {
-                "en": "Speculoos",
-                "zh": "焦糖饼干"
-              }
-            }
-          ],
-          "founded": "1829",
-          "cuisine": {
-            "en": "Historic local",
-            "zh": "老字号本地菜"
-          },
-          "transit": {
-            "segments": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "1 min",
-                "from": "Maison Dandoy (Rue de Rollebeek 50)",
-                "to": "Pierre Marcolini (Rue des Minimes 1)",
-                "distanceM": 45
+                "to": "Pierre Marcolini (Sablon)",
+                "distanceM": 300
               }
             ]
           }
@@ -1211,6 +1269,10 @@
                 "distanceM": 254
               }
             ]
+          },
+          "hours": {
+            "en": "Dec 31: 9:00–17:00",
+            "zh": "12月31日：9:00–17:00"
           }
         },
         {
@@ -1607,10 +1669,41 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "3 min",
+                "duration": "4 min",
                 "from": "La Taverne du Passage",
-                "to": "Grand-Place",
-                "distanceM": 250
+                "to": "Hilton Brussels Grand Place",
+                "distanceM": 278
+              }
+            ]
+          }
+        },
+        {
+          "type": "hotel",
+          "name": {
+            "en": "Hilton Brussels Grand Place",
+            "zh": "Hilton Brussels Grand Place"
+          },
+          "lat": 50.845819,
+          "lng": 4.355727,
+          "arrive": "~8:34 PM",
+          "leave": "~8:40 PM",
+          "website": "https://www.hilton.com/en/hotels/brugrhi-hilton-brussels-grand-place/",
+          "notes": {
+            "en": "Collect the telephoto lens for the fireworks",
+            "zh": "取长焦镜头，准备拍摄烟火"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "4 min",
+                "distanceM": 340,
+                "from": "Hilton Brussels Grand Place",
+                "to": "Grand-Place"
               }
             ]
           }
@@ -1624,8 +1717,8 @@
           },
           "lat": 50.8467139,
           "lng": 4.3525151,
-          "arrive": "8:35 PM",
-          "leave": "8:57 PM",
+          "arrive": "8:44 PM",
+          "leave": "9:02 PM",
           "website": "https://www.plaisirsdhiver.be/en",
           "nativeName": "Grand-Place / Grote Markt",
           "placeId": "GRAND_PLACE_NYE",
@@ -1692,7 +1785,7 @@
           },
           "lat": 50.843863,
           "lng": 4.356766,
-          "arrive": "9:05 PM",
+          "arrive": "9:10 PM",
           "leave": "9:50 PM",
           "website": null,
           "nativeName": "Mont des Arts / Kunstberg",
