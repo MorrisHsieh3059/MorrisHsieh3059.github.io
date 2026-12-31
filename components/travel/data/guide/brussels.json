@@ -1346,7 +1346,11 @@
                 "from": "Louise",
                 "to": "Trône",
                 "stops": 2,
-                "frequency": "every 5–10 min"
+                "frequency": "every 5–10 min",
+                "note": {
+                  "en": "Metro around 4:55 PM",
+                  "zh": "约16:55乘地铁"
+                }
               },
               {
                 "mode": "walk",
@@ -1354,81 +1358,271 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "25 min",
+                "duration": "8 min",
                 "from": "Trône",
-                "to": "Schuman",
-                "distanceM": 1599,
-                "note": {
-                  "en": "Place du Luxembourg → European Parliament (Esplanade Solidarność) → Schuman (Berlaymont, the European Commission; Europa building lantern, the European Council)",
-                  "zh": "卢森堡广场 → 欧洲议会（团结广场）→ 舒曼（贝尔莱蒙，欧盟委员会；欧罗巴大楼灯笼，欧洲理事会）"
-                }
+                "to": "Place du Luxembourg",
+                "distanceM": 584
               }
             ]
           }
         },
         {
           "type": "sight",
-          "status": "tentative",
           "name": {
-            "en": "EU Quarter (exterior walk)",
-            "zh": "欧盟区（外观漫步）"
+            "en": "Place du Luxembourg",
+            "zh": "卢森堡广场"
           },
-          "lat": 50.8386,
-          "lng": 4.3754,
-          "arrive": "5:15 PM",
-          "leave": "5:45 PM",
+          "lat": 50.8391637,
+          "lng": 4.3728234,
+          "arrive": "~4:55 PM",
+          "leave": null,
           "website": "https://www.europarl.europa.eu/visiting/en",
-          "nativeName": "Quartier européen",
-          "placeId": "EUQUARTER",
+          "nativeName": "Place du Luxembourg / Luxemburgplein",
+          "placeId": "PLACELUXEMBOURG",
           "notes": {
-            "en": "Exterior walk through the European Quarter: Place du Luxembourg, the Parliament, and Schuman.",
-            "zh": "在欧盟区外观漫步：卢森堡广场、欧洲议会和舒曼。"
+            "en": "Metro to Trône around 4:55 PM, followed by a short walk to the square.",
+            "zh": "约16:55乘地铁前往王座站（Trône），再步行一小段到广场。"
           },
           "mustSee": [
             {
               "text": {
-                "en": "Place du Luxembourg, with the old Luxembourg station facade in front of the Parliament",
-                "zh": "卢森堡广场，议会前是旧卢森堡车站立面"
+                "en": "Old Luxembourg station (1854), now Station Europe, the European Parliament's welcome point",
+                "zh": "1854年的旧卢森堡车站，现为欧洲议会的接待点“欧洲站”（Station Europe）"
+              }
+            }
+          ],
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "3 min",
+                "from": "Place du Luxembourg",
+                "to": "European Parliament",
+                "distanceM": 212
+              }
+            ]
+          }
+        },
+        {
+          "type": "sight",
+          "name": {
+            "en": "European Parliament (exterior)",
+            "zh": "欧洲议会（外观）"
+          },
+          "lat": 50.83861111,
+          "lng": 4.37611111,
+          "arrive": "~5:00 PM",
+          "leave": null,
+          "website": "https://www.europarl.europa.eu/visiting/en",
+          "nativeName": "Parlement européen / Europees Parlement",
+          "placeId": "EUROPARL",
+          "mustSee": [
+            {
+              "text": {
+                "en": "Paul-Henri Spaak building, with its glass vault, nicknamed \"Caprice des Dieux\"",
+                "zh": "保罗-亨利·斯巴克大楼，带有玻璃拱顶，绰号“众神的奇想”（Caprice des Dieux）"
               }
             },
             {
               "text": {
-                "en": "The Parliament's Paul-Henri Spaak building",
-                "zh": "欧洲议会保罗-亨利·斯巴克大楼"
+                "en": "Altiero Spinelli building",
+                "zh": "阿尔蒂埃罗·斯皮内利大楼"
               }
             },
             {
               "text": {
-                "en": "The Berlaymont's cross-shaped tower (European Commission)",
-                "zh": "贝尔莱蒙十字形塔楼（欧盟委员会）"
+                "en": "Agora Simone Veil and Esplanade Solidarność 1980",
+                "zh": "西蒙娜·韦伊广场与1980年团结广场"
               }
             },
             {
               "text": {
-                "en": "The Europa building's egg-shaped lantern (European Council)",
-                "zh": "欧罗巴大楼蛋形灯笼（欧洲理事会）"
+                "en": "Konrad Adenauer ring footbridge",
+                "zh": "康拉德·阿登纳环形步行桥"
+              }
+            },
+            {
+              "text": {
+                "en": "\"European Parliament\" sign in the 24 official languages",
+                "zh": "以24种官方语言书写的“欧洲议会”标志"
               }
             }
           ],
           "ticket": {
-            "en": "Parlamentarium, House of European History and Hemicycle are closed on Dec 31 — exterior only.",
-            "zh": "12月31日议会游客中心、欧洲历史之家与议会大厅均休馆，仅看外观。"
+            "en": "Parlamentarium, Hemicycle and House of European History are closed on Dec 31 — exterior only.",
+            "zh": "12月31日议会游客中心、欧洲议会全会大厅和欧洲历史之家均休馆，仅看外观。"
           },
           "transit": {
             "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "6 min",
+                "from": "European Parliament",
+                "to": "Parc Léopold",
+                "distanceM": 441
+              }
+            ]
+          }
+        },
+        {
+          "type": "sight",
+          "name": {
+            "en": "Parc Léopold",
+            "zh": "利奥波德公园"
+          },
+          "lat": 50.8382322,
+          "lng": 4.3788668,
+          "arrive": "~5:10 PM",
+          "leave": null,
+          "nativeName": "Parc Léopold / Leopoldpark",
+          "placeId": "PARCLEOPOLD",
+          "mustSee": [
+            {
+              "text": {
+                "en": "Lycée Émile Jacqmain, formerly the Solvay Institute of Physiology (1893); the famous 1927 Solvay Conference photo with Einstein and Marie Curie was taken in front of it",
+                "zh": "埃米尔·雅克曼中学，原为索尔维生理研究所（1893年）；爱因斯坦和玛丽·居里参加的著名1927年索尔维会议合影就摄于楼前"
+              }
+            },
+            {
+              "text": {
+                "en": "House of European History, formerly the Eastman dental clinic (exterior only)",
+                "zh": "欧洲历史之家，原为伊斯曼牙科诊所（仅看外观）"
+              }
+            }
+          ],
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "10 min",
+                "from": "Parc Léopold",
+                "to": "Rond-point Schuman",
+                "distanceM": 735
+              }
+            ]
+          }
+        },
+        {
+          "type": "sight",
+          "name": {
+            "en": "Rond-point Schuman",
+            "zh": "舒曼环岛"
+          },
+          "lat": 50.8425,
+          "lng": 4.38388889,
+          "arrive": "~5:20 PM",
+          "leave": null,
+          "nativeName": "Rond-point Schuman / Schumanplein",
+          "placeId": "SCHUMAN",
+          "mustSee": [
+            {
+              "text": {
+                "en": "Berlaymont building, headquarters of the European Commission",
+                "zh": "贝尔莱蒙大楼，欧盟委员会总部"
+              }
+            },
+            {
+              "text": {
+                "en": "Europa building and its lantern, home to the European Council and the Council of the EU",
+                "zh": "欧罗巴大楼及其灯笼形结构，欧洲理事会与欧盟理事会所在地"
+              }
+            }
+          ],
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "10 min",
+                "from": "Rond-point Schuman",
+                "to": "Cinquantenaire Arch",
+                "distanceM": 710
+              }
+            ]
+          }
+        },
+        {
+          "type": "sight",
+          "name": {
+            "en": "Cinquantenaire Arch",
+            "zh": "五十周年宫凯旋门"
+          },
+          "lat": 50.8404854,
+          "lng": 4.3929826,
+          "arrive": "~5:30 PM",
+          "leave": null,
+          "placeId": "CINQUANTENAIRE",
+          "mustSee": [
+            {
+              "text": {
+                "en": "Triumphal arch and colonnades (1905), built under Leopold II",
+                "zh": "凯旋门与柱廊（1905年），建于利奥波德二世时期"
+              }
+            },
+            {
+              "text": {
+                "en": "Quadriga \"Brabant raising the national flag\"",
+                "zh": "四马战车雕像《布拉班特升起国旗》"
+              }
+            },
+            {
+              "text": {
+                "en": "Eight statues representing the provinces",
+                "zh": "八尊代表各省的雕像"
+              }
+            },
+            {
+              "text": {
+                "en": "Mosaic frieze",
+                "zh": "马赛克饰带"
+              }
+            }
+          ],
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "6 min",
+                "from": "Cinquantenaire Arch",
+                "to": "Merode metro",
+                "distanceM": 465
+              },
               {
                 "mode": "metro",
                 "label": {
                   "en": "Metro",
                   "zh": "地铁"
                 },
-                "duration": "10 min",
+                "duration": "12 min",
                 "line": "1 / 5",
                 "direction": "Gare de l'Ouest / Erasme",
-                "from": "Schuman",
+                "from": "Merode",
                 "to": "Gare Centrale",
-                "stops": 4,
-                "frequency": "every 5–10 min"
+                "stops": 5,
+                "frequency": "every 5–10 min",
+                "note": {
+                  "en": "Metro around 5:45 PM",
+                  "zh": "约17:45乘地铁"
+                }
               },
               {
                 "mode": "walk",
@@ -1436,10 +1630,41 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "5 min",
+                "duration": "2 min",
                 "from": "Gare Centrale",
-                "to": "La Taverne du Passage (Galerie de la Reine 30)",
-                "distanceM": 319
+                "to": "Hilton Brussels Grand Place",
+                "distanceM": 200
+              }
+            ]
+          }
+        },
+        {
+          "type": "hotel",
+          "name": {
+            "en": "Hilton Brussels Grand Place",
+            "zh": "Hilton Brussels Grand Place"
+          },
+          "lat": 50.845819,
+          "lng": 4.355727,
+          "arrive": "~6:00 PM",
+          "leave": null,
+          "website": "https://www.hilton.com/en/hotels/brugrhi-hilton-brussels-grand-place/",
+          "notes": {
+            "en": "Short stop before dinner",
+            "zh": "晚餐前短暂停留"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "4 min",
+                "from": "Hilton Brussels Grand Place",
+                "to": "La Taverne du Passage",
+                "distanceM": 278
               }
             ]
           }

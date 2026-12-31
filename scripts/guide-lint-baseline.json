@@ -457,38 +457,38 @@
       "detail": "Palace of Justice & Marolles lift renders Confirmed"
     },
     {
-      "id": "8bc42ad859111c69",
-      "rule": "confirmed-tag",
-      "file": "brussels.json",
-      "path": "$.days[1].stops[13].status",
-      "detail": "La Taverne du Passage renders Confirmed"
-    },
-    {
-      "id": "53f96062ec1e795d",
-      "rule": "confirmed-tag",
-      "file": "brussels.json",
-      "path": "$.days[1].stops[15].status",
-      "detail": "Grand-Place by night (NYE) renders Confirmed"
-    },
-    {
-      "id": "b5d27dfffe7960e8",
-      "rule": "confirmed-tag",
-      "file": "brussels.json",
-      "path": "$.days[1].stops[16].status",
-      "detail": "Mont des Arts terrace by night renders Confirmed"
-    },
-    {
-      "id": "de9db65952d02de1",
-      "rule": "confirmed-tag",
-      "file": "brussels.json",
-      "path": "$.days[1].stops[17].status",
-      "detail": "Atomium (NYE fireworks) renders Confirmed"
-    },
-    {
       "id": "c89a780e7bc021dc",
       "rule": "confirmed-tag",
       "file": "brussels.json",
       "path": "$.days[1].stops[18].status",
+      "detail": "La Taverne du Passage renders Confirmed"
+    },
+    {
+      "id": "7061294aede9cf50",
+      "rule": "confirmed-tag",
+      "file": "brussels.json",
+      "path": "$.days[1].stops[20].status",
+      "detail": "Grand-Place by night (NYE) renders Confirmed"
+    },
+    {
+      "id": "f384e3fc8a2e24cf",
+      "rule": "confirmed-tag",
+      "file": "brussels.json",
+      "path": "$.days[1].stops[21].status",
+      "detail": "Mont des Arts terrace by night renders Confirmed"
+    },
+    {
+      "id": "83867c4f1b94907d",
+      "rule": "confirmed-tag",
+      "file": "brussels.json",
+      "path": "$.days[1].stops[22].status",
+      "detail": "Atomium (NYE fireworks) renders Confirmed"
+    },
+    {
+      "id": "c63b9b08d4e84f11",
+      "rule": "confirmed-tag",
+      "file": "brussels.json",
+      "path": "$.days[1].stops[23].status",
       "detail": "Hilton Brussels Grand Place renders Confirmed"
     },
     {
