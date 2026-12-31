@@ -702,17 +702,17 @@
       "detail": "address-style maps query. Schwarzes Café Kantstraße 148, 10623 Berlin"
     },
     {
-      "id": "3e94d0095f7e5e78",
+      "id": "a7a06a580dfec2c7",
       "rule": "map-query",
       "file": "brussels.json",
-      "path": "$.days[1].stops[13].backups[0].googleMaps",
+      "path": "$.days[1].stops[12].backups[0].googleMaps",
       "detail": "address-style maps query. 't Kelderke Grand-Place 15, 1000 Bruxelles"
     },
     {
-      "id": "c094f5dd8be56547",
+      "id": "8ddcbfb3afd08941",
       "rule": "map-query",
       "file": "brussels.json",
-      "path": "$.days[1].stops[13].backups[1].googleMaps",
+      "path": "$.days[1].stops[12].backups[1].googleMaps",
       "detail": "address-style maps query. In 't Spinnekopke Place du Jardin aux Fleurs 1, 1000 Bruxelles"
     },
     {
@@ -1157,39 +1157,18 @@
       "detail": "note is one string; give it en and zh. foot routing (OSRM foot profile, routing.openstreetmap.de) + OSM street names – Rue Haute → Place de la Chapelle → Rue de l'Étuve (Mannek..."
     },
     {
-      "id": "7066f6875382186b",
+      "id": "49a22b60de75b2d8",
       "rule": "missing-lang",
       "file": "brussels.json",
-      "path": "$.days[1].stops[12].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. foot routing (OSRM foot profile) + OSM street names"
-    },
-    {
-      "id": "d0439689e7e370d6",
-      "rule": "missing-lang",
-      "file": "brussels.json",
-      "path": "$.days[1].stops[13].backups[0].hoursZh",
+      "path": "$.days[1].stops[12].backups[0].hoursZh",
       "detail": "hours are Chinese only. 官网：每天 12–22（周五至周日到 22:15），跨年夜没另外公布"
     },
     {
-      "id": "d081cfc17ef738a8",
+      "id": "7bc3ad01b89b9054",
       "rule": "missing-lang",
       "file": "brussels.json",
-      "path": "$.days[1].stops[13].backups[1].hoursZh",
+      "path": "$.days[1].stops[12].backups[1].hoursZh",
       "detail": "hours are Chinese only. 官网：周四 12–14:30 + 18–21:30（跨年夜没另外公布）"
-    },
-    {
-      "id": "27e81d879838b8ee",
-      "rule": "missing-lang",
-      "file": "brussels.json",
-      "path": "$.days[1].stops[14].mustSee[2].gloss",
-      "detail": "missing zh: Manneken Pis"
-    },
-    {
-      "id": "e181c54ee474ca7e",
-      "rule": "missing-lang",
-      "file": "brussels.json",
-      "path": "$.days[1].stops[14].mustSee[3].gloss",
-      "detail": "missing zh: Jeanneke Pis"
     },
     {
       "id": "d0de0bea256e700f",

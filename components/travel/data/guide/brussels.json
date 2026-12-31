@@ -36,7 +36,7 @@
           "lat": 50.898374,
           "lng": 4.48249,
           "arrive": "~7:39 PM",
-          "leave": null,
+          "leave": "~7:48 PM",
           "website": "https://www.brusselsairport.be/",
           "nativeName": "Brussels Airport (Zaventem)",
           "placeId": "BRU",
@@ -56,7 +56,9 @@
                 "duration": "8 min",
                 "from": "Brussels Airport arrivals",
                 "to": "Brussels Airport-Zaventem station (level -1)",
-                "distanceM": 500
+                "distanceM": 500,
+                "leave": "~7:48 PM",
+                "arrive": "~7:56 PM"
               },
               {
                 "mode": "train",
@@ -69,10 +71,8 @@
                 "from": "Brussels Airport-Zaventem",
                 "to": "Bruxelles-Central",
                 "stops": 4,
-                "note": {
-                  "en": "Departed around 7:56 PM; arrived at Bruxelles-Central around 8:12 PM.",
-                  "zh": "约19:56出发；约20:12抵达布鲁塞尔中央车站。"
-                }
+                "leave": "~7:56 PM",
+                "arrive": "~8:12 PM"
               },
               {
                 "mode": "walk",
@@ -83,7 +83,9 @@
                 "duration": "2 min",
                 "from": "Bruxelles-Central (Carrefour de l'Europe exit)",
                 "to": "Hilton Brussels Grand Place",
-                "distanceM": 180
+                "distanceM": 180,
+                "leave": "~8:27 PM",
+                "arrive": "~8:29 PM"
               }
             ],
             "ticket": {
@@ -102,7 +104,7 @@
           "lat": 50.845819,
           "lng": 4.355727,
           "arrive": "~8:29 PM",
-          "leave": null,
+          "leave": "~8:43 PM",
           "website": "https://www.hilton.com/en/hotels/brugrhi-hilton-brussels-grand-place/",
           "placeId": "HILTON_BXL",
           "notes": {
@@ -121,7 +123,9 @@
                 "duration": "2 min",
                 "from": "Hilton Brussels Grand Place",
                 "to": "Place Agora",
-                "distanceM": 149
+                "distanceM": 149,
+                "leave": "~8:43 PM",
+                "arrive": "~8:45 PM"
               }
             ]
           }
@@ -135,7 +139,7 @@
           "lat": 50.84660808,
           "lng": 4.35469606,
           "arrive": "~8:45 PM",
-          "leave": null,
+          "leave": "~8:47 PM",
           "nativeName": "Place Agora / Agoraplein",
           "placeId": "AGORA",
           "hours": {
@@ -169,7 +173,9 @@
                 "duration": "3 min",
                 "from": "Place Agora",
                 "to": "Grand-Place",
-                "distanceM": 188
+                "distanceM": 188,
+                "leave": "~8:47 PM",
+                "arrive": "~8:50 PM"
               }
             ]
           }
@@ -183,7 +189,7 @@
           "lat": 50.8467139,
           "lng": 4.3525151,
           "arrive": "~8:50 PM",
-          "leave": null,
+          "leave": "~8:57 PM",
           "website": "https://www.plaisirsdhiver.be/en",
           "nativeName": "Grand-Place / Grote Markt",
           "placeId": "GRAND_PLACE",
@@ -236,7 +242,9 @@
                 "duration": "3 min",
                 "from": "Grand-Place",
                 "to": "Maison Vincent (Rue des Dominicains 8)",
-                "distanceM": 244
+                "distanceM": 244,
+                "leave": "~8:57 PM",
+                "arrive": "9:00 PM"
               }
             ]
           }
@@ -251,7 +259,7 @@
           "lat": 50.8482464,
           "lng": 4.3543757,
           "arrive": "9:00 PM",
-          "leave": null,
+          "leave": "~9:53 PM",
           "website": "https://restaurantvincent.be/fr",
           "nativeName": "Maison Vincent (Restaurant Vincent)",
           "placeId": "VINCENT",
@@ -284,7 +292,9 @@
                 "note": {
                   "en": "Rue des Bouchers → Grand-Place → Rue Charles Buls → Rue de l'Étuve",
                   "zh": "路线：Rue des Bouchers → Grand-Place → Rue Charles Buls → Rue de l'Étuve"
-                }
+                },
+                "leave": "~9:53 PM",
+                "arrive": "~10:00 PM"
               }
             ]
           }
@@ -341,7 +351,9 @@
             "direction": "Brussels",
             "from": "Vienna International Airport T3",
             "to": "Brussels Airport",
-            "frequency": "—"
+            "frequency": "—",
+            "leave": "~6:39 PM",
+            "arrive": "~7:39 PM"
           }
         ]
       }
@@ -363,7 +375,7 @@
           },
           "lat": 50.845819,
           "lng": 4.355727,
-          "arrive": null,
+          "arrive": "12:00 AM",
           "leave": "~10:30 AM",
           "website": "https://www.hilton.com/en/hotels/brugrhi-hilton-brussels-grand-place/",
           "placeId": "HILTON_BXL",
@@ -381,7 +393,11 @@
                   "zh": "步行"
                 },
                 "duration": "4 min",
-                "distanceM": 340
+                "distanceM": 340,
+                "leave": "~10:30 AM",
+                "arrive": "~10:34 AM",
+                "from": "Hilton Brussels Grand Place",
+                "to": "Grand-Place"
               }
             ]
           }
@@ -395,8 +411,8 @@
           },
           "lat": 50.8467139,
           "lng": 4.3525151,
-          "arrive": "~10:30 AM",
-          "leave": null,
+          "arrive": "~10:34 AM",
+          "leave": "~10:36 AM",
           "website": "https://www.plaisirsdhiver.be/en",
           "nativeName": "Grand-Place / Grote Markt",
           "placeId": "GRAND_PLACE",
@@ -431,7 +447,9 @@
                 "duration": "4 min",
                 "from": "Grand-Place",
                 "to": "Royal Saint-Hubert Galleries",
-                "distanceM": 303
+                "distanceM": 303,
+                "leave": "~10:36 AM",
+                "arrive": "~10:40 AM"
               }
             ]
           }
@@ -446,7 +464,7 @@
           "lat": 50.848192,
           "lng": 4.355129,
           "arrive": "~10:40 AM",
-          "leave": "~10:55 AM",
+          "leave": "~10:47 AM",
           "website": "https://www.galeries.be/",
           "nativeName": "Galeries Royales Saint-Hubert",
           "placeId": "GALERIES",
@@ -479,7 +497,11 @@
                   "zh": "步行"
                 },
                 "duration": "1 min",
-                "distanceM": 50
+                "distanceM": 50,
+                "leave": "~10:47 AM",
+                "arrive": "~10:48 AM",
+                "from": "Royal Saint-Hubert Galleries",
+                "to": "Neuhaus (Galerie de la Reine)"
               }
             ]
           }
@@ -493,7 +515,7 @@
           },
           "lat": 50.84753,
           "lng": 4.354895,
-          "arrive": "~10:40 AM",
+          "arrive": "~10:48 AM",
           "leave": "~10:55 AM",
           "website": "https://www.neuhauschocolates.com/en_BE/stores/detail?store=38",
           "nativeName": "Neuhaus Galerie de la Reine",
@@ -531,12 +553,12 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "6 min",
+                "duration": "8 min",
                 "distanceM": 460,
-                "note": {
-                  "en": "Walk to the cathedral started around 10:57 AM.",
-                  "zh": "约10:57开始步行前往大教堂。"
-                }
+                "leave": "~10:57 AM",
+                "arrive": "~11:05 AM",
+                "from": "Neuhaus (Galerie de la Reine)",
+                "to": "Cathedral of St. Michael and St. Gudula"
               }
             ]
           }
@@ -590,7 +612,9 @@
                 "note": {
                   "en": "Head south downhill past Brussels Central, continue alongside the Mont des Arts, then take Rue Lebeau to the Sablon",
                   "zh": "向南下坡，经过布鲁塞尔中央车站，沿艺术山旁继续走，再接勒博街到萨布隆"
-                }
+                },
+                "leave": "~11:45 AM",
+                "arrive": "12:00 PM"
               }
             ]
           }
@@ -604,7 +628,7 @@
           "lat": 50.8417841,
           "lng": 4.3539282,
           "arrive": "12:00 PM",
-          "leave": null,
+          "leave": "~1:10 PM",
           "website": "https://lapizzaebella.be/en",
           "placeId": "LAPIZZAEBELLA",
           "notes": {
@@ -637,14 +661,16 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "8–10 min",
+                "duration": "10 min",
                 "from": "La Pizza è Bella (Rue Lebeau 75)",
                 "to": "Magritte Museum entrance (Place Royale 2)",
                 "distanceM": 520,
                 "note": {
                   "en": "Uphill walk to the museum",
                   "zh": "上坡步行前往美术馆"
-                }
+                },
+                "leave": "~1:10 PM",
+                "arrive": "1:20 PM"
               }
             ]
           }
@@ -659,7 +685,7 @@
           "lat": 50.84238,
           "lng": 4.3588,
           "arrive": "1:20 PM",
-          "leave": null,
+          "leave": "~2:59 PM",
           "website": "https://fine-arts-museum.be/en",
           "nativeName": "Musée Old Masters Museum + Musée Magritte Museum",
           "placeId": "FINE_ARTS",
@@ -743,7 +769,9 @@
                 "duration": "1 min",
                 "from": "Magritte Museum (Place Royale 2)",
                 "to": "Place Royale",
-                "distanceM": 80
+                "distanceM": 80,
+                "leave": "~2:59 PM",
+                "arrive": "~3:00 PM"
               }
             ]
           }
@@ -758,7 +786,7 @@
           "lat": 50.841928,
           "lng": 4.362272,
           "arrive": "~3:00 PM",
-          "leave": null,
+          "leave": "~3:01 PM",
           "website": "https://www.monarchie.be/en/heritage/royal-palace-brussels",
           "nativeName": "Palais Royal · Place Royale",
           "placeId": "PLACE_ROYALE",
@@ -796,10 +824,11 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "8 min",
+                "duration": "4 min",
                 "from": "Place Royale",
                 "to": "Notre-Dame du Sablon",
-                "distanceM": 582
+                "leave": "~3:01 PM",
+                "arrive": "3:05 PM"
               }
             ]
           }
@@ -813,7 +842,7 @@
           "lat": 50.840333,
           "lng": 4.356199,
           "arrive": "3:05 PM",
-          "leave": null,
+          "leave": "~3:18 PM",
           "website": "https://en.fondsamiseglisesablon.be/",
           "nativeName": "Église Notre-Dame du Sablon",
           "placeId": "SABLON",
@@ -887,14 +916,16 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "1–2 min",
+                "duration": "2 min",
                 "from": "Notre-Dame du Sablon",
                 "to": "Petit Sablon",
                 "distanceM": 107,
                 "note": {
                   "en": "Across Rue de la Régence",
                   "zh": "穿过 Rue de la Régence"
-                }
+                },
+                "leave": "~3:18 PM",
+                "arrive": "3:20 PM"
               }
             ]
           }
@@ -908,7 +939,7 @@
           "lat": 50.8396501,
           "lng": 4.3568225,
           "arrive": "3:20 PM",
-          "leave": null,
+          "leave": "~3:30 PM",
           "website": "https://gardens.brussels/fr/espaces-verts/square-du-petit-sablon",
           "nativeName": "Square du Petit Sablon / Kleine Zavelsquare",
           "hours": {
@@ -948,7 +979,9 @@
                 "duration": "5 min",
                 "from": "Petit Sablon",
                 "to": "Pierre Marcolini (Sablon)",
-                "distanceM": 339
+                "distanceM": 339,
+                "leave": "~3:30 PM",
+                "arrive": "3:35 PM"
               }
             ]
           }
@@ -962,7 +995,7 @@
           "lat": 50.8413295,
           "lng": 4.3536915,
           "arrive": "3:35 PM",
-          "leave": null,
+          "leave": "~3:53 PM",
           "website": "https://eu.marcolini.com/",
           "placeId": "MARCOLINI_SABLON",
           "notes": {
@@ -992,7 +1025,9 @@
                 "duration": "12 min",
                 "from": "Pierre Marcolini (Rue des Minimes 1)",
                 "to": "Palace of Justice & Marolles lift",
-                "distanceM": 731
+                "distanceM": 731,
+                "leave": "~3:53 PM",
+                "arrive": "4:05 PM"
               }
             ]
           },
@@ -1059,10 +1094,8 @@
                 "from": "Palace of Justice",
                 "to": "Louise metro",
                 "distanceM": 856,
-                "note": {
-                  "en": "Walk to Louise metro starting around 4:40 PM.",
-                  "zh": "约16:40开始步行前往Louise地铁站。"
-                }
+                "leave": "~4:40 PM",
+                "arrive": "~4:54 PM"
               },
               {
                 "mode": "metro",
@@ -1070,17 +1103,15 @@
                   "en": "Metro",
                   "zh": "地铁"
                 },
-                "duration": "4 min",
+                "duration": "3 min",
                 "line": "2 / 6",
                 "direction": "Simonis / Roi Baudouin",
                 "from": "Louise",
                 "to": "Trône",
                 "stops": 2,
                 "frequency": "every 5–10 min",
-                "note": {
-                  "en": "Metro around 4:55 PM.",
-                  "zh": "约16:55乘地铁。"
-                }
+                "leave": "~4:55 PM",
+                "arrive": "~4:58 PM"
               },
               {
                 "mode": "walk",
@@ -1088,13 +1119,15 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "3 min",
+                "duration": "2 min",
                 "from": "Trône",
-                "to": "Place du Luxembourg",
-                "distanceM": 584,
+                "to": "Place du Luxembourg / Station Europe",
+                "distanceM": 250,
+                "leave": "~4:58 PM",
+                "arrive": "~5:00 PM",
                 "note": {
-                  "en": "Continue to Place du Luxembourg, arriving around 5:00 PM.",
-                  "zh": "继续前往卢森堡广场，约17:00抵达。"
+                  "en": "Continued to the nearby Parliament esplanade.",
+                  "zh": "随后继续前往附近的欧洲议会广场。"
                 }
               }
             ]
@@ -1103,54 +1136,23 @@
         {
           "type": "sight",
           "name": {
-            "en": "Place du Luxembourg",
-            "zh": "卢森堡广场"
+            "en": "Place du Luxembourg & European Parliament",
+            "zh": "卢森堡广场与欧洲议会"
           },
-          "lat": 50.8391637,
-          "lng": 4.3728234,
-          "arrive": "~5:00 PM",
-          "leave": null,
+          "lat": 50.83861111,
+          "lng": 4.37611111,
+          "arrive": "5:00 PM",
+          "leave": "5:08 PM",
           "website": "https://www.europarl.europa.eu/visiting/en",
-          "nativeName": "Place du Luxembourg / Luxemburgplein",
-          "placeId": "PLACELUXEMBOURG",
+          "nativeName": "Parlement européen / Europees Parlement",
+          "placeId": "EUROPARL",
           "mustSee": [
             {
               "text": {
                 "en": "Old Luxembourg station (1854), now Station Europe, the European Parliament's welcome point",
                 "zh": "1854年的旧卢森堡车站，现为欧洲议会的接待点“欧洲站”（Station Europe）"
               }
-            }
-          ],
-          "transit": {
-            "segments": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "3 min",
-                "from": "Place du Luxembourg",
-                "to": "European Parliament",
-                "distanceM": 212
-              }
-            ]
-          }
-        },
-        {
-          "type": "sight",
-          "name": {
-            "en": "European Parliament (exterior)",
-            "zh": "欧洲议会（外观）"
-          },
-          "lat": 50.83861111,
-          "lng": 4.37611111,
-          "arrive": "~5:00 PM",
-          "leave": null,
-          "website": "https://www.europarl.europa.eu/visiting/en",
-          "nativeName": "Parlement européen / Europees Parlement",
-          "placeId": "EUROPARL",
-          "mustSee": [
+            },
             {
               "text": {
                 "en": "Paul-Henri Spaak building, with its glass vault, nicknamed \"Caprice des Dieux\"",
@@ -1194,10 +1196,12 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "6 min",
+                "duration": "4 min",
                 "from": "European Parliament",
-                "to": "Parc Léopold",
-                "distanceM": 441
+                "to": "Lycée Émile Jacqmain & House of European History",
+                "distanceM": 307,
+                "leave": "5:08 PM",
+                "arrive": "~5:12 PM"
               }
             ]
           }
@@ -1205,15 +1209,19 @@
         {
           "type": "sight",
           "name": {
-            "en": "Parc Léopold",
-            "zh": "利奥波德公园"
+            "en": "Lycée Émile Jacqmain & House of European History",
+            "zh": "埃米尔·雅克曼中学与欧洲历史之家"
           },
-          "lat": 50.8382322,
-          "lng": 4.3788668,
-          "arrive": "~5:10 PM",
-          "leave": null,
-          "nativeName": "Parc Léopold / Leopoldpark",
-          "placeId": "PARCLEOPOLD",
+          "lat": 50.84002778,
+          "lng": 4.3785,
+          "arrive": "~5:12 PM",
+          "leave": "~5:15 PM",
+          "nativeName": "Lycée Émile Jacqmain / Maison de l’histoire européenne",
+          "placeId": "HOUSE_EUROPEAN_HISTORY",
+          "hours": {
+            "en": "Outdoor – exterior only",
+            "zh": "户外，仅看外观"
+          },
           "mustSee": [
             {
               "text": {
@@ -1228,6 +1236,10 @@
               }
             }
           ],
+          "ticket": {
+            "en": "Exterior only; House of European History closed on Dec 31",
+            "zh": "仅看外观；欧洲历史之家12月31日休馆"
+          },
           "transit": {
             "segments": [
               {
@@ -1236,10 +1248,11 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "10 min",
-                "from": "Parc Léopold",
+                "duration": "5 min",
+                "from": "House of European History",
                 "to": "Rond-point Schuman",
-                "distanceM": 735
+                "leave": "~5:15 PM",
+                "arrive": "~5:20 PM"
               }
             ]
           }
@@ -1247,13 +1260,13 @@
         {
           "type": "sight",
           "name": {
-            "en": "Rond-point Schuman",
-            "zh": "舒曼环岛"
+            "en": "Rond-point Schuman & Berlaymont",
+            "zh": "舒曼环岛与贝尔莱蒙大楼"
           },
           "lat": 50.8425,
           "lng": 4.38388889,
           "arrive": "~5:20 PM",
-          "leave": null,
+          "leave": "~5:23 PM",
           "nativeName": "Rond-point Schuman / Schumanplein",
           "placeId": "SCHUMAN",
           "mustSee": [
@@ -1261,12 +1274,6 @@
               "text": {
                 "en": "Berlaymont building, headquarters of the European Commission",
                 "zh": "贝尔莱蒙大楼，欧盟委员会总部"
-              }
-            },
-            {
-              "text": {
-                "en": "Europa building and its lantern, home to the European Council and the Council of the EU",
-                "zh": "欧罗巴大楼及其灯笼形结构，欧洲理事会与欧盟理事会所在地"
               }
             }
           ],
@@ -1278,10 +1285,52 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "10 min",
+                "duration": "1 min",
                 "from": "Rond-point Schuman",
+                "to": "Europa building",
+                "leave": "~5:23 PM",
+                "arrive": "~5:24 PM"
+              }
+            ]
+          }
+        },
+        {
+          "type": "sight",
+          "name": {
+            "en": "Europa building",
+            "zh": "欧罗巴大楼"
+          },
+          "lat": 50.8425,
+          "lng": 4.38083333,
+          "arrive": "~5:24 PM",
+          "leave": "~5:26 PM",
+          "nativeName": "Bâtiment Europa / Europagebouw",
+          "placeId": "EUROPA",
+          "mustSee": [
+            {
+              "text": {
+                "en": "Europa building and its lantern, home to the European Council and the Council of the EU",
+                "zh": "欧罗巴大楼及其灯笼形结构，欧洲理事会与欧盟理事会所在地"
+              }
+            }
+          ],
+          "ticket": {
+            "en": "Exterior only",
+            "zh": "仅看外观"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "2 min",
+                "from": "Europa building",
                 "to": "Cinquantenaire Arch",
-                "distanceM": 710
+                "leave": "~5:26 PM",
+                "arrive": "~5:28 PM"
               }
             ]
           }
@@ -1294,8 +1343,8 @@
           },
           "lat": 50.8404854,
           "lng": 4.3929826,
-          "arrive": "~5:30 PM",
-          "leave": null,
+          "arrive": "~5:28 PM",
+          "leave": "~5:40 PM",
           "placeId": "CINQUANTENAIRE",
           "mustSee": [
             {
@@ -1331,10 +1380,11 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "6 min",
+                "duration": "5 min",
                 "from": "Cinquantenaire Arch",
                 "to": "Merode metro",
-                "distanceM": 465
+                "leave": "~5:40 PM",
+                "arrive": "~5:45 PM"
               },
               {
                 "mode": "metro",
@@ -1342,17 +1392,15 @@
                   "en": "Metro",
                   "zh": "地铁"
                 },
-                "duration": "12 min",
+                "duration": "8 min",
                 "line": "1 / 5",
                 "direction": "Gare de l'Ouest / Erasme",
                 "from": "Merode",
                 "to": "Gare Centrale",
                 "stops": 5,
                 "frequency": "every 5–10 min",
-                "note": {
-                  "en": "Metro around 5:45 PM",
-                  "zh": "约17:45乘地铁"
-                }
+                "leave": "~5:45 PM",
+                "arrive": "~5:53 PM"
               },
               {
                 "mode": "walk",
@@ -1363,7 +1411,9 @@
                 "duration": "2 min",
                 "from": "Gare Centrale",
                 "to": "Hilton Brussels Grand Place",
-                "distanceM": 200
+                "distanceM": 200,
+                "leave": "~5:53 PM",
+                "arrive": "~5:55 PM"
               }
             ]
           }
@@ -1376,8 +1426,8 @@
           },
           "lat": 50.845819,
           "lng": 4.355727,
-          "arrive": "~6:00 PM",
-          "leave": null,
+          "arrive": "~5:55 PM",
+          "leave": "~6:05 PM",
           "website": "https://www.hilton.com/en/hotels/brugrhi-hilton-brussels-grand-place/",
           "notes": {
             "en": "Short stop before dinner",
@@ -1394,7 +1444,9 @@
                 "duration": "4 min",
                 "from": "Hilton Brussels Grand Place",
                 "to": "La Taverne du Passage",
-                "distanceM": 278
+                "distanceM": 278,
+                "leave": "~6:11 PM",
+                "arrive": "6:15 PM"
               }
             ]
           }
@@ -1408,11 +1460,8 @@
           },
           "lat": 50.847554,
           "lng": 4.354734,
-          "arrive": {
-            "en": "6:05 PM (table 6:15 PM)",
-            "zh": "18:05（入座 18:15）"
-          },
-          "leave": "~8:30 PM",
+          "arrive": "6:15 PM",
+          "leave": "~8:20 PM",
           "website": "https://latavernedupassage.be/en",
           "placeId": "TAVERNEPASSAGE",
           "hours": {
@@ -1465,10 +1514,12 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "4 min",
+                "duration": "5 min",
                 "from": "La Taverne du Passage",
                 "to": "Hilton Brussels Grand Place",
-                "distanceM": 278
+                "distanceM": 278,
+                "leave": "~8:20 PM",
+                "arrive": "~8:25 PM"
               }
             ]
           }
@@ -1481,7 +1532,7 @@
           },
           "lat": 50.845819,
           "lng": 4.355727,
-          "arrive": "~8:30 PM",
+          "arrive": "~8:25 PM",
           "leave": "~8:40 PM",
           "website": "https://www.hilton.com/en/hotels/brugrhi-hilton-brussels-grand-place/",
           "notes": {
@@ -1499,7 +1550,9 @@
                 "duration": "4 min",
                 "distanceM": 340,
                 "from": "Hilton Brussels Grand Place",
-                "to": "Grand-Place"
+                "to": "Grand-Place",
+                "leave": "~8:40 PM",
+                "arrive": "~8:44 PM"
               }
             ]
           }
@@ -1513,8 +1566,8 @@
           },
           "lat": 50.8467139,
           "lng": 4.3525151,
-          "arrive": "8:44 PM",
-          "leave": "9:02 PM",
+          "arrive": "~8:44 PM",
+          "leave": "~9:02 PM",
           "website": "https://www.plaisirsdhiver.be/en",
           "nativeName": "Grand-Place / Grote Markt",
           "placeId": "GRAND_PLACE_NYE",
@@ -1567,7 +1620,9 @@
                 "duration": "8 min",
                 "from": "Grand-Place",
                 "to": "Mont des Arts terrace",
-                "distanceM": 550
+                "distanceM": 550,
+                "leave": "~9:02 PM",
+                "arrive": "~9:10 PM"
               }
             ]
           }
@@ -1581,8 +1636,8 @@
           },
           "lat": 50.843863,
           "lng": 4.356766,
-          "arrive": "9:10 PM",
-          "leave": "9:50 PM",
+          "arrive": "~9:10 PM",
+          "leave": "~9:24 PM",
           "website": null,
           "nativeName": "Mont des Arts / Kunstberg",
           "placeId": "MONT_DES_ARTS_NIGHT",
@@ -1623,7 +1678,9 @@
                 "duration": "4 min",
                 "from": "Mont des Arts",
                 "to": "Gare Centrale metro",
-                "distanceM": 300
+                "distanceM": 300,
+                "leave": "~9:24 PM",
+                "arrive": "~9:28 PM"
               },
               {
                 "mode": "metro",
@@ -1640,7 +1697,9 @@
                 "note": {
                   "en": "Every 5–10 min; extra service on New Year's Eve",
                   "zh": "每5–10分钟一班；跨年夜加密班次"
-                }
+                },
+                "leave": "~9:28 PM",
+                "arrive": "~9:37 PM"
               },
               {
                 "mode": "metro",
@@ -1657,7 +1716,9 @@
                 "note": {
                   "en": "Extra service to Heysel / Houba-Brugmann from 8 PM on New Year's Eve",
                   "zh": "跨年夜20:00起加密开往 Heysel／Houba-Brugmann 的班次"
-                }
+                },
+                "leave": "~9:37 PM",
+                "arrive": "~9:52 PM"
               },
               {
                 "mode": "walk",
@@ -1668,7 +1729,9 @@
                 "duration": "8 min",
                 "from": "Heysel",
                 "to": "Place de l'Atomium",
-                "distanceM": 600
+                "distanceM": 600,
+                "leave": "~9:52 PM",
+                "arrive": "~10:00 PM"
               }
             ],
             "ticket": {
@@ -1686,8 +1749,8 @@
           },
           "lat": 50.894921,
           "lng": 4.341377,
-          "arrive": "~10:30 PM",
-          "leave": "~12:20 AM",
+          "arrive": "~10:00 PM",
+          "leave": "~12:30 AM",
           "website": "https://atomium.be/",
           "nativeName": "Atomium",
           "placeId": "ATOMIUM",
@@ -1738,7 +1801,9 @@
                 "note": {
                   "en": "Less crowded than Heysel",
                   "zh": "比 Heysel 人少"
-                }
+                },
+                "leave": "~12:30 AM",
+                "arrive": "~12:38 AM"
               },
               {
                 "mode": "metro",
@@ -1755,7 +1820,9 @@
                 "note": {
                   "en": "Every few minutes after midnight; last line-6 metro from Roi Baudouin around 2 AM in 2025/26",
                   "zh": "午夜后每隔几分钟一班；2025/26年从博杜安国王站开出的末班6号线地铁约凌晨2点"
-                }
+                },
+                "leave": "~12:49 AM",
+                "arrive": "~1:04 AM"
               },
               {
                 "mode": "metro",
@@ -1772,7 +1839,9 @@
                 "note": {
                   "en": "Connections held at Beekkant for the last metros",
                   "zh": "Beekkant 站会等候末班地铁以便换乘"
-                }
+                },
+                "leave": "~1:04 AM",
+                "arrive": "~1:13 AM"
               },
               {
                 "mode": "walk",
@@ -1783,7 +1852,9 @@
                 "duration": "2 min",
                 "from": "Gare Centrale",
                 "to": "Hilton Brussels Grand Place",
-                "distanceM": 200
+                "distanceM": 200,
+                "leave": "~1:13 AM",
+                "arrive": "~1:15 AM"
               }
             ],
             "ticket": {
@@ -1801,16 +1872,13 @@
           },
           "lat": 50.845819,
           "lng": 4.355727,
-          "arrive": {
-            "en": "~1:15–1:30 AM",
-            "zh": "约 1:15– 1:30"
-          },
-          "leave": null,
+          "arrive": "~1:15 AM",
+          "leave": "~7:45 AM",
           "website": "https://www.hilton.com/en/hotels/brugrhi-hilton-brussels-grand-place/",
           "placeId": "HILTON_BXL",
           "notes": {
-            "en": "Back to hotel (wake 6:45 AM for the flight)",
-            "zh": "回酒店（明天 6:45 起去赶飞机）"
+            "en": "Back at the hotel early on Jan 1; leave for the airport around 7:45 AM.",
+            "zh": "1月1日凌晨返回酒店；约7:45离开前往机场。"
           },
           "booked": true
         }
