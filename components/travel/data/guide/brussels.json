@@ -1076,62 +1076,8 @@
                 },
                 "duration": "8 min",
                 "from": "Place Royale",
-                "to": "Petit Sablon",
-                "distanceM": 655
-              }
-            ]
-          }
-        },
-        {
-          "type": "sight",
-          "name": {
-            "en": "Petit Sablon",
-            "zh": "小萨布隆花园"
-          },
-          "lat": 50.8396501,
-          "lng": 4.3568225,
-          "arrive": "Afternoon",
-          "leave": null,
-          "website": "https://gardens.brussels/fr/espaces-verts/square-du-petit-sablon",
-          "nativeName": "Square du Petit Sablon / Kleine Zavelsquare",
-          "hours": {
-            "en": "Oct 1–Mar 31: 9:30 AM–4:45 PM; last entry 15 min before closing",
-            "zh": "10月1日至3月31日：9:30–16:45；闭园前15分钟停止入园"
-          },
-          "notes": {
-            "en": "Neo-Renaissance garden designed by Henri Beyaert, opened in 1890, facing Notre-Dame du Sablon.",
-            "zh": "亨利·贝雅尔设计的新文艺复兴风格花园，1890年开放，正对萨布隆圣母教堂。"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Fountain statue of the Counts of Egmont and Hoorn (Charles-Auguste Fraikin, 1864)",
-                "zh": "埃格蒙特伯爵与霍恩伯爵喷泉雕像（夏尔-奥古斯特·弗雷金，1864年）"
-              }
-            },
-            {
-              "text": {
-                "en": "48 statuettes of historic Brussels trades on the garden railing",
-                "zh": "花园围栏上的48尊布鲁塞尔旧时行业小雕像"
-              }
-            }
-          ],
-          "ticket": {
-            "en": "Free – no ticket needed",
-            "zh": "免费，无需门票"
-          },
-          "transit": {
-            "segments": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "1–2 min",
-                "from": "Petit Sablon",
                 "to": "Notre-Dame du Sablon",
-                "distanceM": 107
+                "distanceM": 582
               }
             ]
           }
@@ -1144,7 +1090,7 @@
           },
           "lat": 50.840333,
           "lng": 4.356199,
-          "arrive": "Afternoon",
+          "arrive": "3:05 PM",
           "leave": null,
           "website": "https://en.fondsamiseglisesablon.be/",
           "nativeName": "Église Notre-Dame du Sablon",
@@ -1219,10 +1165,68 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "4 min",
+                "duration": "1–2 min",
                 "from": "Notre-Dame du Sablon",
+                "to": "Petit Sablon",
+                "distanceM": 107,
+                "note": {
+                  "en": "Across Rue de la Régence",
+                  "zh": "穿过 Rue de la Régence"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "sight",
+          "name": {
+            "en": "Petit Sablon",
+            "zh": "小萨布隆花园"
+          },
+          "lat": 50.8396501,
+          "lng": 4.3568225,
+          "arrive": "3:20 PM",
+          "leave": null,
+          "website": "https://gardens.brussels/fr/espaces-verts/square-du-petit-sablon",
+          "nativeName": "Square du Petit Sablon / Kleine Zavelsquare",
+          "hours": {
+            "en": "Oct 1–Mar 31: 9:30 AM–4:45 PM; last entry 15 min before closing",
+            "zh": "10月1日至3月31日：9:30–16:45；闭园前15分钟停止入园"
+          },
+          "notes": {
+            "en": "Neo-Renaissance garden designed by Henri Beyaert, opened in 1890, facing Notre-Dame du Sablon.",
+            "zh": "亨利·贝雅尔设计的新文艺复兴风格花园，1890年开放，正对萨布隆圣母教堂。"
+          },
+          "mustSee": [
+            {
+              "text": {
+                "en": "Fountain statue of the Counts of Egmont and Hoorn (Charles-Auguste Fraikin, 1864)",
+                "zh": "埃格蒙特伯爵与霍恩伯爵喷泉雕像（夏尔-奥古斯特·弗雷金，1864年）"
+              }
+            },
+            {
+              "text": {
+                "en": "48 statuettes of historic Brussels trades on the garden railing",
+                "zh": "花园围栏上的48尊布鲁塞尔旧时行业小雕像"
+              }
+            }
+          ],
+          "ticket": {
+            "en": "Free – no ticket needed",
+            "zh": "免费，无需门票"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "5 min",
+                "from": "Petit Sablon",
                 "to": "Pierre Marcolini (Sablon)",
-                "distanceM": 300
+                "distanceM": 339
               }
             ]
           }
