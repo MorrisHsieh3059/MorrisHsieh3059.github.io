@@ -415,25 +415,11 @@
       "detail": "Hilton Brussels Grand Place renders Confirmed"
     },
     {
-      "id": "abd1eb4821dc3efb",
-      "rule": "confirmed-tag",
-      "file": "brussels.json",
-      "path": "$.days[0].stops[3].status",
-      "detail": "Royal Saint-Hubert Galleries renders Confirmed"
-    },
-    {
       "id": "57a6f4769cf7fe66",
       "rule": "confirmed-tag",
       "file": "brussels.json",
       "path": "$.days[0].stops[4].status",
       "detail": "Maison Vincent renders Confirmed"
-    },
-    {
-      "id": "5075475cfaf5e960",
-      "rule": "confirmed-tag",
-      "file": "brussels.json",
-      "path": "$.days[0].stops[6].status",
-      "detail": "Hilton Brussels Grand Place renders Confirmed"
     },
     {
       "id": "f49c0587282dbcf6",
@@ -714,27 +700,6 @@
       "file": "berlin.json",
       "path": "$.days[3].stops[5].backups[1].googleMaps",
       "detail": "address-style maps query. Schwarzes Café Kantstraße 148, 10623 Berlin"
-    },
-    {
-      "id": "e9ef04394f83352a",
-      "rule": "map-query",
-      "file": "brussels.json",
-      "path": "$.days[0].stops[4].backups[0].googleMaps",
-      "detail": "address-style maps query. Le Marmiton Galerie de la Reine 38, 1000 Bruxelles"
-    },
-    {
-      "id": "76699ac83679894f",
-      "rule": "map-query",
-      "file": "brussels.json",
-      "path": "$.days[0].stops[4].backups[1].googleMaps",
-      "detail": "address-style maps query. Au Vieux Saint Martin Place du Grand Sablon 38, 1000 Bruxelles"
-    },
-    {
-      "id": "a0c2e7063c2d5340",
-      "rule": "map-query",
-      "file": "brussels.json",
-      "path": "$.days[0].stops[4].backups[2].googleMaps",
-      "detail": "address-style maps query. À la Mort Subite Rue Montagne-aux-Herbes-Potagères 7, 1000 Bruxelles"
     },
     {
       "id": "3e94d0095f7e5e78",
@@ -1162,27 +1127,6 @@
       "file": "brussels.json",
       "path": "$.days[0].stops[2].transit.segments[0].note",
       "detail": "note is one string; give it en and zh. Rue de la Colline / Rue des Bouchers"
-    },
-    {
-      "id": "0b31076748c81048",
-      "rule": "missing-lang",
-      "file": "brussels.json",
-      "path": "$.days[0].stops[4].backups[0].hoursZh",
-      "detail": "hours are Chinese only. 官网：周一至周五 18–22:30"
-    },
-    {
-      "id": "03227aef40b9dcc0",
-      "rule": "missing-lang",
-      "file": "brussels.json",
-      "path": "$.days[0].stops[4].backups[1].hoursZh",
-      "detail": "hours are Chinese only. 官网：每天 10–23:30，厨房 12–23"
-    },
-    {
-      "id": "03ade3ad935a5015",
-      "rule": "missing-lang",
-      "file": "brussels.json",
-      "path": "$.days[0].stops[4].backups[2].hoursZh",
-      "detail": "hours are Chinese only. 官网：周一至周六 11–24（周日休），简餐（tartine/omelette），厨房比打烊早收"
     },
     {
       "id": "45d3696b946b004c",
