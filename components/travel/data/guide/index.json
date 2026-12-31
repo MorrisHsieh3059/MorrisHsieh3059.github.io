@@ -1,6 +1,6 @@
 {
   "version": "v4.0.17",
-  "draft": true,
+  "draft": false,
   "trips": [
     {
       "id": "europe",

@@ -1,7 +1,7 @@
 {
   "id": "bratislava",
   "version": "v4.0.19",
-  "draft": true,
+  "draft": false,
   "country": {
     "en": "Slovakia",
     "zh": "斯洛伐克"
@@ -43,7 +43,7 @@
             "from": "Wien Hauptbahnhof",
             "to": "Bratislava hlavná stanica",
             "stops": 8,
-            "frequency": "hourly at :14 (1:14 PM; REX 6 1:45 PM to Petržalka as backup)",
+            "frequency": "hourly at :14 (1:14 PM)",
             "note": "1:14 PM departure"
           }
         ],
@@ -55,7 +55,6 @@
       "stops": [
         {
           "type": "station",
-          "status": "tentative",
           "name": {
             "en": "Bratislava main station",
             "zh": "布拉迪斯拉发总站"
@@ -68,8 +67,8 @@
           "nativeName": "Bratislava hlavná stanica",
           "placeId": "BA_HLST",
           "notes": {
-            "en": "Arrive on ÖBB REX 8 from Wien Hbf. Take a 6-minute Bolt or taxi straight uphill to Bratislava Castle to maximize bright daylight well before the 4:07 PM sunset.",
-            "zh": "搭乘奥铁 REX 8 从维也纳中央车站直达。出站直接叫 Bolt 或出租车 6 分钟直冲山顶布拉迪斯拉发城堡，省力又确保在 16:07 日落前饱览全景。"
+            "en": "Arrived on ÖBB REX 8 from Wien Hbf. A 6-minute Bolt or taxi from the station goes straight uphill to Bratislava Castle, reaching the panorama in daylight, well before the 4:07 PM sunset.",
+            "zh": "搭乘奥铁 REX 8 从维也纳中央车站抵达。从车站乘 Bolt 或出租车约 6 分钟直上布拉迪斯拉发城堡，在 16:07 日落前趁日光饱览全景。"
           },
           "transit": {
             "segments": [
@@ -83,8 +82,8 @@
                 "from": "Bratislava hlavná stanica",
                 "to": "Bratislava Castle (Hrad)",
                 "note": {
-                  "en": "Saves a 30-minute uphill walk so you reach the castle grounds in full daylight",
-                  "zh": "省去约 30 分钟上坡步行，趁明亮日光饱览城堡与多瑙河景观"
+                  "en": "Saved a 30-minute uphill walk, so the castle grounds were reached in full daylight.",
+                  "zh": "省去约 30 分钟上坡步行，趁明亮日光到达城堡。"
                 }
               }
             ]
@@ -154,7 +153,6 @@
         },
         {
           "type": "sight",
-          "status": "tentative",
           "name": {
             "en": "St. Martin's Cathedral",
             "zh": "圣马丁大教堂"
@@ -220,7 +218,6 @@
         },
         {
           "type": "restaurant",
-          "status": "tentative",
           "name": {
             "en": "Slovak Pub",
             "zh": "Slovak Pub"
@@ -457,8 +454,8 @@
             "zh": "官网：周二 9:00–24:00"
           },
           "notes": {
-            "en": "World's 50 Best Bars honoree inside the historic Radisson Blu Carlton. Relax in the emerald salon; order the signature Lux cocktail served beneath a miniature bonsai (or Lantern of Infinity as a second drink).",
-            "zh": "入选世界 50 佳酒吧的百年酒店传奇酒吧，装潢如祖母绿秘密花园。从容小酌，必点搭配微型盆景端上的招牌调酒 Lux（时间充裕可加点 Lantern of Infinity）。"
+            "en": "World's 50 Best Bars honoree inside the historic Radisson Blu Carlton, with an emerald salon. The signature cocktail is Lux, served beneath a miniature bonsai.",
+            "zh": "入选世界 50 佳酒吧的百年酒店传奇酒吧，装潢如祖母绿秘密花园。招牌调酒是搭配微型盆景上桌的 Lux。"
           },
           "mustSee": [
             {
@@ -495,12 +492,12 @@
             }
           ],
           "mustOrderNote": {
-            "en": "Lux is the bar's signature – a gin take on the Pornstar Martini served under a bonsai and halo lamp; Lantern of Infinity arrives in a glowing lantern inside a mirrored tesseract. Both are named in the 50 Best write-up (The Essence of Design menu). Lux first; Lantern of Infinity as a second drink if time. Sources: the50.com (World's 50 Best Bars 2026 #34, Europe #8), Drinks International 'Menu of the month'.",
-            "zh": "Lux 是招牌——金酒版的 Pornstar Martini，盆景加光环灯上桌；无限之灯装在发光灯笼里、放在镜面四维立方体中。两款都在 50 Best 介绍里点名（The Essence of Design 酒单）。先点 Lux，时间够再来一杯无限之灯。来源：the50.com（2026 全球 50 佳第 34、欧洲第 8）、Drinks International「本月酒单」。"
+            "en": "Lux is the bar's signature – a gin take on the Pornstar Martini served under a bonsai and halo lamp; Lantern of Infinity arrives in a glowing lantern inside a mirrored tesseract. Both are named in the 50 Best write-up (The Essence of Design menu). Sources: the50.com (World's 50 Best Bars 2026 #34, Europe #8), Drinks International 'Menu of the month'.",
+            "zh": "Lux 是招牌——金酒版的 Pornstar Martini，盆景加光环灯上桌；无限之灯装在发光灯笼里、放在镜面四维立方体中。两款都在 50 Best 介绍里点名（The Essence of Design 酒单）。来源：the50.com（2026 全球 50 佳第 34、欧洲第 8）、Drinks International「本月酒单」。"
           },
           "ticket": {
-            "en": "Leave by 5:35 PM for the 5:50 PM train",
-            "zh": "17:35 前离开，赶 17:50 的火车"
+            "en": "Left at 5:35 PM for the 5:50 PM train",
+            "zh": "17:35 离开，赶 17:50 的火车"
           },
           "booked": true,
           "transit": {
@@ -524,7 +521,6 @@
         },
         {
           "type": "station",
-          "status": "tentative",
           "name": {
             "en": "Bratislava main station",
             "zh": "布拉迪斯拉发总站"
@@ -537,7 +533,7 @@
           "nativeName": "Bratislava hlavná stanica",
           "placeId": "BA_HLST",
           "notes": {
-            "en": "Board a train at 5:50 PM from Bratislava hlavná stanica, arriving at Wien Hauptbahnhof around 8:46 PM.",
+            "en": "Boarded at 5:50 PM at Bratislava hlavná stanica and arrived at Wien Hauptbahnhof around 8:46 PM.",
             "zh": "17:50 在布拉迪斯拉发总站上车，约 20:46 抵达维也纳中央车站。"
           },
           "intro": {
@@ -574,201 +570,13 @@
             "en": "Board at 5:50 PM at Bratislava hlavná stanica and arrive at Wien Hbf around 8:46 PM. From there, a taxi goes to Votivkirche.",
             "zh": "17:50 在布拉迪斯拉发总站上车，约 20:46 抵达维也纳中央车站。随后乘出租车前往感恩教堂。"
           }
-        },
-        {
-          "rank": 2,
-          "mode": "train",
-          "line": "REX 6",
-          "from": "Bratislava-Petržalka",
-          "to": "Wien Hauptbahnhof",
-          "depart": "8:16 PM",
-          "arrive": "9:15 PM",
-          "ticket": {
-            "en": "ÖBB Bratislava-Ticket: covers the return train plus city trams and buses that day.",
-            "zh": "ÖBB Bratislava-Ticket：含当日往返火车以及布拉迪斯拉发市内电车和公交。"
-          },
-          "note": {
-            "en": "Later train from Petržalka: 10-min Bolt or bus 91/93 to Petržalka station.",
-            "zh": "从 Petržalka 出发的较晚班次：打车约 10 分钟或乘 91/93 路公交至 Petržalka 站。"
-          }
-        },
-        {
-          "rank": 3,
-          "mode": "train",
-          "line": "REX 8",
-          "from": "Bratislava hlavná stanica",
-          "to": "Wien Hauptbahnhof",
-          "depart": "8:50 PM",
-          "arrive": "9:46 PM",
-          "ticket": {
-            "en": "ÖBB Bratislava-Ticket: covers the return train plus city trams and buses that day.",
-            "zh": "ÖBB Bratislava-Ticket：含当日往返火车以及布拉迪斯拉发市内电车和公交。"
-          },
-          "note": {
-            "en": "Later direct train from Bratislava hlavná stanica. Further trains run later into the evening.",
-            "zh": "从布拉迪斯拉发总站出发的较晚直达班次。之后晚上还有火车。"
-          }
         }
-      ],
-      "trainTable": {
-        "caption": {
-          "en": "Dec 29 trains to Wien Hbf. REX 8 leaves Bratislava hlavná stanica via Marchegg (56 min). REX 6 leaves Petržalka via Kittsee (59 min). Buy the ticket before boarding.",
-          "zh": "12月29日开往维也纳火车总站。REX 8 从总站经 Marchegg（56分钟）。REX 6 从 Petržalka 经 Kittsee（59分钟）。上车前买票。"
-        },
-        "rows": [
-          {
-            "line": "REX 8",
-            "depart": "13:50",
-            "arrive": "14:46",
-            "mark": "",
-            "gap": false
-          },
-          {
-            "line": "REX 8",
-            "depart": "14:50",
-            "arrive": "15:46",
-            "mark": "",
-            "gap": false
-          },
-          {
-            "line": "REX 8",
-            "depart": "15:50",
-            "arrive": "16:46",
-            "mark": "",
-            "gap": false
-          },
-          {
-            "line": "REX 8",
-            "depart": "16:50",
-            "arrive": "17:46",
-            "mark": "",
-            "gap": false
-          },
-          {
-            "line": "REX 8",
-            "depart": "17:50",
-            "arrive": "18:46",
-            "mark": "",
-            "gap": false
-          },
-          {
-            "line": "REX 8",
-            "depart": "18:50",
-            "arrive": "19:46",
-            "mark": "",
-            "gap": false
-          },
-          {
-            "line": "REX 8",
-            "depart": "19:50",
-            "arrive": "20:46",
-            "mark": "",
-            "gap": false
-          },
-          {
-            "line": "REX 8",
-            "depart": "20:50",
-            "arrive": "21:46",
-            "mark": "",
-            "gap": false
-          },
-          {
-            "line": "REX 8",
-            "depart": "22:50",
-            "arrive": "23:46",
-            "mark": "",
-            "gap": true
-          },
-          {
-            "line": "REX 8",
-            "depart": "23:50",
-            "arrive": "00:46 (+1)",
-            "mark": "last",
-            "gap": false
-          },
-          {
-            "line": "REX 6",
-            "depart": "13:16",
-            "arrive": "14:15",
-            "mark": "",
-            "gap": false
-          },
-          {
-            "line": "REX 6",
-            "depart": "14:16",
-            "arrive": "15:15",
-            "mark": "",
-            "gap": false
-          },
-          {
-            "line": "REX 6",
-            "depart": "15:16",
-            "arrive": "16:15",
-            "mark": "",
-            "gap": false
-          },
-          {
-            "line": "REX 6",
-            "depart": "16:16",
-            "arrive": "17:15",
-            "mark": "",
-            "gap": false
-          },
-          {
-            "line": "REX 6",
-            "depart": "17:16",
-            "arrive": "18:15",
-            "mark": "",
-            "gap": false
-          },
-          {
-            "line": "REX 6",
-            "depart": "18:16",
-            "arrive": "19:15",
-            "mark": "",
-            "gap": false
-          },
-          {
-            "line": "REX 6",
-            "depart": "19:16",
-            "arrive": "20:15",
-            "mark": "",
-            "gap": false
-          },
-          {
-            "line": "REX 6",
-            "depart": "20:16",
-            "arrive": "21:15",
-            "mark": "backup",
-            "gap": false
-          },
-          {
-            "line": "REX 6",
-            "depart": "21:16",
-            "arrive": "22:15",
-            "mark": "",
-            "gap": false
-          },
-          {
-            "line": "REX 6",
-            "depart": "22:16",
-            "arrive": "23:15",
-            "mark": "",
-            "gap": false
-          },
-          {
-            "line": "REX 6",
-            "depart": "23:16",
-            "arrive": "00:15 (+1)",
-            "mark": "last",
-            "gap": false
-          }
-        ]
-      }
+      ]
     }
   ],
   "gettingAround": {
     "en": "The ÖBB Bratislava-Ticket covers the return train between Wien Hbf and Bratislava and, on the first day, DPB trams and buses. Buy it at a Wien Hbf machine or in the ÖBB app. Without it, tap a contactless card on the DPB validators.",
     "zh": "ÖBB Bratislava-Ticket 含 Wien Hbf 和布拉迪斯拉发之间的往返火车，以及第一天的市内电车和公交。在 Wien Hbf 的机器或 ÖBB App 买。没有这张票，就在 DPB 的刷卡机上贴银行卡。"
-  }
+  },
+  "statusBadges": false
 }
