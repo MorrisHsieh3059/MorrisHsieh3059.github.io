@@ -1365,6 +1365,20 @@
       "file": "berlin.json",
       "path": "$.days[1].stops[7].status",
       "detail": "Rausch Schokoladenhaus (Gendarmenmarkt) renders Confirmed"
+    },
+    {
+      "id": "44664539e98e013a",
+      "rule": "confirmed-tag",
+      "file": "brussels.json",
+      "path": "$.days[1].stops[6].status",
+      "detail": "Magritte Museum + Old Masters Museum (Royal Museums of Fine Arts) renders Confirmed"
+    },
+    {
+      "id": "f6c9eef346bf5ace",
+      "rule": "confirmed-tag",
+      "file": "brussels.json",
+      "path": "$.days[1].stops[7].status",
+      "detail": "Place Royale, Royal Palace and Parc de Bruxelles (exterior) renders Confirmed"
     }
   ]
 }
