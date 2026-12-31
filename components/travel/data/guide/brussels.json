@@ -1324,17 +1324,29 @@
           "transit": {
             "segments": [
               {
-                "mode": "lift",
+                "mode": "walk",
                 "label": {
-                  "en": "Lift",
-                  "zh": "电梯"
+                  "en": "Walk",
+                  "zh": "步行"
                 },
-                "duration": "1 min",
-                "line": "Ascenseur des Marolles (free)",
-                "direction": "down",
-                "from": "Place Poelaert",
-                "to": "Place Breughel (Marolles)",
-                "frequency": "continuous"
+                "duration": "14 min",
+                "from": "Palace of Justice",
+                "to": "Louise metro",
+                "distanceM": 856
+              },
+              {
+                "mode": "metro",
+                "label": {
+                  "en": "Metro",
+                  "zh": "地铁"
+                },
+                "duration": "4 min",
+                "line": "2 / 6",
+                "direction": "Simonis / Roi Baudouin",
+                "from": "Louise",
+                "to": "Trône",
+                "stops": 2,
+                "frequency": "every 5–10 min"
               },
               {
                 "mode": "walk",
@@ -1343,26 +1355,12 @@
                   "zh": "步行"
                 },
                 "duration": "25 min",
-                "from": "Place Breughel",
-                "to": "Place Sainte-Catherine",
-                "distanceM": 1850,
+                "from": "Trône",
+                "to": "Schuman",
+                "distanceM": 1599,
                 "note": {
-                  "en": "Rue Haute → Place de la Chapelle → Rue de l'Étuve (Manneken Pis, 1 min) → Rue des Grands Carmes → Place de la Bourse → Rue Sainte-Catherine",
-                  "zh": "Rue Haute → Place de la Chapelle → Rue de l'Étuve（尿尿小童，1分钟）→ Rue des Grands Carmes → Place de la Bourse → Rue Sainte-Catherine"
-                }
-              }
-            ],
-            "alternative": [
-              {
-                "mode": "taxi",
-                "label": {
-                  "en": "Taxi",
-                  "zh": "出租车"
-                },
-                "duration": "10 min",
-                "note": {
-                  "en": "Only if it's raining hard",
-                  "zh": "仅在下大雨时使用"
+                  "en": "Place du Luxembourg → European Parliament (Esplanade Solidarność) → Schuman (Berlaymont, the European Commission; Europa building lantern, the European Council)",
+                  "zh": "卢森堡广场 → 欧洲议会（团结广场）→ 舒曼（贝尔莱蒙，欧盟委员会；欧罗巴大楼灯笼，欧洲理事会）"
                 }
               }
             ]
@@ -1372,60 +1370,76 @@
           "type": "sight",
           "status": "tentative",
           "name": {
-            "en": "Winter Wonders, Sainte-Catherine",
-            "zh": "圣凯瑟琳圣诞市集"
+            "en": "EU Quarter (exterior walk)",
+            "zh": "欧盟区（外观漫步）"
           },
-          "lat": 50.85073,
-          "lng": 4.347695,
-          "arrive": "5:15 PM",
-          "leave": "5:55 PM",
-          "website": "https://www.plaisirsdhiver.be/en",
-          "nativeName": "Plaisirs d'Hiver – Place Sainte-Catherine",
-          "placeId": "STE_CATHERINE",
-          "hours": {
-            "en": "Market closes 6 PM",
-            "zh": "市集 18:00 收"
-          },
+          "lat": 50.8386,
+          "lng": 4.3754,
+          "arrive": "5:00 PM",
+          "leave": "5:40 PM",
+          "website": "https://www.europarl.europa.eu/visiting/en",
+          "nativeName": "Quartier européen",
+          "placeId": "EUQUARTER",
           "notes": {
-            "en": "Last Winter Wonders stroll (a Glühwein (vin chaud) or hot chocolate) until the market closes at 6 PM",
-            "zh": "最后逛一次冬季奇幻节市集（喝一杯热红酒或热巧克力），直到市集18:00结束"
+            "en": "Exterior walk through the European Quarter: Place du Luxembourg, the Parliament, and Schuman.",
+            "zh": "在欧盟区外观漫步：卢森堡广场、欧洲议会和舒曼。"
           },
           "mustSee": [
             {
               "text": {
-                "en": "Winter Wonders market (closes 6 PM Dec 31)",
-                "zh": "冬季奇幻节市集（12/31 18 点关）"
+                "en": "Place du Luxembourg, with the old Luxembourg station facade in front of the Parliament",
+                "zh": "卢森堡广场，议会前是旧卢森堡车站立面"
               }
             },
             {
               "text": {
-                "en": "Sainte-Catherine church facade",
-                "zh": "圣凯瑟琳教堂立面"
+                "en": "The Parliament's Paul-Henri Spaak building",
+                "zh": "欧洲议会保罗-亨利·斯巴克大楼"
               }
             },
             {
               "text": {
-                "en": "Marché aux Poissons stalls",
-                "zh": "鱼市场摊位"
+                "en": "The Berlaymont's cross-shaped tower (European Commission)",
+                "zh": "贝尔莱蒙十字形塔楼（欧盟委员会）"
+              }
+            },
+            {
+              "text": {
+                "en": "The Europa building's egg-shaped lantern (European Council)",
+                "zh": "欧罗巴大楼蛋形灯笼（欧洲理事会）"
               }
             }
           ],
           "ticket": {
-            "en": "Free – no ticket needed",
-            "zh": "免费，无需门票"
+            "en": "Parlamentarium, House of European History and Hemicycle are closed on Dec 31 — exterior only.",
+            "zh": "12月31日议会游客中心、欧洲历史之家与议会大厅均休馆，仅看外观。"
           },
           "transit": {
             "segments": [
+              {
+                "mode": "metro",
+                "label": {
+                  "en": "Metro",
+                  "zh": "地铁"
+                },
+                "duration": "10 min",
+                "line": "1 / 5",
+                "direction": "Gare de l'Ouest / Erasme",
+                "from": "Schuman",
+                "to": "Gare Centrale",
+                "stops": 4,
+                "frequency": "every 5–10 min"
+              },
               {
                 "mode": "walk",
                 "label": {
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "10 min",
-                "from": "Winter Wonders, Sainte-Catherine",
+                "duration": "5 min",
+                "from": "Gare Centrale",
                 "to": "La Taverne du Passage (Galerie de la Reine 30)",
-                "distanceM": 700
+                "distanceM": 319
               }
             ]
           }
@@ -1936,8 +1950,8 @@
           "zh": "跨年夜天黑后留在市中心和上城。Molenbeek、Anderlecht、Schaerbeek 别去。"
         },
         {
-          "en": "No sound-and-light show on the Grand-Place on Dec 31 (it runs on other Winter Wonders nights).",
-          "zh": "12 月 31 日大广场没有灯光秀（其他冬季奇遇夜才有）。"
+          "en": "No sound-and-light show on the Grand-Place on Dec 31.",
+          "zh": "12 月 31 日大广场没有灯光秀。"
         },
         {
           "en": "On Dec 31 the Royal Museums of Fine Arts (Magritte + Old Masters) close at 3 PM.",
