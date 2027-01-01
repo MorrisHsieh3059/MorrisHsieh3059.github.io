@@ -1,7 +1,7 @@
 {
   "id": "brussels",
   "version": "v4.0.17",
-  "draft": true,
+  "draft": false,
   "country": {
     "en": "Belgium",
     "zh": "比利时"
@@ -20,10 +20,10 @@
   "days": [
     {
       "date": "2026-12-30",
-      "weekday": "Wednesday",
+      "weekday": "Wed",
       "title": {
-        "en": "Arrive BRU 7:10 PM → train to Bruxelles-Central → Hilton → Grand-Place lit up + light show, Galeries Saint-Hubert, dinner at Maison Vincent (1905), Manneken Pis",
-        "zh": "Arrive BRU 7:10 PM → train to Bruxelles-Central → Hilton → Grand-Place lit up + light show, Galeries Saint-Hubert, dinner at Maison Vincent (1905), Manneken Pis"
+        "en": "Arrive BRU ~7:39 PM → train to Bruxelles-Central → Hilton → Agora → Grand-Place → dinner at Maison Vincent (1905) → Manneken Pis → Hilton",
+        "zh": "约19:39抵达布鲁塞尔机场 → 乘火车到布鲁塞尔中央车站 → 希尔顿 → Agora 广场 → 大广场 → Maison Vincent（1905）晚餐 → 撒尿小童 → 希尔顿"
       },
       "stops": [
         {
@@ -35,14 +35,14 @@
           },
           "lat": 50.898374,
           "lng": 4.48249,
-          "arrive": "7:10 PM",
-          "leave": "~7:35 PM",
+          "arrive": "~7:39 PM",
+          "leave": "~7:48 PM",
           "website": "https://www.brusselsairport.be/",
           "nativeName": "Brussels Airport (Zaventem)",
           "placeId": "BRU",
           "notes": {
-            "en": "Land, deplane; personal item only so no baggage claim – follow 'Train' signs down to the station (level -1)",
-            "zh": "Land, deplane; personal item only so no baggage claim – follow 'Train' signs down to the station (level -1)"
+            "en": "Landed at Brussels Airport on the flight from Vienna.",
+            "zh": "乘坐从维也纳起飞的航班，降落在布鲁塞尔机场。"
           },
           "booked": true,
           "transit": {
@@ -56,7 +56,9 @@
                 "duration": "8 min",
                 "from": "Brussels Airport arrivals",
                 "to": "Brussels Airport-Zaventem station (level -1)",
-                "distanceM": 500
+                "distanceM": 500,
+                "leave": "~7:48 PM",
+                "arrive": "~7:56 PM"
               },
               {
                 "mode": "train",
@@ -64,13 +66,13 @@
                   "en": "Train",
                   "zh": "火车"
                 },
-                "duration": "18–23 min",
-                "line": "SNCB IC 7:42 PM (or EC 7:54 / IC 7:57)",
-                "direction": "Tournai (7:42) / Bruxelles-Midi / Gent",
+                "duration": "16 min",
+                "line": "SNCB IC",
                 "from": "Brussels Airport-Zaventem",
                 "to": "Bruxelles-Central",
                 "stops": 4,
-                "frequency": "about 4 trains an hour (7:42 / 7:54 / 7:57 PM)"
+                "leave": "~7:56 PM",
+                "arrive": "~8:12 PM"
               },
               {
                 "mode": "walk",
@@ -81,28 +83,15 @@
                 "duration": "2 min",
                 "from": "Bruxelles-Central (Carrefour de l'Europe exit)",
                 "to": "Hilton Brussels Grand Place",
-                "distanceM": 180
+                "distanceM": 180,
+                "leave": "~8:27 PM",
+                "arrive": "~8:29 PM"
               }
             ],
             "ticket": {
-              "en": "SNCB train ticket. It does not cover the metro.",
-              "zh": "比利时国铁车票，不含地铁。"
-            },
-            "alternative": [
-              {
-                "mode": "bus",
-                "label": {
-                  "en": "Bus",
-                  "zh": "公交"
-                },
-                "duration": "35 min",
-                "line": "12 (Airport Line)",
-                "direction": "Brussels City (Trône)",
-                "from": "Brussels Airport",
-                "to": "Trône",
-                "frequency": "every 20–30 min"
-              }
-            ]
+              "en": "Standard SNCB train ticket",
+              "zh": "比利时国铁标准火车票"
+            }
           }
         },
         {
@@ -114,13 +103,13 @@
           },
           "lat": 50.845819,
           "lng": 4.355727,
-          "arrive": "~8:10 PM",
-          "leave": "8:20 PM",
+          "arrive": "~8:29 PM",
+          "leave": "~8:43 PM",
           "website": "https://www.hilton.com/en/hotels/brugrhi-hilton-brussels-grand-place/",
           "placeId": "HILTON_BXL",
           "notes": {
-            "en": "Check in, drop the bag (2 nights)",
-            "zh": "入住，放下行李（住两晚）"
+            "en": "Checked in at the front desk.",
+            "zh": "在前台办理入住。"
           },
           "booked": true,
           "transit": {
@@ -131,51 +120,110 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "4 min",
+                "duration": "2 min",
                 "from": "Hilton Brussels Grand Place",
-                "to": "Grand-Place",
-                "distanceM": 300,
-                "note": {
-                  "en": "Rue de la Colline",
-                  "zh": "Rue de la Colline"
-                }
+                "to": "Place Agora",
+                "distanceM": 149,
+                "leave": "~8:43 PM",
+                "arrive": "~8:45 PM"
               }
             ]
           }
         },
         {
           "type": "sight",
-          "status": "tentative",
+          "name": {
+            "en": "Place Agora",
+            "zh": "Agora 广场"
+          },
+          "lat": 50.84660808,
+          "lng": 4.35469606,
+          "arrive": "~8:45 PM",
+          "leave": "~8:47 PM",
+          "nativeName": "Place Agora / Agoraplein",
+          "placeId": "AGORA",
+          "hours": {
+            "en": "Outdoor",
+            "zh": "户外"
+          },
+          "notes": {
+            "en": "A square on Rue du Marché aux Herbes.",
+            "zh": "位于草药市场街上的广场。"
+          },
+          "mustSee": [
+            {
+              "text": {
+                "en": "Statue of Charles Buls with his dog",
+                "zh": "夏尔·布尔斯与他的狗的雕像"
+              }
+            }
+          ],
+          "ticket": {
+            "en": "Free – no ticket needed",
+            "zh": "免费，无需门票"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "3 min",
+                "from": "Place Agora",
+                "to": "Grand-Place",
+                "distanceM": 188,
+                "leave": "~8:47 PM",
+                "arrive": "~8:50 PM"
+              }
+            ]
+          }
+        },
+        {
+          "type": "sight",
           "name": {
             "en": "Grand-Place",
             "zh": "布鲁塞尔大广场"
           },
           "lat": 50.8467139,
           "lng": 4.3525151,
-          "arrive": "8:25 PM",
-          "leave": "8:45 PM",
+          "arrive": "~8:50 PM",
+          "leave": "~8:57 PM",
           "website": "https://www.plaisirsdhiver.be/en",
           "nativeName": "Grand-Place / Grote Markt",
           "placeId": "GRAND_PLACE",
           "hours": {
-            "en": "Winter Wonders Dec 30: 12–22 (official); light show runs every evening except Dec 24/31 – 2026 show times not yet published (2025: every 30 min 17:00–22:00)",
-            "zh": "Winter Wonders Dec 30: 12–22 (official); light show runs every evening except Dec 24/31 – 2026 show times not yet published (2025: every 30 min 17:00–22:00)"
+            "en": "Public square",
+            "zh": "公共广场"
           },
           "notes": {
-            "en": "Grand-Place lit up: Christmas tree, gilded guild houses and the son-et-lumière on the façades (catch the ~8:30 show; Winter Wonders chalets open to 10 PM)",
-            "zh": "Grand-Place lit up: Christmas tree, gilded guild houses and the son-et-lumière on the façades (catch the ~8:30 show; Winter Wonders chalets open to 10 PM)"
+            "en": "Evening visit to the Grand-Place.",
+            "zh": "晚间游览布鲁塞尔大广场。"
           },
           "mustSee": [
             {
               "text": {
-                "en": "Grand-Place light show",
-                "zh": "大广场灯光秀"
+                "en": "Town Hall",
+                "zh": "市政厅"
               }
             },
             {
               "text": {
-                "en": "Plaisirs d'Hiver / Winter Wonders",
-                "zh": "冬季奇幻节"
+                "en": "King's House",
+                "zh": "国王之家"
+              }
+            },
+            {
+              "text": {
+                "en": "Guild houses",
+                "zh": "行会建筑"
+              }
+            },
+            {
+              "text": {
+                "en": "House of the Swan (La Maison du Cygne), No. 9",
+                "zh": "天鹅之家（9号）"
               }
             }
           ],
@@ -193,74 +241,10 @@
                 },
                 "duration": "3 min",
                 "from": "Grand-Place",
-                "to": "Galerie de la Reine",
-                "distanceM": 200,
-                "note": {
-                  "en": "Rue de la Colline / Rue des Bouchers",
-                  "zh": "Rue de la Colline / Rue des Bouchers"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "type": "sight",
-          "status": "confirmed",
-          "name": {
-            "en": "Royal Saint-Hubert Galleries",
-            "zh": "圣于贝尔长廊"
-          },
-          "lat": 50.848192,
-          "lng": 4.355129,
-          "arrive": "8:48 PM",
-          "leave": "8:58 PM",
-          "website": "https://www.galeries.be/",
-          "nativeName": "Galeries Royales Saint-Hubert",
-          "placeId": "GALERIES",
-          "hours": {
-            "en": "Arcade open; shop hours",
-            "zh": "拱廊开着，店铺各自营业"
-          },
-          "notes": {
-            "en": "Walk the Galeries Royales Saint-Hubert at night (Galerie de la Reine → Galerie du Roi) under the lit glass roof (10 min)",
-            "zh": "Walk the Galeries Royales Saint-Hubert at night (Galerie de la Reine → Galerie du Roi) under the lit glass roof (10 min)"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Glass-roofed arcade",
-                "zh": "玻璃顶拱廊"
-              }
-            },
-            {
-              "text": {
-                "en": "La Monnaie (exterior)",
-                "zh": "铸币局歌剧院（外观）"
-              }
-            },
-            {
-              "text": {
-                "en": "Place des Martyrs",
-                "zh": "烈士广场"
-              }
-            }
-          ],
-          "ticket": {
-            "en": "Free – no ticket needed",
-            "zh": "免费，无需门票"
-          },
-          "transit": {
-            "segments": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "2 min",
-                "from": "Galerie du Roi",
                 "to": "Maison Vincent (Rue des Dominicains 8)",
-                "distanceM": 120
+                "distanceM": 244,
+                "leave": "~8:57 PM",
+                "arrive": "9:00 PM"
               }
             ]
           }
@@ -275,192 +259,24 @@
           "lat": 50.8482464,
           "lng": 4.3543757,
           "arrive": "9:00 PM",
-          "leave": "10:30 PM",
+          "leave": "~9:53 PM",
           "website": "https://restaurantvincent.be/fr",
           "nativeName": "Maison Vincent (Restaurant Vincent)",
           "placeId": "VINCENT",
           "hours": {
-            "en": "Official: Wed 12–15 & 18:30–23:30 (Dec 30 not a holiday)",
-            "zh": "Official: Wed 12–15 & 18:30–23:30 (Dec 30 not a holiday)"
+            "en": "Wednesday: 12:00–15:00 and 18:30–23:30",
+            "zh": "周三：12:00–15:00、18:30–23:30"
           },
           "notes": {
-            "en": "Dinner in the 1905 tiled hall: steak or fish flambéed at the table, Brussels classics",
-            "zh": "Dinner in the 1905 tiled hall: steak or fish flambéed at the table, Brussels classics"
+            "en": "Dinner in the historic 1905 hall.",
+            "zh": "在1905年的历史餐厅里吃晚餐。"
           },
-          "mustOrder": [
-            {
-              "text": {
-                "en": "Steak flambé en salle",
-                "zh": "桌边火焰牛排"
-              }
-            },
-            {
-              "text": {
-                "en": "Moules-frites",
-                "zh": "淡菜配薯条"
-              }
-            },
-            {
-              "text": {
-                "en": "Croquettes aux crevettes grises",
-                "zh": "北海灰虾可乐饼"
-              }
-            }
-          ],
           "founded": "1905",
           "cuisine": {
             "en": "Historic local",
             "zh": "老字号本地菜"
           },
-          "mustOrderNote": {
-            "en": "Crêpe flambée at the table for dessert",
-            "zh": "甜点点桌边火焰可丽饼"
-          },
-          "ticket": {
-            "en": "arrive on time",
-            "zh": "已订好——准时到"
-          },
           "booked": true,
-          "backups": [
-            {
-              "name": "Le Marmiton",
-              "nameEn": "Le Marmiton",
-              "area": "Centre · Galeries Royales Saint-Hubert",
-              "areaZh": "Centre · Galeries Royales Saint-Hubert",
-              "hoursZh": "官网：周一至周五 18–22:30",
-              "distanceZh": "🚶 2 分钟",
-              "lat": 50.8477305,
-              "lng": 4.3548668,
-              "website": "https://lemarmiton.be/fr",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Le+Marmiton+Galerie+de+la+Reine+38%2C+1000+Bruxelles",
-              "placeId": "MARMITON",
-              "note": {
-                "en": "Backup for dinner 2026-12-30 · ~2 min walk",
-                "zh": "Backup for dinner 2026-12-30 · ~2 min walk"
-              },
-              "founded": "1979",
-              "cuisine": {
-                "en": "Historic local",
-                "zh": "老字号本地菜"
-              },
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Moules marmiton",
-                    "zh": "厨师式淡菜"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Carbonnade flamande",
-                    "zh": "佛兰德啤酒炖牛肉"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Waterzooi",
-                    "zh": "根特奶油炖鸡"
-                  }
-                }
-              ],
-              "mustOrderNote": {
-                "en": "Signature dish first; the others are the house classics",
-                "zh": "第一道是招牌，其余是店里经典"
-              }
-            },
-            {
-              "name": "Au Vieux Saint Martin",
-              "nameEn": "Au Vieux Saint Martin",
-              "area": "Sablon · Grand Sablon",
-              "areaZh": "Sablon · Grand Sablon",
-              "hoursZh": "官网：每天 10–23:30，厨房 12–23",
-              "distanceZh": "🚶 12 分钟（航班晚点时的最晚选择）",
-              "lat": 50.840896,
-              "lng": 4.354521,
-              "website": "https://auvieuxsaintmartin.be/fr/",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Au+Vieux+Saint+Martin+Place+du+Grand+Sablon+38%2C+1000+Bruxelles",
-              "placeId": "AVSM",
-              "note": {
-                "en": "Backup for dinner 2026-12-30 · ~12 min walk",
-                "zh": "Backup for dinner 2026-12-30 · ~12 min walk"
-              },
-              "founded": "1968",
-              "cuisine": {
-                "en": "Historic local",
-                "zh": "老字号本地菜"
-              },
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Filet américain préparé",
-                    "zh": "比利时生牛肉塔塔"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Stoemp saucisse",
-                    "zh": "蔬菜土豆泥配香肠"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Croquettes aux crevettes grises",
-                    "zh": "北海灰虾可乐饼"
-                  }
-                }
-              ],
-              "mustOrderNote": {
-                "en": "Signature dish first; the others are the house classics",
-                "zh": "第一道是招牌，其余是店里经典"
-              }
-            },
-            {
-              "name": "À la Mort Subite",
-              "nameEn": "À la Mort Subite",
-              "area": "Centre · Galeries",
-              "areaZh": "Centre · Galeries",
-              "hoursZh": "官网：周一至周六 11–24（周日休），简餐（tartine/omelette），厨房比打烊早收",
-              "distanceZh": "🚶 3 分钟（Galeries 对面）",
-              "lat": 50.848643,
-              "lng": 4.356246,
-              "website": "https://alamortsubite.com/",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%80+la+Mort+Subite+Rue+Montagne-aux-Herbes-Potag%C3%A8res+7%2C+1000+Bruxelles",
-              "placeId": "MORTSUBITE",
-              "note": {
-                "en": "Backup for dinner 2026-12-30 · ~3 min walk",
-                "zh": "12月30日晚餐的备选 · 步行 3 分钟"
-              },
-              "founded": "1928",
-              "cuisine": {
-                "en": "Historic local",
-                "zh": "老字号本地菜"
-              },
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Omelette",
-                    "zh": "欧姆蛋"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Tartine au fromage blanc",
-                    "zh": "白奶酪面包片"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Kriek Mort Subite",
-                    "zh": "Mort Subite 樱桃啤酒"
-                  }
-                }
-              ],
-              "mustOrderNote": {
-                "en": "Signature dish first; the others are the house classics",
-                "zh": "第一道是招牌，其余是店里经典"
-              }
-            }
-          ],
           "transit": {
             "segments": [
               {
@@ -475,44 +291,39 @@
                 "distanceM": 550,
                 "note": {
                   "en": "Rue des Bouchers → Grand-Place → Rue Charles Buls → Rue de l'Étuve",
-                  "zh": "Rue des Bouchers → Grand-Place → Rue Charles Buls → Rue de l'Étuve"
-                }
+                  "zh": "路线：Rue des Bouchers → Grand-Place → Rue Charles Buls → Rue de l'Étuve"
+                },
+                "leave": "~9:53 PM",
+                "arrive": "~10:00 PM"
               }
             ]
           }
         },
         {
           "type": "sight",
-          "status": "tentative",
           "name": {
             "en": "Manneken Pis",
             "zh": "撒尿小童"
           },
           "lat": 50.8449861,
           "lng": 4.3499932,
-          "arrive": "10:37 PM",
-          "leave": "10:43 PM",
+          "arrive": "~10:00 PM",
+          "leave": "~10:35 PM",
           "website": "https://www.mannekenpis.brussels/",
           "placeId": "MANNEKENPIS",
           "hours": {
             "en": "Outdoor, 24 h",
-            "zh": "Outdoor, 24 h"
+            "zh": "户外，全天24小时"
           },
           "notes": {
-            "en": "Night photo stop at the 1619 bronze (often in a holiday costume) – 5 min",
-            "zh": "Night photo stop at the 1619 bronze (often in a holiday costume) – 5 min"
+            "en": "An evening stop at the Manneken Pis statue.",
+            "zh": "晚间参观尿尿小铜像。"
           },
           "mustSee": [
             {
               "text": {
-                "en": "Manneken Pis (1619 bronze)",
-                "zh": "尿尿小童（1619 铜像）"
-              }
-            },
-            {
-              "text": {
-                "en": "Costume of the day",
-                "zh": "当天的服装"
+                "en": "Manneken Pis statue",
+                "zh": "撒尿小童雕像"
               }
             }
           ],
@@ -528,34 +339,34 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "8 min",
+                "duration": "10 min",
                 "from": "Manneken Pis",
                 "to": "Hilton Brussels Grand Place",
-                "distanceM": 600,
-                "note": {
-                  "en": "Rue de l'Étuve → Rue du Lombard → Rue de la Madeleine",
-                  "zh": "Rue de l'Étuve → Rue du Lombard → Rue de la Madeleine"
-                }
+                "distanceM": 578,
+                "leave": "~10:35 PM",
+                "arrive": "~10:45 PM"
               }
             ]
           }
         },
         {
           "type": "hotel",
-          "status": "confirmed",
           "name": {
             "en": "Hilton Brussels Grand Place",
             "zh": "Hilton Brussels Grand Place"
           },
           "lat": 50.845819,
           "lng": 4.355727,
-          "arrive": "~10:51 PM",
-          "leave": null,
+          "arrive": "~10:45 PM",
+          "leave": {
+            "en": "~10:30 AM (Dec 31)",
+            "zh": "12月31日约10:30"
+          },
           "website": "https://www.hilton.com/en/hotels/brugrhi-hilton-brussels-grand-place/",
           "placeId": "HILTON_BXL",
           "notes": {
-            "en": "Back to the hotel",
-            "zh": "Back to the hotel"
+            "en": "Returned to the hotel for the night; left the next morning for the daytime walk.",
+            "zh": "返回酒店过夜；第二天早上离开酒店，开始白天的步行游览。"
           },
           "booked": true
         }
@@ -564,10 +375,6 @@
         {
           "en": "Vienna part of the day – see Vienna Dec 30.",
           "zh": "这一天在维也纳的部分，看维也纳 12 月 30 日。"
-        },
-        {
-          "en": "Dinner backups: Le Marmiton (Galerie de la Reine, 2 min · Mon–Fri 18–22:30) · Au Vieux Saint Martin (Sablon, 12 min · kitchen to 23:00 – use if the flight is late).",
-          "zh": "晚餐备选：Le Marmiton（Galerie de la Reine，2 分钟 · 周一至周五 18:00–22:30）· Au Vieux Saint Martin（萨布隆，12 分钟 · 厨房营业到 23:00——航班晚点时用）。"
         }
       ],
       "inbound": {
@@ -582,7 +389,9 @@
             "direction": "Brussels",
             "from": "Vienna International Airport T3",
             "to": "Brussels Airport",
-            "frequency": "—"
+            "frequency": "—",
+            "leave": "~6:39 PM",
+            "arrive": "~7:39 PM"
           }
         ]
       }
@@ -591,8 +400,8 @@
       "date": "2026-12-31",
       "weekday": "Thu",
       "title": {
-        "en": "New Year's Eve · Grand-Place, Comics Museum, Fine Arts, Sablon · NYE dinner + fireworks",
-        "zh": "跨年夜 · 大广场、漫画博物馆、美术馆、萨布隆 · 晚饭和烟火"
+        "en": "New Year's Eve · Grand-Place, Cathedral, Fine Arts, Sablon · NYE dinner + fireworks",
+        "zh": "跨年夜 · 大广场、大教堂、美术馆、萨布隆 · 晚饭和烟火"
       },
       "stops": [
         {
@@ -604,17 +413,16 @@
           },
           "lat": 50.845819,
           "lng": 4.355727,
-          "arrive": null,
-          "leave": "8:55 AM",
+          "arrive": {
+            "en": "~10:45 PM (Dec 30)",
+            "zh": "12月30日约22:45"
+          },
+          "leave": "~10:30 AM",
           "website": "https://www.hilton.com/en/hotels/brugrhi-hilton-brussels-grand-place/",
           "placeId": "HILTON_BXL",
-          "hours": {
-            "en": "Weekdays 7–10 AM",
-            "zh": "平日 7:00–10:00"
-          },
           "notes": {
-            "en": "Hotel breakfast 8:00 AM",
-            "zh": "酒店早餐 8:00"
+            "en": "Left the hotel for the daytime walk.",
+            "zh": "离开酒店，开始白天的步行游览。"
           },
           "booked": true,
           "transit": {
@@ -626,7 +434,11 @@
                   "zh": "步行"
                 },
                 "duration": "4 min",
-                "distanceM": 340
+                "distanceM": 340,
+                "leave": "~10:30 AM",
+                "arrive": "~10:34 AM",
+                "from": "Hilton Brussels Grand Place",
+                "to": "Grand-Place"
               }
             ]
           }
@@ -640,8 +452,8 @@
           },
           "lat": 50.8467139,
           "lng": 4.3525151,
-          "arrive": "9:00 AM",
-          "leave": "9:50 AM",
+          "arrive": "~10:34 AM",
+          "leave": "~10:36 AM",
           "website": "https://www.plaisirsdhiver.be/en",
           "nativeName": "Grand-Place / Grote Markt",
           "placeId": "GRAND_PLACE",
@@ -650,26 +462,14 @@
             "zh": "户外"
           },
           "notes": {
-            "en": "Grand-Place by daylight (Hôtel de Ville, guild houses, Maison du Roi, Everard 't Serclaes statue); Manneken Pis already seen Dec 30 night – revisit by day only if wanted (4 min)",
-            "zh": "Grand-Place by daylight (Hôtel de Ville, guild houses, Maison du Roi, Everard 't Serclaes statue); Manneken Pis already seen Dec 30 night – revisit by day only if wanted (4 min)"
+            "en": "Daytime loop around the Grand-Place, with its guild houses.",
+            "zh": "白天环逛布鲁塞尔大广场及广场上的行会建筑。"
           },
           "mustSee": [
             {
               "text": {
                 "en": "Grand-Place guild houses",
                 "zh": "大广场行会建筑"
-              }
-            },
-            {
-              "text": {
-                "en": "Manneken Pis (4 min walk)",
-                "zh": "尿尿小童（步行 4 分钟）"
-              }
-            },
-            {
-              "text": {
-                "en": "Jeanneke Pis (after lunch – 1 min from Aux Armes)",
-                "zh": "尿尿小女孩（午饭后，离 Aux Armes 1 分钟）"
               }
             }
           ],
@@ -685,168 +485,12 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "3 min",
-                "distanceM": 210
-              }
-            ]
-          }
-        },
-        {
-          "type": "restaurant",
-          "status": "confirmed",
-          "name": {
-            "en": "Maison Dandoy",
-            "zh": "Maison Dandoy"
-          },
-          "lat": 50.8461416,
-          "lng": 4.3519427,
-          "arrive": "10:00 AM",
-          "leave": null,
-          "website": "https://www.maisondandoy.com/",
-          "nativeName": "Maison Dandoy (Rue Charles Buls)",
-          "placeId": "DANDOY",
-          "hours": {
-            "en": "Official holiday hours: Dec 31 open to 18:00; tea room from 10:00",
-            "zh": "官方假日时间：12月31日开到 18:00，茶室 10:00 起"
-          },
-          "notes": {
-            "en": "Waffle (tea room opens 10:00)",
-            "zh": "华夫饼（茶室 10:00 开）"
-          },
-          "mustOrder": [
-            {
-              "text": {
-                "en": "Gaufre de Bruxelles",
-                "zh": "布鲁塞尔华夫饼"
-              }
-            },
-            {
-              "text": {
-                "en": "Gaufre de Liège",
-                "zh": "列日华夫饼"
-              }
-            },
-            {
-              "text": {
-                "en": "Speculoos",
-                "zh": "焦糖饼干"
-              }
-            }
-          ],
-          "founded": "1829",
-          "cuisine": {
-            "en": "Historic local",
-            "zh": "老字号本地菜"
-          },
-          "mustOrderNote": {
-            "en": "Signature dish first; the others are the house classics",
-            "zh": "第一道是招牌，其余是店里经典"
-          },
-          "ticket": {
-            "en": "Walk in",
-            "zh": "无需订位——直接去"
-          },
-          "backups": [
-            {
-              "name": "Mokafé",
-              "nameEn": "Mokafé",
-              "area": "Centre · Galeries",
-              "areaZh": "Centre · Galeries",
-              "hoursZh": "周一至周六 7–23",
-              "distanceZh": "🚶 5 分钟",
-              "lat": 50.848049,
-              "lng": 4.355282,
-              "website": "https://www.grsh.be/en/store/mokafe-taverne/",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mokaf%C3%A9+Galerie+du+Roi+9%2C+1000+Bruxelles",
-              "placeId": "MOKAFE",
-              "note": {
-                "en": "Backup for waffle 2026-12-31 · ~5 min walk",
-                "zh": "12月31日华夫饼的备选 · 步行 5 分钟"
-              },
-              "cuisine": {
-                "en": "Historic local",
-                "zh": "老字号本地菜"
-              },
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Gaufre de Bruxelles",
-                    "zh": "布鲁塞尔华夫饼"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Café crème",
-                    "zh": "奶油咖啡"
-                  }
-                }
-              ],
-              "mustOrderNote": {
-                "en": "Signature dish first; the others are the house classics",
-                "zh": "第一道是招牌，其余是店里经典"
-              }
-            },
-            {
-              "name": "Wittamer",
-              "nameEn": "Wittamer",
-              "area": "Sablon",
-              "areaZh": "Sablon",
-              "hoursZh": "7:30–18:30",
-              "distanceZh": "🚶 10 分钟（Sablon）",
-              "lat": 50.841231,
-              "lng": 4.355031,
-              "website": "https://www.wittamer.com/",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Wittamer+Place+du+Grand+Sablon+12%2C+1000+Bruxelles",
-              "placeId": "WITTAMER",
-              "note": {
-                "en": "Backup for waffle 2026-12-31 · ~10 min walk",
-                "zh": "12月31日华夫饼的备选 · 步行 10 分钟"
-              },
-              "founded": "1910",
-              "cuisine": {
-                "en": "Historic local",
-                "zh": "老字号本地菜"
-              },
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Gâteaux de saison",
-                    "zh": "当季蛋糕"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Macarons",
-                    "zh": "马卡龙"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Pralines",
-                    "zh": "比利时夹心巧克力"
-                  }
-                }
-              ],
-              "mustOrderNote": {
-                "en": "Signature dish first; the others are the house classics",
-                "zh": "第一道是招牌，其余是店里经典"
-              },
-              "hours": {
-                "en": "7:30–18:30",
-                "zh": "7:30–18:30"
-              }
-            }
-          ],
-          "transit": {
-            "segments": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "5 min",
-                "distanceM": 360
+                "duration": "4 min",
+                "from": "Grand-Place",
+                "to": "Royal Saint-Hubert Galleries",
+                "distanceM": 303,
+                "leave": "~10:36 AM",
+                "arrive": "~10:40 AM"
               }
             ]
           }
@@ -860,36 +504,24 @@
           },
           "lat": 50.848192,
           "lng": 4.355129,
-          "arrive": "10:25 AM",
-          "leave": null,
+          "arrive": "~10:40 AM",
+          "leave": "~10:47 AM",
           "website": "https://www.galeries.be/",
           "nativeName": "Galeries Royales Saint-Hubert",
           "placeId": "GALERIES",
           "hours": {
-            "en": "Arcade open; shop hours",
-            "zh": "拱廊开着，店铺各自营业"
+            "en": "Arcade open throughout the day; shops have their own hours",
+            "zh": "拱廊白天开放；各店铺营业时间不同"
           },
           "notes": {
-            "en": "Galeries Royales Saint-Hubert, La Monnaie, Place des Martyrs",
-            "zh": "圣于贝尔长廊、La Monnaie、烈士广场"
+            "en": "Walk through the glass-roofed arcade.",
+            "zh": "走过玻璃顶拱廊。"
           },
           "mustSee": [
             {
               "text": {
                 "en": "Glass-roofed arcade",
                 "zh": "玻璃顶拱廊"
-              }
-            },
-            {
-              "text": {
-                "en": "La Monnaie (exterior)",
-                "zh": "铸币局歌剧院（外观）"
-              }
-            },
-            {
-              "text": {
-                "en": "Place des Martyrs",
-                "zh": "烈士广场"
               }
             }
           ],
@@ -906,7 +538,11 @@
                   "zh": "步行"
                 },
                 "duration": "1 min",
-                "distanceM": 50
+                "distanceM": 50,
+                "leave": "~10:47 AM",
+                "arrive": "~10:48 AM",
+                "from": "Royal Saint-Hubert Galleries",
+                "to": "Neuhaus (Galerie de la Reine)"
               }
             ]
           }
@@ -920,8 +556,8 @@
           },
           "lat": 50.84753,
           "lng": 4.354895,
-          "arrive": "10:25 AM",
-          "leave": null,
+          "arrive": "~10:48 AM",
+          "leave": "~10:55 AM",
           "website": "https://www.neuhauschocolates.com/en_BE/stores/detail?store=38",
           "nativeName": "Neuhaus Galerie de la Reine",
           "placeId": "NEUHAUS",
@@ -930,22 +566,18 @@
             "zh": "12月31日 10:00–21:00"
           },
           "notes": {
-            "en": "Chocolate: the shop where the praline was invented (1912)",
-            "zh": "巧克力：发明夹心巧克力的那家店（1912）"
+            "en": "Bought a few pralines.",
+            "zh": "买了几颗夹心巧克力。"
           },
           "mustOrder": [
             {
               "text": {
-                "en": "Pralines (classic assortment)",
-                "zh": "经典夹心巧克力礼盒"
+                "en": "Pralines",
+                "zh": "比利时夹心巧克力"
               }
             }
           ],
           "founded": "1857",
-          "mustOrderNote": {
-            "en": "Signature dish first; the others are the house classics",
-            "zh": "第一道是招牌，其余是店里经典"
-          },
           "foundedNote": {
             "en": "Jean Neuhaus opened the Galerie de la Reine shop in 1857; praline invented there in 1912 (neuhauschocolates.com)",
             "zh": "Jean Neuhaus 1857 年在王后画廊开店；夹心巧克力 1912 年在这里发明（neuhauschocolates.com）"
@@ -962,8 +594,12 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "6 min",
-                "distanceM": 460
+                "duration": "8 min",
+                "distanceM": 460,
+                "leave": "~10:57 AM",
+                "arrive": "~11:05 AM",
+                "from": "Neuhaus (Galerie de la Reine)",
+                "to": "Cathedral of St. Michael and St. Gudula"
               }
             ]
           }
@@ -977,8 +613,8 @@
           },
           "lat": 50.8478433,
           "lng": 4.3600607,
-          "arrive": "10:50 AM",
-          "leave": null,
+          "arrive": "~11:05 AM",
+          "leave": "~11:45 AM",
           "website": "https://cathedralisbruxellensis.be/",
           "nativeName": "Cathédrale des Saints-Michel-et-Gudule",
           "placeId": "CATHEDRALE",
@@ -987,20 +623,14 @@
             "zh": "周一到周五 8:00–18:00（12:30 弥撒时不参观）。教堂免费，珍宝馆要门票"
           },
           "notes": {
-            "en": "Cathedral (20 min)",
-            "zh": "大教堂（20 分钟）"
+            "en": "The cathedral nave, the apostles and the stained-glass windows.",
+            "zh": "大教堂的中殿、使徒雕像和彩绘玻璃。"
           },
           "mustSee": [
             {
               "text": {
                 "en": "Cathedral nave",
                 "zh": "大教堂中殿"
-              }
-            },
-            {
-              "text": {
-                "en": "Treasury (paid)",
-                "zh": "珍宝馆（收费）"
               }
             }
           ],
@@ -1016,219 +646,54 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "7 min",
-                "distanceM": 540
+                "duration": "15 min",
+                "from": "Cathedral of St. Michael and St. Gudula",
+                "to": "La Pizza è Bella (Rue Lebeau 75)",
+                "distanceM": 981,
+                "note": {
+                  "en": "Head south downhill past Brussels Central, continue alongside the Mont des Arts, then take Rue Lebeau to the Sablon",
+                  "zh": "向南下坡，经过布鲁塞尔中央车站，沿艺术山旁继续走，再接勒博街到萨布隆"
+                },
+                "leave": "~11:45 AM",
+                "arrive": "12:00 PM"
               }
             ]
           }
         },
         {
-          "type": "sight",
-          "status": "tentative",
-          "name": {
-            "en": "Comics Art Museum",
-            "zh": "比利时漫画博物馆"
-          },
-          "lat": 50.851249,
-          "lng": 4.360178,
-          "arrive": "11:20 AM",
-          "leave": "12:05 PM",
-          "website": "https://www.comicscenter.net/en/",
-          "nativeName": "Centre Belge de la Bande Dessinée",
-          "placeId": "COMICS",
-          "hours": {
-            "en": "Dec 31 10 AM–5 PM (last entry 4)",
-            "zh": "12月31日 10:00–17:00（最晚 16:00 入场）"
-          },
-          "notes": {
-            "en": "Comics Art Museum + Congress Column",
-            "zh": "漫画艺术博物馆，再看国会柱"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Belgian comic art (Tintin, Smurfs)",
-                "zh": "比利时漫画（丁丁、蓝精灵）"
-              }
-            },
-            {
-              "text": {
-                "en": "Congress Column (nearby)",
-                "zh": "国会纪念柱（附近）"
-              }
-            }
-          ],
-          "ticket": {
-            "en": "Pay at the door; open 10 AM–5 PM on Dec 31",
-            "zh": "现场买票；12/31 开放 10–17 点"
-          },
-          "transit": {
-            "segments": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "9 min",
-                "distanceM": 720
-              }
-            ]
-          },
-          "bookingUrl": "https://www.comicscenter.net/en/practical-information/opening-hours-and-admission-fees"
-        },
-        {
           "type": "restaurant",
-          "status": "tentative",
           "name": {
-            "en": "Aux Armes de Bruxelles",
-            "zh": "Aux Armes de Bruxelles"
+            "en": "La Pizza è Bella",
+            "zh": "La Pizza è Bella"
           },
-          "lat": 50.848086,
-          "lng": 4.353896,
-          "arrive": "12:15 PM",
-          "leave": "1:10 PM",
-          "website": "https://www.auxarmesdebruxelles.com/",
-          "placeId": "AUXARMES",
-          "hours": {
-            "en": "Official site Tue–Sun 12:00–22:30; NYE not published",
-            "zh": "官网：周二到周日 12:00–22:30。跨年夜还没公布"
-          },
+          "lat": 50.8417841,
+          "lng": 4.3539282,
+          "arrive": "12:00 PM",
+          "leave": "~1:10 PM",
+          "website": "https://lapizzaebella.be/en",
+          "placeId": "LAPIZZAEBELLA",
           "notes": {
-            "en": "Lunch (Jeanneke Pis is 1 min away, see it on the way out)",
-            "zh": "午饭（尿尿小妹走 1 分钟，出来顺路看一眼）"
+            "en": "Lunch in Sablon. Ranked #29 in 50 Top Pizza Europa 2026. Ordered the Tartufata pizza and tiramisu.",
+            "zh": "在萨布隆吃午餐。在2026年“50 Top Pizza Europa”欧洲比萨榜上位列第29名。点了Tartufata松露比萨和提拉米苏。"
           },
           "mustOrder": [
             {
               "text": {
-                "en": "Moules marinières",
-                "zh": "白酒淡菜"
+                "en": "Tartufata truffle pizza",
+                "zh": "Tartufata 松露比萨"
               }
             },
             {
               "text": {
-                "en": "Carbonnade flamande",
-                "zh": "佛兰德啤酒炖牛肉"
-              }
-            },
-            {
-              "text": {
-                "en": "Crêpes flambées",
-                "zh": "火焰可丽饼"
+                "en": "Tiramisu",
+                "zh": "提拉米苏"
               }
             }
           ],
-          "founded": "1921",
           "cuisine": {
-            "en": "Historic local",
-            "zh": "老字号本地菜"
+            "en": "Pizza",
+            "zh": "比萨"
           },
-          "mustOrderNote": {
-            "en": "Signature dish first; the others are the house classics",
-            "zh": "第一道是招牌，其余是店里经典"
-          },
-          "ticket": {
-            "en": "Reserve ahead on the official site (or walk in early)",
-            "zh": "建议在官网提前订位（或早点直接去）"
-          },
-          "backups": [
-            {
-              "name": "Chez Léon",
-              "nameEn": "Chez Léon",
-              "area": "Centre · Îlot Sacré",
-              "areaZh": "Centre · Îlot Sacré",
-              "hoursZh": "官网：每天 11:30–23",
-              "distanceZh": "🚶 1 分钟",
-              "lat": 50.848206,
-              "lng": 4.35406,
-              "website": "https://chezleon.be/",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Chez+L%C3%A9on+Rue+des+Bouchers+18%2C+1000+Bruxelles",
-              "placeId": "CHEZLEON",
-              "note": {
-                "en": "Backup for lunch 2026-12-31 · ~1 min walk",
-                "zh": "12月31日午餐的备选 · 步行 1 分钟"
-              },
-              "founded": "1893",
-              "cuisine": {
-                "en": "Historic local",
-                "zh": "老字号本地菜"
-              },
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Moules marinières",
-                    "zh": "白酒淡菜"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Frites",
-                    "zh": "比利时薯条"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Croquettes aux crevettes grises",
-                    "zh": "北海灰虾可乐饼"
-                  }
-                }
-              ],
-              "mustOrderNote": {
-                "en": "Signature dish first; the others are the house classics",
-                "zh": "第一道是招牌，其余是店里经典"
-              }
-            },
-            {
-              "name": "Le Cirio",
-              "nameEn": "Le Cirio",
-              "area": "Centre · Bourse",
-              "areaZh": "Centre · Bourse",
-              "hoursZh": "Dec 31 10–24",
-              "distanceZh": "🚶 6 分钟",
-              "lat": 50.848265,
-              "lng": 4.350694,
-              "website": "https://lecirio.be/",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Le+Cirio+Rue+de+la+Bourse+18%2C+1000+Bruxelles",
-              "placeId": "CIRIO",
-              "note": {
-                "en": "Backup for lunch 2026-12-31 · ~6 min walk",
-                "zh": "12月31日午餐的备选 · 步行 6 分钟"
-              },
-              "founded": "1886",
-              "cuisine": {
-                "en": "Historic local",
-                "zh": "老字号本地菜"
-              },
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Half-en-half",
-                    "zh": "半半酒（白酒＋香槟）"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Croquettes aux crevettes",
-                    "zh": "灰虾可乐饼"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Carbonnade flamande",
-                    "zh": "佛兰德啤酒炖牛肉"
-                  }
-                }
-              ],
-              "mustOrderNote": {
-                "en": "Signature dish first; the others are the house classics",
-                "zh": "第一道是招牌，其余是店里经典"
-              },
-              "hours": {
-                "en": "Dec 31 10–24",
-                "zh": "Dec 31 10–24"
-              }
-            }
-          ],
           "transit": {
             "segments": [
               {
@@ -1237,14 +702,16 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "11 min",
-                "from": "Aux Armes de Bruxelles",
+                "duration": "10 min",
+                "from": "La Pizza è Bella (Rue Lebeau 75)",
                 "to": "Magritte Museum entrance (Place Royale 2)",
-                "distanceM": 857,
+                "distanceM": 520,
                 "note": {
-                  "en": "foot routing (OSRM foot profile, routing.openstreetmap.de) + OSM street names",
-                  "zh": "步行路线（OSRM 步行模式，routing.openstreetmap.de）+ OSM 街道名"
-                }
+                  "en": "Uphill walk to the museum",
+                  "zh": "上坡步行前往美术馆"
+                },
+                "leave": "~1:10 PM",
+                "arrive": "1:20 PM"
               }
             ]
           }
@@ -1253,56 +720,83 @@
           "type": "sight",
           "status": "confirmed",
           "name": {
-            "en": "Magritte Museum + Old Masters Museum (Royal Museums of Fine Arts)",
+            "en": "Old Masters Museum + Magritte Museum (Royal Museums of Fine Arts)",
             "zh": "比利时皇家美术馆"
           },
           "lat": 50.84238,
           "lng": 4.3588,
-          "arrive": {
-            "en": "1:20 PM (entry 1:30 PM)",
-            "zh": "13:20（入场 13:30）"
-          },
-          "leave": "3:00 PM",
+          "arrive": "1:20 PM",
+          "leave": "~2:59 PM",
           "website": "https://fine-arts-museum.be/en",
-          "nativeName": "Musée Magritte Museum + Musée Old Masters Museum",
+          "nativeName": "Musée Old Masters Museum + Musée Magritte Museum",
           "placeId": "FINE_ARTS",
           "hours": {
-            "en": "checked Nov 16): 'On 24 and 31 December, the Museums close at 3 pm' (regular Tue–Fri 10:00–17:00",
-            "zh": "checked Nov 16): 'On 24 and 31 December, the Museums close at 3 pm' (regular Tue–Fri 10:00–17:00"
+            "en": "Dec 31: closes at 3 PM. Regular hours: Tuesday–Friday 10:00–17:00",
+            "zh": "12月31日：15:00闭馆。平时开放时间：周二至周五 10:00–17:00"
           },
           "notes": {
-            "en": "Combo ticket, 1:30–3:00 PM: Magritte Museum first (~50 min, 1:30–2:20: The Empire of Light, The Treachery of Images series, Le Retour, the bowler-hat rooms), then the internal passage to the Old Masters Museum for highlights (~40 min, 2:20–3:00): Bruegel's Landscape with the Fall of Icarus and The Census at Bethlehem, Bosch's Temptation of St Anthony triptych, Rogier van der Weyden portraits, the Rubens room, David's Death of Marat.",
-            "zh": "Combo ticket, 1:30–3:00 PM: Magritte Museum first (~50 min, 1:30–2:20: The Empire of Light, The Treachery of Images series, Le Retour, the bowler-hat rooms), then the internal passage to the Old Masters Museum for highlights (~40 min, 2:20–3:00): Bruegel's Landscape with the Fall of Icarus and The Census at Bethlehem, Bosch's Temptation of St Anthony triptych, Rogier van der Weyden portraits, the Rubens room, David's Death of Marat."
+            "en": "A combined visit to the Old Masters Museum and the Magritte Museum.",
+            "zh": "参观古代大师博物馆和马格利特博物馆。"
           },
           "mustSee": [
             {
               "text": {
-                "en": "Magritte: The Empire of Light",
-                "zh": "马格利特《光之帝国》"
+                "en": "Old Masters, Room 68 — Pieter Bruegel the Elder: The Fall of the Rebel Angels",
+                "zh": "古代大师博物馆68号厅 — 老彼得·布鲁盖尔《叛逆天使的堕落》"
               }
             },
             {
               "text": {
-                "en": "Bruegel: Landscape with the Fall of Icarus",
-                "zh": "布鲁盖尔《伊卡洛斯坠落的风景》"
+                "en": "Old Masters, Room 68 — Pieter Bruegel the Elder: The Census at Bethlehem",
+                "zh": "古代大师博物馆68号厅 — 老彼得·布鲁盖尔《伯利恒户口调查》"
               }
             },
             {
               "text": {
-                "en": "Bruegel: The Census at Bethlehem",
-                "zh": "布鲁盖尔《伯利恒户口调查》"
+                "en": "Old Masters, Room 69 — Hieronymus Bosch: Calvary with a Donor",
+                "zh": "古代大师博物馆69号厅 — 耶罗尼米斯·博斯《各各他与捐赠者》"
               }
             },
             {
               "text": {
-                "en": "David: The Death of Marat",
-                "zh": "大卫《马拉之死》"
+                "en": "Old Masters, Room 70 — Rogier van der Weyden: Pietà",
+                "zh": "古代大师博物馆70号厅 — 罗吉尔·范德魏登《圣母哀悼基督》"
+              }
+            },
+            {
+              "text": {
+                "en": "Old Masters, Room 55 — Jacques-Louis David: The Death of Marat",
+                "zh": "古代大师博物馆55号厅 — 雅克-路易·大卫《马拉之死》"
+              }
+            },
+            {
+              "text": {
+                "en": "Old Masters, Rooms 53 and 60 — Peter Paul Rubens",
+                "zh": "古代大师博物馆53号厅和60号厅 — 彼得·保罗·鲁本斯"
+              }
+            },
+            {
+              "text": {
+                "en": "Magritte Museum — The Empire of Light",
+                "zh": "马格利特博物馆 — 《光之帝国》"
+              }
+            },
+            {
+              "text": {
+                "en": "Magritte Museum — The Domain of Arnheim",
+                "zh": "马格利特博物馆 — 《阿恩海姆领地》"
+              }
+            },
+            {
+              "text": {
+                "en": "Magritte Museum — Black Magic",
+                "zh": "马格利特博物馆 — 《黑魔法》"
               }
             }
           ],
           "ticket": {
-            "en": "combo – use the Place Royale 2 entrance at 1:20 PM",
-            "zh": "联票已订——13:20 从 Place Royale 2 入口进"
+            "en": "Combo ticket for both museums",
+            "zh": "两馆联票"
           },
           "booked": true,
           "transit": {
@@ -1316,7 +810,9 @@
                 "duration": "1 min",
                 "from": "Magritte Museum (Place Royale 2)",
                 "to": "Place Royale",
-                "distanceM": 80
+                "distanceM": 80,
+                "leave": "~2:59 PM",
+                "arrive": "~3:00 PM"
               }
             ]
           }
@@ -1325,36 +821,36 @@
           "type": "sight",
           "status": "confirmed",
           "name": {
-            "en": "Place Royale, Royal Palace and Parc de Bruxelles (exterior)",
-            "zh": "王宫广场 + 王宫（外观）"
+            "en": "Royal Palace and Place Royale (exterior)",
+            "zh": "王宫 + 王宫广场（外观）"
           },
           "lat": 50.841928,
           "lng": 4.362272,
-          "arrive": "3:00 PM",
-          "leave": "3:08 PM",
+          "arrive": "~3:00 PM",
+          "leave": "~3:01 PM",
           "website": "https://www.monarchie.be/en/heritage/royal-palace-brussels",
-          "nativeName": "Place Royale · Palais Royal · Parc de Bruxelles",
+          "nativeName": "Palais Royal · Place Royale",
           "placeId": "PLACE_ROYALE",
           "hours": {
             "en": "Outdoor (palace interior summer only)",
-            "zh": "Outdoor (palace interior summer only)"
+            "zh": "户外（王宫内部仅夏季开放）"
           },
           "notes": {
-            "en": "Out of the Magritte entrance straight onto Place Royale: Godfrey of Bouillon statue, Saint-Jacques-sur-Coudenberg, Royal Palace front across Rue Royale (8 min)",
-            "zh": "Out of the Magritte entrance straight onto Place Royale: Godfrey of Bouillon statue, Saint-Jacques-sur-Coudenberg, Royal Palace front across Rue Royale (8 min)"
+            "en": "Royal Palace exterior and the neoclassical Place Royale.",
+            "zh": "王宫外观和新古典主义风格的王宫广场。"
           },
           "mustSee": [
-            {
-              "text": {
-                "en": "Place Royale",
-                "zh": "王宫广场"
-              }
-            },
             {
               "text": {
                 "en": "Royal Palace facade",
                 "zh": "王宫立面"
               }
+            },
+            {
+              "text": {
+                "en": "Place Royale — bronze equestrian statue of Godfrey of Bouillon (Eugène Simonis, 1848)",
+                "zh": "王宫广场 — 布永的戈弗雷青铜骑马像（欧仁·西莫尼斯，1848年）"
+              }
             }
           ],
           "ticket": {
@@ -1369,64 +865,83 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "8 min",
+                "duration": "4 min",
                 "from": "Place Royale",
-                "to": "Petit Sablon / Notre-Dame du Sablon",
-                "distanceM": 582,
-                "note": {
-                  "en": "foot routing (OSRM foot profile, routing.openstreetmap.de) + OSM street names",
-                  "zh": "步行路线（OSRM 步行模式，routing.openstreetmap.de）+ OSM 街道名"
-                }
+                "to": "Notre-Dame du Sablon",
+                "leave": "~3:01 PM",
+                "arrive": "3:05 PM"
               }
             ]
           }
         },
         {
           "type": "sight",
-          "status": "tentative",
           "name": {
-            "en": "Notre-Dame du Sablon & Grand Sablon",
+            "en": "Notre-Dame du Sablon",
             "zh": "萨布隆圣母教堂"
           },
           "lat": 50.840333,
           "lng": 4.356199,
-          "arrive": "3:16 PM",
-          "leave": "3:36 PM",
-          "website": null,
-          "nativeName": "Église Notre-Dame du Sablon & Place du Grand Sablon",
+          "arrive": "3:05 PM",
+          "leave": "~3:18 PM",
+          "website": "https://en.fondsamiseglisesablon.be/",
+          "nativeName": "Église Notre-Dame du Sablon",
           "placeId": "SABLON",
           "hours": {
-            "en": "Church hours; squares outdoor",
-            "zh": "教堂按开放时间，广场是露天的"
+            "en": "Daily 10:00–18:00; Saturday and Sunday 9:00–18:00",
+            "zh": "每天 10:00–18:00；周六和周日 9:00–18:00"
           },
           "notes": {
-            "en": "Petit Sablon garden (48 bronze guild statuettes) → Notre-Dame du Sablon (late-Gothic stained glass) → Grand Sablon chocolate windows – Pierre Marcolini / Wittamer for a take-away bite (20 min)",
-            "zh": "Petit Sablon garden (48 bronze guild statuettes) → Notre-Dame du Sablon (late-Gothic stained glass) → Grand Sablon chocolate windows – Pierre Marcolini / Wittamer for a take-away bite (20 min)"
+            "en": "Late-Gothic church founded by the Brussels crossbowmen's guild.",
+            "zh": "由布鲁塞尔弩手行会创建的晚期哥特式教堂。"
           },
           "mustSee": [
             {
               "text": {
-                "en": "Petit Sablon garden",
-                "zh": "小萨布隆花园"
+                "en": "Choir stained-glass windows",
+                "zh": "唱诗区彩绘玻璃"
               }
             },
             {
               "text": {
-                "en": "Notre-Dame du Sablon",
-                "zh": "萨布隆圣母教堂"
+                "en": "Choir murals of saints, with an inscription dated 1435",
+                "zh": "唱诗区圣人壁画，其中一幅题铭为1435年"
               }
             },
             {
               "text": {
-                "en": "Grand Sablon chocolatiers",
-                "zh": "大萨布隆巧克力店"
+                "en": "Thurn und Taxis chapel of St Ursula — black marble interior and the marble St Ursula by Jérôme Duquesnoy the Younger",
+                "zh": "图恩和塔克西斯家族的圣乌苏拉礼拜堂 — 黑大理石内部与小耶罗姆·杜克斯诺伊的圣乌苏拉大理石像"
               }
             },
             {
-              "name": "Pierre Marcolini (Grand Sablon)",
-              "gloss": {
-                "en": "Pierre Marcolini",
-                "zh": "Pierre Marcolini"
+              "text": {
+                "en": "St Ursula chapel — Gabriel de Grupello's angels of Life and Death",
+                "zh": "圣乌苏拉礼拜堂 — 加布里埃尔·德·格鲁佩洛的生命天使与死亡天使"
+              }
+            },
+            {
+              "text": {
+                "en": "St Ursula chapel — Jan van Delen's Charity, returned in 2023",
+                "zh": "圣乌苏拉礼拜堂 — 扬·范·德伦《慈爱》，2023年回归原处"
+              }
+            },
+            {
+              "text": {
+                "en": "Small museum in the former sacristy, next to the St Ursula chapel",
+                "zh": "圣乌苏拉礼拜堂旁，旧圣器室改建的小博物馆"
+              }
+            },
+            {
+              "text": {
+                "en": "South transept — twelve-lobed rose window and the 17th-century wooden boat with Beatrijs Soetkens",
+                "zh": "南耳堂 — 十二瓣玫瑰窗，以及载有贝蒂丝·索特肯斯的17世纪木船"
+              }
+            },
+            {
+              "text": {
+                "en": "South transept — robed Virgin and Child given by Archduchess Isabella",
+                "zh": "南耳堂 — 伊莎贝拉女大公赠送的身着锦袍的圣母抱圣子像"
               }
             }
           ],
@@ -1442,47 +957,51 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "6 min",
-                "from": "Grand Sablon",
-                "to": "Notre-Dame de la Chapelle",
-                "distanceM": 420
+                "duration": "2 min",
+                "from": "Notre-Dame du Sablon",
+                "to": "Petit Sablon",
+                "distanceM": 107,
+                "note": {
+                  "en": "Across Rue de la Régence",
+                  "zh": "穿过 Rue de la Régence"
+                },
+                "leave": "~3:18 PM",
+                "arrive": "3:20 PM"
               }
             ]
           }
         },
         {
           "type": "sight",
-          "status": "tentative",
           "name": {
-            "en": "Notre-Dame de la Chapelle (Bruegel's grave)",
-            "zh": "小教堂圣母院（布鲁盖尔墓）"
+            "en": "Petit Sablon",
+            "zh": "小萨布隆花园"
           },
-          "lat": 50.84106,
-          "lng": 4.35098,
-          "arrive": "3:42 PM",
-          "leave": "3:55 PM",
-          "website": "https://www.visit.brussels/fr/visiteurs/venue-details.Eglise-Notre-Dame-de-la-Chapelle.479",
-          "nativeName": "Église Notre-Dame de la Chapelle",
-          "placeId": "CHAPELLE",
+          "lat": 50.8396501,
+          "lng": 4.3568225,
+          "arrive": "3:20 PM",
+          "leave": "~3:30 PM",
+          "website": "https://gardens.brussels/fr/espaces-verts/square-du-petit-sablon",
+          "nativeName": "Square du Petit Sablon / Kleine Zavelsquare",
           "hours": {
-            "en": "Tue–Sat 10:00–16:00 (Flemish Masters in Situ / Google); Dec 31 hours not published – if closed, see the Bruegel statue on the square outside",
-            "zh": "Tue–Sat 10:00–16:00 (Flemish Masters in Situ / Google); Dec 31 hours not published – if closed, see the Bruegel statue on the square outside"
+            "en": "Oct 1–Mar 31: 9:30 AM–4:45 PM; last entry 15 min before closing",
+            "zh": "10月1日至3月31日：9:30–16:45；闭园前15分钟停止入园"
           },
           "notes": {
-            "en": "Pieter Bruegel the Elder's memorial (4th side chapel on the right; Rubens copy above it) – closes the Bruegel theme from the museum; Bruegel married and was buried here (13 min)",
-            "zh": "Pieter Bruegel the Elder's memorial (4th side chapel on the right; Rubens copy above it) – closes the Bruegel theme from the museum; Bruegel married and was buried here (13 min)"
+            "en": "Neo-Renaissance garden designed by Henri Beyaert, opened in 1890, facing Notre-Dame du Sablon.",
+            "zh": "亨利·贝雅尔设计的新文艺复兴风格花园，1890年开放，正对萨布隆圣母教堂。"
           },
           "mustSee": [
             {
               "text": {
-                "en": "Bruegel memorial",
-                "zh": "布鲁盖尔纪念碑"
+                "en": "Fountain statue of the Counts of Egmont and Hoorn (Charles-Auguste Fraikin, 1864)",
+                "zh": "埃格蒙特伯爵与霍恩伯爵喷泉雕像（夏尔-奥古斯特·弗雷金，1864年）"
               }
             },
             {
               "text": {
-                "en": "Baroque pulpit (1721)",
-                "zh": "巴洛克讲坛（1721）"
+                "en": "48 statuettes of historic Brussels trades on the garden railing",
+                "zh": "花园围栏上的48尊布鲁塞尔旧时行业小雕像"
               }
             }
           ],
@@ -1498,29 +1017,64 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "10 min",
-                "from": "Notre-Dame de la Chapelle",
-                "to": "Place Breughel (Marolles lift, bottom)",
-                "distanceM": 626,
-                "note": {
-                  "en": "foot routing (OSRM foot profile, routing.openstreetmap.de) + OSM street names – Rue des Brigittines → Rue des Visitandines → Rue du Miroir → Rue Haute (Maison Bruegel at no. 132 is a short detour)",
-                  "zh": "步行路线（OSRM 步行模式，routing.openstreetmap.de）+ OSM 街道名 – Rue des Brigittines → Rue des Visitandines → Rue du Miroir → Rue Haute (Maison Bruegel at no. 132 is a short detour)"
-                }
-              },
-              {
-                "mode": "lift",
-                "label": {
-                  "en": "Lift",
-                  "zh": "电梯"
-                },
-                "duration": "1 min",
-                "line": "Ascenseur des Marolles (free)",
-                "direction": "up",
-                "from": "Place Breughel (Marolles)",
-                "to": "Place Poelaert",
-                "frequency": "continuous"
+                "duration": "5 min",
+                "from": "Petit Sablon",
+                "to": "Pierre Marcolini (Sablon)",
+                "distanceM": 339,
+                "leave": "~3:30 PM",
+                "arrive": "3:35 PM"
               }
             ]
+          }
+        },
+        {
+          "type": "restaurant",
+          "name": {
+            "en": "Pierre Marcolini (Sablon)",
+            "zh": "Pierre Marcolini（萨布隆店）"
+          },
+          "lat": 50.8413295,
+          "lng": 4.3536915,
+          "arrive": "3:35 PM",
+          "leave": "~3:53 PM",
+          "website": "https://eu.marcolini.com/",
+          "placeId": "MARCOLINI_SABLON",
+          "notes": {
+            "en": "Hot chocolate at the Sablon shop.",
+            "zh": "在萨布隆店喝热巧克力。"
+          },
+          "mustOrder": [
+            {
+              "text": {
+                "en": "Hot chocolate",
+                "zh": "热巧克力"
+              }
+            }
+          ],
+          "cuisine": {
+            "en": "Chocolate",
+            "zh": "巧克力"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "12 min",
+                "from": "Pierre Marcolini (Rue des Minimes 1)",
+                "to": "Palace of Justice & Marolles lift",
+                "distanceM": 731,
+                "leave": "~3:53 PM",
+                "arrive": "4:05 PM"
+              }
+            ]
+          },
+          "hours": {
+            "en": "Dec 31: 9:00–17:00",
+            "zh": "12月31日：9:00–17:00"
           }
         },
         {
@@ -1532,8 +1086,8 @@
           },
           "lat": 50.836658,
           "lng": 4.351605,
-          "arrive": "~4:07 PM",
-          "leave": "4:50 PM",
+          "arrive": "4:05 PM",
+          "leave": "~4:40 PM",
           "website": null,
           "nativeName": "Palais de Justice + ascenseur des Marolles",
           "placeId": "PALAIS_JUSTICE",
@@ -1542,20 +1096,20 @@
             "zh": "看外观（外面长期有脚手架）"
           },
           "notes": {
-            "en": "Up the free Marolles lift to Place Poelaert: Palais de Justice exterior and the balustrade view over the Marolles and Brussels roofs at sunset (sunset ~4:47 PM)",
-            "zh": "Up the free Marolles lift to Place Poelaert: Palais de Justice exterior and the balustrade view over the Marolles and Brussels roofs at sunset (sunset ~4:47 PM)"
+            "en": "View from Place Poelaert over the Marolles and the roofs of Brussels, reached by the free Marolles lift.",
+            "zh": "乘免费的马洛勒电梯到达普埃拉广场，俯瞰马洛勒区和布鲁塞尔的屋顶。"
           },
           "mustSee": [
             {
               "text": {
-                "en": "Sunset view from Place Poelaert",
-                "zh": "Poelaert 广场日落"
+                "en": "View from Place Poelaert",
+                "zh": "普埃拉广场景观"
               }
             },
             {
               "text": {
                 "en": "Free Marolles lift",
-                "zh": "免费 Marolles 电梯"
+                "zh": "免费的马洛勒电梯"
               }
             },
             {
@@ -1572,17 +1126,33 @@
           "transit": {
             "segments": [
               {
-                "mode": "lift",
+                "mode": "walk",
                 "label": {
-                  "en": "Lift",
-                  "zh": "电梯"
+                  "en": "Walk",
+                  "zh": "步行"
                 },
-                "duration": "1 min",
-                "line": "Ascenseur des Marolles (free)",
-                "direction": "down",
-                "from": "Place Poelaert",
-                "to": "Place Breughel (Marolles)",
-                "frequency": "continuous"
+                "duration": "14 min",
+                "from": "Palace of Justice",
+                "to": "Louise metro",
+                "distanceM": 856,
+                "leave": "~4:40 PM",
+                "arrive": "~4:54 PM"
+              },
+              {
+                "mode": "metro",
+                "label": {
+                  "en": "Metro",
+                  "zh": "地铁"
+                },
+                "duration": "3 min",
+                "line": "2 / 6",
+                "direction": "Simonis / Roi Baudouin",
+                "from": "Louise",
+                "to": "Trône",
+                "stops": 2,
+                "frequency": "every 5–10 min",
+                "leave": "~4:55 PM",
+                "arrive": "~4:58 PM"
               },
               {
                 "mode": "walk",
@@ -1590,74 +1160,74 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "25 min",
-                "from": "Place Breughel",
-                "to": "Place Sainte-Catherine",
-                "distanceM": 1850,
+                "duration": "2 min",
+                "from": "Trône",
+                "to": "Place du Luxembourg / Station Europe",
+                "distanceM": 250,
+                "leave": "~4:58 PM",
+                "arrive": "~5:00 PM",
                 "note": {
-                  "en": "foot routing (OSRM foot profile, routing.openstreetmap.de) + OSM street names – Rue Haute → Place de la Chapelle → Rue de l'Étuve (Manneken Pis by daylight, 1 min) → Rue des Grands Carmes → Place de la Bourse → Rue Sainte-Catherine",
-                  "zh": "步行路线（OSRM 步行模式，routing.openstreetmap.de）+ OSM 街道名 – Rue Haute → Place de la Chapelle → Rue de l'Étuve (Manneken Pis by daylight, 1 min) → Rue des Grands Carmes → Place de la Bourse → Rue Sainte-Catherine"
+                  "en": "Continued to the nearby Parliament esplanade.",
+                  "zh": "随后继续前往附近的欧洲议会广场。"
                 }
-              }
-            ],
-            "alternative": [
-              {
-                "mode": "taxi",
-                "label": {
-                  "en": "Taxi",
-                  "zh": "出租车"
-                },
-                "duration": "10 min",
-                "note": "only if it's raining hard"
               }
             ]
           }
         },
         {
           "type": "sight",
-          "status": "tentative",
           "name": {
-            "en": "Winter Wonders, Sainte-Catherine",
-            "zh": "圣凯瑟琳圣诞市集"
+            "en": "Place du Luxembourg & European Parliament",
+            "zh": "卢森堡广场与欧洲议会"
           },
-          "lat": 50.85073,
-          "lng": 4.347695,
-          "arrive": "5:17 PM",
-          "leave": "5:55 PM",
-          "website": "https://www.plaisirsdhiver.be/en",
-          "nativeName": "Plaisirs d'Hiver – Place Sainte-Catherine",
-          "placeId": "STE_CATHERINE",
-          "hours": {
-            "en": "Market closes 6 PM",
-            "zh": "市集 18:00 收"
-          },
-          "notes": {
-            "en": "Last Winter Wonders stroll (a Glühwein (vin chaud) or hot chocolate) until the market closes at 6 PM",
-            "zh": "Last Winter Wonders stroll (a Glühwein (vin chaud) or hot chocolate) until the market closes at 6 PM"
-          },
+          "lat": 50.83861111,
+          "lng": 4.37611111,
+          "arrive": "5:00 PM",
+          "leave": "5:08 PM",
+          "website": "https://www.europarl.europa.eu/visiting/en",
+          "nativeName": "Parlement européen / Europees Parlement",
+          "placeId": "EUROPARL",
           "mustSee": [
             {
               "text": {
-                "en": "Winter Wonders market (closes 6 PM Dec 31)",
-                "zh": "冬季奇幻节市集（12/31 18 点关）"
+                "en": "Old Luxembourg station (1854), now Station Europe, the European Parliament's welcome point",
+                "zh": "1854年的旧卢森堡车站，现为欧洲议会的接待点“欧洲站”（Station Europe）"
               }
             },
             {
               "text": {
-                "en": "Sainte-Catherine church facade",
-                "zh": "圣凯瑟琳教堂立面"
+                "en": "Paul-Henri Spaak building, with its glass vault, nicknamed \"Caprice des Dieux\"",
+                "zh": "保罗-亨利·斯巴克大楼，带有玻璃拱顶，绰号“众神的奇想”（Caprice des Dieux）"
               }
             },
             {
               "text": {
-                "en": "Marché aux Poissons stalls",
-                "zh": "鱼市场摊位"
+                "en": "Altiero Spinelli building",
+                "zh": "阿尔蒂埃罗·斯皮内利大楼"
+              }
+            },
+            {
+              "text": {
+                "en": "Agora Simone Veil and Esplanade Solidarność 1980",
+                "zh": "西蒙娜·韦伊广场与1980年团结广场"
+              }
+            },
+            {
+              "text": {
+                "en": "Konrad Adenauer ring footbridge",
+                "zh": "康拉德·阿登纳环形步行桥"
+              }
+            },
+            {
+              "text": {
+                "en": "\"European Parliament\" sign in the 24 official languages",
+                "zh": "以24种官方语言书写的“欧洲议会”标志"
               }
             }
           ],
           "ticket": {
-            "en": "Free – no ticket needed",
-            "zh": "免费，无需门票"
+            "en": "Parlamentarium, Hemicycle and House of European History are closed on Dec 31 — exterior only.",
+            "zh": "12月31日议会游客中心、欧洲议会全会大厅和欧洲历史之家均休馆，仅看外观。"
           },
           "transit": {
             "segments": [
@@ -1667,14 +1237,257 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "10 min",
-                "from": "Winter Wonders, Sainte-Catherine",
-                "to": "La Taverne du Passage (Galerie de la Reine 30)",
-                "distanceM": 700,
-                "note": {
-                  "en": "foot routing (OSRM foot profile) + OSM street names",
-                  "zh": "步行路线（OSRM 步行模式）+ OSM 街道名"
-                }
+                "duration": "4 min",
+                "from": "European Parliament",
+                "to": "Lycée Émile Jacqmain & House of European History",
+                "distanceM": 307,
+                "leave": "5:08 PM",
+                "arrive": "~5:12 PM"
+              }
+            ]
+          }
+        },
+        {
+          "type": "sight",
+          "name": {
+            "en": "Lycée Émile Jacqmain & House of European History",
+            "zh": "埃米尔·雅克曼中学与欧洲历史之家"
+          },
+          "lat": 50.84002778,
+          "lng": 4.3785,
+          "arrive": "~5:12 PM",
+          "leave": "~5:15 PM",
+          "nativeName": "Lycée Émile Jacqmain / Maison de l’histoire européenne",
+          "placeId": "HOUSE_EUROPEAN_HISTORY",
+          "hours": {
+            "en": "Outdoor – exterior only",
+            "zh": "户外，仅看外观"
+          },
+          "mustSee": [
+            {
+              "text": {
+                "en": "Lycée Émile Jacqmain, formerly the Solvay Institute of Physiology (1893); the famous 1927 Solvay Conference photo with Einstein and Marie Curie was taken in front of it",
+                "zh": "埃米尔·雅克曼中学，原为索尔维生理研究所（1893年）；爱因斯坦和玛丽·居里参加的著名1927年索尔维会议合影就摄于楼前"
+              }
+            },
+            {
+              "text": {
+                "en": "House of European History, formerly the Eastman dental clinic (exterior only)",
+                "zh": "欧洲历史之家，原为伊斯曼牙科诊所（仅看外观）"
+              }
+            }
+          ],
+          "ticket": {
+            "en": "Exterior only; House of European History closed on Dec 31",
+            "zh": "仅看外观；欧洲历史之家12月31日休馆"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "5 min",
+                "from": "House of European History",
+                "to": "Rond-point Schuman",
+                "leave": "~5:15 PM",
+                "arrive": "~5:20 PM"
+              }
+            ]
+          }
+        },
+        {
+          "type": "sight",
+          "name": {
+            "en": "Rond-point Schuman & Berlaymont",
+            "zh": "舒曼环岛与贝尔莱蒙大楼"
+          },
+          "lat": 50.8425,
+          "lng": 4.38388889,
+          "arrive": "~5:20 PM",
+          "leave": "~5:23 PM",
+          "nativeName": "Rond-point Schuman / Schumanplein",
+          "placeId": "SCHUMAN",
+          "mustSee": [
+            {
+              "text": {
+                "en": "Berlaymont building, headquarters of the European Commission",
+                "zh": "贝尔莱蒙大楼，欧盟委员会总部"
+              }
+            }
+          ],
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "1 min",
+                "from": "Rond-point Schuman",
+                "to": "Europa building",
+                "leave": "~5:23 PM",
+                "arrive": "~5:24 PM"
+              }
+            ]
+          }
+        },
+        {
+          "type": "sight",
+          "name": {
+            "en": "Europa building",
+            "zh": "欧罗巴大楼"
+          },
+          "lat": 50.8425,
+          "lng": 4.38083333,
+          "arrive": "~5:24 PM",
+          "leave": "~5:26 PM",
+          "nativeName": "Bâtiment Europa / Europagebouw",
+          "placeId": "EUROPA",
+          "mustSee": [
+            {
+              "text": {
+                "en": "Europa building and its lantern, home to the European Council and the Council of the EU",
+                "zh": "欧罗巴大楼及其灯笼形结构，欧洲理事会与欧盟理事会所在地"
+              }
+            }
+          ],
+          "ticket": {
+            "en": "Exterior only",
+            "zh": "仅看外观"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "2 min",
+                "from": "Europa building",
+                "to": "Cinquantenaire Arch",
+                "leave": "~5:26 PM",
+                "arrive": "~5:28 PM"
+              }
+            ]
+          }
+        },
+        {
+          "type": "sight",
+          "name": {
+            "en": "Cinquantenaire Arch",
+            "zh": "五十周年宫凯旋门"
+          },
+          "lat": 50.8404854,
+          "lng": 4.3929826,
+          "arrive": "~5:28 PM",
+          "leave": "~5:40 PM",
+          "placeId": "CINQUANTENAIRE",
+          "mustSee": [
+            {
+              "text": {
+                "en": "Triumphal arch and colonnades (1905), built under Leopold II",
+                "zh": "凯旋门与柱廊（1905年），建于利奥波德二世时期"
+              }
+            },
+            {
+              "text": {
+                "en": "Quadriga \"Brabant raising the national flag\"",
+                "zh": "四马战车雕像《布拉班特升起国旗》"
+              }
+            },
+            {
+              "text": {
+                "en": "Eight statues representing the provinces",
+                "zh": "八尊代表各省的雕像"
+              }
+            },
+            {
+              "text": {
+                "en": "Mosaic frieze",
+                "zh": "马赛克饰带"
+              }
+            }
+          ],
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "5 min",
+                "from": "Cinquantenaire Arch",
+                "to": "Merode metro",
+                "leave": "~5:40 PM",
+                "arrive": "~5:45 PM"
+              },
+              {
+                "mode": "metro",
+                "label": {
+                  "en": "Metro",
+                  "zh": "地铁"
+                },
+                "duration": "8 min",
+                "line": "1 / 5",
+                "direction": "Gare de l'Ouest / Erasme",
+                "from": "Merode",
+                "to": "Gare Centrale",
+                "stops": 5,
+                "frequency": "every 5–10 min",
+                "leave": "~5:45 PM",
+                "arrive": "~5:53 PM"
+              },
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "2 min",
+                "from": "Gare Centrale",
+                "to": "Hilton Brussels Grand Place",
+                "distanceM": 200,
+                "leave": "~5:53 PM",
+                "arrive": "~5:55 PM"
+              }
+            ]
+          }
+        },
+        {
+          "type": "hotel",
+          "name": {
+            "en": "Hilton Brussels Grand Place",
+            "zh": "Hilton Brussels Grand Place"
+          },
+          "lat": 50.845819,
+          "lng": 4.355727,
+          "arrive": "~5:55 PM",
+          "leave": "~6:05 PM",
+          "website": "https://www.hilton.com/en/hotels/brugrhi-hilton-brussels-grand-place/",
+          "notes": {
+            "en": "Short stop before dinner",
+            "zh": "晚餐前短暂停留"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "4 min",
+                "from": "Hilton Brussels Grand Place",
+                "to": "La Taverne du Passage",
+                "distanceM": 278,
+                "leave": "~6:11 PM",
+                "arrive": "6:15 PM"
               }
             ]
           }
@@ -1688,11 +1501,8 @@
           },
           "lat": 50.847554,
           "lng": 4.354734,
-          "arrive": {
-            "en": "6:05 PM (table 6:15 PM)",
-            "zh": "18:05（入座 18:15）"
-          },
-          "leave": "~8:30 PM",
+          "arrive": "6:15 PM",
+          "leave": "~7:30 PM",
           "website": "https://latavernedupassage.be/en",
           "placeId": "TAVERNEPASSAGE",
           "hours": {
@@ -1712,8 +1522,8 @@
             },
             {
               "text": {
-                "en": "John Dory (Saint-Pierre) fillet with artichoke mousseline & shellfish jus (main; chef replaced the turbot on Dec 10)",
-                "zh": "海鲂鱼排配朝鲜蓟泥和贝类汁（主菜；主厨 12 月 10 日把多宝鱼换成海鲂）"
+                "en": "John Dory (Saint-Pierre) fillet with artichoke mousseline & shellfish jus (main)",
+                "zh": "海鲂鱼排配朝鲜蓟泥和贝类汁（主菜）"
               }
             },
             {
@@ -1729,108 +1539,14 @@
             "zh": "老字号本地菜"
           },
           "mustOrderNote": {
-            "en": "New Year's set menu – the traveler's picks (starter, main, dessert)",
-            "zh": "跨年套餐，这是旅客选好的前菜、主菜、甜点"
+            "en": "New Year's set menu: starter, main and dessert",
+            "zh": "跨年套餐：前菜、主菜和甜点"
           },
           "ticket": {
-            "en": "arrive on time",
-            "zh": "已订好——准时到"
+            "en": "New Year's set menu",
+            "zh": "跨年套餐"
           },
           "booked": true,
-          "backups": [
-            {
-              "name": "'t Kelderke",
-              "nameEn": "'t Kelderke",
-              "area": "Centre · Grand-Place",
-              "areaZh": "Centre · Grand-Place",
-              "hoursZh": "官网：每天 12–22（周五至周日到 22:15），跨年夜没另外公布",
-              "distanceZh": "🚶 4 分钟（Grand-Place 15 地窖）",
-              "lat": 50.846289,
-              "lng": 4.3529689,
-              "website": "https://restaurant-het-kelderke.be/en",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=%27t+Kelderke+Grand-Place+15%2C+1000+Bruxelles",
-              "placeId": "KELDERKE",
-              "note": {
-                "en": "Backup for NYE dinner 2026-12-31 · ~4 min walk",
-                "zh": "12月31日跨年晚饭的备选 · 步行 4 分钟"
-              },
-              "founded": "1978",
-              "cuisine": {
-                "en": "Historic local",
-                "zh": "老字号本地菜"
-              },
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Moules-frites",
-                    "zh": "淡菜配薯条"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Stoemp saucisse",
-                    "zh": "蔬菜土豆泥配香肠"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Carbonnade flamande",
-                    "zh": "佛兰德啤酒炖牛肉"
-                  }
-                }
-              ],
-              "mustOrderNote": {
-                "en": "Signature dish first; the others are the house classics",
-                "zh": "第一道是招牌，其余是店里经典"
-              }
-            },
-            {
-              "name": "In 't Spinnekopke",
-              "nameEn": "In 't Spinnekopke",
-              "area": "Centre · Sainte-Catherine / Dansaert",
-              "areaZh": "Centre · Sainte-Catherine / Dansaert",
-              "hoursZh": "官网：周四 12–14:30 + 18–21:30（跨年夜没另外公布）",
-              "distanceZh": "🚶 10 分钟（Sainte-Catherine / Dansaert）",
-              "lat": 50.848382,
-              "lng": 4.343549,
-              "website": "https://spinnekopke.be/fr/",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=In+%27t+Spinnekopke+Place+du+Jardin+aux+Fleurs+1%2C+1000+Bruxelles",
-              "placeId": "SPINNEKOPKE",
-              "note": {
-                "en": "Backup for NYE dinner 2026-12-31 · ~10 min walk",
-                "zh": "Backup for NYE dinner 2026-12-31 · ~10 min walk"
-              },
-              "founded": "1762",
-              "cuisine": {
-                "en": "Historic local",
-                "zh": "老字号本地菜"
-              },
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Moules-frites",
-                    "zh": "淡菜配薯条"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Waterzooi",
-                    "zh": "根特奶油炖鸡"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Croquettes aux crevettes grises",
-                    "zh": "北海灰虾可乐饼"
-                  }
-                }
-              ],
-              "mustOrderNote": {
-                "en": "Signature dish first; the others are the house classics",
-                "zh": "第一道是招牌，其余是店里经典"
-              }
-            }
-          ],
           "transit": {
             "segments": [
               {
@@ -1839,61 +1555,74 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "3 min",
+                "duration": "5 min",
                 "from": "La Taverne du Passage",
-                "to": "Grand-Place",
-                "distanceM": 250
+                "to": "Hilton Brussels Grand Place",
+                "distanceM": 278,
+                "leave": "~7:30 PM",
+                "arrive": "~7:35 PM"
+              }
+            ]
+          }
+        },
+        {
+          "type": "hotel",
+          "name": {
+            "en": "Hilton Brussels Grand Place",
+            "zh": "Hilton Brussels Grand Place"
+          },
+          "lat": 50.845819,
+          "lng": 4.355727,
+          "arrive": "~7:35 PM",
+          "leave": "9:45 PM",
+          "website": "https://www.hilton.com/en/hotels/brugrhi-hilton-brussels-grand-place/",
+          "notes": {
+            "en": "Rested at the hotel after dinner.",
+            "zh": "晚饭后回酒店休息。"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "7 min",
+                "from": "Hilton Brussels Grand Place",
+                "to": "Manneken Pis",
+                "distanceM": 578,
+                "leave": "9:45 PM",
+                "arrive": "~9:52 PM"
               }
             ]
           }
         },
         {
           "type": "sight",
-          "status": "confirmed",
           "name": {
-            "en": "Grand-Place by night (NYE)",
-            "zh": "大广场夜景（跨年夜）"
+            "en": "Manneken Pis",
+            "zh": "撒尿小童"
           },
-          "lat": 50.8467139,
-          "lng": 4.3525151,
-          "arrive": "8:35 PM",
-          "leave": "9:00 PM",
-          "website": "https://www.plaisirsdhiver.be/en",
-          "nativeName": "Grand-Place / Grote Markt",
-          "placeId": "GRAND_PLACE_NYE",
+          "lat": 50.8449861,
+          "lng": 4.3499932,
+          "arrive": "~9:52 PM",
+          "leave": "~10:02 PM",
+          "website": "https://www.mannekenpis.brussels/",
+          "placeId": "MANNEKENPIS_NYE",
           "hours": {
-            "en": "Public square, always open; no light show on Dec 31 (Winter Wonders closes 6 PM Dec 31)",
-            "zh": "Public square, always open; no light show on Dec 31 (Winter Wonders closes 6 PM Dec 31)"
+            "en": "Outdoor, 24 h",
+            "zh": "户外，全天24小时"
           },
           "notes": {
-            "en": "Lit Grand-Place and the big Christmas tree on New Year's Eve. Note: no sound-and-light show on Dec 31 (the show runs on other Winter Wonders nights – see it on Dec 30); the market stalls closed at 6 PM.",
-            "zh": "Lit Grand-Place and the big Christmas tree on New Year's Eve. Note: no sound-and-light show on Dec 31 (the show runs on other Winter Wonders nights – see it on Dec 30); the market stalls closed at 6 PM."
+            "en": "A brief night visit to Manneken Pis.",
+            "zh": "晚上短暂参观撒尿小童。"
           },
           "mustSee": [
             {
               "text": {
-                "en": "Floodlit Town Hall and guild houses",
-                "zh": "灯光下的市政厅与行会建筑"
-              }
-            },
-            {
-              "text": {
-                "en": "Grand-Place Christmas tree",
-                "zh": "大广场圣诞树"
-              }
-            },
-            {
-              "name": "Manneken-Pis",
-              "gloss": {
-                "en": "Manneken Pis",
-                "zh": ""
-              }
-            },
-            {
-              "name": "Jeanneke-Pis",
-              "gloss": {
-                "en": "Jeanneke Pis",
-                "zh": ""
+                "en": "Manneken Pis statue",
+                "zh": "撒尿小童雕像"
               }
             }
           ],
@@ -1910,104 +1639,27 @@
                   "zh": "步行"
                 },
                 "duration": "8 min",
-                "from": "Grand-Place",
-                "to": "Mont des Arts terrace",
-                "distanceM": 550
-              }
-            ]
-          }
-        },
-        {
-          "type": "sight",
-          "status": "confirmed",
-          "name": {
-            "en": "Mont des Arts terrace by night",
-            "zh": "艺术山夜景"
-          },
-          "lat": 50.843863,
-          "lng": 4.356766,
-          "arrive": "9:08 PM",
-          "leave": "9:20 PM",
-          "website": null,
-          "nativeName": "Mont des Arts / Kunstberg",
-          "placeId": "MONT_DES_ARTS_NIGHT",
-          "hours": {
-            "en": "Public garden/terrace, open",
-            "zh": "Public garden/terrace, open"
-          },
-          "notes": {
-            "en": "Night skyline from the Mont des Arts terrace: lit Town Hall spire over the Lower Town (10 min), then down to Gare Centrale for the metro",
-            "zh": "Night skyline from the Mont des Arts terrace: lit Town Hall spire over the Lower Town (10 min), then down to Gare Centrale for the metro"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Night view of the Town Hall spire",
-                "zh": "市政厅尖塔夜景"
-              }
-            },
-            {
-              "text": {
-                "en": "Lit Mont des Arts gardens",
-                "zh": "亮灯的艺术山花园"
-              }
-            }
-          ],
-          "ticket": {
-            "en": "Free – no ticket needed",
-            "zh": "免费，无需门票"
-          },
-          "transit": {
-            "segments": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "4 min",
-                "from": "Mont des Arts",
+                "from": "Manneken Pis",
                 "to": "Gare Centrale metro",
-                "distanceM": 300
+                "distanceM": 793,
+                "leave": "~10:02 PM",
+                "arrive": "10:10 PM"
               },
               {
                 "mode": "metro",
                 "label": {
-                  "en": "Metro",
-                  "zh": "地铁"
+                  "en": "Metro and walk",
+                  "zh": "地铁及步行"
                 },
-                "duration": "9 min",
-                "line": "1 / 5",
-                "direction": "Gare de l'Ouest / Erasme",
+                "duration": "60 min",
                 "from": "Gare Centrale",
-                "to": "Beekkant",
-                "stops": 5,
-                "frequency": "every 5–10 min (reinforced on NYE)"
-              },
-              {
-                "mode": "metro",
-                "label": {
-                  "en": "Metro",
-                  "zh": "地铁"
+                "to": "Atomium viewing area, Boulevard du Centenaire",
+                "note": {
+                  "en": "Crowded journey: metro 1/5 to De Brouckère, then line 6 to Heysel, followed by the walk to the viewing area.",
+                  "zh": "一路十分拥挤：乘地铁1/5号线到德布鲁克站（De Brouckère），换乘6号线到海瑟尔站（Heysel），再步行到观赏区。"
                 },
-                "duration": "15 min",
-                "line": "6",
-                "direction": "Roi Baudouin",
-                "from": "Beekkant",
-                "to": "Heysel (or Houba-Brugmann)",
-                "stops": 8,
-                "frequency": "reinforced to Heysel/Houba-Brugmann from 8 PM on NYE"
-              },
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "8 min",
-                "from": "Heysel",
-                "to": "Place de l'Atomium",
-                "distanceM": 600
+                "leave": "10:10 PM",
+                "arrive": "11:10 PM"
               }
             ],
             "ticket": {
@@ -2020,25 +1672,27 @@
           "type": "sight",
           "status": "confirmed",
           "name": {
-            "en": "Atomium (NYE fireworks)",
-            "zh": "原子塔"
+            "en": "Atomium (NYE countdown)",
+            "zh": "原子塔（跨年倒计时）"
           },
           "lat": 50.894921,
           "lng": 4.341377,
-          "arrive": "~10:00 PM",
-          "leave": "~12:20 AM",
+          "arrive": "11:10 PM",
+          "leave": "~12:30 AM",
           "website": "https://atomium.be/",
           "nativeName": "Atomium",
           "placeId": "ATOMIUM",
-          "hours": {
-            "en": "Free public show; site opens 9 PM",
-            "zh": "免费的公开演出，场地 21:00 开"
-          },
           "notes": {
-            "en": "Official NYE fireworks at the Atomium esplanade (Place de l'Atomium, Laeken): DJ from 9 PM, fireworks at midnight. Stand back from the front barriers so leaving is easier.",
-            "zh": "原子球广场的官方跨年烟火（拉肯）。晚上 9 点起有 DJ，午夜放烟火。别挤到最前排的栏杆，离开会更容易。"
+            "en": "New Year’s Eve countdown at the Atomium viewing area on the Boulevard du Centenaire. Laser show at 11:50 PM and fireworks at midnight.",
+            "zh": "在世纪大道（Boulevard du Centenaire）的原子塔观赏区跨年倒计时。23:50观看激光表演，午夜观看烟火。"
           },
           "mustSee": [
+            {
+              "text": {
+                "en": "Laser show at 11:50 PM",
+                "zh": "23:50激光表演"
+              }
+            },
             {
               "text": {
                 "en": "Midnight fireworks at the Atomium",
@@ -2050,12 +1704,6 @@
                 "en": "Lit Atomium spheres",
                 "zh": "亮灯的原子塔球体"
               }
-            },
-            {
-              "text": {
-                "en": "DJ set from 9 PM",
-                "zh": "21 点起 DJ 表演"
-              }
             }
           ],
           "ticket": {
@@ -2070,54 +1718,32 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "8 min",
-                "from": "Place de l'Atomium",
-                "to": "Houba-Brugmann (less crowded than Heysel)",
-                "distanceM": 600
+                "duration": "7 min",
+                "from": "Atomium viewing area, Boulevard du Centenaire",
+                "to": "Heysel metro",
+                "leave": "~12:30 AM",
+                "arrive": "12:37 AM"
               },
               {
                 "mode": "metro",
                 "label": {
-                  "en": "Metro",
-                  "zh": "地铁"
+                  "en": "Metro and walk",
+                  "zh": "地铁及步行"
                 },
-                "duration": "15 min",
-                "line": "6",
-                "direction": "Elisabeth (southbound)",
-                "from": "Houba-Brugmann",
-                "to": "Beekkant",
-                "stops": 7,
-                "frequency": "every few min after midnight; last line-6 metro from Roi Baudouin ~2 AM (2025/26 pattern)"
-              },
-              {
-                "mode": "metro",
-                "label": {
-                  "en": "Metro",
-                  "zh": "地铁"
-                },
-                "duration": "9 min",
-                "line": "1 / 5",
-                "direction": "Stockel / Herrmann-Debroux",
-                "from": "Beekkant",
-                "to": "Gare Centrale",
-                "stops": 5,
-                "frequency": "connections held at Beekkant for the last metros"
-              },
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "2 min",
-                "from": "Gare Centrale",
+                "duration": "33 min",
+                "from": "Heysel",
                 "to": "Hilton Brussels Grand Place",
-                "distanceM": 200
+                "note": {
+                  "en": "Metro from Heysel, then back to the hotel; arrived early on Jan 1.",
+                  "zh": "从海瑟尔站（Heysel）乘地铁返回酒店；1月1日凌晨抵达。"
+                },
+                "leave": "12:37 AM",
+                "arrive": "~1:10 AM"
               }
             ],
             "ticket": {
-              "en": "Tap a contactless card. Transfers are free for 60 minutes.",
-              "zh": "刷银行卡。60 分钟内换乘不再扣费。"
+              "en": "Free public transport after midnight on New Year’s Eve.",
+              "zh": "跨年夜午夜后公共交通免费。"
             }
           }
         },
@@ -2130,16 +1756,13 @@
           },
           "lat": 50.845819,
           "lng": 4.355727,
-          "arrive": {
-            "en": "~1:15–1:30 AM",
-            "zh": "约 1:15– 1:30"
-          },
-          "leave": null,
+          "arrive": "~1:10 AM",
+          "leave": "~7:45 AM",
           "website": "https://www.hilton.com/en/hotels/brugrhi-hilton-brussels-grand-place/",
           "placeId": "HILTON_BXL",
           "notes": {
-            "en": "Back to hotel (wake 6:45 AM for the flight)",
-            "zh": "回酒店（明天 6:45 起去赶飞机）"
+            "en": "Back at the hotel early on Jan 1; leave for the airport around 7:45 AM.",
+            "zh": "1月1日凌晨返回酒店；约7:45离开前往机场。"
           },
           "booked": true
         }
@@ -2150,16 +1773,12 @@
           "zh": "跨年夜天黑后留在市中心和上城。Molenbeek、Anderlecht、Schaerbeek 别去。"
         },
         {
-          "en": "No sound-and-light show on the Grand-Place on Dec 31 (it runs on other Winter Wonders nights).",
-          "zh": "12 月 31 日大广场没有灯光秀（其他冬季奇遇夜才有）。"
+          "en": "No sound-and-light show on the Grand-Place on Dec 31.",
+          "zh": "12 月 31 日大广场没有灯光秀。"
         },
         {
-          "en": "On Dec 31 the Royal Museums of Fine Arts (Magritte + Old Masters) close at 3 PM, and Notre-Dame de la Chapelle (Bruegel's grave) closes at 4 PM.",
-          "zh": "12 月 31 日比利时皇家美术馆（马格利特博物馆 + 古代大师博物馆）15:00 闭馆，小教堂圣母院（布鲁盖尔墓）16:00 关门。"
-        },
-        {
-          "en": "Boulevard de Waterloo (Hermès, Gucci, Loro Piana, Brunello Cucinelli) is only a backup if a size was sold out in Vienna – Dec 31 is fully planned, so do not count on it.",
-          "zh": "滑铁卢大道（Hermès、Gucci、Loro Piana、Brunello Cucinelli）只在维也纳尺码售罄时作为备选——12 月 31 日行程已排满，不要指望它。"
+          "en": "On Dec 31 the Royal Museums of Fine Arts (Magritte + Old Masters) close at 3 PM.",
+          "zh": "12 月 31 日比利时皇家美术馆（马格利特博物馆 + 古代大师博物馆）15:00 闭馆。"
         }
       ]
     },

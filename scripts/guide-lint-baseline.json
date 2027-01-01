@@ -233,6 +233,41 @@
       "detail": "Mirror Bar (Radisson Blu Carlton) renders Confirmed"
     },
     {
+      "id": "aedc8c07d3740757",
+      "rule": "map-query",
+      "file": "bratislava.json",
+      "path": "$.days[0].stops[3].backups[0].googleMaps",
+      "detail": "address-style maps query. Bratislavský meštiansky pivovar (Drevená) Drevená 8, 811 06 Bratislava"
+    },
+    {
+      "id": "d39bd504cba3a1d9",
+      "rule": "map-query",
+      "file": "bratislava.json",
+      "path": "$.days[0].stops[3].backups[1].googleMaps",
+      "detail": "address-style maps query. Bratislava Flagship Námestie SNP 8, 811 06 Bratislava"
+    },
+    {
+      "id": "f02695803cb63f37",
+      "rule": "missing-lang",
+      "file": "bratislava.json",
+      "path": "$.days[0].inbound.segments[0].note",
+      "detail": "note is one string; give it en and zh. 1:14 PM departure"
+    },
+    {
+      "id": "88eae0c51f645a86",
+      "rule": "missing-lang",
+      "file": "bratislava.json",
+      "path": "$.days[0].stops[3].backups[0].hoursZh",
+      "detail": "hours are Chinese only. 周二 11:00–23:00"
+    },
+    {
+      "id": "a680c9c0265db754",
+      "rule": "missing-lang",
+      "file": "bratislava.json",
+      "path": "$.days[0].stops[3].backups[1].hoursZh",
+      "detail": "hours are Chinese only. 12 月 29 日周二 12:00–22:00"
+    },
+    {
       "id": "1721bfd79de61aca",
       "rule": "confirmed-tag",
       "file": "vienna.json",
@@ -268,25 +303,25 @@
       "detail": "Hampton by Hilton Vienna Messe renders Confirmed"
     },
     {
-      "id": "5c383819278f16c7",
+      "id": "e2c803bfc72ee2db",
       "rule": "confirmed-tag",
       "file": "vienna.json",
-      "path": "$.days[2].stops[3].status",
-      "detail": "Musikverein (Exterior) & St. Charles Church (Karlskirche) renders Confirmed"
-    },
-    {
-      "id": "2678e8bc71ae388c",
-      "rule": "confirmed-tag",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[7].status",
-      "detail": "Figlmüller Bäckerstraße renders Confirmed"
-    },
-    {
-      "id": "0d0e9c01627fb3d6",
-      "rule": "confirmed-tag",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[8].status",
+      "path": "$.days[2].stops[9].status",
       "detail": "Votivkirche Night Lights renders Confirmed"
+    },
+    {
+      "id": "6e9f92b5679a5145",
+      "rule": "confirmed-tag",
+      "file": "vienna.json",
+      "path": "$.days[2].stops[2].status",
+      "detail": "Imperial Crypt (Kaisergruft) renders Confirmed"
+    },
+    {
+      "id": "0936a682de6a6217",
+      "rule": "confirmed-tag",
+      "file": "vienna.json",
+      "path": "$.days[2].stops[4].status",
+      "detail": "St. Charles Church (Karlskirche) – Exterior renders Confirmed"
     },
     {
       "id": "30f5d41f07c1e4ad",
@@ -324,20 +359,6 @@
       "detail": "address-style maps query. Café Diglas Wollzeile Wollzeile 10, 1010 Wien"
     },
     {
-      "id": "812afbcb4a46a671",
-      "rule": "map-query",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[7].backups[0].googleMaps",
-      "detail": "address-style maps query. Meissl & Schadn Schubertring 10–12, 1010 Wien"
-    },
-    {
-      "id": "9f1cee7e5aa6dc37",
-      "rule": "map-query",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[7].backups[1].googleMaps",
-      "detail": "address-style maps query. Zum Weißen Rauchfangkehrer Weihburggasse 4, 1010 Wien"
-    },
-    {
       "id": "bd8546eb5af35c9c",
       "rule": "map-query",
       "file": "vienna.json",
@@ -366,20 +387,6 @@
       "detail": "hours are Chinese only. 官网：周一至周三 8–22"
     },
     {
-      "id": "cb151556367f5be2",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[7].backups[0].hoursZh",
-      "detail": "hours are Chinese only. 每天 12–23:30，厨房到 22:00"
-    },
-    {
-      "id": "7da0c6cde031c716",
-      "rule": "missing-lang",
-      "file": "vienna.json",
-      "path": "$.days[2].stops[7].backups[1].hoursZh",
-      "detail": "hours are Chinese only. 官网：每天 12–24，只有 Dec 24–26 休息"
-    },
-    {
       "id": "1bf80e27067cf890",
       "rule": "missing-lang",
       "file": "vienna.json",
@@ -392,41 +399,6 @@
       "file": "vienna.json",
       "path": "$.days[3].stops[2].backups[1].hoursZh",
       "detail": "hours are Chinese only. 官网：周三 12–23，厨房到 21:45"
-    },
-    {
-      "id": "aedc8c07d3740757",
-      "rule": "map-query",
-      "file": "bratislava.json",
-      "path": "$.days[0].stops[3].backups[0].googleMaps",
-      "detail": "address-style maps query. Bratislavský meštiansky pivovar (Drevená) Drevená 8, 811 06 Bratislava"
-    },
-    {
-      "id": "d39bd504cba3a1d9",
-      "rule": "map-query",
-      "file": "bratislava.json",
-      "path": "$.days[0].stops[3].backups[1].googleMaps",
-      "detail": "address-style maps query. Bratislava Flagship Námestie SNP 8, 811 06 Bratislava"
-    },
-    {
-      "id": "f02695803cb63f37",
-      "rule": "missing-lang",
-      "file": "bratislava.json",
-      "path": "$.days[0].inbound.segments[0].note",
-      "detail": "note is one string; give it en and zh. 1:14 PM departure"
-    },
-    {
-      "id": "88eae0c51f645a86",
-      "rule": "missing-lang",
-      "file": "bratislava.json",
-      "path": "$.days[0].stops[3].backups[0].hoursZh",
-      "detail": "hours are Chinese only. 官网：周二 11–23"
-    },
-    {
-      "id": "a680c9c0265db754",
-      "rule": "missing-lang",
-      "file": "bratislava.json",
-      "path": "$.days[0].stops[3].backups[1].hoursZh",
-      "detail": "hours are Chinese only. 周一至周四 11–22"
     },
     {
       "id": "f1f484bc304007e2",
@@ -443,25 +415,11 @@
       "detail": "Hilton Brussels Grand Place renders Confirmed"
     },
     {
-      "id": "abd1eb4821dc3efb",
-      "rule": "confirmed-tag",
-      "file": "brussels.json",
-      "path": "$.days[0].stops[3].status",
-      "detail": "Royal Saint-Hubert Galleries renders Confirmed"
-    },
-    {
       "id": "57a6f4769cf7fe66",
       "rule": "confirmed-tag",
       "file": "brussels.json",
       "path": "$.days[0].stops[4].status",
       "detail": "Maison Vincent renders Confirmed"
-    },
-    {
-      "id": "5075475cfaf5e960",
-      "rule": "confirmed-tag",
-      "file": "brussels.json",
-      "path": "$.days[0].stops[6].status",
-      "detail": "Hilton Brussels Grand Place renders Confirmed"
     },
     {
       "id": "f49c0587282dbcf6",
@@ -478,45 +436,31 @@
       "detail": "Grand-Place renders Confirmed"
     },
     {
-      "id": "0d21ce906672ee2d",
+      "id": "4cab871a6f0b5590",
       "rule": "confirmed-tag",
       "file": "brussels.json",
-      "path": "$.days[1].stops[12].status",
+      "path": "$.days[1].stops[11].status",
       "detail": "Palace of Justice & Marolles lift renders Confirmed"
-    },
-    {
-      "id": "c35efe003038be57",
-      "rule": "confirmed-tag",
-      "file": "brussels.json",
-      "path": "$.days[1].stops[14].status",
-      "detail": "La Taverne du Passage renders Confirmed"
-    },
-    {
-      "id": "53f96062ec1e795d",
-      "rule": "confirmed-tag",
-      "file": "brussels.json",
-      "path": "$.days[1].stops[15].status",
-      "detail": "Grand-Place by night (NYE) renders Confirmed"
-    },
-    {
-      "id": "b5d27dfffe7960e8",
-      "rule": "confirmed-tag",
-      "file": "brussels.json",
-      "path": "$.days[1].stops[16].status",
-      "detail": "Mont des Arts terrace by night renders Confirmed"
-    },
-    {
-      "id": "de9db65952d02de1",
-      "rule": "confirmed-tag",
-      "file": "brussels.json",
-      "path": "$.days[1].stops[17].status",
-      "detail": "Atomium (NYE fireworks) renders Confirmed"
     },
     {
       "id": "c89a780e7bc021dc",
       "rule": "confirmed-tag",
       "file": "brussels.json",
       "path": "$.days[1].stops[18].status",
+      "detail": "La Taverne du Passage renders Confirmed"
+    },
+    {
+      "id": "f384e3fc8a2e24cf",
+      "rule": "confirmed-tag",
+      "file": "brussels.json",
+      "path": "$.days[1].stops[21].status",
+      "detail": "Atomium (NYE fireworks) renders Confirmed"
+    },
+    {
+      "id": "83867c4f1b94907d",
+      "rule": "confirmed-tag",
+      "file": "brussels.json",
+      "path": "$.days[1].stops[22].status",
       "detail": "Hilton Brussels Grand Place renders Confirmed"
     },
     {
@@ -744,38 +688,17 @@
       "detail": "address-style maps query. Schwarzes Café Kantstraße 148, 10623 Berlin"
     },
     {
-      "id": "e9ef04394f83352a",
+      "id": "a7a06a580dfec2c7",
       "rule": "map-query",
       "file": "brussels.json",
-      "path": "$.days[0].stops[4].backups[0].googleMaps",
-      "detail": "address-style maps query. Le Marmiton Galerie de la Reine 38, 1000 Bruxelles"
-    },
-    {
-      "id": "76699ac83679894f",
-      "rule": "map-query",
-      "file": "brussels.json",
-      "path": "$.days[0].stops[4].backups[1].googleMaps",
-      "detail": "address-style maps query. Au Vieux Saint Martin Place du Grand Sablon 38, 1000 Bruxelles"
-    },
-    {
-      "id": "a0c2e7063c2d5340",
-      "rule": "map-query",
-      "file": "brussels.json",
-      "path": "$.days[0].stops[4].backups[2].googleMaps",
-      "detail": "address-style maps query. À la Mort Subite Rue Montagne-aux-Herbes-Potagères 7, 1000 Bruxelles"
-    },
-    {
-      "id": "59e902cc61780975",
-      "rule": "map-query",
-      "file": "brussels.json",
-      "path": "$.days[1].stops[14].backups[0].googleMaps",
+      "path": "$.days[1].stops[12].backups[0].googleMaps",
       "detail": "address-style maps query. 't Kelderke Grand-Place 15, 1000 Bruxelles"
     },
     {
-      "id": "98ec854e6ab56456",
+      "id": "8ddcbfb3afd08941",
       "rule": "map-query",
       "file": "brussels.json",
-      "path": "$.days[1].stops[14].backups[1].googleMaps",
+      "path": "$.days[1].stops[12].backups[1].googleMaps",
       "detail": "address-style maps query. In 't Spinnekopke Place du Jardin aux Fleurs 1, 1000 Bruxelles"
     },
     {
@@ -1192,27 +1115,6 @@
       "detail": "note is one string; give it en and zh. Rue de la Colline / Rue des Bouchers"
     },
     {
-      "id": "0b31076748c81048",
-      "rule": "missing-lang",
-      "file": "brussels.json",
-      "path": "$.days[0].stops[4].backups[0].hoursZh",
-      "detail": "hours are Chinese only. 官网：周一至周五 18–22:30"
-    },
-    {
-      "id": "03227aef40b9dcc0",
-      "rule": "missing-lang",
-      "file": "brussels.json",
-      "path": "$.days[0].stops[4].backups[1].hoursZh",
-      "detail": "hours are Chinese only. 官网：每天 10–23:30，厨房 12–23"
-    },
-    {
-      "id": "03ade3ad935a5015",
-      "rule": "missing-lang",
-      "file": "brussels.json",
-      "path": "$.days[0].stops[4].backups[2].hoursZh",
-      "detail": "hours are Chinese only. 官网：周一至周六 11–24（周日休），简餐（tartine/omelette），厨房比打烊早收"
-    },
-    {
       "id": "45d3696b946b004c",
       "rule": "missing-lang",
       "file": "brussels.json",
@@ -1227,60 +1129,32 @@
       "detail": "note is one string; give it en and zh. Rue de l'Étuve → Rue du Lombard → Rue de la Madeleine"
     },
     {
-      "id": "359f423ab22009f3",
+      "id": "1d6d935525a55428",
       "rule": "missing-lang",
       "file": "brussels.json",
-      "path": "$.days[1].stops[11].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. foot routing (OSRM foot profile, routing.openstreetmap.de) + OSM street names – Rue des Brigittines → Rue des Visitandines → Rue du Miroi..."
-    },
-    {
-      "id": "712595ff4755ab1f",
-      "rule": "missing-lang",
-      "file": "brussels.json",
-      "path": "$.days[1].stops[12].transit.alternative[0].note",
+      "path": "$.days[1].stops[11].transit.alternative[0].note",
       "detail": "note is one string; give it en and zh. only if it's raining hard"
     },
     {
-      "id": "4d49455576579984",
+      "id": "2523620bdf0b4419",
       "rule": "missing-lang",
       "file": "brussels.json",
-      "path": "$.days[1].stops[12].transit.segments[1].note",
+      "path": "$.days[1].stops[11].transit.segments[1].note",
       "detail": "note is one string; give it en and zh. foot routing (OSRM foot profile, routing.openstreetmap.de) + OSM street names – Rue Haute → Place de la Chapelle → Rue de l'Étuve (Mannek..."
     },
     {
-      "id": "ba9e195456127af1",
+      "id": "49a22b60de75b2d8",
       "rule": "missing-lang",
       "file": "brussels.json",
-      "path": "$.days[1].stops[13].transit.segments[0].note",
-      "detail": "note is one string; give it en and zh. foot routing (OSRM foot profile) + OSM street names"
-    },
-    {
-      "id": "b7214eb3010cdc95",
-      "rule": "missing-lang",
-      "file": "brussels.json",
-      "path": "$.days[1].stops[14].backups[0].hoursZh",
+      "path": "$.days[1].stops[12].backups[0].hoursZh",
       "detail": "hours are Chinese only. 官网：每天 12–22（周五至周日到 22:15），跨年夜没另外公布"
     },
     {
-      "id": "71f990bef56e1cb6",
+      "id": "7bc3ad01b89b9054",
       "rule": "missing-lang",
       "file": "brussels.json",
-      "path": "$.days[1].stops[14].backups[1].hoursZh",
+      "path": "$.days[1].stops[12].backups[1].hoursZh",
       "detail": "hours are Chinese only. 官网：周四 12–14:30 + 18–21:30（跨年夜没另外公布）"
-    },
-    {
-      "id": "335dc3a0cd3782e7",
-      "rule": "missing-lang",
-      "file": "brussels.json",
-      "path": "$.days[1].stops[15].mustSee[2].gloss",
-      "detail": "missing zh: Manneken Pis"
-    },
-    {
-      "id": "a84e3c87af6d76a5",
-      "rule": "missing-lang",
-      "file": "brussels.json",
-      "path": "$.days[1].stops[15].mustSee[3].gloss",
-      "detail": "missing zh: Jeanneke Pis"
     },
     {
       "id": "d0de0bea256e700f",
@@ -1393,6 +1267,20 @@
       "file": "berlin.json",
       "path": "$.days[1].stops[7].status",
       "detail": "Rausch Schokoladenhaus (Gendarmenmarkt) renders Confirmed"
+    },
+    {
+      "id": "44664539e98e013a",
+      "rule": "confirmed-tag",
+      "file": "brussels.json",
+      "path": "$.days[1].stops[6].status",
+      "detail": "Magritte Museum + Old Masters Museum (Royal Museums of Fine Arts) renders Confirmed"
+    },
+    {
+      "id": "f6c9eef346bf5ace",
+      "rule": "confirmed-tag",
+      "file": "brussels.json",
+      "path": "$.days[1].stops[7].status",
+      "detail": "Place Royale, Royal Palace and Parc de Bruxelles (exterior) renders Confirmed"
     }
   ]
 }

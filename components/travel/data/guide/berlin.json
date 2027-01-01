@@ -1,7 +1,7 @@
 {
   "id": "berlin",
   "version": "v4.0.18",
-  "draft": true,
+  "draft": false,
   "country": {
     "en": "Germany",
     "zh": "德国"
@@ -41,8 +41,8 @@
           "nativeName": "Flughafen Berlin Brandenburg Terminal 1",
           "placeId": "BER",
           "notes": {
-            "en": "Arrive Berlin, bags + walk down to the station below the terminal – plan on the 14:16 airport express (14:01 only if the bags are quick)",
-            "zh": "抵达柏林，取行李后下到航站楼下方的车站——按 14:16 的机场快线安排（只有行李很快拿到才赶 14:01）"
+            "en": "Arrived in Berlin, collected the bags and walked down to the station below the terminal for the airport express into the city.",
+            "zh": "抵达柏林，取行李后下到航站楼下方的车站，乘机场快线进城。"
           },
           "booked": true,
           "transit": {
@@ -84,7 +84,7 @@
                 "from": "Berlin Hauptbahnhof",
                 "to": "Zoologischer Garten",
                 "stops": 3,
-                "frequency": "S3/S5/S7/S9 combined every ~3–5 min (planned: FEX 14:16 → Hbf 14:38, S5 14:44 → Zoo 14:50)",
+                "frequency": "S3/S5/S7/S9 combined every ~3–5 min",
                 "note": {
                   "en": "same ABC ticket",
                   "zh": "同一张 ABC 车票"
@@ -142,8 +142,8 @@
           "website": "https://www.hilton.com/en/hotels/berwawa-waldorf-astoria-berlin/",
           "placeId": "WALDORF",
           "notes": {
-            "en": "Bag drop (~2:55 PM). Early check-in if the room is ready; otherwise leave the bags at the desk (standard check-in 3 PM). Leave ~3:08 PM for the East Side Gallery.",
-            "zh": "放行李（约 14:55）。房间备好可提前入住，否则寄存在前台（正常 15:00 入住）。约 15:08 出发去东边画廊。"
+            "en": "Dropped the bags at the hotel (~2:55 PM) and left at 3:08 PM for the East Side Gallery.",
+            "zh": "约 14:55 在酒店放下行李，15:08 出发前往东边画廊。"
           },
           "booked": true,
           "transit": {
@@ -171,7 +171,7 @@
                 "line": "S3 / S5 / S7 / S9",
                 "direction": "Erkner / Strausberg / Ahrensfelde / Flughafen BER (eastbound)",
                 "stops": 10,
-                "frequency": "BVG, Dec 24 (Saturday timetable): S7 15:11 → 15:31, S5 15:14 → 15:34, S3 15:19 → 15:39; combined every ~3–5 min. Planned: 15:14 → 15:34"
+                "frequency": "BVG, Dec 24 (Saturday timetable): S7 15:11 → 15:31, S5 15:14 → 15:34, S3 15:19 → 15:39; combined every ~3–5 min."
               },
               {
                 "mode": "walk",
@@ -229,8 +229,8 @@
             "zh": "露天，每天 24 小时可进入（柏林博物馆门户网站，2026 年 12 月）· 日落约 15:55"
           },
           "notes": {
-            "en": "See the Fraternal Kiss at dusk, just before sunset (~3:55 PM). About 12 min here, then walk east to the Oberbaumbrücke.",
-            "zh": "黄昏、日落（约 15:55）前看兄弟之吻。停留约 12 分钟，然后向东走到奥伯鲍姆桥。"
+            "en": "Saw the Fraternal Kiss at dusk, just before sunset (~3:55 PM). About 12 min here, then walked east to the Oberbaumbrücke.",
+            "zh": "黄昏、日落（约 15:55）前看了兄弟之吻。停留约 12 分钟，然后向东走到奥伯鲍姆桥。"
           },
           "mustSee": [
             {
@@ -291,8 +291,8 @@
             "zh": "户外"
           },
           "notes": {
-            "en": "5-min photo stop on the red-brick double-deck bridge right at the east end of the gallery, view down the Spree to the Molecule Man. Leave by ~4:07 PM for the 4:30 PM dinner.",
-            "zh": "画廊东端的红砖双层桥，拍照 5 分钟，沿施普雷河看分子人雕塑。为了 16:30 的晚餐，最晚约 16:07 离开。"
+            "en": "Photo stop on the red-brick double-deck bridge right at the east end of the gallery, with a view down the Spree to the Molecule Man. Left around 4:07 PM for the 4:30 PM dinner.",
+            "zh": "画廊东端的红砖双层桥，拍照停留，沿施普雷河望向分子人雕塑。约 16:07 离开，前往 16:30 的晚餐。"
           },
           "mustSee": [
             {
@@ -343,7 +343,7 @@
                 "line": "S3 / S5 / S7 / S9",
                 "direction": "Spandau / Westkreuz / Potsdam (westbound)",
                 "stops": 6,
-                "frequency": "BVG, Dec 24: S7 16:13 → 16:23, S9 16:16 → 16:26, S5 16:21 → 16:31; planned S7 16:13"
+                "frequency": "BVG, Dec 24: S7 16:13 → 16:23, S9 16:16 → 16:26, S5 16:21 → 16:31"
               },
               {
                 "mode": "metro",
@@ -386,8 +386,8 @@
                 "from": "Oberbaumbrücke",
                 "to": "Lutter & Wegner (Gendarmenmarkt)",
                 "note": {
-                  "en": "recommended if you leave the bridge after ~4:07 PM – by car ~10 min without holiday traffic; arrive ~4:20–4:25 PM",
-                  "zh": "如果 16:07 以后才离开桥，建议打车——不堵车约 10 分钟；约 16:20–16:25 到"
+                  "en": "Taxi option from the bridge to Lutter & Wegner: ~10 min by car without holiday traffic.",
+                  "zh": "从桥上打车前往 Lutter & Wegner：不堵车时车程约 10 分钟。"
                 }
               }
             ]
@@ -403,7 +403,7 @@
           "lat": 52.513212,
           "lng": 13.391178,
           "arrive": "4:30 PM",
-          "leave": "~6:30 PM",
+          "leave": "~5:43 PM",
           "website": "https://l-w-berlin.de/",
           "nativeName": "Lutter & Wegner am Gendarmenmarkt",
           "placeId": "LUTTER",
@@ -412,8 +412,8 @@
             "zh": "官网：12 月 24–26 日开，有圣诞菜单。餐厅 11 月 16 日回复：24 日晚上已满，最晚一桌 16:30。"
           },
           "notes": {
-            "en": "Christmas Eve dinner (à la carte + the evening's Christmas recommendation): Berliner Kartoffelsuppe, Wiener Schnitzel, Sauerbraten (or Gänsebraten if offered), Kaiserschmarrn, a glass of house Riesling Sekt",
-            "zh": "圣诞夜晚餐（单点，加上当晚的圣诞推荐）：柏林土豆汤、维也纳炸小牛排、酸焖牛肉（若有烤鹅就点烤鹅）、凯撒煎饼，再加一杯店家雷司令起泡酒。"
+            "en": "Christmas Eve dinner at Lutter & Wegner, from the 4:30 PM reservation until about 5:43 PM.",
+            "zh": "平安夜晚餐在 Lutter & Wegner，从 16:30 的订位一直吃到约 17:43。"
           },
           "mustOrder": [
             {
@@ -463,7 +463,7 @@
               "placeId": "GEORGBRAEU",
               "note": {
                 "en": "Backup for dinner (Christmas Eve) 2026-12-24 · ~6 min transit/walk",
-                "zh": "Backup for dinner (Christmas Eve) 2026-12-24 · ~6 min transit/walk"
+                "zh": "晚餐备选 · 交通／步行约 6 分钟"
               },
               "founded": "1992",
               "cuisine": {
@@ -513,7 +513,7 @@
               "placeId": "ZWIEBELFISCH",
               "note": {
                 "en": "Backup for dinner (Christmas Eve) 2026-12-24 · ~8 min transit/walk",
-                "zh": "Backup for dinner (Christmas Eve) 2026-12-24 · ~8 min transit/walk"
+                "zh": "晚餐备选 · 交通／步行约 8 分钟"
               },
               "founded": "1967",
               "cuisine": {
@@ -1159,7 +1159,7 @@
             "en": "~12:41 AM (Dec 25)",
             "zh": "约 0:41（12月25日）"
           },
-          "leave": null,
+          "leave": "~9:25 AM",
           "website": "https://www.hilton.com/en/hotels/berwawa-waldorf-astoria-berlin/",
           "placeId": "WALDORF",
           "notes": {
@@ -1183,8 +1183,8 @@
           "zh": "扒手高发区（警方和 visitBerlin 提醒）：Breitscheidplatz 和各个圣诞市集——拉好包的拉链，手机放前口袋。"
         },
         {
-          "en": "Timing back from Oberbaumbrücke: S-Bahn + U6 gets you to Lutter & Wegner ~4:30 PM if you leave the bridge by ~4:07 PM; if photos run later, take a taxi/Uber (~12–15 min) to arrive relaxed before 4:30 PM.",
-          "zh": "从奥伯鲍姆桥返回的时间：如果约 16:07 前离开桥，坐 S-Bahn + U6 约 16:30 到 Lutter & Wegner；如果拍照晚了，打车/Uber（约 12–15 分钟），可以轻松在 16:30 前到。"
+          "en": "From Oberbaumbrücke, the S-Bahn + U6 connection reaches Lutter & Wegner at Gendarmenmarkt in about 20–25 min; a taxi takes ~12–15 min.",
+          "zh": "从奥伯鲍姆桥坐 S-Bahn 转 U6，约 20–25 分钟到御林广场的 Lutter & Wegner；打车约 12–15 分钟。"
         }
       ],
       "inbound": {
@@ -1217,7 +1217,7 @@
           },
           "lat": 52.505584,
           "lng": 13.332911,
-          "arrive": null,
+          "arrive": "~12:41 AM",
           "leave": "9:25 AM",
           "website": "https://www.hilton.com/en/hotels/berwawa-waldorf-astoria-berlin/",
           "placeId": "WALDORF",
@@ -1291,8 +1291,8 @@
           "lat": 52.520155,
           "lng": 13.397738,
           "arrive": {
-            "en": "9:55 AM (opens 10)",
-            "zh": "9:55（opens 10）"
+            "en": "9:55 AM (opens 10:00 AM)",
+            "zh": "9:55（10:00 开门）"
           },
           "leave": "11:50 AM",
           "website": "https://www.smb.museum/en/museums-institutions/neues-museum/home/",
@@ -1304,7 +1304,7 @@
           },
           "notes": {
             "en": "Neues Museum at opening (Nefertiti, Berlin Gold Hat) – 1 h 50",
-            "zh": "Neues Museum at opening (Nefertiti, Berlin Gold Hat) – 1 h 50"
+            "zh": "新博物馆开门即入场（娜芙蒂蒂胸像、柏林金帽）——停留 1 小时 50 分"
           },
           "mustSee": [
             {
@@ -1469,7 +1469,7 @@
           "lng": 13.376102,
           "arrive": {
             "en": "2:00 PM (security) · slot 2:15 PM",
-            "zh": "14:00（security） · 时段 14:15"
+            "zh": "14:00（安检）· 时段 14:15"
           },
           "leave": "~3:00 PM",
           "website": "https://www.bundestag.de/en/visittheBundestag",
@@ -1664,7 +1664,7 @@
           "lat": 52.507432,
           "lng": 13.390381,
           "arrive": "4:43 PM",
-          "leave": "5:05 PM",
+          "leave": "~4:52 PM",
           "website": null,
           "placeId": "CHECKPOINT_CHARLIE",
           "hours": {
@@ -1673,7 +1673,7 @@
           },
           "notes": {
             "en": "Checkpoint Charlie + open-air Cold War panels along Friedrichstraße (30 min)",
-            "zh": "Checkpoint Charlie + open-air Cold War panels along Friedrichstraße (30 min)"
+            "zh": "查理检查哨，以及腓特烈大街沿线的露天冷战展板（30 分钟）"
           },
           "mustSee": [
             {
@@ -1980,7 +1980,7 @@
               "placeId": "HENNE",
               "note": {
                 "en": "Backup for dinner 2026-12-25 · ~15 min walk",
-                "zh": "Backup for dinner 2026-12-25 · ~15 min walk"
+                "zh": "晚餐备选 · 步行约 15 分钟"
               },
               "founded": "1908",
               "cuisine": {
@@ -2030,7 +2030,7 @@
               "placeId": "MUTTERHOPPE",
               "note": {
                 "en": "Backup for dinner 2026-12-25 · ~10 min transit/walk",
-                "zh": "Backup for dinner 2026-12-25 · ~10 min transit/walk"
+                "zh": "晚餐备选 · 交通／步行约 10 分钟"
               },
               "cuisine": {
                 "en": "Local, newer house",
@@ -2148,14 +2148,14 @@
           },
           "lat": 52.520642,
           "lng": 13.29271,
-          "arrive": "8:48 PM",
+          "arrive": "~8:06 PM",
           "leave": "8:50 PM",
           "website": "https://www.spsg.de/en/palaces-gardens/object/charlottenburg-palace-old-palace",
           "nativeName": "Weihnachtsmarkt vor dem Schloss Charlottenburg",
           "placeId": "CHARLOTTENBURG_XMAS",
           "hours": {
             "en": "Market Dec 25 12:00–22:00 (published 2026 listing); palace exterior only",
-            "zh": "Market Dec 25 12:00–22:00 (published 2026 listing); palace exterior only"
+            "zh": "市集 12 月 25 日 12:00–22:00（2026 年公布的时间）；只能看宫殿外观"
           },
           "notes": {
             "en": "Christmas market in front of the floodlit Baroque palace (palace interiors closed at night). Left at 8:50 PM to take the bus back to the hotel.",
@@ -2227,7 +2227,7 @@
           "lat": 52.505584,
           "lng": 13.332911,
           "arrive": "9:10 PM",
-          "leave": null,
+          "leave": "~11:30 AM",
           "website": "https://www.hilton.com/en/hotels/berwawa-waldorf-astoria-berlin/",
           "placeId": "WALDORF",
           "notes": {
@@ -2256,8 +2256,8 @@
       "date": "2026-12-26",
       "weekday": "Sat",
       "title": {
-        "en": "Boxing Day (finalized as it happened) · Waldorf Astoria Spa & breakfast → Berlin Wall Memorial → Jewish Museum Berlin (Fallen Leaves) → TV Tower → Nikolaiviertel & Nikolaikirche → Hackesche Höfe & Haus Schwarzenberg → dinner at Augustiner am Gendarmenmarkt → Waldorf Astoria Berlin",
-        "zh": "节礼日（已按实际行程定稿）· Waldorf Astoria Spa 与早餐 → 柏林墙纪念地 → 柏林犹太博物馆（落叶） → 电视塔 → 尼古拉区与圣尼古拉教堂 → 哈克庭院与施瓦岑贝格大楼 → Augustiner am Gendarmenmarkt 晚餐 → Waldorf Astoria Berlin"
+        "en": "Boxing Day (finalized as it happened) · Waldorf Astoria Spa & breakfast → Berlin Wall Memorial → Jewish Museum Berlin (Fallen Leaves) → TV Tower → Nikolaiviertel & Nikolaikirche → Ephraim-Palais → Hackesche Höfe & Haus Schwarzenberg → dinner at Augustiner am Gendarmenmarkt → Waldorf Astoria Berlin",
+        "zh": "节礼日（已按实际行程定稿）· Waldorf Astoria Spa 与早餐 → 柏林墙纪念地 → 柏林犹太博物馆（落叶） → 电视塔 → 尼古拉区与圣尼古拉教堂 → 以法莲宫 → 哈克庭院与施瓦岑贝格大楼 → Augustiner am Gendarmenmarkt 晚餐 → Waldorf Astoria Berlin"
       },
       "stops": [
         {
@@ -2269,7 +2269,7 @@
           },
           "lat": 52.505584,
           "lng": 13.332911,
-          "arrive": null,
+          "arrive": "~9:10 PM",
           "leave": "11:30 AM",
           "website": "https://www.hilton.com/en/hotels/berwawa-waldorf-astoria-berlin/",
           "placeId": "WALDORF",
@@ -2564,8 +2564,8 @@
                 "direction": "S+U Alexanderplatz",
                 "frequency": "about every 20 min; Dec 26 departures toward Alexanderplatz at 2:10, 2:30 and 2:50 PM",
                 "note": {
-                  "en": "Leave by 2:25 PM to catch the 2:30 PM bus and reach the TV Tower by ~2:45 PM. If the bus is missed, a taxi takes ~10–12 min.",
-                  "zh": "最晚 14:25 出发，赶上 14:30 的公交，约 14:45 到电视塔。如果错过这班公交，坐出租车约 10–12 分钟。"
+                  "en": "The 2:30 PM bus reaches the TV Tower around 2:45 PM; a taxi takes ~10–12 min.",
+                  "zh": "14:30 的公交约 14:45 到电视塔；打车约 10–12 分钟。"
                 }
               },
               {
@@ -2706,8 +2706,8 @@
           },
           "lat": 52.516825,
           "lng": 13.407512,
-          "arrive": "4:10 PM",
-          "leave": "4:40 PM",
+          "arrive": "~4:19 PM",
+          "leave": "~4:55 PM",
           "website": "https://www.berlin.museum/en/museum/nikolaikirche",
           "nativeName": "Nikolaiviertel · Nikolaikirche",
           "placeId": "NIKOLAIVIERTEL",
@@ -2751,13 +2751,47 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "13 min",
+                "duration": "~5 min",
                 "from": "Nikolaikirche",
-                "to": "Hackesche Höfe (Rosenthaler Str.)",
-                "distanceM": 910,
+                "to": "Ephraim-Palais",
                 "note": {
-                  "en": "north across the Spree and past S Hackescher Markt",
-                  "zh": "向北跨过施普雷河，经过 S Hackescher Markt"
+                  "en": "west along Poststraße",
+                  "zh": "沿 Poststraße 向西"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "sight",
+          "status": "confirmed",
+          "name": {
+            "en": "Ephraim-Palais (Stadtmuseum Berlin)",
+            "zh": "以法莲宫（柏林城市博物馆）"
+          },
+          "lat": 52.5164,
+          "lng": 13.4046,
+          "arrive": "~5:04 PM",
+          "leave": "~5:14 PM",
+          "nativeName": "Ephraim-Palais",
+          "notes": {
+            "en": "Rococo corner palace of the court jeweller Veitel Heine Ephraim, rebuilt on Poststraße, now part of the Stadtmuseum Berlin. A short visit between the Nikolaikirche and Hackesche Höfe.",
+            "zh": "宫廷珠宝商 Veitel Heine Ephraim 的洛可可转角宫殿，在 Poststraße 原址重建，现属柏林城市博物馆。在圣尼古拉教堂和哈克庭院之间短暂参观。"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "~25 min",
+                "from": "Ephraim-Palais",
+                "to": "Hackesche Höfe (Rosenthaler Str.)",
+                "note": {
+                  "en": "along the Spree past the DDR Museum and S Hackescher Markt",
+                  "zh": "沿施普雷河经过 DDR 博物馆和 S Hackescher Markt"
                 }
               }
             ]
@@ -2772,7 +2806,7 @@
           },
           "lat": 52.52435,
           "lng": 13.4022,
-          "arrive": "~5:00 PM",
+          "arrive": "~5:48 PM",
           "leave": "~6:15 PM",
           "website": "https://www.hackesche-hoefe.com/en/",
           "nativeName": "Hackesche Höfe · Haus Schwarzenberg",
@@ -2876,8 +2910,8 @@
           },
           "lat": 52.513808,
           "lng": 13.391068,
-          "arrive": "~6:45 PM",
-          "leave": "~8:15 PM",
+          "arrive": "~6:51 PM",
+          "leave": "~7:51 PM",
           "website": "https://augustiner-braeu-berlin.de/",
           "nativeName": "Augustiner am Gendarmenmarkt",
           "placeId": "AUGUSTINER_GENDAR",
@@ -3006,7 +3040,7 @@
           "lat": 52.505584,
           "lng": 13.332911,
           "arrive": "~8:45 PM",
-          "leave": null,
+          "leave": "~9:05 AM",
           "website": "https://www.hilton.com/en/hotels/berwawa-waldorf-astoria-berlin/",
           "placeId": "WALDORF",
           "notes": {
@@ -3027,8 +3061,8 @@
       "date": "2026-12-27",
       "weekday": "Sun",
       "title": {
-        "en": "Departure day · IREC church, Victory Column, Bellevue Palace (walk past), Charlottenburg Palace 1:00 PM, Wilhelm Hoeck 1892, Memorial Church at dusk → airport express 5:22 PM → BER (flight 7:40 PM)",
-        "zh": "出发日 · IREC 教堂、胜利柱、贝尔维尤宫（路过）、13:00 夏洛滕堡宫、Wilhelm Hoeck 1892、黄昏的纪念教堂 → 17:22 机场快线 → BER（19:40 航班）"
+        "en": "Departure day · IREC church, Victory Column, Bellevue Palace (walk past), Charlottenburg Palace, back to the Waldorf Astoria → airport → BER (flight 7:40 PM)",
+        "zh": "出发日 · IREC 教堂、胜利柱、贝尔维尤宫（路过）、夏洛滕堡宫、回 Waldorf Astoria → 机场 → BER（19:40 航班）"
       },
       "stops": [
         {
@@ -3040,7 +3074,7 @@
           },
           "lat": 52.505584,
           "lng": 13.332911,
-          "arrive": null,
+          "arrive": "~8:45 PM",
           "leave": "9:05 AM",
           "website": "https://www.hilton.com/en/hotels/berwawa-waldorf-astoria-berlin/",
           "placeId": "WALDORF",
@@ -3071,7 +3105,6 @@
         },
         {
           "type": "church",
-          "status": "needs-decision",
           "name": {
             "en": "IREC Berlin",
             "zh": "柏林归正福音教会（GRII）"
@@ -3084,12 +3117,12 @@
           "nativeName": "IREC Berlin (Indonesian Reformed Evangelical Church), Kaiser-Friedrich-Gedächtniskirche",
           "placeId": "IREC",
           "hours": {
-            "en": "Site says every Sunday 9:30 AM Dec 27 service not yet confirmed",
-            "zh": "网站写每周日 9:30。12月27日这场还没确认"
+            "en": "Every Sunday 9:30 AM",
+            "zh": "每周日 9:30"
           },
           "notes": {
-            "en": "Sunday service (English); end time is an estimate",
-            "zh": "主日崇拜（英语）；结束时间是估的"
+            "en": "Sunday service in English.",
+            "zh": "英语主日崇拜。"
           },
           "mustSee": [
             {
@@ -3131,7 +3164,6 @@
         },
         {
           "type": "sight",
-          "status": "tentative",
           "name": {
             "en": "Victory Column (Großer Stern)",
             "zh": "胜利纪念柱"
@@ -3148,8 +3180,8 @@
             "zh": "每天开放——冬季（11 月至 3 月）周一至周五 10:00–17:00，周六周日 10:00–17:30（12 月 24 日关闭）；门口只收现金"
           },
           "notes": {
-            "en": "Climb the 285 steps to the gilded Victoria platform – view over Tiergarten to the Brandenburg Gate (~23 min). LEAVE BY 12:11 PM AT THE LATEST for the 1:00 PM palace entry.",
-            "zh": "爬 285 级台阶到镀金胜利女神平台——俯瞰蒂尔加滕直到勃兰登堡门（约 23 分钟）。为了 13:00 进宫，最晚 12:11 离开。"
+            "en": "The 285 steps up to the gilded Victoria platform, with a view over the Tiergarten to the Brandenburg Gate (~23 min).",
+            "zh": "爬 285 级台阶登上镀金胜利女神平台，俯瞰蒂尔加滕直到勃兰登堡门（约 23 分钟）。"
           },
           "mustSee": [
             {
@@ -3188,7 +3220,6 @@
         },
         {
           "type": "sight",
-          "status": "tentative",
           "name": {
             "en": "Bellevue Palace (walk past)",
             "zh": "贝尔维尤宫（德国总统府）"
@@ -3249,7 +3280,7 @@
                 "from": "S Bellevue",
                 "to": "S+U Zoologischer Garten",
                 "stops": 2,
-                "frequency": "every ~5 min combined (planned S5 12:27 → Zoo 12:30)"
+                "frequency": "every ~5 min combined"
               },
               {
                 "mode": "walk",
@@ -3274,7 +3305,7 @@
                 "from": "S+U Zoologischer Garten/Jebensstr.",
                 "to": "Luisenplatz/Schloss Charlottenburg",
                 "stops": 8,
-                "frequency": "every ~10 min (12:34 planned; 12:44 / 12:53)"
+                "frequency": "every ~10 min (12:34 / 12:44 / 12:53)"
               },
               {
                 "mode": "walk",
@@ -3312,7 +3343,6 @@
         },
         {
           "type": "sight",
-          "status": "tentative",
           "name": {
             "en": "Charlottenburg Palace",
             "zh": "夏洛滕堡宫"
@@ -3320,20 +3350,20 @@
           "lat": 52.5206424,
           "lng": 13.2927104,
           "arrive": {
-            "en": "~12:48 PM (entry 1:00 PM)",
-            "zh": "约 12:48（入场 13:00）"
+            "en": "~12:48 PM",
+            "zh": "约 12:48"
           },
-          "leave": "2:25 PM",
+          "leave": "~1:40 PM",
           "website": "https://www.spsg.de/schloesser-gaerten/objekt/schloss-charlottenburg-altes-schloss",
           "nativeName": "Schloss Charlottenburg (Altes Schloss + Neuer Flügel)",
           "placeId": "SCHLOSS_CHARLOTTENBURG",
           "hours": {
             "en": "SPSG official: Nov/Dec Tue–Sun 10:00–16:30, last entry 16:00 (Dec 27 = normal Sunday)",
-            "zh": "SPSG official: Nov/Dec Tue–Sun 10:00–16:30, last entry 16:00 (Dec 27 = normal Sunday)"
+            "zh": "SPSG 官网：11–12 月周二至周日 10:00–16:30，最晚 16:00 入场（12 月 27 日为正常周日）"
           },
           "notes": {
-            "en": "Berlin's largest Hohenzollern palace by daylight: Old Palace baroque state rooms + porcelain cabinet, then the New Wing's Golden Gallery and Frederick the Great's rooms (90 min; suitcase stays at the Waldorf)",
-            "zh": "Berlin's largest Hohenzollern palace by daylight: Old Palace baroque state rooms + porcelain cabinet, then the New Wing's Golden Gallery and Frederick the Great's rooms (90 min; suitcase stays at the Waldorf)"
+            "en": "Berlin's largest Hohenzollern palace: the Old Palace state rooms and porcelain cabinet, then the New Wing's Golden Gallery and Frederick the Great's rooms, and the garden behind the palace. Left around 1:40 PM by bus back to the hotel.",
+            "zh": "柏林最大的霍亨索伦宫殿：老宫的国事厅和瓷器室，然后是新翼的金色长廊和腓特烈大帝的房间，以及宫殿后方的花园。约 13:40 离开，乘公交回酒店。"
           },
           "mustSee": [
             {
@@ -3368,165 +3398,52 @@
           "transit": {
             "segments": [
               {
+                "mode": "bus",
+                "label": {
+                  "en": "Bus",
+                  "zh": "公交"
+                },
+                "duration": "~12 min",
+                "line": "M45",
+                "from": "Schloss Charlottenburg",
+                "to": "S+U Zoologischer Garten",
+                "note": {
+                  "en": "back to the hotel by Zoologischer Garten",
+                  "zh": "回到动物园站旁的酒店"
+                }
+              },
+              {
                 "mode": "walk",
                 "label": {
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "20 min",
-                "from": "Charlottenburg Palace",
-                "to": "Wilhelm Hoeck 1892",
-                "distanceM": 1512,
-                "note": {
-                  "en": "foot routing (OSRM foot profile, routing.openstreetmap.de) + street names via OSM Nominatim",
-                  "zh": "步行路线（OSRM 步行模式，routing.openstreetmap.de）+ OSM Nominatim 街道名"
-                }
+                "duration": "~4 min",
+                "from": "S+U Zoologischer Garten",
+                "to": "Waldorf Astoria Berlin"
               }
             ]
           },
           "bookingUrl": "https://www.spsg.de/schloesser-gaerten/kombitickets-ermaessigungen/ticket-charlottenburg"
         },
         {
-          "type": "restaurant",
-          "status": "tentative",
+          "type": "hotel",
+          "status": "confirmed",
           "name": {
-            "en": "Wilhelm Hoeck 1892",
-            "zh": "Wilhelm Hoeck 1892"
+            "en": "Waldorf Astoria Berlin",
+            "zh": "Waldorf Astoria Berlin"
           },
-          "lat": 52.513923,
-          "lng": 13.3050769,
-          "arrive": "2:45 PM",
-          "leave": "3:50 PM",
-          "website": "https://wilhelm-hoeck.de/",
-          "placeId": "HOECK",
-          "hours": {
-            "en": "Official: Sunday 14:00–24:00, kitchen to 23:00 (Dec 27 is an ordinary Sunday)",
-            "zh": "Official: Sunday 14:00–24:00, kitchen to 23:00 (Dec 27 is an ordinary Sunday)"
-          },
+          "lat": 52.505584,
+          "lng": 13.332911,
+          "arrive": "~2:00 PM",
+          "leave": "~4:05 PM",
+          "website": "https://www.hilton.com/en/hotels/berwawa-waldorf-astoria-berlin/",
+          "placeId": "WALDORF",
           "notes": {
-            "en": "Late lunch that doubles as an early dinner in one of Berlin's oldest Kneipen (1892 taproom; Alt-Berliner kitchen since 1954)",
-            "zh": "Late lunch that doubles as an early dinner in one of Berlin's oldest Kneipen (1892 taproom; Alt-Berliner kitchen since 1954)"
+            "en": "Back at the hotel after Charlottenburg Palace for lunch and a rest.",
+            "zh": "逛完夏洛滕堡宫后回到酒店吃午饭、休息。"
           },
-          "mustOrder": [
-            {
-              "text": {
-                "en": "Berliner Happen (Berlin-style small plates)",
-                "zh": "柏林小盘菜"
-              }
-            },
-            {
-              "text": {
-                "en": "Mini-Eisbein",
-                "zh": "迷你咸猪肘"
-              }
-            },
-            {
-              "text": {
-                "en": "Kassler",
-                "zh": "烟熏猪排"
-              }
-            }
-          ],
-          "founded": "1892",
-          "cuisine": {
-            "en": "Historic local",
-            "zh": "老字号本地菜"
-          },
-          "mustOrderNote": {
-            "en": "Draught Berliner Pilsner or a Berliner Weisse to drink",
-            "zh": "饮料点生啤柏林皮尔森或柏林白啤"
-          },
-          "ticket": {
-            "en": "Reserve ahead on the official site (or walk in early)",
-            "zh": "建议在官网提前订位（或早点直接去）"
-          },
-          "backups": [
-            {
-              "name": "Dicke Wirtin",
-              "nameEn": "Dicke Wirtin",
-              "area": "City West · Savignyplatz",
-              "areaZh": "City West · Savignyplatz",
-              "hoursZh": "官网：只有 Dec 24 休息，周日 11–24",
-              "distanceZh": "🚇 U2 Bismarckstr.→Ernst-Reuter-Platz 1 站 + 🚶 9 分钟，约 15 分钟（顺路回 Zoo）",
-              "lat": 52.506467,
-              "lng": 13.323587,
-              "website": "https://dicke-wirtin.de/",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Dicke+Wirtin+Carmerstra%C3%9Fe+9%2C+10623+Berlin",
-              "placeId": "DICKEWIRTIN",
-              "note": {
-                "en": "Backup for late lunch (doubles as early dinner) 2026-12-27 · ~9 min transit/walk",
-                "zh": "Backup for late lunch (doubles as early dinner) 2026-12-27 · ~9 min transit/walk"
-              },
-              "cuisine": {
-                "en": "Historic local",
-                "zh": "老字号本地菜"
-              },
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Eisbein mit Sauerkraut",
-                    "zh": "咸猪肘配酸菜"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Berliner Kartoffelsuppe",
-                    "zh": "柏林土豆汤"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Kohlroulade",
-                    "zh": "卷心菜肉卷"
-                  }
-                }
-              ],
-              "mustOrderNote": {
-                "en": "Signature dish first; the others are the house classics",
-                "zh": "第一道是招牌，其余是店里经典"
-              }
-            },
-            {
-              "name": "Schwarzes Café",
-              "nameEn": "Schwarzes Café",
-              "area": "City West · Savignyplatz",
-              "areaZh": "City West · Savignyplatz",
-              "hoursZh": "官网：每天 08:00–03:00（周二 10:00 起）；不是 24 小时 · 只收现金",
-              "distanceZh": "🚇 U2 + 🚶，约 15 分钟（Kantstr. 148，顺路回 Zoo）",
-              "lat": 52.505492,
-              "lng": 13.324232,
-              "website": "https://schwarzescafe-berlin.de/",
-              "googleMaps": "https://www.google.com/maps/search/?api=1&query=Schwarzes+Caf%C3%A9+Kantstra%C3%9Fe+148%2C+10623+Berlin",
-              "placeId": "SCHWARZES",
-              "note": {
-                "en": "Backup for late lunch (doubles as early dinner) 2026-12-27 · ~15 min transit/walk",
-                "zh": "Backup for late lunch (doubles as early dinner) 2026-12-27 · ~15 min transit/walk"
-              },
-              "founded": "1978",
-              "cuisine": {
-                "en": "Historic local",
-                "zh": "老字号本地菜"
-              },
-              "mustOrder": [
-                {
-                  "text": {
-                    "en": "Frühstück (ganztags)",
-                    "zh": "全天早餐"
-                  }
-                },
-                {
-                  "text": {
-                    "en": "Wiener Schnitzel",
-                    "zh": "维也纳炸肉排"
-                  }
-                }
-              ],
-              "mustOrderNote": {
-                "en": "Signature dish first; the others are the house classics",
-                "zh": "第一道是招牌，其余是店里经典"
-              }
-            }
-          ],
+          "booked": true,
           "transit": {
             "segments": [
               {
@@ -3536,45 +3453,15 @@
                   "zh": "步行"
                 },
                 "duration": "3 min",
-                "from": "Wilhelm Hoeck 1892",
-                "to": "U Bismarckstr.",
-                "distanceM": 250
-              },
-              {
-                "mode": "metro",
-                "label": {
-                  "en": "Metro",
-                  "zh": "地铁"
-                },
-                "duration": "6 min",
-                "line": "U2",
-                "direction": "Pankow",
-                "from": "U Bismarckstr.",
-                "to": "S+U Zoologischer Garten",
-                "stops": 3,
-                "frequency": "every 5 min"
-              },
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "4 min",
-                "from": "S+U Zoologischer Garten",
+                "from": "Waldorf Astoria Berlin",
                 "to": "Breitscheidplatz",
-                "distanceM": 300
+                "distanceM": 270
               }
-            ],
-            "ticket": {
-              "en": "Berlin ABC ticket. The airport is zone C. BVG app, DB Navigator, or a station machine.",
-              "zh": "柏林 ABC 票，机场在 C 区。BVG、DB Navigator 或站内机器。"
-            }
+            ]
           }
         },
         {
           "type": "sight",
-          "status": "tentative",
           "name": {
             "en": "Kaiser Wilhelm Memorial Church",
             "zh": "威廉皇帝纪念教堂"
@@ -3585,7 +3472,6 @@
           "leave": "4:45 PM",
           "website": "https://www.gedaechtniskirche-berlin.de/",
           "nativeName": "Kaiser-Wilhelm-Gedächtniskirche",
-          "optional": true,
           "placeId": "KWG_KIRCHE",
           "hours": {
             "en": "Church (blue-glass octagon) daily 10 AM–6 PM (no visits during services) · the Memorial Hall in the old tower (Gedenkhalle) has been CLOSED since 29 Aug 2026 – exterior of the ruined tower only · market Dec 27 12–9 PM · KaDeWe CLOSED (Sunday)",
@@ -3649,8 +3535,8 @@
           "website": "https://www.hilton.com/en/hotels/berwawa-waldorf-astoria-berlin/",
           "placeId": "WALDORF",
           "notes": {
-            "en": "Collect the suitcase (FHR late check-out to 4 PM if wanted)",
-            "zh": "Collect the suitcase (FHR late check-out to 4 PM if wanted)"
+            "en": "Suitcase pick-up from the concierge before leaving for the airport.",
+            "zh": "出发去机场前到礼宾部取回行李箱。"
           },
           "booked": true,
           "transit": {
@@ -3770,10 +3656,6 @@
       ],
       "notes": [
         {
-          "en": "Wilhelm Hoeck opens 2 PM on Sundays, so lunch is late (2:45 PM) and is the main meal of the day · there is no separate dinner (Austrian sells snacks on board).",
-          "zh": "Wilhelm Hoeck 周日下午 2 点才开门，所以午饭较晚（14:45），也是当天的正餐 · 晚上不另外安排晚餐（奥地利航空机上有零食出售）。"
-        },
-        {
           "en": "KaDeWe is closed on Sundays.",
           "zh": "KaDeWe 周日关门。"
         },
@@ -3787,5 +3669,6 @@
   "gettingAround": {
     "en": "Berlin AB covers the city. BER airport is zone C, so Dec 24 and Dec 27 need an ABC ticket. A single ticket lasts 2 hours in one direction. Buy it in the BVG app, DB Navigator, or a station machine, and stamp a paper ticket. Dec 24 follows the Saturday timetable; Dec 25–26 follow Sunday. The U-Bahn, except U4, runs all night from Dec 23/24 through Dec 27/28.",
     "zh": "柏林市区用 AB 票。机场在 C 区，12 月 24 日和 27 日要买 ABC。单程票 2 小时内、一个方向有效。在 BVG、DB Navigator 或站内机器买，纸票要盖章。24 日按周六时刻表，25 日至 26 日按周日。除 U4 外，地铁从 23/24 日通宵到 27/28 日。"
-  }
+  },
+  "statusBadges": false
 }
