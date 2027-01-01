@@ -1090,7 +1090,22 @@ a.guide-daytrip {
 	}
 
 	.guide-card-body {
+		display: flex;
+		flex-direction: column;
 		padding: 0.85rem 0.95rem 1rem;
+	}
+
+	.guide-card-name {
+		order: 1;
+	}
+
+	.guide-card-subtitle {
+		order: 2;
+		margin: 2px 0 0;
+	}
+
+	.guide-card-dates {
+		order: 3;
 	}
 }
 
