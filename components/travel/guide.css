@@ -239,6 +239,30 @@
 	color: #222;
 }
 
+.guide-card-body {
+	min-width: 0;
+}
+
+.guide-card-subtitle {
+	display: -webkit-box;
+	margin: 0 0 2px;
+	color: var(--accent, #303F9F);
+	font-size: 0.7rem;
+	font-weight: 600;
+	line-height: 1.3;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	white-space: normal;
+	overflow: hidden;
+	-webkit-line-clamp: 2;
+	-webkit-box-orient: vertical;
+}
+
+.guide-root[lang="zh-Hans"] .guide-card-subtitle {
+	letter-spacing: 0;
+	text-transform: none;
+}
+
 .guide-days {
 	display: flex;
 	gap: 0.35rem;
@@ -1066,7 +1090,22 @@ a.guide-daytrip {
 	}
 
 	.guide-card-body {
+		display: flex;
+		flex-direction: column;
 		padding: 0.85rem 0.95rem 1rem;
+	}
+
+	.guide-card-name {
+		order: 1;
+	}
+
+	.guide-card-subtitle {
+		order: 2;
+		margin: 2px 0 0;
+	}
+
+	.guide-card-dates {
+		order: 3;
 	}
 }
 

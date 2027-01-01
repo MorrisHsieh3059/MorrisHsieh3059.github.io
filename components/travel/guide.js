@@ -808,9 +808,13 @@
 
 	function cardHtml(city) {
 		var fit = city.coverFit === 'contain' ? ' fit-contain' : ' fit-cover';
+		var subtitle = city.subtitle
+			? '<span class="guide-card-subtitle">' + esc(tx(city.subtitle)) + '</span>'
+			: '';
 		return '<a class="guide-card" href="/travel/guide/' + esc(city.id) + '/" data-city="' + esc(city.id) + '">' +
 			'<span class="guide-card-cover' + fit + '"><img src="' + esc(city.cover || city.flag || '') + '" alt="' + esc(tx(city.name)) + '"></span>' +
 			'<span class="guide-card-body">' +
+				subtitle +
 				'<span class="guide-card-name">' + esc(tx(city.name)) + '</span>' +
 				'<span class="guide-card-dates">' + esc(formatRange(city.dates && city.dates.start, city.dates && city.dates.end)) + '</span>' +
 			'</span></a>';
