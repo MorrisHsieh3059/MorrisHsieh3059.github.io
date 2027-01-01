@@ -239,6 +239,21 @@
 	color: #222;
 }
 
+.guide-card-body {
+	min-width: 0;
+}
+
+.guide-card-subtitle {
+	display: block;
+	margin: 0.1rem 0 0;
+	color: #777;
+	font-size: 0.78rem;
+	line-height: 1.3;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
 .guide-days {
 	display: flex;
 	gap: 0.35rem;
