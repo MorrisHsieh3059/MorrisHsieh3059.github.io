@@ -1,5 +1,110 @@
 [
   {
+    "id": "le-bernardin-122226",
+    "name": "Le Bernardin",
+    "city": "New York, NY",
+    "date": "2026-12-22",
+    "menu": "full tasting",
+    "cuisines": [
+      "Seafood"
+    ],
+    "pictures": [
+      "0.jpeg",
+      "1.jpeg",
+      "2.jpeg",
+      "3.jpeg",
+      "4.jpeg",
+      "5.jpeg",
+      "6.jpeg",
+      "7.jpeg",
+      "8.jpeg",
+      "9.jpeg",
+      "10.jpeg",
+      "11.jpeg",
+      "12.jpeg",
+      "13.jpeg",
+      "14.jpeg",
+      "15.jpeg",
+      "16.jpeg",
+      "17.jpeg",
+      "18.jpeg"
+    ],
+    "accolades": [
+      {
+        "list": "nyt-100-best-restaurants",
+        "region": "New York",
+        "year": 2026,
+        "rank": 21
+      },
+      {
+        "list": "nyt-100-best-restaurants",
+        "region": "New York",
+        "year": 2025,
+        "rank": 3
+      },
+      {
+        "list": "nyt-100-best-restaurants",
+        "region": "New York",
+        "year": 2024,
+        "rank": 3
+      },
+      {
+        "list": "nyt-100-best-restaurants",
+        "region": "New York",
+        "year": 2023,
+        "rank": 3
+      },
+      {
+        "list": "50-best-restaurants",
+        "region": "North America",
+        "year": 2026,
+        "rank": 13
+      },
+      {
+        "list": "50-best-restaurants",
+        "region": "North America",
+        "year": 2025,
+        "rank": 9
+      },
+      {
+        "list": "50-best-restaurants",
+        "region": "World",
+        "year": 2025,
+        "rank": 90
+      },
+      {
+        "list": "50-best-restaurants",
+        "region": "World",
+        "year": 2024,
+        "rank": 71
+      },
+      {
+        "list": "50-best-restaurants",
+        "region": "World",
+        "year": 2023,
+        "rank": 44
+      },
+      {
+        "list": "50-best-restaurants",
+        "region": "World",
+        "year": 2022,
+        "rank": 44
+      },
+      {
+        "list": "50-best-restaurants",
+        "region": "World",
+        "year": 2021,
+        "rank": 44
+      },
+      {
+        "list": "oad-top-restaurants",
+        "region": "North America",
+        "year": 2026,
+        "rank": 34
+      }
+    ]
+  },
+  {
     "id": "theodora-120826",
     "name": "Theodora",
     "city": "New York, NY",

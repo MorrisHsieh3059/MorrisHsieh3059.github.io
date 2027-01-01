@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-23",
   "entries": [
     {
       "name": "Hundred Burgers",
@@ -32058,6 +32058,15 @@
       "rank": 135,
       "city": "New York, NY",
       "source": "https://opinionatedaboutdining.com/2018/na.html"
+    },
+    {
+      "name": "Le Bernardin",
+      "list": "oad-top-restaurants",
+      "region": "North America",
+      "year": 2026,
+      "rank": 34,
+      "city": "New York, NY",
+      "source": "https://www.oadguides.com/lists/north-america/top-restaurants/2026"
     }
   ]
 }

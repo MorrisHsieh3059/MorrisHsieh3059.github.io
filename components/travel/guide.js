@@ -945,9 +945,12 @@
 		var cursor = departMins;
 		var key = foldKey || 'leg';
 		return segments.map(function (seg, i) {
-			var time = cursor != null ? clockLabel(cursor) : '';
+			var explicit = !!(seg.leave && seg.arrive);
+			var time = explicit ? formatTimeLabel(seg.leave) : (cursor != null ? clockLabel(cursor) : '');
+			var endTime = explicit ? formatTimeLabel(seg.arrive) : '';
 			var add = durationMinutes(seg);
-			if (cursor != null && add != null) cursor += add;
+			if (explicit) cursor = parseClock(seg.arrive);
+			else if (cursor != null && add != null) cursor += add;
 			else cursor = null;
 			var icon = ICONS[seg.mode] || 'fa-arrow-down';
 			var sub = '';
@@ -971,7 +974,7 @@
 				}
 			}
 			return '<div class="guide-tl-leg">' +
-				'<div class="guide-tl-times">' + (time ? '<span>' + esc(time) + '</span>' : '') + '</div>' +
+				'<div class="guide-tl-times">' + (time ? '<span>' + esc(time) + '</span>' : '') + (endTime ? '<span class="is-leave">' + esc(endTime) + '</span>' : '') + '</div>' +
 				'<div class="guide-tl-axis"><span class="guide-tl-mode"><i class="fas ' + icon + '" aria-hidden="true"></i></span></div>' +
 				'<div class="guide-tl-body"><h3 class="guide-leg-title">' + esc(segHeadline(seg)) + '</h3>' + sub + more + extra + '</div></div>';
 		}).join('');
