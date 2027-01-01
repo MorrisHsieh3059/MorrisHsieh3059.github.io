@@ -814,8 +814,8 @@
 		return '<a class="guide-card" href="/travel/guide/' + esc(city.id) + '/" data-city="' + esc(city.id) + '">' +
 			'<span class="guide-card-cover' + fit + '"><img src="' + esc(city.cover || city.flag || '') + '" alt="' + esc(tx(city.name)) + '"></span>' +
 			'<span class="guide-card-body">' +
-				'<span class="guide-card-name">' + esc(tx(city.name)) + '</span>' +
 				subtitle +
+				'<span class="guide-card-name">' + esc(tx(city.name)) + '</span>' +
 				'<span class="guide-card-dates">' + esc(formatRange(city.dates && city.dates.start, city.dates && city.dates.end)) + '</span>' +
 			'</span></a>';
 	}
