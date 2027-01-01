@@ -22,8 +22,8 @@
       "date": "2026-12-30",
       "weekday": "Wed",
       "title": {
-        "en": "Arrive BRU ~7:39 PM → train to Bruxelles-Central → Hilton → Agora → Grand-Place → dinner at Maison Vincent (1905) → Manneken Pis",
-        "zh": "约19:39抵达布鲁塞尔机场 → 乘火车到布鲁塞尔中央车站 → 希尔顿 → Agora 广场 → 大广场 → Maison Vincent（1905）晚餐 → 撒尿小童"
+        "en": "Arrive BRU ~7:39 PM → train to Bruxelles-Central → Hilton → Agora → Grand-Place → dinner at Maison Vincent (1905) → Manneken Pis → Hilton",
+        "zh": "约19:39抵达布鲁塞尔机场 → 乘火车到布鲁塞尔中央车站 → 希尔顿 → Agora 广场 → 大广场 → Maison Vincent（1905）晚餐 → 撒尿小童 → 希尔顿"
       },
       "stops": [
         {
@@ -308,7 +308,7 @@
           "lat": 50.8449861,
           "lng": 4.3499932,
           "arrive": "~10:00 PM",
-          "leave": "~10:30 PM",
+          "leave": "~10:35 PM",
           "website": "https://www.mannekenpis.brussels/",
           "placeId": "MANNEKENPIS",
           "hours": {
@@ -330,7 +330,45 @@
           "ticket": {
             "en": "Free – no ticket needed",
             "zh": "免费，无需门票"
+          },
+          "transit": {
+            "segments": [
+              {
+                "mode": "walk",
+                "label": {
+                  "en": "Walk",
+                  "zh": "步行"
+                },
+                "duration": "10 min",
+                "from": "Manneken Pis",
+                "to": "Hilton Brussels Grand Place",
+                "distanceM": 578,
+                "leave": "~10:35 PM",
+                "arrive": "~10:45 PM"
+              }
+            ]
           }
+        },
+        {
+          "type": "hotel",
+          "name": {
+            "en": "Hilton Brussels Grand Place",
+            "zh": "Hilton Brussels Grand Place"
+          },
+          "lat": 50.845819,
+          "lng": 4.355727,
+          "arrive": "~10:45 PM",
+          "leave": {
+            "en": "~10:30 AM (Dec 31)",
+            "zh": "12月31日约10:30"
+          },
+          "website": "https://www.hilton.com/en/hotels/brugrhi-hilton-brussels-grand-place/",
+          "placeId": "HILTON_BXL",
+          "notes": {
+            "en": "Returned to the hotel for the night; left the next morning for the daytime walk.",
+            "zh": "返回酒店过夜；第二天早上离开酒店，开始白天的步行游览。"
+          },
+          "booked": true
         }
       ],
       "notes": [
@@ -375,7 +413,10 @@
           },
           "lat": 50.845819,
           "lng": 4.355727,
-          "arrive": "12:00 AM",
+          "arrive": {
+            "en": "~10:45 PM (Dec 30)",
+            "zh": "12月30日约22:45"
+          },
           "leave": "~10:30 AM",
           "website": "https://www.hilton.com/en/hotels/brugrhi-hilton-brussels-grand-place/",
           "placeId": "HILTON_BXL",
@@ -1461,7 +1502,7 @@
           "lat": 50.847554,
           "lng": 4.354734,
           "arrive": "6:15 PM",
-          "leave": "~8:20 PM",
+          "leave": "~7:30 PM",
           "website": "https://latavernedupassage.be/en",
           "placeId": "TAVERNEPASSAGE",
           "hours": {
@@ -1518,8 +1559,8 @@
                 "from": "La Taverne du Passage",
                 "to": "Hilton Brussels Grand Place",
                 "distanceM": 278,
-                "leave": "~8:20 PM",
-                "arrive": "~8:25 PM"
+                "leave": "~7:30 PM",
+                "arrive": "~7:35 PM"
               }
             ]
           }
@@ -1532,12 +1573,12 @@
           },
           "lat": 50.845819,
           "lng": 4.355727,
-          "arrive": "~8:25 PM",
-          "leave": "~8:40 PM",
+          "arrive": "~7:35 PM",
+          "leave": "9:45 PM",
           "website": "https://www.hilton.com/en/hotels/brugrhi-hilton-brussels-grand-place/",
           "notes": {
-            "en": "Collect the telephoto lens for the fireworks",
-            "zh": "取长焦镜头，准备拍摄烟火"
+            "en": "Rested at the hotel after dinner.",
+            "zh": "晚饭后回酒店休息。"
           },
           "transit": {
             "segments": [
@@ -1547,179 +1588,50 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "4 min",
-                "distanceM": 340,
+                "duration": "7 min",
                 "from": "Hilton Brussels Grand Place",
-                "to": "Grand-Place",
-                "leave": "~8:40 PM",
-                "arrive": "~8:44 PM"
-              }
-            ]
-          }
-        },
-        {
-          "type": "sight",
-          "status": "confirmed",
-          "name": {
-            "en": "Grand-Place by night (NYE)",
-            "zh": "大广场夜景（跨年夜）"
-          },
-          "lat": 50.8467139,
-          "lng": 4.3525151,
-          "arrive": "~8:44 PM",
-          "leave": "~9:02 PM",
-          "website": "https://www.plaisirsdhiver.be/en",
-          "nativeName": "Grand-Place / Grote Markt",
-          "placeId": "GRAND_PLACE_NYE",
-          "hours": {
-            "en": "Public square, always open; no light show on Dec 31 (Winter Wonders closes 6 PM Dec 31)",
-            "zh": "公共广场，全天开放；12月31日没有灯光秀（冬季奇幻节12月31日18:00结束）"
-          },
-          "notes": {
-            "en": "Lit Grand-Place and the big Christmas tree on New Year's Eve. No sound-and-light show on Dec 31; the market stalls close at 6 PM.",
-            "zh": "跨年夜灯火通明的大广场和大圣诞树。12月31日没有声光表演；市集摊位18:00关闭。"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Floodlit Town Hall and guild houses",
-                "zh": "灯光下的市政厅与行会建筑"
-              }
-            },
-            {
-              "text": {
-                "en": "Grand-Place Christmas tree",
-                "zh": "大广场圣诞树"
-              }
-            },
-            {
-              "text": {
-                "en": "Manneken Pis",
-                "zh": "尿尿小童"
-              }
-            },
-            {
-              "text": {
-                "en": "Jeanneke Pis",
-                "zh": "尿尿小女孩"
-              }
-            }
-          ],
-          "ticket": {
-            "en": "Free – no ticket needed",
-            "zh": "免费，无需门票"
-          },
-          "transit": {
-            "segments": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "8 min",
-                "from": "Grand-Place",
-                "to": "Mont des Arts terrace",
-                "distanceM": 550,
-                "leave": "~9:02 PM",
-                "arrive": "~9:10 PM"
-              }
-            ]
-          }
-        },
-        {
-          "type": "sight",
-          "status": "confirmed",
-          "name": {
-            "en": "Mont des Arts terrace by night",
-            "zh": "艺术山夜景"
-          },
-          "lat": 50.843863,
-          "lng": 4.356766,
-          "arrive": "~9:10 PM",
-          "leave": "~9:24 PM",
-          "website": null,
-          "nativeName": "Mont des Arts / Kunstberg",
-          "placeId": "MONT_DES_ARTS_NIGHT",
-          "hours": {
-            "en": "Public garden/terrace, open",
-            "zh": "公共花园和露台，开放"
-          },
-          "notes": {
-            "en": "Night skyline from the Mont des Arts terrace: lit Town Hall spire over the Lower Town (10 min), then down to Gare Centrale for the metro",
-            "zh": "从艺术山露台欣赏夜景：灯火通明的市政厅尖塔耸立在下城之上，然后下行到布鲁塞尔中央车站乘地铁"
-          },
-          "mustSee": [
-            {
-              "text": {
-                "en": "Night view of the Town Hall spire",
-                "zh": "市政厅尖塔夜景"
-              }
-            },
-            {
-              "text": {
-                "en": "Lit Mont des Arts gardens",
-                "zh": "亮灯的艺术山花园"
-              }
-            }
-          ],
-          "ticket": {
-            "en": "Free – no ticket needed",
-            "zh": "免费，无需门票"
-          },
-          "transit": {
-            "segments": [
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "4 min",
-                "from": "Mont des Arts",
-                "to": "Gare Centrale metro",
-                "distanceM": 300,
-                "leave": "~9:24 PM",
-                "arrive": "~9:28 PM"
-              },
-              {
-                "mode": "metro",
-                "label": {
-                  "en": "Metro",
-                  "zh": "地铁"
-                },
-                "duration": "9 min",
-                "line": "1 / 5",
-                "direction": "Gare de l'Ouest / Erasme",
-                "from": "Gare Centrale",
-                "to": "Beekkant",
-                "stops": 5,
-                "note": {
-                  "en": "Every 5–10 min; extra service on New Year's Eve",
-                  "zh": "每5–10分钟一班；跨年夜加密班次"
-                },
-                "leave": "~9:28 PM",
-                "arrive": "~9:37 PM"
-              },
-              {
-                "mode": "metro",
-                "label": {
-                  "en": "Metro",
-                  "zh": "地铁"
-                },
-                "duration": "15 min",
-                "line": "6",
-                "direction": "Roi Baudouin",
-                "from": "Beekkant",
-                "to": "Heysel (or Houba-Brugmann)",
-                "stops": 8,
-                "note": {
-                  "en": "Extra service to Heysel / Houba-Brugmann from 8 PM on New Year's Eve",
-                  "zh": "跨年夜20:00起加密开往 Heysel／Houba-Brugmann 的班次"
-                },
-                "leave": "~9:37 PM",
+                "to": "Manneken Pis",
+                "distanceM": 578,
+                "leave": "9:45 PM",
                 "arrive": "~9:52 PM"
-              },
+              }
+            ]
+          }
+        },
+        {
+          "type": "sight",
+          "name": {
+            "en": "Manneken Pis",
+            "zh": "撒尿小童"
+          },
+          "lat": 50.8449861,
+          "lng": 4.3499932,
+          "arrive": "~9:52 PM",
+          "leave": "~10:02 PM",
+          "website": "https://www.mannekenpis.brussels/",
+          "placeId": "MANNEKENPIS_NYE",
+          "hours": {
+            "en": "Outdoor, 24 h",
+            "zh": "户外，全天24小时"
+          },
+          "notes": {
+            "en": "A brief night visit to Manneken Pis.",
+            "zh": "晚上短暂参观撒尿小童。"
+          },
+          "mustSee": [
+            {
+              "text": {
+                "en": "Manneken Pis statue",
+                "zh": "撒尿小童雕像"
+              }
+            }
+          ],
+          "ticket": {
+            "en": "Free – no ticket needed",
+            "zh": "免费，无需门票"
+          },
+          "transit": {
+            "segments": [
               {
                 "mode": "walk",
                 "label": {
@@ -1727,11 +1639,27 @@
                   "zh": "步行"
                 },
                 "duration": "8 min",
-                "from": "Heysel",
-                "to": "Place de l'Atomium",
-                "distanceM": 600,
-                "leave": "~9:52 PM",
-                "arrive": "~10:00 PM"
+                "from": "Manneken Pis",
+                "to": "Gare Centrale metro",
+                "distanceM": 793,
+                "leave": "~10:02 PM",
+                "arrive": "10:10 PM"
+              },
+              {
+                "mode": "metro",
+                "label": {
+                  "en": "Metro and walk",
+                  "zh": "地铁及步行"
+                },
+                "duration": "60 min",
+                "from": "Gare Centrale",
+                "to": "Atomium viewing area, Boulevard du Centenaire",
+                "note": {
+                  "en": "Crowded journey: metro 1/5 to De Brouckère, then line 6 to Heysel, followed by the walk to the viewing area.",
+                  "zh": "一路十分拥挤：乘地铁1/5号线到德布鲁克站（De Brouckère），换乘6号线到海瑟尔站（Heysel），再步行到观赏区。"
+                },
+                "leave": "10:10 PM",
+                "arrive": "11:10 PM"
               }
             ],
             "ticket": {
@@ -1744,25 +1672,27 @@
           "type": "sight",
           "status": "confirmed",
           "name": {
-            "en": "Atomium (NYE fireworks)",
-            "zh": "原子塔"
+            "en": "Atomium (NYE countdown)",
+            "zh": "原子塔（跨年倒计时）"
           },
           "lat": 50.894921,
           "lng": 4.341377,
-          "arrive": "~10:00 PM",
+          "arrive": "11:10 PM",
           "leave": "~12:30 AM",
           "website": "https://atomium.be/",
           "nativeName": "Atomium",
           "placeId": "ATOMIUM",
-          "hours": {
-            "en": "Free public show; site opens 9 PM",
-            "zh": "免费的公开演出，场地 21:00 开"
-          },
           "notes": {
-            "en": "Official NYE fireworks at the Atomium esplanade (Place de l'Atomium, Laeken): DJ from 9 PM, fireworks at midnight. Stand back from the front barriers so leaving is easier.",
-            "zh": "原子球广场的官方跨年烟火（拉肯）。晚上 9 点起有 DJ，午夜放烟火。别挤到最前排的栏杆，离开会更容易。"
+            "en": "New Year’s Eve countdown at the Atomium viewing area on the Boulevard du Centenaire. Laser show at 11:50 PM and fireworks at midnight.",
+            "zh": "在世纪大道（Boulevard du Centenaire）的原子塔观赏区跨年倒计时。23:50观看激光表演，午夜观看烟火。"
           },
           "mustSee": [
+            {
+              "text": {
+                "en": "Laser show at 11:50 PM",
+                "zh": "23:50激光表演"
+              }
+            },
             {
               "text": {
                 "en": "Midnight fireworks at the Atomium",
@@ -1774,12 +1704,6 @@
                 "en": "Lit Atomium spheres",
                 "zh": "亮灯的原子塔球体"
               }
-            },
-            {
-              "text": {
-                "en": "DJ set from 9 PM",
-                "zh": "21 点起 DJ 表演"
-              }
             }
           ],
           "ticket": {
@@ -1794,72 +1718,32 @@
                   "en": "Walk",
                   "zh": "步行"
                 },
-                "duration": "8 min",
-                "from": "Place de l'Atomium",
-                "to": "Houba-Brugmann",
-                "distanceM": 600,
-                "note": {
-                  "en": "Less crowded than Heysel",
-                  "zh": "比 Heysel 人少"
-                },
+                "duration": "7 min",
+                "from": "Atomium viewing area, Boulevard du Centenaire",
+                "to": "Heysel metro",
                 "leave": "~12:30 AM",
-                "arrive": "~12:38 AM"
+                "arrive": "12:37 AM"
               },
               {
                 "mode": "metro",
                 "label": {
-                  "en": "Metro",
-                  "zh": "地铁"
+                  "en": "Metro and walk",
+                  "zh": "地铁及步行"
                 },
-                "duration": "15 min",
-                "line": "6",
-                "direction": "Elisabeth (southbound)",
-                "from": "Houba-Brugmann",
-                "to": "Beekkant",
-                "stops": 7,
-                "note": {
-                  "en": "Every few minutes after midnight; last line-6 metro from Roi Baudouin around 2 AM in 2025/26",
-                  "zh": "午夜后每隔几分钟一班；2025/26年从博杜安国王站开出的末班6号线地铁约凌晨2点"
-                },
-                "leave": "~12:49 AM",
-                "arrive": "~1:04 AM"
-              },
-              {
-                "mode": "metro",
-                "label": {
-                  "en": "Metro",
-                  "zh": "地铁"
-                },
-                "duration": "9 min",
-                "line": "1 / 5",
-                "direction": "Stockel / Herrmann-Debroux",
-                "from": "Beekkant",
-                "to": "Gare Centrale",
-                "stops": 5,
-                "note": {
-                  "en": "Connections held at Beekkant for the last metros",
-                  "zh": "Beekkant 站会等候末班地铁以便换乘"
-                },
-                "leave": "~1:04 AM",
-                "arrive": "~1:13 AM"
-              },
-              {
-                "mode": "walk",
-                "label": {
-                  "en": "Walk",
-                  "zh": "步行"
-                },
-                "duration": "2 min",
-                "from": "Gare Centrale",
+                "duration": "33 min",
+                "from": "Heysel",
                 "to": "Hilton Brussels Grand Place",
-                "distanceM": 200,
-                "leave": "~1:13 AM",
-                "arrive": "~1:15 AM"
+                "note": {
+                  "en": "Metro from Heysel, then back to the hotel; arrived early on Jan 1.",
+                  "zh": "从海瑟尔站（Heysel）乘地铁返回酒店；1月1日凌晨抵达。"
+                },
+                "leave": "12:37 AM",
+                "arrive": "~1:10 AM"
               }
             ],
             "ticket": {
-              "en": "Tap a contactless card. Transfers are free for 60 minutes.",
-              "zh": "刷银行卡。60 分钟内换乘不再扣费。"
+              "en": "Free public transport after midnight on New Year’s Eve.",
+              "zh": "跨年夜午夜后公共交通免费。"
             }
           }
         },
@@ -1872,7 +1756,7 @@
           },
           "lat": 50.845819,
           "lng": 4.355727,
-          "arrive": "~1:15 AM",
+          "arrive": "~1:10 AM",
           "leave": "~7:45 AM",
           "website": "https://www.hilton.com/en/hotels/brugrhi-hilton-brussels-grand-place/",
           "placeId": "HILTON_BXL",
