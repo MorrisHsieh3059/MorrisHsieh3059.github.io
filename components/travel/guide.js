@@ -340,10 +340,10 @@
 		'Madison Square Park tree': 'Madison Square Park, New York',
 		'Washington Square Arch tree': 'Washington Square Park, New York',
 		'Empire State Building lobby': 'Empire State Building, New York',
-		'Seaport Holiday Tree': 'South Street Seaport District, New York',
-		"Pier 17 Jack Daniel's barrel tree": 'Pier 17, New York',
 		'Lotte New York Palace courtyard': 'Lotte New York Palace',
-		'New York Stock Exchange tree': 'New York Stock Exchange',
+		'Sixth Avenue tree tunnel': 'McGraw-Hill Building, New York',
+		'The Peninsula lobby tree': 'The Peninsula New York',
+		'Swarovski Fifth Avenue tree': 'Swarovski Fifth Avenue, New York',
 		'Kohlmarkt → Michaelerplatz (Michaelerkirche, Roman ruins, Hofburg Michaelertor)': 'Michaelerplatz, Vienna',
 		'Schweizerhof – buy Swan Lake standing tickets at the 10:00 online release': 'Hofburg Schweizerhof, Vienna'
 	};
